@@ -82,6 +82,7 @@
 .snd-now-i.on { border-color: var(--c-accent); }
 .snd-cell-ctl { display: flex; gap: 4px; align-items: center; }
 .snd-cell-ctl .snd-pad-vol { flex: 1 1 60px; min-width: 50px; width: auto; }
-.snd-cell-ctl .snd-repeat { flex: 0 0 64px; width: 64px; min-height: 28px; padding: 0 2px; font-size: 12px; }
+.snd-cell-ctl .snd-repeat { flex: 0 0 72px; width: 72px; min-height: 28px; padding: 0 4px; font-size: 12px; white-space: nowrap; }
+.snd-cell-ctl .snd-repeat.is-on { border-color: var(--c-accent); color: var(--c-accent); }
 .snd-pad.is-armed { outline: 2px solid var(--c-accent); outline-offset: 1px; }
 .snd-pad.is-armed .snd-pad-l::after { content: ' ↻'; }

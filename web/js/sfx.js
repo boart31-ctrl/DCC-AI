@@ -150,7 +150,9 @@ export function createSfxBoard() {
   };
   const changed = () => { try { api.onChange?.(); } catch {} };
 
+  const pending = new Map(); // id → token while the file loads/decodes (a click then cancels instead of restarting)
   function stop(id, fade = 0.06) {
+    if (pending.delete(id)) changed();
     const cur = playing.get(id);
     if (!cur) return;
     playing.delete(id);
@@ -205,19 +207,24 @@ export function createSfxBoard() {
       if (!pad) return false;
       const c = ensure();
       if (!c) return false;
+      const token = {};
+      pending.set(id, token);
+      changed();
       if (c.state === 'suspended') await c.resume().catch(() => {});
       let buf;
-      try { buf = await loadUrl(pickUrl(pad)); } catch (e) { console.warn('[sfx]', e.message); pad.error = true; changed(); return false; }
+      try { buf = await loadUrl(pickUrl(pad)); } catch (e) { pending.delete(id); console.warn('[sfx]', e.message); pad.error = true; changed(); return false; }
+      if (pending.get(id) !== token) return false; // stopped (or replayed) while loading
+      pending.delete(id);
       const kind = opts.once && pad.kind === 'ambience' ? 'pad' : pad.kind || 'pad';
       const exclusive = kind === 'music' || kind === 'ambience';
       if (exclusive) for (const [pid, cur] of playing) if (pid !== id && cur.kind === kind) stop(pid, kind === 'ambience' ? 2.5 : 1.2);
       stop(id, 0.03); // retrigger restarts the pad
       const src = c.createBufferSource();
       src.buffer = buf;
-      src.loop = kind === 'ambience';
+      src.loop = opts.loop ?? kind === 'ambience'; // opts.loop: the GM's per-pad Loop / Once choice
       const gain = c.createGain();
       const target = padVol(id) * (opts.gain ?? 1);
-      if (kind === 'ambience') { gain.gain.setValueAtTime(0, c.currentTime); gain.gain.linearRampToValueAtTime(target, c.currentTime + 2.5); } else gain.gain.value = target;
+      if (kind === 'ambience' && src.loop) { gain.gain.setValueAtTime(0, c.currentTime); gain.gain.linearRampToValueAtTime(target, c.currentTime + 2.5); } else gain.gain.value = target;
       src.connect(gain);
       route(pad, buf, gain);
       const entry = { src, gain, startedAt: c.currentTime, duration: src.loop ? Infinity : buf.duration, kind };
@@ -228,15 +235,16 @@ export function createSfxBoard() {
       return true;
     },
     stop,
-    stopAll() { for (const id of [...playing.keys()]) stop(id, 0.12); },
+    stopAll() { for (const id of [...pending.keys(), ...playing.keys()]) stop(id, 0.12); },
     /** Stop everything of a kind ('music' | 'ambience'), with a fade. */
     stopKind(kind, fade = 1.5) { for (const [id, cur] of [...playing]) if (cur.kind === kind) stop(id, fade); },
     /** Id currently playing of a kind (music / ambience), or null. */
     current(kind) { for (const [id, cur] of playing) if (cur.kind === kind) return id; return null; },
-    isPlaying: (id) => playing.has(id),
+    isPlaying: (id) => playing.has(id) || pending.has(id),
     /** 0..1 progress of a playing pad, or null. */
     progress(id) {
       const p = playing.get(id);
+      if (!p && pending.has(id)) return 0; // loading: already lit, so a second click stops it
       if (!p || !ctx) return null;
       if (!Number.isFinite(p.duration)) return 0; // looping ambience
       return Math.min(1, (ctx.currentTime - p.startedAt) / p.duration);

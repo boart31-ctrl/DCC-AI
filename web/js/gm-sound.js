@@ -26,19 +26,34 @@ export function createSound({ client, act, getView, audio }) {
   const view = () => getView() || {};
   const tts = () => view().gm?.tts || { configured: false };
 
-  /* Repeat (playtest 27 Nov): an effect can fire every 10 s … 2 min while its pad is armed; click again to stop.
-     The interval is remembered per pad on this device. Stop all / Hold / Esc disarm everything. */
-  const REPEATS = [[0, 'Once'], [10, '10 s'], [30, '30 s'], [60, '1 min'], [120, '2 min']];
-  const repeatOf = (id) => { try { return Number(JSON.parse(localStorage.getItem('system.sfxRepeat') || '{}')[id]) || 0; } catch { return 0; } };
+  /* Each pad has a small mode button you click through (remembered per pad on this device):
+     Background / Music: Loop ⇄ Once.  Effects: Once → every 1 → 2 → 3 → 5 min (the first one plays at once).
+     Any lit pad (playing, loading or repeating) stops on the next click with a 2 s fade; the click after starts it
+     again from the beginning. Stop all / Hold / Esc disarm everything. */
+  const REPEATS = [[0, 'Once'], [60, '1 min'], [120, '2 min'], [180, '3 min'], [300, '5 min']];
+  const repeatOf = (id) => { try { const v = Number(JSON.parse(localStorage.getItem('system.sfxRepeat') || '{}')[id]) || 0; return REPEATS.some(([x]) => x === v) ? v : 0; } catch { return 0; } };
+  const loopOf = (p) => { try { const v = JSON.parse(localStorage.getItem('system.sfxLoop') || '{}')[p.id]; return typeof v === 'boolean' ? v : p.kind === 'ambience'; } catch { return p.kind === 'ambience'; } };
+  const setLoopOf = (id, on) => { try { const m = JSON.parse(localStorage.getItem('system.sfxLoop') || '{}'); m[id] = !!on; localStorage.setItem('system.sfxLoop', JSON.stringify(m)); } catch {} };
+  const isLooped = (p) => p.kind === 'ambience' || p.kind === 'music';
+  const FADE = 2;
+  /** The one click rule for pads and hotkeys: lit → fade out; dark → start (looped kinds honour Loop/Once). */
+  function togglePad(p) {
+    board.unlock();
+    if (board.isPlaying(p.id) || armed.has(p.id)) { disarm(p.id); board.stop(p.id, FADE); drawNow(); return; }
+    if (isLooped(p)) { board.play(p.id, { loop: loopOf(p) }); return; }
+    const sec = repeatOf(p.id);
+    if (sec) arm(p.id, sec); else board.play(p.id);
+  }
   const setRepeatOf = (id, sec) => { try { const m = JSON.parse(localStorage.getItem('system.sfxRepeat') || '{}'); if (sec) m[id] = sec; else delete m[id]; localStorage.setItem('system.sfxRepeat', JSON.stringify(m)); } catch {} };
   const armed = new Map(); // pad id → interval handle
-  function disarm(id) { clearInterval(armed.get(id)); armed.delete(id); padEls.get(id)?.btn.classList.remove('is-armed'); }
+  function disarm(id) { if (!armed.has(id)) return; clearInterval(armed.get(id)); armed.delete(id); padEls.get(id)?.btn.classList.remove('is-armed'); drawNow(); }
   function disarmAll() { for (const id of [...armed.keys()]) disarm(id); }
   function arm(id, sec) {
     disarm(id);
     board.play(id);
     armed.set(id, setInterval(() => board.play(id), sec * 1000));
     padEls.get(id)?.btn.classList.add('is-armed');
+    drawNow();
   }
   const stopAllPads = board.stopAll.bind(board);
   board.stopAll = () => { disarmAll(); stopAllPads(); };
@@ -122,9 +137,9 @@ export function createSound({ client, act, getView, audio }) {
     };
     void names;
     grid.replaceChildren(
-      ...block('Background', 'loops until you stop it; a new one crossfades', ofKind('ambience'), true),
-      ...block('Music', 'one track at a time; click again to stop', ofKind('music'), false),
-      ...block('Effects', 'short; pick ↻ to repeat every 10 s – 2 min while the pad is lit', ofKind('effect'), true));
+      ...block('Background', 'click again to fade out · small button: Loop or Once', ofKind('ambience'), true),
+      ...block('Music', 'one track at a time · click again to fade out · Loop or Once', ofKind('music'), false),
+      ...block('Effects', 'small button: Once or every 1 / 2 / 3 / 5 min until you click the pad again', ofKind('effect'), true));
     drawPlaying();
   }
   function padCell(p) {
@@ -137,28 +152,43 @@ export function createSound({ client, act, getView, audio }) {
       const btn = h('button.snd-pad', {
         type: 'button', 'data-id': p.id, 'aria-pressed': 'false',
         title: `${p.label}${p.hotkey ? ` (${hotkeyLabel(p.hotkey, layoutMap)})` : ''}${p.source === 'pack' ? ' · from the pack' : ''}`,
-        // Background and music toggle (a second click stops instead of restarting). Effects: once, or repeat while armed.
-        onclick: () => {
-          board.unlock();
-          if ((p.kind === 'ambience' || p.kind === 'music') && board.isPlaying(p.id)) { board.stop(p.id, 2); return; }
-          if (p.kind === 'ambience' || p.kind === 'music') { board.play(p.id); return; }
-          if (armed.has(p.id)) { disarm(p.id); return; }
-          const sec = repeatOf(p.id);
-          if (sec) arm(p.id, sec); else board.play(p.id);
-        },
+        onclick: () => togglePad(p),
       },
       h('span.snd-pad-l', p.label),
       h('span.snd-pad-m', p.hotkey ? h('kbd', hotkeyLabel(p.hotkey, layoutMap)) : null, p.source === 'pack' ? h('span.snd-pack', 'pack') : null,
         p.route && p.route !== 'front' ? h('span.snd-route', { title: 'Where it plays on 5.1' }, ROUTE_LABEL[p.route] || p.route) : null,
         p.sub > 0 ? h('span.snd-route', { title: 'Subwoofer send' }, 'Sub') : null,
         p.urls?.length > 1 ? h('span.snd-route', { title: 'Variants, one at random' }, `×${p.urls.length}`) : null,
-        p.kind === 'ambience' ? h('span.snd-route', { title: 'Loops until clicked again' }, 'Loop') : p.kind === 'music' ? h('span.snd-route', { title: 'Click again to stop' }, 'Music') : null),
+        null),
       bar);
-      const looped = p.kind === 'ambience' || p.kind === 'music';
-      const rep = looped ? null : h('select.inp.inp-sm.snd-repeat', { 'aria-label': `${p.label}: repeat`, title: 'Repeat: once, or every N seconds while the pad is lit (click the pad again to stop)',
-        onchange: (e) => { const sec = Number(e.target.value); setRepeatOf(p.id, sec); if (armed.has(p.id)) { if (sec) arm(p.id, sec); else disarm(p.id); } } },
-        REPEATS.map(([v, l]) => h('option', { value: String(v), selected: repeatOf(p.id) === v }, v ? `↻ ${l}` : l)));
-      rep?.addEventListener('pointerdown', (e) => e.stopPropagation());
+      // Mode button: click to go to the next mode. Changing it while the pad is lit takes effect right away for repeats,
+      // and for Loop/Once on the next start (the running track is not cut).
+      const rep = h('button.btn.btn-sm.snd-repeat', { type: 'button' });
+      const drawRep = () => {
+        if (isLooped(p)) {
+          const on = loopOf(p);
+          rep.textContent = on ? '↻ Loop' : '▶ Once';
+          rep.title = on ? 'Plays in a loop until you click the pad again. Click for: once' : 'Plays one time. Click for: loop';
+        } else {
+          const sec = repeatOf(p.id);
+          rep.textContent = sec ? `↻ ${REPEATS.find(([v]) => v === sec)[1]}` : '▶ Once';
+          rep.title = sec ? `Plays now and then every ${REPEATS.find(([v]) => v === sec)[1]} until you click the pad again. Click for the next interval` : 'Plays one time. Click to repeat every 1 / 2 / 3 / 5 min';
+        }
+        rep.classList.toggle('is-on', isLooped(p) ? loopOf(p) : !!repeatOf(p.id));
+      };
+      rep.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (isLooped(p)) setLoopOf(p.id, !loopOf(p));
+        else {
+          const i = REPEATS.findIndex(([v]) => v === repeatOf(p.id));
+          const sec = REPEATS[(i + 1) % REPEATS.length][0];
+          setRepeatOf(p.id, sec);
+          if (armed.has(p.id)) { if (sec) { clearInterval(armed.get(p.id)); armed.set(p.id, setInterval(() => board.play(p.id), sec * 1000)); drawNow(); } else disarm(p.id); }
+        }
+        drawRep();
+      });
+      rep.addEventListener('pointerdown', (e) => e.stopPropagation());
+      drawRep();
       const cell = h('div.snd-cell', btn, h('div.snd-cell-ctl', vol, rep));
       padEls.set(p.id, { btn, bar });
       if (armed.has(p.id)) btn.classList.add('is-armed');
@@ -187,8 +217,10 @@ export function createSound({ client, act, getView, audio }) {
     const amb = board.current('ambience');
     const mus = board.current('music');
     nowEl.replaceChildren(
-      h('span.snd-now-i', { class: amb ? 'snd-now-i on' : 'snd-now-i' }, h('b', 'Background: '), amb ? name(amb) : 'silence', amb ? h('button.btn.btn-sm.btn-quiet', { type: 'button', onclick: () => board.stopKind('ambience', 2) }, 'Stop') : null),
-      h('span.snd-now-i', { class: mus ? 'snd-now-i on' : 'snd-now-i' }, h('b', 'Music: '), mus ? name(mus) : 'none', mus ? h('button.btn.btn-sm.btn-quiet', { type: 'button', onclick: () => board.stopKind('music', 1.5) }, 'Stop') : null));
+      h('span.snd-now-i', { class: amb ? 'snd-now-i on' : 'snd-now-i' }, h('b', 'Background: '), amb ? name(amb) : 'silence', amb ? h('button.btn.btn-sm.btn-quiet', { type: 'button', onclick: () => board.stopKind('ambience', FADE) }, 'Stop') : null),
+      h('span.snd-now-i', { class: mus ? 'snd-now-i on' : 'snd-now-i' }, h('b', 'Music: '), mus ? name(mus) : 'none', mus ? h('button.btn.btn-sm.btn-quiet', { type: 'button', onclick: () => board.stopKind('music', FADE) }, 'Stop') : null),
+      ...[...armed.keys()].map((id) => h('span.snd-now-i.on', h('b', 'Repeating: '), `${name(id)} every ${REPEATS.find(([v]) => v === repeatOf(id))?.[1] || '?'}`,
+        h('button.btn.btn-sm.btn-quiet', { type: 'button', onclick: () => { disarm(id); board.stop(id, FADE); } }, 'Stop'))));
   }
   board.onChange = () => { drawPlaying(); drawOut(); drawNow(); };
   drawNow();
@@ -203,8 +235,7 @@ export function createSound({ client, act, getView, audio }) {
     if (!pad) return;
     e.preventDefault();
     e.stopImmediatePropagation();
-    board.unlock();
-    board.play(pad.id);
+    togglePad(pad);
     const el = padEls.get(pad.id)?.btn;
     if (el) { el.classList.remove('hit'); void el.offsetWidth; el.classList.add('hit'); }
   }, { capture: true });
