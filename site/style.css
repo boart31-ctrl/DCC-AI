@@ -20,7 +20,7 @@ p{margin:0 0 1em;max-width:68ch}
 .band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
 .alt{background:var(--bg2)}
-nav{position:sticky;top:0;z-index:5;background:rgba(22,11,36,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav{position:static;z-index:5;background:rgba(22,11,36,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;padding:10px max(5vw,16px)}
 nav .logo{font-family:Bungee,sans-serif;color:var(--ink);text-decoration:none;font-size:18px;margin-right:auto}
 nav .logo span{color:var(--red);font-size:12px;vertical-align:super;margin-left:4px}
@@ -164,3 +164,9 @@ kbd{font:600 14px/1 ui-monospace,monospace;background:var(--panel);border:1px so
 .cards3 a span{color:var(--mute);font-size:16px}
 .sponsor{background:var(--bg2);border-top:1px solid var(--line)}
 .n{white-space:nowrap}
+
+@media(min-width:900px){nav{position:sticky;top:0}}
+.herovid{position:relative;border-radius:18px;overflow:hidden;border:2px solid var(--gold);background:#000;box-shadow:0 30px 60px -24px #000}
+.herovid video{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:0}
+.herovid .sound{position:absolute;right:14px;bottom:14px;min-height:42px;padding:8px 16px;font-size:15px}
+@media(max-width:600px){nav .demo{min-height:36px;padding:5px 14px;font-size:14px}}

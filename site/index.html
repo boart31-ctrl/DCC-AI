@@ -24,23 +24,13 @@
 <div>
 <h1>Your TV is the dungeon. Your phones are the crawlers.</h1>
 <p class="lede">A free, open-source game-show layer for in-person tabletop RPG nights. The System announces bosses, hands out loot boxes and achievements, and the audience chat roasts your every move. You keep the friends at the table.</p>
-<div class="row"><a class="btn" href="start.html">Start a table</a><a class="btn ghost" href="demo.html#trailer">Watch the trailer</a></div>
+<div class="row"><a class="btn" href="start.html">Start a table</a><a class="btn ghost" href="adventure.html">Starter adventure</a></div>
 <p style="margin-top:12px;font-size:15px;color:var(--mute)">No account, no password: your table link is your key. <a href="start.html">How it works</a></p>
 <p style="margin-top:16px;font-size:15px;color:var(--mute)">Roll real dice or tap digital ones on the phone. Runs in any browser. Unofficial companion for Dungeon Crawler Carl RPG and 5e tables, or your own LitRPG world.</p>
 </div>
-<div class="room" aria-label="Illustration: a TV showing a boss intro with an audience chat ticker, and two phones with character sheets">
-<div class="tv"><div class="screen">
-<img src="img/porter_grim.webp" alt="Porter Grim, a grinning skeletal bellhop pushing a cart of fanged suitcases">
-<div class="onair">On air</div>
-<div class="count">Crawlers remaining<b id="crawlers">4,812,307</b></div>
-<div class="lower"><strong>Porter Grim</strong><span>Employee of the Month, Every Month, Forever</span></div>
-<div class="ticker"><div id="tick"></div></div>
-</div></div>
-<div class="stand"></div>
-<div class="phones">
-<div class="phone"><div class="nm">Velvet</div><div class="slots"><i></i><i></i><i></i><i class="e"></i><i class="e"></i></div><span class="act on">Evade</span><span class="act">Attack</span><div class="msg">Near miss! The suitcase bit your sleeve.</div></div>
-<div class="phone"><div class="nm">Brick</div><div class="slots"><i></i><i></i><i></i><i></i><i class="e"></i></div><span class="act">Evade</span><span class="act on">Attack</span><div class="msg">Target: Porter Grim</div></div>
-</div>
+<div class="herovid">
+<video id="hero-video" autoplay muted loop playsinline preload="metadata" poster="video/trailer_poster.webp" src="video/trailer.mp4" aria-label="The System trailer: TV, phones and GM desk in action"></video>
+<button type="button" class="btn sound" id="hero-sound">Play with sound</button>
 </div>
 </div></header>
 <section class="band alt"><div class="wrap">
@@ -65,12 +55,9 @@
 </div></footer>
 <script>
 {
-const chat=[["xX_Goblin_Xx","he's gonna drop the bag"],["moist_fan_09","YOUR MOISTNESS"],["crawlwatcher","raccoon build is cracked"],["tip_jar","nobody tipped the bellhop lmao"],["lootgoblin","OPEN THE BOX"],["sponsor_bot","Sponsored by Desperation Inc."]];
-const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const t=document.getElementById('tick');
-if(t)t.innerHTML=chat.map(([u,m])=>'<span><b>'+esc(u)+'</b> '+esc(m)+'</span>').join('');
-const c=document.getElementById('crawlers');let n=4812307;
-if(c&&!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{n-=Math.floor(Math.random()*40)+3;c.textContent=n.toLocaleString('en-US')},1400);
+const v=document.getElementById('hero-video'),b=document.getElementById('hero-sound');
+if(v&&b){b.addEventListener('click',()=>{v.muted=false;v.currentTime=0;v.loop=false;v.controls=true;v.play().catch(()=>{});b.hidden=true;});
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();}}
 }
 </script>
 </body>
