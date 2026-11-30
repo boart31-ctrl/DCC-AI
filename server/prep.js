@@ -258,6 +258,7 @@ function normalizeEveningScene(s, index = 0) {
     minutes: numeric(s.minutes, 0, 1440, SCENE_MINUTES[type]), goal: cleanText(s.goal, 600),
     readAloud: cleanText(s.readAloud, 4000), notes: cleanText(s.notes), checks,
     encounterId: validId(s.encounterId), mapId: validId(s.mapId), npcs: refIds(s.npcs), items: refIds(s.items), secrets,
+    ...(validId(s.locationId) ? { locationId: s.locationId } : {}),
     ...(type === 'chase' ? { chase: normalizePrepChase(s.chase) } : {}),
     ...(Array.isArray(s.steps) && s.steps.length ? { steps: uniqueRows(s.steps, normalizeStep, MAX_STEPS) } : {}),
     played: s.played === true, ...(validId(s.lastCombatId) ? { lastCombatId: s.lastCombatId } : {}),
@@ -825,10 +826,12 @@ export function runPrepScene(st, a, ctx, out, GM) {
     const tv = fight ? { kind: 'combat', data: { title: String(scene.title ?? '').slice(0, 80) } }
       : chase ? { kind: 'chase', data: { ...structuredClone(scene.chase ?? normalizePrepChase(null)), title: String(scene.title ?? '').slice(0, 80), source: scene.id } }
       : mapId ? { kind: 'map', data: { mapId } }
+        // A scene that names a library location shows that place's art (picture-first TV); else a title card.
+        : scene.locationId && libraryOf(st, ctx.pack).get('location', scene.locationId) ? { kind: 'explore', data: { locationId: scene.locationId } }
         : { kind: 'explore', data: { location: String(scene.title ?? '').slice(0, 80), text: String(scene.readAloud || scene.goal || '').slice(0, 1200) } };
     const same = st.scene?.kind === tv.kind && (tv.kind !== 'map' || st.scene?.data?.mapId === mapId)
       && (tv.kind !== 'chase' || st.scene?.data?.source === scene.id)
-      && (tv.kind !== 'explore' || st.scene?.data?.location === tv.data.location);
+      && (tv.kind !== 'explore' || (tv.data.locationId ? st.scene?.data?.locationId === tv.data.locationId : st.scene?.data?.location === tv.data.location));
     if (!same) {
       GM['scene.set'](st, tv, ctx, out);
       out.changed = true;
@@ -936,6 +939,11 @@ export const PREP_GM = {
       else next[field] = p[field];
     }
     const lib = libraryOf(st, ctx.pack);
+    if (p.locationId !== undefined) {
+      if (p.locationId == null || p.locationId === '') delete next.locationId;
+      else if (!validId(p.locationId) || !lib.get('location', p.locationId)) throw notFound(`no location ${p.locationId}`);
+      else next.locationId = p.locationId;
+    }
     for (const [field, kind] of [['npcs', 'npc'], ['items', 'item'], ['checks', null], ['secrets', null]]) if (p[field] !== undefined) {
       if (!Array.isArray(p[field]) || p[field].length > MAX_SCENE_ROWS) throw bad(`${field} must have 0..${MAX_SCENE_ROWS} entries`);
       if (kind && p[field].some((id) => !validId(id) || !lib.get(kind, id))) throw bad(`${field} must reference library entries`);

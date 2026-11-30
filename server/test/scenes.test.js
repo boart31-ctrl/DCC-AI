@@ -375,3 +375,23 @@ test('scene.preview: dry run of scene.set (validated, library boss resolved and 
   assert.throws(() => gm(s, { t: 'scene.preview', kind: 'boss', data: { bossId: 'nope' } }), /unknown boss/);
   assert.throws(() => gm(s, { t: 'scene.preview', kind: 'disco' }), /kind must be/);
 });
+
+test('prep scene with a locationId: Run shows that location on the TV, once', () => {
+  const locs = [{ id: 'lobby', name: 'The Grand Lobby', floor: 1, image: 'lobby.webp', readAloud: 'Marble. Blood. Mints.' }];
+  const p3 = loadPack(writePack(tmpDir(), { 'bosses.json': BOSSES, 'locations.json': locs, 'quips.json': quips })).pack;
+  const g3 = (state, a) => reduce(state, { role: 'gm', ...a }, ctx({ pack: p3 }));
+  let r = g3(createState(p3, 0), { t: 'prep.evening.build', title: 'Hotel', recipe: ['explore'], suggest: false });
+  const doc = r.state.prep.docs.find((d) => d.id === r.result.id);
+  const sc = doc.evening.scenes[0];
+  r = g3(r.state, { t: 'prep.scene.update', id: doc.id, sceneId: sc.id, patch: { locationId: 'lobby' } });
+  r = g3(r.state, { t: 'prep.scene.run', id: doc.id, sceneId: sc.id });
+  assert.equal(r.state.scene.kind, 'explore');
+  assert.equal(r.state.scene.data.locationId, 'lobby');
+  assert.equal(r.state.scene.data.location, 'The Grand Lobby');
+  const id = r.state.scene.id;
+  r = g3(r.state, { t: 'prep.scene.run', id: doc.id, sceneId: sc.id });
+  assert.equal(r.state.scene.id, id, 'running it again keeps the same TV scene');
+  assert.throws(() => g3(r.state, { t: 'prep.scene.update', id: doc.id, sceneId: sc.id, patch: { locationId: 'nope' } }), /no location/);
+  r = g3(r.state, { t: 'prep.scene.update', id: doc.id, sceneId: sc.id, patch: { locationId: null } });
+  assert.equal(r.state.prep.docs.find((d) => d.id === doc.id).evening.scenes[0].locationId, undefined);
+});
