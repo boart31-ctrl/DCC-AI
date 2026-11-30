@@ -5,11 +5,17 @@ Your TV becomes an intergalactic reality-show broadcast, every player's phone be
 interface, and a smug System voice hands out achievements, loot boxes and roasts — while the GM keeps
 a finger on the kill switch.
 
-![Stage on the TV](docs/img/stage.webp)
+![Boss fight on the TV](docs/img/stage.webp)
 
 | GM desk (notebook) | Player phone |
 |---|---|
-| ![GM desk](docs/img/gm.webp) | ![Player](docs/img/player.webp) |
+| ![GM desk: Show](docs/img/gm.webp) | ![Player phone: loot](docs/img/player.webp) |
+
+| Chase on the TV | Achievement on the TV | Prep on the GM desk |
+|---|---|---|
+| ![Chase](docs/img/chase.webp) | ![Achievement](docs/img/achievement.webp) | ![Prep](docs/img/prep.webp) |
+
+Screenshots: the starter adventure *Check-In at the Hotel Abyss*. 86-second walkthrough: [`site/video/how-it-works.mp4`](site/video/how-it-works.mp4).
 
 ## What it does
 
