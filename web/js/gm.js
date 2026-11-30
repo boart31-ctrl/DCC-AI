@@ -34,6 +34,7 @@ import { marksEl } from './marks.js';
 import { createAchPicker, suggestionsPanel } from './gm-ach.js';
 import { createTables } from './gm-tables.js';
 import { giveGuard } from './give-once.js';
+import { createQuickCheck } from './gm-quick.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 // `client` is a hub: the Node boot attaches a WebSocket client, the hosted edition attaches its own transport.
@@ -1067,10 +1068,11 @@ $('#new-session').addEventListener('click', async () => {
 
 /* ---------- views, settings, dice log ---------- */
 
-const VIEWS = ['party', 'prep', 'show', 'library', 'rewards', 'messages', 'settings'];
+const VIEWS = ['party', 'prep', 'show', 'quick', 'more', 'library', 'rewards', 'messages', 'settings'];
 // Old section names (links, saved tabs): they live inside Show now.
 const INTO_SHOW = { combat: 'fight', npcs: 'npc', campaign: 'desk' };
 let currentView = 'party';
+let quick = null; // phones: Roll (C25), created after Show
 const deskTrail = [];
 let deskIndex = -1;
 const backButton = $('#desk-back');
@@ -1151,6 +1153,7 @@ function showView(v) {
   $('#settings-btn')?.setAttribute('aria-pressed', String(v === 'settings'));
   document.body.dataset.desk = v; // not data-view: [data-view] means a nav button
   msgCenter?.setVisible(v === 'messages');
+  if (v === 'quick') quick?.update();
   try { sessionStorage.setItem('system.gmView', v); } catch {}
 }
 // Both navs: the button carries data-view (closest() on the button only, never the page).
@@ -1298,6 +1301,27 @@ const combatSfx = createCombatSfx({ board: sound.board, getView: () => view, onC
 sound.el.append(combatSfx.panel(), cues.panel());
 client.on('play', (m) => { if (scenes.audio.isDevice) cues.line(m); });
 client.on('view', (v) => cues.scene(v));
+
+/* ---------- phones (C25): Roll = quick check, More = the other sections, ⋯ = topbar tools ---------- */
+quick = createQuickCheck({ act, getView: () => view, openShowRoll: () => { showView('show'); scenes.pick('roll'); } });
+$('#view-quick').append(quick.el);
+client.on('view', () => { if (currentView === 'quick') quick.update(); });
+const moreRow = (ic, label, sub, fn, badgeId) => h('li', h('button.more-row', { type: 'button', onclick: fn }, icon(ic, { size: 20 }),
+  h('span', h('b', label), sub ? h('small', sub) : null), badgeId ? h('span.nav-badge', { id: badgeId, hidden: true }) : icon('chevron', { size: 16 })));
+$('#view-more').append(h('div.view-head', h('h1', 'More')), h('ul.more-list',
+  moreRow('chat', 'Messages', 'Private and group messages to phones', () => showView('messages'), 'msg-badge-m'),
+  moreRow('book', 'Library', 'Monsters, bosses, items, NPCs, places', () => showView('library')),
+  moreRow('gift', 'Rewards', 'Loot boxes, achievements, power ratings', () => showView('rewards')),
+  moreRow('log', 'Dice log', 'Every roll this session', () => setLog(true)),
+  moreRow('search', 'Rules', 'Search the rulebooks', () => $('#rules-btn').click()),
+  moreRow('gear', 'Settings', 'Campaigns, backup, TV, voice, theme', () => showView('settings'))));
+{
+  const toggle = $('#tools-toggle');
+  const setTools = (open) => { document.body.classList.toggle('tools-open', open); toggle.setAttribute('aria-expanded', String(open)); };
+  toggle.addEventListener('click', () => setTools(!document.body.classList.contains('tools-open')));
+  // A tool used from the open row closes it again (the row is a drawer, not a second toolbar).
+  $('#gm-topbar').addEventListener('click', (e) => { if (e.target.closest('button') && !e.target.closest('#tools-toggle') && document.body.classList.contains('tools-open')) setTools(false); });
+}
 window.__cues = cues;
 const openSound = () => {
   showView('show');
@@ -1331,7 +1355,7 @@ var msgCenter = createMsgCenter({
   role: 'gm',
   send: (a) => client.send(a),
   getView: () => view,
-  onUnread: (n) => { for (const id of ['#msg-badge', '#msg-badge-b']) { const b = $(id); if (b) { b.hidden = !n; b.textContent = n > 99 ? '99+' : String(n); } } },
+  onUnread: (n) => { for (const id of ['#msg-badge', '#msg-badge-b', '#msg-badge-m']) { const b = $(id); if (b) { b.hidden = !n; b.textContent = n > 99 ? '99+' : String(n); } } },
 });
 $('#view-messages').append(h('div.view-head', h('h1', 'Messages')), msgCenter.el);
 

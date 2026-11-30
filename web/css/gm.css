@@ -329,7 +329,7 @@ body.hosted .links, body.hosted #node-campaign { display: none; }
 }
 #log-toggle { gap: 6px; }
 @media (max-width: 760px) {
-  .gm-bnav { grid-template-columns: repeat(6, 1fr) !important; }
+  .gm-bnav { grid-template-columns: repeat(5, 1fr) !important; }
   #log-toggle .log-l { display: none; }
   #log-toggle { height: 40px; padding: 0 10px; }
 }
