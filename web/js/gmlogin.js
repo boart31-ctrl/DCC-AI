@@ -1,10 +1,10 @@
 // GM desk login with the GM key: asked once, kept in this browser's localStorage, sent as
 // hello { role: 'gm', key }. A refused key is forgotten and asked for again.
-import { store } from './client.js';
+import { store, TABLE } from './client.js';
 
 const $ = (s) => document.querySelector(s);
 // Public rooms: one key per table (room cookie), so one browser can keep several tables.
-const roomId = () => (/(?:^|;\s*)room=([a-z0-9]+)/.exec(document.cookie) || [])[1] || '';
+const roomId = () => TABLE;
 const KEY = roomId() ? `system.gmKey.${roomId()}` : 'system.gmKey';
 
 /** "#k=<key>" from a table link: use it once, then remove it from the address bar. */

@@ -21,6 +21,25 @@ export class Emitter {
 }
 
 let ridSeq = 0;
+// Public tables: the table this page belongs to is fixed when the page loads (room cookie at that moment), and every
+// socket and /api call names it explicitly, so a second table opened in another tab can never take this page over.
+export const TABLE = (() => {
+  try { return (/(?:^|;\s*)room=([a-z0-9]{16})(?:;|$)/.exec(document.cookie) || [])[1] || ''; } catch { return ''; }
+})();
+if (TABLE && typeof window !== 'undefined' && !window.__systemTableFetch) {
+  window.__systemTableFetch = true;
+  const plain = window.fetch.bind(window);
+  window.fetch = (input, init = {}) => {
+    const url = typeof input === 'string' ? input : input?.url || '';
+    if (/^(\/|https?:\/\/[^/]*\/)(api|pack\/content)\//.test(url) && (url.startsWith('/') || url.startsWith(location.origin))) {
+      const headers = new Headers(init.headers || (typeof input === 'string' ? undefined : input.headers));
+      headers.set('X-Table', TABLE);
+      return plain(input, { ...init, headers });
+    }
+    return plain(input, init);
+  };
+}
+
 const newRid = () => `r${Date.now().toString(36)}${(ridSeq++).toString(36)}`;
 
 export class SystemClient extends Emitter {
@@ -33,7 +52,7 @@ export class SystemClient extends Emitter {
   constructor({ hello, url, ackTimeout = 8000 } = {}) {
     super();
     const proto = location.protocol === 'https:' ? 'wss:' : 'ws:';
-    this.url = url || `${proto}//${location.host}/ws`;
+    this.url = url || `${proto}//${location.host}/ws${TABLE ? `?table=${TABLE}` : ''}`;
     this.hello = hello;
     this.ackTimeout = ackTimeout;
     this.ws = null;

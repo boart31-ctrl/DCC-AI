@@ -6,7 +6,7 @@ The cloud edition can host many tables for strangers: **the GM link is the accou
 |---|---|---|
 | `ROOMS` | Worker variable | `1` |
 | `ROOM_SECRET` | Worker **secret** | long random string (`openssl rand -hex 32`). Changing it invalidates every table link. |
-| `ROOM_IDLE_DAYS` | Worker variable (optional) | days without use before a table is deleted, default `30` |
+| `ROOM_IDLE_DAYS` | Worker variable (optional) | days without use before a table is deleted, default `90` |
 | `GM_KEY` | not needed | each table derives its own key |
 
 Build and deploy as usual (`npm run build:cloud` → `wrangler deploy --config dist-cloud/wrangler.jsonc`), with a

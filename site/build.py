@@ -211,7 +211,7 @@ page('start.html', 'Start a table', 'Start a table in one click: no account, no 
 <h3 style="margin-top:26px">Good to know</h3>
 <ul class="ticks">
 <li>Free, no ads, no paywall. Up to 5 new tables per network per day.</li>
-<li>A table nobody opens for 30 days is deleted. Your folder backups stay yours.</li>
+<li>A table nobody opens for 90 days is deleted. Your folder backups stay yours.</li>
 <li>Lost the link? This browser lists your tables on the start page.</li>
 </ul>
 </div>
@@ -369,7 +369,7 @@ G = [
     ('safety', 'Backups and safety', '''
 <ul>
 <li><b>Auto-save to a folder:</b> Settings → Backups → <i>Choose a folder</i>. Every 10 minutes while the desk is open, the whole campaign is written as a file into that folder (the newest 20 are kept). Pick your Google Drive, OneDrive or Dropbox folder and the backups reach your cloud by themselves. Works in Chrome and Edge on a computer; after a browser restart one click on <i>Resume auto-save</i> allows it again.</li>
-<li>A table nobody opens for 30 days is deleted with everything in it. Your folder backups stay yours: <i>Restore from a file</i> brings a campaign into any table.</li>
+<li>A table nobody opens for 90 days is deleted with everything in it. Your folder backups stay yours: <i>Restore from a file</i> brings a campaign into any table.</li>
 <li>A snapshot is taken before every fight and at session end; <i>restore last fight</i> is one click.</li>
 <li>Settings → Backups: export the whole campaign as one file, or restore from a file.</li>
 <li><b>Hold</b> freezes the TV if something goes wrong; <b>Stop</b> <kbd>Esc</kbd> cuts sound and voice.</li>
@@ -450,7 +450,7 @@ FAQ = [
     ('Can we play online?', 'Not yet. The System is built for in-person tables first. Online play is on the list.'),
     ('Does it work for D&amp;D 5e?', 'Yes, with 5e rules per campaign and SRD monsters. 5e support is newer and less tested than the crawler ruleset.'),
     ('Do I need an account?', 'No. Start a table and you get a GM link: that link is your key. No e-mail, no password. Players and the TV need no account either.'),
-    ('Where is my data?', 'Your table lives on the hosting server so phones and the TV stay in sync. A table nobody opens for 30 days is deleted. Keep your own copy with Auto-save to a folder (pick your Google Drive or Dropbox folder) or Export campaign. Or host your own copy.'),
+    ('Where is my data?', 'Your table lives on the hosting server so phones and the TV stay in sync. A table nobody opens for 90 days is deleted. Keep your own copy with Auto-save to a folder (pick your Google Drive or Dropbox folder) or Export campaign. Or host your own copy.'),
     ('I lost my GM link.', 'If this browser opened the table before, the start page lists it under Your tables. Otherwise start a new table and use Restore from a file with your latest folder backup.'),
     ('Is the AI running the game?', 'Only if you want it to. Director mode reads prepared pages aloud. Rolls, rewards and rulings stay with the GM. AI is used for preparing content, with your own AI account.'),
     ('It is a beta. What could break?', 'Plenty. Export before a big session and report bugs on GitHub with what you clicked.'),

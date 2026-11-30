@@ -901,8 +901,8 @@ No accounts: the GM link is the key. Without `ROOMS` the worker is the single-GM
 | `POST /api/tvcode` | GM (`X-GM-Key`, room cookie) → `{code, until, tvUrl}`: 4 digits, 15 min, the same table keeps its live code |
 | `GET /api/tvcode/<4 digits>` | `{url: "/r/<id>/tv"}`; 30 lookups per IP per 10 min |
 | no room cookie | `/`, `/gm` → start page (`start.html`); `/tv`, `/join`, `/p/…` → code page (`tvcode.html`); `/ws` and GM APIs → 401 `no_room`; `/api/info` → `{rooms:true, room:null}` |
-Room ids are 10 random + 6 HMAC chars; the GM key is HMAC(`gm:`+id), never stored. Client `X-Room-*` headers are dropped by the worker.
-A table untouched for `ROOM_IDLE_DAYS` (default 30) is deleted (Durable Object alarm). The desk's Backups panel can auto-save the campaign export into a local folder every 10 min (File System Access API; a Google Drive / OneDrive / Dropbox folder syncs it to the cloud).
+Room ids are 10 random + 6 HMAC chars; the GM key is HMAC(`gm:`+id), never stored. Client `X-Room-*` headers are dropped by the worker. Each page pins its table when it loads: sockets use `/ws?table=<id>` and `/api` calls send `X-Table: <id>`; that wins over the cookie, so two tables in one browser never cross (an invalid named table is refused).
+A table untouched for `ROOM_IDLE_DAYS` (default 90) is deleted (Durable Object alarm). The desk's Backups panel can auto-save the campaign export into a local folder every 10 min (File System Access API; a Google Drive / OneDrive / Dropbox folder syncs it to the cloud).
 
 ### GM content ZIP import
 

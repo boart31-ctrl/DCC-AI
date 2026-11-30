@@ -44,9 +44,13 @@ function campaignStub(env) {
 // ---- Public rooms (env ROOMS = "1" + secret ROOM_SECRET): no registration, the GM link is the account -------------
 // See server/rooms.js. Without ROOMS the worker is the single-GM edition it always was (env GM_KEY, env CAMPAIGN).
 const roomsOn = (env) => env.ROOMS === '1' && !!env.ROOM_SECRET;
-const IDLE_DAYS = (env) => Math.max(1, Number(env.ROOM_IDLE_DAYS) || 30);
-async function roomOf(request, env) {
+const IDLE_DAYS = (env) => Math.max(1, Number(env.ROOM_IDLE_DAYS) || 90);
+/** The table of a request: the page's own table (X-Table header or ?table= on the socket) wins over the cookie,
+ *  so two tables open in one browser never cross. A named but invalid table is refused, never replaced by the cookie. */
+async function roomOf(request, env, url) {
   if (!roomsOn(env)) return null;
+  const named = request.headers.get('X-Table') || url.searchParams.get('table');
+  if (named) return (await validRoomId(env.ROOM_SECRET, named)) ? named : null;
   const id = roomFromCookie(request.headers.get('Cookie'));
   return id && (await validRoomId(env.ROOM_SECRET, id)) ? id : null;
 }
@@ -100,7 +104,7 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     const p = url.pathname;
-    const room = await roomOf(request, env);
+    const room = await roomOf(request, env, url);
 
     if (roomsOn(env)) {
       const entry = parseEntry(p);
@@ -157,7 +161,8 @@ export default {
     // Raw pack data is compiled into the worker, never served as a file.
     if (p.startsWith('/pack/') && /\.json$/i.test(p)) return text(404, 'not found', url);
 
-    const page = (roomsOn(env) && !room && roomlessPage(p)) || pageFor(p);
+    // /start is always the start page (a GM with a table can start or switch to another one).
+    const page = (roomsOn(env) && (!room || p.replace(/\/+$/, '') === '/start') && roomlessPage(p)) || pageFor(p);
     const assetUrl = new URL(page ? `/${page}` : p, url);
     const res = await env.ASSETS.fetch(new Request(assetUrl, { method: request.method, headers: request.headers }));
     if (res.status === 404) return text(404, 'not found', url);
@@ -249,14 +254,14 @@ export class Campaign extends DurableObject {
     if (!force && now - last < 6 * 3_600_000) return;
     if (now - last < 60_000) return;
     this.kvSet('touched', String(now));
-    this.ctx.storage.setAlarm(now + (this.idleDays || Number(this.kvGet('idleDays')) || 30) * 86_400_000);
+    this.ctx.storage.setAlarm(now + (this.idleDays || Number(this.kvGet('idleDays')) || 90) * 86_400_000);
     if (this.idleDays) this.kvSet('idleDays', String(this.idleDays));
   }
 
   /** Idle room: everything is deleted (the GM was told on the start page and keeps backups in a folder). */
   async alarm() {
     if (!this.kvGet('room')) return;
-    const days = Number(this.kvGet('idleDays')) || 30;
+    const days = Number(this.kvGet('idleDays')) || 90;
     const last = Number(this.kvGet('touched') || 0);
     if (Date.now() - last >= days * 86_400_000 - 60_000) {
       for (const ws of this.ctx.getWebSockets()) try { ws.close(1001, 'table deleted after inactivity'); } catch {}
@@ -345,7 +350,7 @@ export class Campaign extends DurableObject {
     const url = new URL(request.url);
     if (url.pathname.startsWith('/__lobby/')) return this.lobbyResponse(request, url);
     const roomId = request.headers.get('X-Room-Id');
-    if (roomId) this.roomEnter(roomId, request.headers.get('X-Room-Key'), Number(request.headers.get('X-Room-Idle-Days')) || 30);
+    if (roomId) this.roomEnter(roomId, request.headers.get('X-Room-Key'), Number(request.headers.get('X-Room-Idle-Days')) || 90);
     this.host.setBase(roomId ? `${url.origin}/r/${roomId}` : url.origin);
     if (url.pathname === '/ws') {
       if (!this.host.canAccept()) return new Response('too many connections', { status: 503 });

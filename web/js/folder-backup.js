@@ -3,9 +3,10 @@
 // without any login to us or to Google. Writes the campaign export (/api/export?kind=campaign) every 10 minutes
 // while the desk is open, and on "Save now". Keeps the newest 20 files of this table; older ones are removed.
 import { ext } from './gm.js';
+import { TABLE } from './client.js';
 
 const $ = (s) => document.querySelector(s);
-const room = (/(?:^|;\s*)room=([a-z0-9]+)/.exec(document.cookie) || [])[1] || 'main';
+const room = TABLE || 'main';
 const HANDLE = `backupDir.${room}`;
 const PREFIX = `system-${room.slice(0, 6)}-`;
 const EVERY_MS = 10 * 60_000;
