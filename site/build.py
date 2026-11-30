@@ -1,0 +1,441 @@
+#!/usr/bin/env python3
+"""Builds the static website pages from one template (header, demo button, sponsor banner and footer on every page).
+Edit the page bodies below, then run: python3 site/build.py   (writes site/*.html; style in site/style.css)."""
+import json
+from html import escape
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+REPO = 'https://github.com/boart31-ctrl/DCC-AI'
+NAV = [('how.html', 'How it works'), ('adventure.html', 'Adventure'), ('monsters.html', 'Monsters'), ('guides.html', 'Guides'),
+       ('voice.html', 'Voice'), ('book.html', 'Play your book'), ('share.html', 'Share'), ('faq.html', 'FAQ'), ('about.html', 'About')]
+
+HEAD = '''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{desc}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="index.html">The System<span>beta</span></a>
+<div class="links">{links}</div>
+<a class="btn demo" href="demo.html">Demo</a>
+</div></nav>
+'''
+
+FOOT = '''<section class="band sponsor"><div class="wrap coffee">
+<div><h2 style="margin-bottom:.3em">Free forever. Coffee welcome.</h2><p style="margin:0;color:var(--mute)">Donations cover hosting and the voice plan. Nothing is locked behind them.</p></div>
+<div class="row"><a class="btn" href="https://ko-fi.com/">Buy me a coffee</a><a class="btn ghost" href="https://github.com/sponsors/boart31-ctrl">GitHub Sponsors</a></div>
+</div></section>
+<footer class="band"><div class="wrap cols">
+<div><b style="color:var(--ink)">The System beta</b><br>Free and open source (MIT). Starter-pack licence is listed in the repository.</div>
+<div>Unofficial fan project. Not affiliated with Matt Dinniman, Renegade Game Studios or Wizards of the Coast. Includes material from the System Reference Document 5.2.1 under CC BY 4.0.</div>
+<div><a href="{repo}">GitHub</a> · <a href="{repo}/issues">Report a bug</a> · <a href="faq.html">FAQ</a> · <a href="about.html">About</a></div>
+</div></footer>
+{script}
+</body>
+</html>
+'''
+
+
+def page(file, title, desc, body, script=''):
+    links = ''.join(f'<a href="{h}"{" aria-current=page" if h == file else ""}>{t}</a>' for h, t in NAV)
+    html = HEAD.format(title=title, desc=escape(desc), links=links) + body + FOOT.format(repo=REPO, script=script)
+    (HERE / file).write_text(html, encoding='utf-8')
+
+
+def head(h1, lede):
+    return f'<header class="band pagehead"><div class="wrap"><h1>{h1}</h1><p class="lede">{lede}</p></div></header>\n'
+
+
+def shot(src, alt, cap=''):
+    return f'<img class="shot" loading="lazy" src="img/guide/{src}" alt="{escape(alt)}">' + (f'<p class="cap">{cap}</p>' if cap else '')
+
+
+VIDEO = '<video controls preload="metadata" poster="video/poster.webp" src="video/how-it-works.mp4"></video><p class="cap">86 seconds, recorded from the real app running the starter adventure. No sound in this cut: the System voice plays from the GM laptop.</p>'
+
+# ---------------------------------------------------------------- home
+HERO_TV = '''<div class="room" aria-label="Illustration: a TV showing a boss intro with an audience chat ticker, and two phones with character sheets">
+<div class="tv"><div class="screen">
+<img src="img/porter_grim.webp" alt="Porter Grim, a grinning skeletal bellhop pushing a cart of fanged suitcases">
+<div class="onair">On air</div>
+<div class="count">Crawlers remaining<b id="crawlers">4,812,307</b></div>
+<div class="lower"><strong>Porter Grim</strong><span>Employee of the Month, Every Month, Forever</span></div>
+<div class="ticker"><div id="tick"></div></div>
+</div></div>
+<div class="stand"></div>
+<div class="phones">
+<div class="phone"><div class="nm">Velvet</div><div class="slots"><i></i><i></i><i></i><i class="e"></i><i class="e"></i></div><span class="act on">Evade</span><span class="act">Attack</span><div class="msg">Near miss! The suitcase bit your sleeve.</div></div>
+<div class="phone"><div class="nm">Brick</div><div class="slots"><i></i><i></i><i></i><i></i><i class="e"></i></div><span class="act">Evade</span><span class="act on">Attack</span><div class="msg">Target: Porter Grim</div></div>
+</div>
+</div>'''
+HERO_JS = '''<script>
+{
+const chat=[["xX_Goblin_Xx","he's gonna drop the bag"],["moist_fan_09","YOUR MOISTNESS"],["crawlwatcher","raccoon build is cracked"],["tip_jar","nobody tipped the bellhop lmao"],["lootgoblin","OPEN THE BOX"],["sponsor_bot","Sponsored by Desperation Inc."]];
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const t=document.getElementById('tick');
+if(t)t.innerHTML=chat.map(([u,m])=>'<span><b>'+esc(u)+'</b> '+esc(m)+'</span>').join('');
+const c=document.getElementById('crawlers');let n=4812307;
+if(c&&!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{n-=Math.floor(Math.random()*40)+3;c.textContent=n.toLocaleString('en-US')},1400);
+}
+</script>'''
+
+page('index.html', 'The System beta', 'Free, open-source game-show layer for in-person tabletop RPG nights. TV is the dungeon, phones are the character sheets. Unofficial companion for Dungeon Crawler Carl RPG and 5e tables, or play your favourite LitRPG book.', f'''
+<header class="band"><div class="wrap hero">
+<div>
+<h1>Your TV is the dungeon. Your phones are the crawlers.</h1>
+<p class="lede">A free, open-source game-show layer for in-person tabletop RPG nights. The System announces bosses, hands out loot boxes and achievements, and the audience chat roasts your every move. You keep the friends at the table.</p>
+<div class="row"><a class="btn" href="demo.html">Watch the demo</a><a class="btn ghost" href="how.html">How it works</a></div>
+<p style="margin-top:16px;font-size:15px;color:var(--mute)">Roll real dice or tap digital ones on the phone. Runs in any browser. Unofficial companion for Dungeon Crawler Carl RPG and 5e tables, or your own LitRPG world.</p>
+</div>
+{HERO_TV}
+</div></header>
+<section class="band alt"><div class="wrap">
+<h2>Start here</h2>
+<div class="cards3">
+<a href="demo.html"><b>See it running</b><span>An 86-second recording from the app: scenes, fights, a chase, a boss, loot and achievements.</span></a>
+<a href="adventure.html"><b>Play tonight</b><span>Check-In at the Hotel Abyss: a 4-hour one-shot with four ready crawlers. The System reads every page.</span></a>
+<a href="guides.html"><b>Learn the desk</b><span>Short guides for prep, adventures, maps, combat, loot, sound and voice, with screenshots.</span></a>
+<a href="monsters.html"><b>Meet the monsters</b><span>38 homebrew monsters and 6 bosses, each with art and a System intro.</span></a>
+<a href="book.html"><b>Play your book</b><span>Turn your favourite LitRPG into a campaign with your own AI and private notes.</span></a>
+<a href="about.html"><b>Why it is free</b><span>Who made it, what it cost, and why it stays open source.</span></a>
+</div>
+</div></section>
+''', HERO_JS)
+
+# ---------------------------------------------------------------- how
+page('how.html', 'How it works', 'Three screens, one show: TV, GM laptop, phones.', head('How it works', 'Three screens, one show. Nothing to install: everyone opens a link.') + f'''
+<section class="band" style="padding-top:20px"><div class="wrap">
+{VIDEO}
+<div class="devices">
+<div class="dev"><svg viewBox="0 0 64 48"><rect x="2" y="2" width="60" height="36" rx="4" fill="#08040e" stroke="#f2b632" stroke-width="3"/><rect x="24" y="40" width="16" height="6" rx="2" fill="#4a2d6e"/><circle cx="32" cy="20" r="7" fill="#e0284a"/></svg><h3>TV = the show</h3><p>Boss intros, maps with fog of war, loot box reveals, combat log, crawler counter and a live audience chat. Pictures first, very little text.</p></div>
+<div class="dev"><svg viewBox="0 0 64 48"><rect x="8" y="4" width="48" height="30" rx="3" fill="#08040e" stroke="#5ee7ff" stroke-width="3"/><path d="M2 40h60l-5 6H7z" fill="#4a2d6e"/></svg><h3>Laptop = GM desk</h3><p>Prep, encounters, rolls, rewards, sound board and the System voice. Nothing reaches the TV until you press the button.</p></div>
+<div class="dev"><svg viewBox="0 0 64 48"><rect x="10" y="2" width="20" height="44" rx="4" fill="#08040e" stroke="#e0284a" stroke-width="3"/><rect x="36" y="2" width="20" height="44" rx="4" fill="#08040e" stroke="#e0284a" stroke-width="3"/></svg><h3>Phones = character sheets</h3><p>Each player lands on their own crawler: skills with bonuses, inventory, spells, a map, messages, and only the combat buttons that make sense right now.</p></div>
+</div>
+</div></section>
+<section class="band alt"><div class="wrap two">
+<div>
+<h3>What a night gets you</h3>
+<ul class="ticks">
+<li>Phase-based combat: mobs declare, crawlers evade, hits land, crawlers strike. Near misses and crits get a System line.</li>
+<li>Dice your way: physical dice typed into the phone with a confirm step, or digital dice rolled on the phone. Bonuses are added for you.</li>
+<li>Loot boxes and achievements handed out in two clicks, with suggestions that fit the moment</li>
+<li>Boss fights with intros, phases and a live difficulty bar</li>
+<li>Chases and races, random tables, a crowd and NPC generator</li>
+<li>Snapshots before every fight and at session end, plus one-file export</li>
+<li>English, with Czech for TV and phones in beta</li>
+</ul>
+</div>
+<div>
+<h3>What it is not</h3>
+<ul class="ticks">
+<li>Not a virtual tabletop. It is built for one table, one TV and the people around it. Online play may come later.</li>
+<li>Not a rulebook. Rules stay in the books you own; the app runs the bookkeeping.</li>
+<li>Not a subscription. No accounts, no paywall, no ads.</li>
+</ul>
+<h3 style="margin-top:24px">What you need</h3>
+<p>A TV or projector with a browser, a laptop for the GM, a phone per player and the same Wi-Fi. A soundbar on the laptop makes the boss intros land.</p>
+<p>Rulesets are chosen per campaign: a crawler-style skill system, 5e, 5.5 or PF2e-style. A campaign stays locked to its ruleset.</p>
+</div>
+</div></section>
+''')
+
+# ---------------------------------------------------------------- demo
+page('demo.html', 'Demo', 'Watch The System run a real adventure.', head('Demo', 'The real app running the starter adventure, recorded from the TV and a player\'s phone.') + f'''
+<section class="band" style="padding-top:20px"><div class="wrap">
+{VIDEO}
+</div></section>
+<section class="band alt"><div class="wrap two">
+<div>
+<h2>Try it yourself</h2>
+<p>A hosted demo you can open with one click comes with the public beta. Until then, run it on your own machine:</p>
+<ol class="steps">
+<li><i>1</i><b>Get the code.</b> Download it from GitHub and start it with Node 22 (instructions in the README).</li>
+<li><i>2</i><b>Open the GM desk</b> on your laptop and load the Hotel Abyss campaign from Settings → Backups → Restore from a file.</li>
+<li><i>3</i><b>Pair the TV.</b> Open the TV address in the TV's browser and type the code the desk shows.</li>
+<li><i>4</i><b>Phones join</b> by scanning the QR on the TV. Pre-made crawlers: Brick, Velvet, Wrench and Scout.</li>
+<li><i>5</i><b>Prep → Play as director.</b> The System reads the first page. Turn the page when the table is ready.</li>
+</ol>
+</div>
+<div>
+<h3>What you see in the video</h3>
+<div class="scroll"><table>
+<thead><tr><th>Time</th><th>Moment</th></tr></thead>
+<tbody>
+<tr><td class="n">0:04</td><td>Run a scene and the TV shows the place</td></tr>
+<tr><td class="n">0:11</td><td>NPCs step onto the TV with one click</td></tr>
+<tr><td class="n">0:17</td><td>Every player has their crawler on the phone</td></tr>
+<tr><td class="n">0:25</td><td>A fight: mobs, the audience chat, the round phases</td></tr>
+<tr><td class="n">0:36</td><td>Only the actions that make sense light up on the phone</td></tr>
+<tr><td class="n">0:42</td><td>A chase on the TV, leg by leg</td></tr>
+<tr><td class="n">0:53</td><td>Boss intro and the boss arena</td></tr>
+<tr><td class="n">1:05</td><td>Loot box and achievements on the TV and the phone</td></tr>
+</tbody></table></div>
+</div>
+</div></section>
+''')
+
+# ---------------------------------------------------------------- adventure
+MOBS = [('lobby_slime', 'Lobby Slime', 'Pink welcome jelly with keycards, menus and one shoe.'), ('luggage_snapper', 'Luggage Snapper', 'Unclaimed bag. Bites, hops, over the weight limit.'),
+        ('velvet_rope_serpent', 'Velvet Rope Serpent', 'Decides who gets in. Spoiler: not you.'), ('doorman_brute', 'Doorman Brute', 'Three metres of muscle, one small suit, a clipboard.'),
+        ('drain_gremlin', 'Drain Gremlin', 'If something shiny goes missing, this is why.'), ('gnashrat', 'Gnashrat', 'Dog-sized, wearing human dentures. Nobody knows whose.'),
+        ('grease_trap_ooze', 'Grease Trap Ooze', 'Ninety years of fryer oil, finally awake.'), ('skeleton_bellhop', 'Bones the Bellhop', 'Two hundred years on shift. Not a single tip.'),
+        ('loot_mimic', 'Loot Box Mimic', 'It glows, it whispers your name, it has teeth.')]
+mob_cards = ''.join(f'<div class="mcard"><img loading="lazy" src="img/mobs/{i}.webp" alt="{n}"><div><b>{n}</b><span>{d}</span></div></div>' for i, n, d in MOBS)
+page('adventure.html', 'Hotel Abyss', 'Starter adventure: Check-In at the Hotel Abyss, a 4-hour one-shot.', f'''
+<header class="band"><div class="wrap">
+<h1>Check-In at the Hotel Abyss</h1>
+<div class="adv">
+<div><figure class="poster" style="margin:0"><img src="img/regent_burbleton.webp" alt="Regent Burbleton the Ninth, a frog king on a throne in a flooded drain"><figcaption><span class="sys">"All rise for His Damp Majesty. Please address him as Your Moistness."</span></figcaption></figure></div>
+<div>
+<p class="lede">A four-hour one-shot for 3 to 5 brand-new crawlers, with four pre-made characters ready on the phones: Brick, Velvet, Wrench and Scout. Nobody needs to prepare: Director mode reads every page aloud in the System's voice, lists the tasks and the goal, and the GM turns the page.</p>
+<div class="meta"><span>4 hours</span><span>9 scenes</span><span>3–5 players</span><span>Level 1</span><span>Crawler ruleset</span><span>4 pre-made crawlers</span><span>Fully voiced</span></div>
+</div></div>
+</div></header>
+<section class="band alt"><div class="wrap two">
+<div>
+<h2>The story</h2>
+<p>The crawlers wake in the Lobby of the Grand Descent, a rotten five-star hotel that is also a dungeon level. The only way down is the service elevator in the penthouse, and only the Penthouse Key calls it. A Drain Gremlin steals the Master Keycard in the first minutes. Down in Drain Nine, a frog king wears the Penthouse Key on his crown. Up in the penthouse, Porter Grim has never let a guest leave.</p>
+<p>Every scene can be talked, sneaked or fought through. Clue ladders reward high rolls with extra hints, and a skeleton bellhop who has never been tipped knows the final boss's weak spot.</p>
+</div>
+<ol class="acts">
+<li><b>Check-In · Welcome Jelly · The Velvet Rope</b><span>A concierge who explains everything and helps with nothing, slime at the front desk, a rope that decides who gets in.</span></li>
+<li><b>Lost Luggage · Drain Nine · His Damp Majesty</b><span>A chase through the luggage carousels, rats in dentures, and Regent Burbleton the Ninth.</span></li>
+<li><b>Bones the Bellhop · Late Checkout · Checkout</b><span>A short rest, a tip that changes everything, and Porter Grim in the penthouse.</span></li>
+</ol>
+</div></section>
+<section class="band"><div class="wrap">
+<h2>Who you will meet</h2>
+<div class="grid-boss">
+<div class="bcard"><img loading="lazy" src="img/boss/regent_burbleton.webp" alt="Regent Burbleton the Ninth"><div><b>Regent Burbleton the Ninth</b><i>Sovereign of Drain Nine, Long May He Leak</i><span>Bow before he speaks and he skips his first attack.</span></div></div>
+<div class="bcard"><img loading="lazy" src="img/boss/porter_grim.webp" alt="Porter Grim"><div><b>Porter Grim</b><i>Employee of the Month, Every Month, Forever</i><span>Three phases. His suitcases jump off and fight on their own.</span></div></div>
+</div>
+<div class="grid-mobs">{mob_cards}</div>
+<p class="cap" style="margin-top:16px">All monsters, bosses and art in the starter pack are original homebrew made for this project. More in <a href="monsters.html">Monsters</a>.</p>
+</div></section>
+''')
+
+# ---------------------------------------------------------------- monsters
+B = json.loads((HERE / 'bestiary.json').read_text(encoding='utf-8'))
+boss_cards = ''.join(f'<div class="bcard"><img loading="lazy" src="img/boss/{b["id"]}.webp" alt="{escape(b["name"])}"><div><b>{escape(b["name"])}</b><i>{escape(b["title"])} · Floor {b["floor"]} · {b["hp"]} HP slots · {len(b["phases"])} phases</i><span>{escape(b["intro"])}</span></div></div>' for b in B['bosses'])
+groups = sorted({m['group'] for m in B['monsters'] if m['group']})
+mon_cards = ''.join(f'<div class="mcard" data-g="{escape(m["group"])}"><img loading="lazy" src="img/mobs/{m["id"]}.webp" alt="{escape(m["name"])}"><div><b>{escape(m["name"])}</b><i>{escape(m["group"].capitalize())} · Floor {m["floor"]} · {m["hp"]} HP slots</i><span>{escape(m["intro"])}</span></div></div>' for m in B['monsters'])
+filters = '<button type="button" aria-pressed="true" data-f="">All</button>' + ''.join(f'<button type="button" aria-pressed="false" data-f="{escape(g)}">{escape(g.capitalize())}</button>' for g in groups)
+page('monsters.html', 'Monsters', 'Homebrew monsters and bosses of the starter pack.', head('Monsters', f'{len(B["monsters"])} monsters and {len(B["bosses"])} bosses from the starter pack. Every one has art and an intro the System reads when it appears.') + f'''
+<section class="band" style="padding-top:20px"><div class="wrap">
+<h2>Bosses</h2>
+<div class="grid-boss">{boss_cards}</div>
+<h2>Monsters</h2>
+<div class="filters" id="filters">{filters}</div>
+<div class="grid-mobs" id="mobs">{mon_cards}</div>
+</div></section>
+''', '''<script>
+{
+const f=document.getElementById('filters'),cards=[...document.querySelectorAll('#mobs .mcard')];
+f.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+for(const x of f.querySelectorAll('button'))x.setAttribute('aria-pressed',x===b?'true':'false');
+const g=b.dataset.f;for(const c of cards)c.hidden=!!g&&c.dataset.g!==g;});
+}
+</script>''')
+
+# ---------------------------------------------------------------- guides
+G = [
+    ('setup', 'Set up the table', f'''
+<ol>
+<li>Open the GM desk on your laptop and pick or create a campaign. Choose its ruleset now: it stays locked to the campaign.</li>
+<li><b>Pair the TV:</b> open the TV address in the TV's browser, it shows a code; type it into <i>Pair TV</i> on the desk.</li>
+<li><b>Add crawlers</b> (<i>Add crawler</i> or <i>Invite a new player</i>). Players scan the QR on the TV or use the room code and their PIN. Each phone lands on its own crawler.</li>
+<li>Connect the laptop to the soundbar (HDMI or cable). All sound and the System voice play from the laptop.</li>
+</ol>
+{shot('gm_lobby.webp', 'GM desk party screen with setup steps', 'Party: setup steps, crawlers, invite links and PINs.')}
+<div class="tip">Everything scales with the number of crawlers in the campaign. Three or seven players: same desk.</div>'''),
+    ('show', 'The Show desk', f'''
+<p>Show is your control room. The chips along the top pick what the TV shows next: Lobby, Explore, Fight, Boss, NPC, Map, Loot, Countdown, Big roll, Chase / race, Recap. Crawlers, Sound and Desk open tools without touching the TV.</p>
+<p><b>The TV changes only when you press the button.</b> Get a scene ready in the preview, then go live. The live mirror on the right shows what the TV shows right now.</p>
+{shot('gm_show.webp', 'Show desk with scene chips and live mirror', 'Show: chips for every kind of TV scene, what is within reach this scene, and the live mirror.')}
+<p>Top bar: <b>Hold</b> freezes the TV, <b>Stop</b> <kbd>Esc</kbd> cuts the voice and sound, <b>Dice log</b> lists every roll, <b>Rules</b> searches the rules. <kbd>H</kbd> achievements, <kbd>T</kbd> random tables and the crowd generator, <kbd>D</kbd> Director mode.</p>'''),
+    ('prep', 'Prepare an evening', f'''
+<ol>
+<li>Open <b>Prep</b> and create an evening (or pick one from an adventure). Set the planned length; the scenes add up against it.</li>
+<li>Add scenes. Each has a type (explore, talk, fight, boss, chase), a goal, a read-aloud text, checks, an encounter, people and things, and your private notes.</li>
+<li>Checks: pick the skill and the DC (the calculator in GM tools helps). Write what happens on a success, near miss and fail. A clue ladder is a success text with rungs: <i>10+ … · 14+ … · 18+ …</i>; you read every rung the roll reached.</li>
+<li>Encounters: search monsters in the side panel and add them; hidden mobs can be revealed mid-fight.</li>
+<li>During the game, press <b>Run</b> on a scene: the TV shows its place, map or fight at once.</li>
+</ol>
+{shot('gm_prep.webp', 'Prep tab with the evening, a scene and GM tools', 'Prep: the evening on the left, the scene in the middle, GM tools on the right.')}'''),
+    ('adventure', 'Make your own adventure', f'''
+<p>An adventure is an evening of scenes plus <b>Director pages</b>. A page is what the GM sees at that moment:</p>
+<ul>
+<li><b>The System reads</b>: text the System voice speaks. Emotion tags like <i>[sighs]</i> or <i>[whispers]</i> are spoken, never shown.</li>
+<li><b>What the crawlers can do</b>: two or three options, and the <b>goal</b>.</li>
+<li><b>Only you</b>: the GM's private note (what the NPC knows, the twist).</li>
+<li><b>Buttons</b>: put the place or an NPC on the TV, start the fight, send a check, give an item, award an achievement, offer a rest, open a loot box.</li>
+<li><b>Turn the page</b>: one next page, or a choice (caught it / it got away).</li>
+</ul>
+{shot('gm_director.webp', 'Director mode page', 'Director mode: the System reads the page, you click the buttons and turn the page.')}
+<p>Start from Hotel Abyss: copy its file, change the texts and monsters, keep the structure. Writing tips: one page = one moment; the System line under 60 words; every page ends with a clear goal; give every scene a way to talk, sneak or fight through.</p>
+<div class="tip">Generating an adventure with your own AI is described in <a href="book.html">Play your book</a>.</div>'''),
+    ('maps', 'Maps and fog of war', f'''
+<ol>
+<li>Show → <b>Map</b> → <i>New map</i>. Pick any picture: a battle map, a location picture, anything.</li>
+<li>Drag rectangles over the rooms or streets. Those are zones: name them, add a line the TV may show, and your notes.</li>
+<li>Put monsters and the crawlers' start positions into zones.</li>
+<li>At the table, reveal a zone with one tap and the TV uncovers it. Players move their own figure on the phone's Map tab; you can move it back.</li>
+</ol>
+{shot('gm_map.webp', 'Map chip on the Show desk', 'Map: start from any picture.')}'''),
+    ('combat', 'Combat', f'''
+<p>A round runs in phases, shown on the TV and the phones: <b>Mobs choose → React → Hits land → Crawlers strike → Clean up</b>.</p>
+<ol>
+<li>Start the fight from a scene (<i>Run</i> or <i>Start the fight</i>) or from Show → Fight.</li>
+<li><b>Mobs choose:</b> announce the mob attacks; <i>Suggest</i> spreads them over the crawlers in reach.</li>
+<li><b>React:</b> targeted crawlers evade on the phone. Only possible actions are active; the rest are greyed out with a reason.</li>
+<li><b>Hits land</b> one by one, so a single click never wipes a hero.</li>
+<li><b>Crawlers strike:</b> players pick a target (it glows) and an attack; each option shows to-hit and damage.</li>
+<li>Dice: physical (type what the die shows, then confirm) or digital (rolled on the phone). You can undo the last roll for a few seconds.</li>
+</ol>
+<img class="shot" loading="lazy" src="img/guide/tv_fight.webp" alt="TV during a fight"><p class="cap">TV: crawlers on the left, mobs on the right, the round phases on top, round status beside the arena.</p>
+<p><b>Bosses</b> play an intro, then fight in the same arena with phases that switch by HP. The difficulty bar shows how close the fight is.</p>'''),
+    ('loot', 'Loot and achievements', f'''
+<ul>
+<li>Show → <b>Loot</b>: pick who gets it and the box tier, check the preview, then <i>Go live: loot</i>. The TV reveals the box; the phone shows every item.</li>
+<li>The System suggests items that fit each crawler's build and floor budget; reward modes per player (catch-up, standard, ahead) keep the party balanced.</li>
+<li>Achievements: press <kbd>H</kbd>. Suggestions that fit the moment come first; type your own title for a quick custom one. The TV and the phone show it with a System line.</li>
+<li>Director pages can hand out items, achievements and boxes with one click.</li>
+</ul>
+{shot('gm_loot.webp', 'Loot chip with box tiers and a preview', 'Loot: who gets it, which box, preview, then Go live.')}'''),
+    ('sound', 'Sound', f'''
+<ul>
+<li>Show → <b>Sound</b>. Choose where audio plays (GM desk or TV), test it, pick speakers (auto, stereo, 5.1).</li>
+<li><b>Sound pads:</b> click a lit pad and it fades out in 2 seconds; click a dark one and it starts from the beginning. Each pad can loop or play once; effects can repeat every 1, 2, 3 or 5 minutes.</li>
+<li>Background, music and effects are grouped; search by name or tag. <i>Stop all pads</i> silences everything.</li>
+<li>Bosses and locations carry their own sounds and start them by themselves.</li>
+</ul>
+{shot('gm_sound.webp', 'Sound desk with pads and announcement box', 'Sound: pads, speakers, announcement and voice lines.')}'''),
+    ('voice', 'The System voice', '''
+<ul>
+<li><b>Announcement:</b> type a line and the System says it and the TV shows it.</li>
+<li><b>Voice lines:</b> render every quip, achievement announcement and boss intro once; the app keeps them, so lines already made are skipped.</li>
+<li>Without a voice service the browser voice reads the lines. With an ElevenLabs key the System speaks in the chosen voice. See <a href="voice.html">Voice</a>.</li>
+<li>TV language: switch the TV and phones to Czech from the desk; the System speaks Czech lines too.</li>
+</ul>'''),
+    ('crawlers', 'Crawler counter and the show', f'''
+<p>Show → <b>Crawlers</b> keeps the big number of crawlers remaining, events elsewhere in the dungeon (a boss rampage, a stairwell stampede) and the floor collapse countdown. Announce the count and the System reads it on the TV. Everything is optional and can be hidden.</p>
+{shot('gm_crawlers.webp', 'Crawlers desk with the remaining count', 'Crawlers: the count, events elsewhere, the floor timer.')}'''),
+    ('safety', 'Backups and safety', '''
+<ul>
+<li>A snapshot is taken before every fight and at session end; <i>restore last fight</i> is one click.</li>
+<li>Settings → Backups: export the whole campaign as one file, or restore from a file.</li>
+<li><b>Hold</b> freezes the TV if something goes wrong; <b>Stop</b> <kbd>Esc</kbd> cuts sound and voice.</li>
+<li>Phones reconnect by themselves; a player who reloads lands on the same crawler.</li>
+</ul>'''),
+]
+toc = ''.join(f'<a href="#{k}">{t}</a>' for k, t, _ in G)
+secs = ''.join(f'<section class="gsec" id="{k}"><h2>{t}</h2>{b}</section>' for k, t, b in G)
+page('guides.html', 'Guides', 'How to use the GM desk: setup, prep, adventures, maps, combat, loot, sound and voice.', head('Guides', 'One short guide per part of the GM desk. Screenshots are from the starter adventure.') + f'''
+<section class="band" style="padding-top:20px"><div class="wrap guide">
+<nav class="toc" aria-label="Guides">{toc}</nav>
+<div>{secs}</div>
+</div></section>
+''')
+
+# ---------------------------------------------------------------- voice
+page('voice.html', 'Voice', 'The System voice: free built-in lines, your own voice, or ElevenLabs.', head('The System has a voice', 'Every boss intro, achievement and near miss in the starter pack is pre-recorded and plays for free. You only generate new lines when you add your own content.') + '''
+<section class="band" style="padding-top:20px"><div class="wrap two">
+<div class="scroll"><table class="stack">
+<thead><tr><th>Mode</th><th>Cost</th><th>How</th></tr></thead>
+<tbody>
+<tr><td data-l="Mode">Built-in lines</td><td data-l="Cost" class="n">Free</td><td data-l="How">The System voice made for this project, pre-recorded for everything in the starter pack</td></tr>
+<tr><td data-l="Mode">New lines, free account</td><td data-l="Cost" class="n">Free</td><td data-l="How">The app gives you the exact text; paste it into ElevenLabs on the web, then drop the MP3 back in</td></tr>
+<tr><td data-l="Mode">New lines, your API key</td><td data-l="Cost">Your plan</td><td data-l="How">Paste a key once; the app generates only the missing lines</td></tr>
+<tr><td data-l="Mode">Your own voice</td><td data-l="Cost" class="n">Free</td><td data-l="How">Record lines yourself, or use your own cloned voice</td></tr>
+<tr><td data-l="Mode">No voice</td><td data-l="Cost" class="n">Free</td><td data-l="How">Browser speech, or subtitles only</td></tr>
+</tbody></table></div>
+<div>
+<h3>Emotion tags</h3>
+<p>Lines can carry tags such as <i>[sighs]</i>, <i>[whispers]</i>, <i>[laughs]</i> or <i>[devilishly]</i>. The voice performs them; the TV subtitles never show them.</p>
+<h3>Never everything twice</h3>
+<p>Lines already made are kept. When you add a boss, only its intro and phase lines are new.</p>
+</div>
+</div></section>
+''')
+
+# ---------------------------------------------------------------- book
+page('book.html', 'Play your book', 'Turn your favourite LitRPG into a campaign with your own AI.', head('Play your favourite LitRPG', 'Loved Chrysalis, He Who Fights With Monsters, Cradle or Dungeon Crawler Carl and want to live inside the System with your friends? Bring your own notes and let your own AI turn them into a playable pack.') + '''
+<section class="band" style="padding-top:20px"><div class="wrap two">
+<ol class="steps">
+<li><i>1</i><b>Pick a ruleset.</b> Crawler-style skills, 5e or a homebrew one. The campaign stays locked to it.</li>
+<li><i>2</i><b>Copy the prompt.</b> The app gives you a ready prompt and examples for your ChatGPT, Claude or Gemini: world, factions, monsters, loot, System humour.</li>
+<li><i>3</i><b>Create characters.</b> A second prompt builds the crawlers your friends want to play, with backgrounds, skills and starting gear.</li>
+<li><i>4</i><b>Paste and check.</b> The app validates the result, shows a preview and fills in safe defaults for anything missing.</li>
+<li><i>5</i><b>Play.</b> Generate a one-shot as Director pages, or run it freely from the GM desk.</li>
+</ol>
+<div>
+<p>Your notes and the pack stay private on your side. Nothing from a book is uploaded to us or shared by the app.</p>
+<p>It takes some tuning: the prompts steer the AI towards the right size of encounters, fair loot and short System lines, and the validator catches the rest.</p>
+<p class="cap">Book titles are named only to describe the genre. This project is not connected to their authors or publishers. The prompt pack arrives during the beta.</p>
+</div>
+</div></section>
+''')
+
+# ---------------------------------------------------------------- share
+page('share.html', 'Create and share', 'Keep your content private or share it by link.', head('Create, keep private, or share', 'Every bit of content is a pack: items, monsters, bosses, achievements, loot tables, adventures. Duplicate anything and tweak it, or generate it with your AI.') + '''
+<section class="band" style="padding-top:20px"><div class="wrap">
+<div class="share">
+<div><b>Private</b><p>The default. Your pack lives in your campaign and in your own exports. Nobody else sees it.</p></div>
+<div><b>Share by link</b><p>One click exports a pack file you host yourself, for example in your Drive or a GitHub gist. Friends import it from the link.</p></div>
+<div><b>Community gallery</b><p>Coming after the beta. Packs listed there are reviewed before they appear.</p></div>
+</div>
+<div class="note">
+<h3>The one rule for sharing</h3>
+<p>Share only content you made yourself, or content under an open licence such as the 5e SRD. Text, names, stat blocks and adventures from published books, including the official Dungeon Crawler Carl RPG books, stay private. Before a pack is shared, the app checks it for known names and copied passages from official books and stops it if it finds them.</p>
+<p style="margin:0">Found something that shouldn't be shared? Report it on GitHub and it will be taken down.</p>
+</div>
+</div></section>
+''')
+
+# ---------------------------------------------------------------- faq
+FAQ = [
+    ('Is it really free?', 'Yes. Open source, no accounts, no ads, no paywall. If it makes your table happier, you can buy me a coffee. That is the whole business model.'),
+    ('Is this official?', 'No. The System is an unofficial fan-made tool. It is not affiliated with or endorsed by Matt Dinniman, Renegade Game Studios, Wizards of the Coast or any author or publisher. It ships no book content.'),
+    ('Do I need the Dungeon Crawler Carl RPG books?', 'Not for the starter adventure: it uses its own homebrew content. To run the official game, use your own books and add their content to your private pack.'),
+    ('Physical or digital dice?', 'Both. Players roll real dice and type what the die shows (bonuses are added, then they confirm), or roll digital dice on the phone. Each player can choose.'),
+    ('What do I need at the table?', 'A TV or projector with a browser, a laptop for the GM, a phone per player and the same Wi-Fi. A soundbar helps a lot.'),
+    ('Can we play online?', 'Not yet. The System is built for in-person tables first. Online play is on the list.'),
+    ('Does it work for D&amp;D 5e?', 'Yes, with 5e rules per campaign and SRD monsters. 5e support is newer and less tested than the crawler ruleset.'),
+    ('Where is my data?', 'Campaign data is kept on the hosting server so phones and the TV stay in sync, with snapshots and a one-file export. You can delete a campaign at any time, or host your own copy.'),
+    ('Is the AI running the game?', 'Only if you want it to. Director mode reads prepared pages aloud. Rolls, rewards and rulings stay with the GM. AI is used for preparing content, with your own AI account.'),
+    ('It is a beta. What could break?', 'Plenty. Export before a big session and report bugs on GitHub with what you clicked.'),
+]
+page('faq.html', 'FAQ', 'Frequently asked questions about The System.', head('FAQ', 'Still missing something? Ask on GitHub.') + '<section class="band" style="padding-top:20px"><div class="wrap" style="max-width:860px">' +
+     ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in FAQ) + '</div></section>\n')
+
+# ---------------------------------------------------------------- about
+page('about.html', 'About', 'Who made The System and why it is free.', head('Why I give it away', 'I\'m David, a Game Master from Olomouc, Czech Republic, with a passion for board games, tabletop RPGs and anything with a good system behind it.') + '''
+<section class="band" style="padding-top:20px"><div class="wrap two">
+<div>
+<p>I built The System for my own table: I wanted the World Dungeon to feel like a TV show without me reading walls of text. Once it worked, keeping it to myself felt wrong. Good tools should serve the people who play.</p>
+<p>So it is free and open source. If you want to help, report bugs, share homebrew you made yourself, or buy me a coffee.</p>
+</div>
+<div>
+<h3>What it took so far</h3>
+<div class="scroll"><table>
+<thead><tr><th>Item</th><th>What</th><th style="text-align:right">Cost</th></tr></thead>
+<tbody>
+<tr><td>Code</td><td>Claude and ChatGPT working side by side</td><td class="n" style="text-align:right">≈ $95</td></tr>
+<tr><td>Voice</td><td>ElevenLabs plan and many takes</td><td class="n" style="text-align:right">≈ $24</td></tr>
+<tr><td>Domain</td><td>A name you can actually find</td><td class="n" style="text-align:right">≈ $24</td></tr>
+<tr><td>Sounds and art</td><td>Free-to-use sound library, AI-generated monsters and places</td><td class="n" style="text-align:right">$0</td></tr>
+<tr><td>Time</td><td>Evenings and weekends: design, home playtests, recording, picking sounds</td><td class="n" style="text-align:right">≈ 130 h</td></tr>
+<tr><th>Total</th><td>Money spent, plus the hours</td><th class="n" style="text-align:right">≈ $143</th></tr>
+</tbody></table></div>
+<p class="cap">Converted from Czech crowns from 3,000 CZK at about 21 CZK per dollar (November 2026).</p>
+</div>
+</div></section>
+''')
+print('built', len(NAV) + 2, 'pages')
