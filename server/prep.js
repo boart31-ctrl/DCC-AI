@@ -829,7 +829,9 @@ export function runPrepScene(st, a, ctx, out, GM) {
         // A scene that names a library location shows that place's art (picture-first TV); else a title card.
         : scene.locationId && libraryOf(st, ctx.pack).get('location', scene.locationId) ? { kind: 'explore', data: { locationId: scene.locationId } }
         : { kind: 'explore', data: { location: String(scene.title ?? '').slice(0, 80), text: String(scene.readAloud || scene.goal || '').slice(0, 1200) } };
+    // A new fight always gets a fresh TV scene (C22: a boss run right after another fight kept the old title).
     const same = st.scene?.kind === tv.kind && (tv.kind !== 'map' || st.scene?.data?.mapId === mapId)
+      && (tv.kind !== 'combat' || (result.existing && st.scene?.data?.title === tv.data.title))
       && (tv.kind !== 'chase' || st.scene?.data?.source === scene.id)
       && (tv.kind !== 'explore' || (tv.data.locationId ? st.scene?.data?.locationId === tv.data.locationId : st.scene?.data?.location === tv.data.location));
     if (!same) {

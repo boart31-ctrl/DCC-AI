@@ -395,3 +395,27 @@ test('prep scene with a locationId: Run shows that location on the TV, once', ()
   r = g3(r.state, { t: 'prep.scene.update', id: doc.id, sceneId: sc.id, patch: { locationId: null } });
   assert.equal(r.state.prep.docs.find((d) => d.id === doc.id).evening.scenes[0].locationId, undefined);
 });
+
+test('C22: a second fight run from Prep gets its own TV scene and title, the same fight again does not', () => {
+  const mons = [{ id: 'rat', name: 'Rat', floor: 1, hpSlots: 2 }, { id: 'imp', name: 'Imp', floor: 1, hpSlots: 3 }];
+  const p3 = loadPack(writePack(tmpDir(), { 'bosses.json': BOSSES, 'monsters.json': mons, 'quips.json': quips })).pack;
+  const g3 = (state, a) => reduce(state, { role: 'gm', ...a }, ctx({ pack: p3 }));
+  let r = g3(createState(p3, 0), { t: 'player.add', name: 'Ann' });
+  r = g3(r.state, { t: 'prep.evening.build', title: 'Hotel', recipe: ['fight', 'fight'], suggest: false });
+  const doc = r.state.prep.docs.find((d) => d.id === r.result.id);
+  const [a, b] = doc.evening.scenes;
+  r = g3(r.state, { t: 'prep.scene.encounter', id: doc.id, sceneId: a.id, add: { kind: 'monster', sourceId: 'rat' } });
+  r = g3(r.state, { t: 'prep.scene.encounter', id: doc.id, sceneId: b.id, add: { kind: 'monster', sourceId: 'imp' } });
+  r = g3(r.state, { t: 'prep.scene.update', id: doc.id, sceneId: b.id, patch: { title: 'Late Checkout' } });
+  r = g3(r.state, { t: 'prep.scene.run', id: doc.id, sceneId: a.id });
+  const first = r.state.scene;
+  assert.equal(first.kind, 'combat');
+  r = g3(r.state, { t: 'prep.scene.run', id: doc.id, sceneId: a.id });
+  assert.equal(r.state.scene.id, first.id, 'same fight again keeps the TV scene');
+  r = g3(r.state, { t: 'combat.end' });
+  for (const m of r.state.combat.combatants.filter((c) => c.type === 'mob')) r = g3(r.state, { t: 'combat.remove', uid: m.uid });
+  r = g3(r.state, { t: 'prep.scene.run', id: doc.id, sceneId: b.id });
+  assert.equal(r.state.scene.kind, 'combat');
+  assert.notEqual(r.state.scene.id, first.id, 'a new fight gets a fresh TV scene');
+  assert.equal(r.state.scene.data.title, 'Late Checkout');
+});

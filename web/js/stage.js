@@ -370,7 +370,7 @@ function onEvent(e) {
     if (hold) { voicePlayer.holdFor(hold); subOnly.holdFor(hold); }
     return;
   }
-  if (e.kind === 'loot' && e.sceneId) return; // The confirmed scene drives the reveal, including after reconnect.
+  if (e.kind === 'loot' && e.sceneId) { lootIncoming = { id: e.sceneId, at: Date.now() }; return; } // The confirmed scene drives the reveal, including after reconnect.
   if (e.kind === 'loot' || e.kind === 'sponsor') director.event(e);
   if (String(e.kind).startsWith('combat.') || e.kind === 'rx.hit' || e.kind === 'rx.undo') {
     director.event(e);
@@ -482,6 +482,11 @@ function playerOf(id) { return view?.players?.find((p) => p.id === id) || null; 
 // Timed announcements may cover the opening. The loot card is the resting view of its scene.
 let lootMoment = null;
 let lastOpening = null;
+// C24: a box opened right now plays its opening before anything it triggered (the auto achievement for the first
+// box used to cover it). lootIncoming = the loot event seen before its view; lootPlayed = opening shown in full.
+let lootIncoming = null;
+let lootPlayed = null;
+let lootWait = null;
 function syncLootMoment(scene) {
   const id = scene?.kind === 'loot' && scene.data.opened ? scene.id : null;
   if (id === (lootMoment?.sceneId ?? null)) return;
@@ -490,10 +495,18 @@ function syncLootMoment(scene) {
 }
 
 function nextMoment() {
-  const e = momentQ.shift() ?? lootMoment;
+  if (lootIncoming && lootIncoming.id !== lootMoment?.sceneId && Date.now() - lootIncoming.at < 4000) {
+    momentBusy = true; // its view is on the way; hold the queue for it
+    clearTimeout(lootWait);
+    lootWait = setTimeout(() => { momentBusy = false; nextMoment(); }, 120);
+    return;
+  }
+  lootIncoming = null;
+  const fresh = !!lootMoment && lootPlayed !== lootMoment.sceneId;
+  const e = fresh ? lootMoment : (momentQ.shift() ?? lootMoment);
   const el = $('#moment');
   if (!e) { momentBusy = false; document.body.classList.remove('moment-on', 'recap-on'); el.hidden = true; el.replaceChildren(); return; }
-  momentBusy = e !== lootMoment;
+  momentBusy = e !== lootMoment || fresh;
   document.body.classList.add('moment-on');
   document.body.classList.toggle('recap-on', e.kind === 'recap');
   el.classList.remove('out', 'shake');
@@ -625,7 +638,16 @@ function nextMoment() {
     }
     if (reduced) hold = readTime(`${e.item?.name || ''} ${e.item?.desc || ''} ${e.item?.flavor || ''}`, 6000);
   }
-  if (e === lootMoment) return;
+  if (e === lootMoment) {
+    if (!fresh) return;
+    setTimeout(() => {
+      lootPlayed = e.sceneId;
+      if (lootMoment === e && !momentQ.length) { momentBusy = false; return; }
+      el.classList.add('out');
+      setTimeout(nextMoment, 500);
+    }, hold);
+    return;
+  }
   setTimeout(() => {
     el.classList.add('out');
     setTimeout(nextMoment, 500);
