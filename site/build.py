@@ -91,7 +91,7 @@ page('index.html', 'The System beta', 'Free, open-source game-show layer for in-
 <div>
 <h1>Your TV is the dungeon. Your phones are the crawlers.</h1>
 <p class="lede">A free, open-source game-show layer for in-person tabletop RPG nights. The System announces bosses, hands out loot boxes and achievements, and the audience chat roasts your every move. You keep the friends at the table.</p>
-<div class="row"><a class="btn" href="demo.html">Watch the demo</a><a class="btn ghost" href="how.html">How it works</a></div>
+<div class="row"><a class="btn" href="demo.html#trailer">Watch the trailer</a><a class="btn ghost" href="how.html">How it works</a></div>
 <p style="margin-top:16px;font-size:15px;color:var(--mute)">Roll real dice or tap digital ones on the phone. Runs in any browser. Unofficial companion for Dungeon Crawler Carl RPG and 5e tables, or your own LitRPG world.</p>
 </div>
 {HERO_TV}
@@ -99,7 +99,7 @@ page('index.html', 'The System beta', 'Free, open-source game-show layer for in-
 <section class="band alt"><div class="wrap">
 <h2>Start here</h2>
 <div class="cards3">
-<a href="demo.html"><b>See it running</b><span>An 86-second recording from the app: scenes, fights, a chase, a boss, loot and achievements.</span></a>
+<a href="demo.html"><b>See it running</b><span>Watch The System trailer and a full example from the starter adventure.</span></a>
 <a href="adventure.html"><b>Play tonight</b><span>Check-In at the Hotel Abyss: a 4-hour one-shot with four ready crawlers. The System reads every page.</span></a>
 <a href="guides.html"><b>Learn the desk</b><span>Short guides for prep, adventures, maps, combat, loot, sound and voice, with screenshots.</span></a>
 <a href="monsters.html"><b>Meet the monsters</b><span>36 homebrew monsters and 6 bosses, each with art and a System intro.</span></a>
@@ -147,8 +147,12 @@ page('how.html', 'How it works', 'Three screens, one show: TV, GM laptop, phones
 ''')
 
 # ---------------------------------------------------------------- demo
-page('demo.html', 'Demo', 'Watch The System run a real adventure.', head('Demo', 'The real app running the starter adventure, recorded from the TV and a player\'s phone.') + f'''
+page('demo.html', 'Demo', 'Watch The System run a real adventure.', head('Demo', 'See how The System connects the GM desk, the shared TV and each player’s phone.') + f'''
 <section class="band" style="padding-top:20px"><div class="wrap">
+<h2 id="trailer">The System trailer</h2>
+<video controls playsinline preload="metadata" poster="video/trailer_poster.webp" src="video/trailer.mp4" aria-label="The System product trailer"></video>
+<p class="cap"><a href="video/trailer_vertical.mp4">Watch the vertical cut</a></p>
+<h2>Hotel Abyss walkthrough</h2>
 {VIDEO}
 </div></section>
 <section class="band alt"><div class="wrap two">
