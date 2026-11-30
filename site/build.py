@@ -7,9 +7,14 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 REPO = 'https://github.com/boart31-ctrl/DCC-AI'
-# Public tables host (docs/PUBLIC_HOSTING.md). Empty until it is deployed: the Start buttons then lead to start.html.
-APP = ''
-START = APP or 'start.html'
+# Public tables host (docs/PUBLIC_HOSTING.md). Start buttons point to start.html; once APP answers, a tiny script on
+# every page switches them to APP + '/start' by itself (no rebuild needed when the host goes live).
+APP = 'https://play.crawlontv.com'
+START = 'start.html'
+KOFI = 'https://ko-fi.com/crawlerdavid'
+APP_PROBE = '''<script>
+{const A='%s';fetch(A+'/api/info',{mode:'no-cors',cache:'no-store'}).then(()=>{for(const a of document.querySelectorAll('a[data-start]'))a.href=A+'/start';for(const e of document.querySelectorAll('[data-live]'))e.hidden=false;for(const e of document.querySelectorAll('[data-soon]'))e.hidden=true;}).catch(()=>{});}
+</script>''' % APP
 NAV = [('how.html', 'How it works'), ('adventure.html', 'Adventure'), ('monsters.html', 'Monsters'), ('guides.html', 'Guides'),
        ('voice.html', 'Voice'), ('book.html', 'Play your book'), ('share.html', 'Share'), ('faq.html', 'FAQ'), ('about.html', 'About')]
 
@@ -32,19 +37,20 @@ HEAD = '''<!DOCTYPE html>
 <nav><div class="wrap">
 <a class="logo" href="index.html">The System<span>beta</span></a>
 <div class="links">{links}</div>
-<a class="btn ghost demo" href="demo.html">Demo</a><a class="btn demo" href="{start}">Start a table</a>
+<a class="btn ghost demo" href="demo.html">Demo</a><a class="btn demo" data-start href="{start}">Start a table</a>
 </div></nav>
 '''
 
 FOOT = '''<section class="band sponsor"><div class="wrap coffee">
 <div><h2 style="margin-bottom:.3em">Free forever. Coffee welcome.</h2><p style="margin:0;color:var(--mute)">Donations cover hosting and the voice plan. Nothing is locked behind them.</p></div>
-<div class="row"><a class="btn" href="https://ko-fi.com/">Buy me a coffee</a><a class="btn ghost" href="https://github.com/sponsors/boart31-ctrl">GitHub Sponsors</a></div>
+<div class="row"><a class="btn" href="{kofi}">Buy me a coffee</a><a class="btn ghost" href="https://github.com/sponsors/boart31-ctrl">GitHub Sponsors</a></div>
 </div></section>
 <footer class="band"><div class="wrap cols">
 <div><b style="color:var(--ink)">The System beta</b><br>Free and open source (MIT). Starter-pack licence is listed in the repository.</div>
 <div>Unofficial fan project. Not affiliated with Matt Dinniman, Renegade Game Studios or Wizards of the Coast. Includes material from the System Reference Document 5.2.1 under CC BY 4.0.</div>
 <div><a href="{repo}">GitHub</a> · <a href="{repo}/issues">Report a bug</a> · <a href="faq.html">FAQ</a> · <a href="about.html">About</a></div>
 </div></footer>
+{probe}
 {script}
 </body>
 </html>
@@ -53,7 +59,7 @@ FOOT = '''<section class="band sponsor"><div class="wrap coffee">
 
 def page(file, title, desc, body, script=''):
     links = ''.join(f'<a href="{h}"{" aria-current=page" if h == file else ""}>{t}</a>' for h, t in NAV)
-    html = HEAD.format(title=title, desc=escape(desc), links=links, start=START) + body + FOOT.format(repo=REPO, script=script)
+    html = HEAD.format(title=title, desc=escape(desc), links=links, start=START) + body + FOOT.format(repo=REPO, script=script, kofi=KOFI, probe=APP_PROBE)
     (HERE / file).write_text(html, encoding='utf-8')
 
 
@@ -85,7 +91,7 @@ page('index.html', 'The System beta', 'Free, open-source game-show layer for in-
 <div>
 <h1>Your TV is the dungeon. Your phones are the crawlers.</h1>
 <p class="lede">A free, open-source game-show layer for in-person tabletop RPG nights. The System announces bosses, hands out loot boxes and achievements, and the audience chat roasts your every move. You keep the friends at the table.</p>
-<div class="row"><a class="btn" href="{START}">Start a table</a><a class="btn ghost" href="adventure.html">Starter adventure</a></div>
+<div class="row"><a class="btn" data-start href="{START}">Start a table</a><a class="btn ghost" href="adventure.html">Starter adventure</a></div>
 <p style="margin-top:12px;font-size:15px;color:var(--mute)">No account, no password: your table link is your key. <a href="start.html">How it works</a></p>
 <p style="margin-top:16px;font-size:15px;color:var(--mute)">Roll real dice or tap digital ones on the phone. Runs in any browser. Unofficial companion for Dungeon Crawler Carl RPG and 5e tables, or your own LitRPG world.</p>
 </div>
@@ -158,7 +164,7 @@ page('demo.html', 'Demo', 'Watch The System run a real adventure.', head('Demo',
 <li><i>1</i><b>Get the code.</b> Download it from GitHub and start it with Node 22 (instructions in the README).</li>
 <li><i>2</i><b>Open the GM desk</b> on your laptop and load the Hotel Abyss campaign from Settings → Backups → Restore from a file.</li>
 <li><i>3</i><b>Pair the TV.</b> Open the TV address in the TV's browser and type the code the desk shows.</li>
-<li><i>4</i><b>Phones join</b> by scanning the QR on the TV. Pre-made crawlers: Brick, Velvet, Wrench and Scout.</li>
+<li><i>4</i><b>Phones join</b> by scanning the QR on the TV. Pre-made crawlers: Sir Reginald Bonk, Princess Kneecap, Gary, Destroyer of Weekends and Toast Malone.</li>
 <li><i>5</i><b>Prep → Play as director.</b> The System reads the first page. Turn the page when the table is ready.</li>
 </ol>
 </div>
@@ -191,7 +197,8 @@ page('start.html', 'Start a table', 'Start a table in one click: no account, no 
 <li><i>5</i><b>Keep a copy.</b> Settings → Backups → Auto-save to a folder. Pick your Google Drive or Dropbox folder once; backups go to your cloud every 10 minutes.</li>
 </ol>
 <div>
-{'<a class="btn" href="' + APP + '">Start a table now</a>' if APP else '<div class="note"><h3>Opening soon</h3><p>The public tables open with the beta release. Until then you can run your own copy: it is free and open source.</p><p style="margin:0"><a href="' + REPO + '/blob/main/docs/PUBLIC_HOSTING.md">Host it yourself</a></p></div>'}
+<a class="btn" data-start data-live hidden href="start.html">Start a table now</a>
+<div class="note" data-soon><h3>Opening soon</h3><p>The public tables open with the beta release. Until then you can run your own copy: it is free and open source.</p><p style="margin:0"><a href="{REPO}/blob/main/docs/PUBLIC_HOSTING.md">Host it yourself</a></p></div>
 <h3 style="margin-top:26px">What you need</h3>
 <ul class="ticks">
 <li>A laptop for the GM (Chrome or Edge for folder backups)</li>
@@ -223,7 +230,7 @@ page('adventure.html', 'Hotel Abyss', 'Starter adventure: Check-In at the Hotel 
 <div class="adv">
 <div><figure class="poster" style="margin:0"><img src="img/regent_burbleton.webp" alt="Regent Burbleton the Ninth, a frog king on a throne in a flooded drain"><figcaption><span class="sys">"All rise for His Damp Majesty. Please address him as Your Moistness."</span></figcaption></figure></div>
 <div>
-<p class="lede">A four-hour one-shot for 3 to 5 brand-new crawlers, with four pre-made characters ready on the phones: Brick, Velvet, Wrench and Scout. Nobody needs to prepare: Director mode reads every page aloud in the System's voice, lists the tasks and the goal, and the GM turns the page.</p>
+<p class="lede">A four-hour one-shot for 3 to 5 brand-new crawlers, with four pre-made characters ready on the phones: Sir Reginald Bonk, Princess Kneecap, Toast Malone and Gary, Destroyer of Weekends. Nobody needs to prepare: Director mode reads every page aloud in the System's voice, lists the tasks and the goal, and the GM turns the page.</p>
 <div class="meta"><span>4 hours</span><span>9 scenes</span><span>3–5 players</span><span>Level 1</span><span>Crawler ruleset</span><span>4 pre-made crawlers</span><span>Fully voiced</span></div>
 </div></div>
 </div></header>
