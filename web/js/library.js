@@ -9,6 +9,7 @@ import { icon, field, select, labeled, openDrawer, closeDrawer, signed } from '.
 import { entryArt, imageRef, pickPortrait } from './portrait.js';
 import { openArtGallery } from './art-gallery.js';
 import { statBlock, hasStatBlock } from './statblock.js';
+import { manifestZip } from './json-zip.js';
 
 const FIELDS = {
   item: ['rarity', 'slot', 'stackable', 'image', 'flavor', 'effects', 'attack'],
@@ -62,9 +63,9 @@ export function createLibrary({ openTables, act, getView, getCredential, aiDraft
   const floorSel = h('select.inp.inp-sm', { 'aria-label': 'Floor', onchange: () => drawList(true) });
   const tagSel = h('select.inp.inp-sm', { 'aria-label': 'Tag', onchange: (e) => { st.tag = e.target.value; drawList(true); } });
   const newSel = select([{ value: '', label: 'New entry…' }, ...LIB_KINDS.map((k) => ({ value: k.id, label: `New ${k.label.toLowerCase()}` }))], '', { cls: 'inp-sm lib-new', label: 'Create', onChange: (v) => { if (v) { startNew(v); newSel.value = ''; } } });
-  const importFile = h('input', { type: 'file', accept: '.zip,application/zip', hidden: true, onchange: importContent });
+  const importFile = h('input', { type: 'file', accept: '.zip,application/zip,.json,application/json', hidden: true, onchange: importContent });
   const importStatus = h('p.dim', { role: 'status', hidden: true });
-  const importButton = h('button.btn', { type: 'button', onclick: () => importFile.click() }, icon('plus', { size: 15 }), 'Import ZIP');
+  const importButton = h('button.btn', { type: 'button', onclick: () => importFile.click() }, icon('plus', { size: 15 }), 'Import ZIP / JSON');
   const count = h('span.dim');
   const list = h('ul.lib-list', { role: 'listbox', 'aria-label': 'Library entries' });
   const editor = h('div.lib-editor');
@@ -93,6 +94,10 @@ export function createLibrary({ openTables, act, getView, getCredential, aiDraft
       importStatus.textContent = 'The ZIP must be 5 MiB or smaller.';
       return;
     }
+    let body = file;
+    if (/\.json$/i.test(file.name) || file.type === 'application/json') {
+      try { body = manifestZip(await file.text()); } catch (err) { importStatus.textContent = `That JSON file cannot be read: ${err.message}`; return; }
+    }
     importStatus.textContent = 'Importing content…';
     importButton.disabled = true;
     try {
@@ -103,7 +108,7 @@ export function createLibrary({ openTables, act, getView, getCredential, aiDraft
           'X-System-Campaign-Id': campaignId,
           ...(cred.key ? { 'X-GM-Key': cred.key } : { 'X-GM-Token': cred.token }),
         },
-        body: file,
+        body,
       });
       const result = await response.json().catch(() => ({}));
       if (!response.ok) throw new Error(result.msg || (response.status === 401 ? 'GM sign-in required.' : `Import failed (${response.status}).`));

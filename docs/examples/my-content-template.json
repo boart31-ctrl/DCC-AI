@@ -1,0 +1,49 @@
+{
+  "format": "THE_SYSTEM_CONTENT_V1",
+  "entities": [
+    {
+      "type": "monster",
+      "id": "my_rust_rat",
+      "name": "Rust Rat",
+      "desc": "A dog-sized rat with a rusty iron jaw. Replace this with your own monster: type the numbers from your book, write the text in your own words.",
+      "tags": ["beast", "my-campaign"],
+      "floor": "1",
+      "hpSlots": 3,
+      "evade": 11,
+      "dr": 1,
+      "attacks": [
+        { "name": "Iron bite", "toHit": 3, "damage": "1d6+1" }
+      ]
+    },
+    {
+      "type": "boss",
+      "id": "my_scrap_king",
+      "name": "The Scrap King",
+      "desc": "Boss template: two phases, the second one starts at 4 HP slots.",
+      "floor": "1",
+      "hpSlots": 8,
+      "evade": 13,
+      "dr": 2,
+      "attacks": [
+        { "name": "Junk hammer", "toHit": 5, "damage": "2d6+2" }
+      ],
+      "phases": [
+        { "name": "Throne of junk", "text": "Stays on the throne and throws scrap." },
+        { "name": "Unhinged", "text": "Jumps down. Attacks twice per round.", "atHp": 4 }
+      ]
+    },
+    {
+      "type": "npc",
+      "id": "my_bartender",
+      "name": "Greta the Bartender",
+      "desc": "NPC template: who they are, what they want, what they know."
+    },
+    {
+      "type": "item",
+      "id": "my_lucky_spoon",
+      "name": "Lucky Spoon",
+      "rarity": "uncommon",
+      "desc": "Item template. Rarity: common, uncommon, rare, epic or legendary."
+    }
+  ]
+}

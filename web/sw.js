@@ -68,6 +68,7 @@ const SHELL = [
   '/js/gm-ach-batch.js',
   '/js/gm-tables.js',
   '/js/gm-quick.js',
+  '/js/json-zip.js',
   '/js/gm-table-editor.js',
   '/js/whatnow.js',
   '/js/gm-encounter.js',

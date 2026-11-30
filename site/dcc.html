@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your DCC books</title>
+<meta name="description" content="Run the official Dungeon Crawler Carl RPG in The System with the books you own: a private campaign, step by step.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0a0614">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="index.html">The System<span>beta</span></a>
+<div class="links"><a href="how.html">How it works</a><a href="adventure.html">Adventure</a><a href="monsters.html">Monsters</a><a href="guides.html">Guides</a><a href="voice.html">Voice</a><a href="dcc.html" aria-current=page>DCC RPG</a><a href="book.html">Play your book</a><a href="share.html">Share</a><a href="faq.html">FAQ</a><a href="about.html">About</a></div>
+<a class="btn ghost demo" href="demo.html">Demo</a><a class="btn demo" data-start href="start.html">Start a table</a>
+</div></nav>
+<header class="band pagehead"><div class="wrap"><h1>Run the official Dungeon Crawler Carl RPG</h1><p class="lede">The System has the engine: phases, slot HP, the seven results, loot boxes, achievements, the System voice. The official book content you bring yourself, from the books you own, into your own private campaign.</p></div></header>
+
+<section class="band" style="padding-top:20px"><div class="wrap two">
+<div>
+<h2>Why it is not in the app</h2>
+<p>The Dungeon Crawler Carl RPG is a commercial game by Renegade Game Studios, made under licence from Matt Dinniman. Its rules text, monsters, stat blocks, adventures, names and art belong to them. Unlike 5e, which has the free SRD under CC BY 4.0, there is no open licence (that I could find) that lets a free app ship this content.</p>
+<p>So The System ships three things: the <b>engine</b>, an <b>original crawler-style ruleset</b> and the <b>Hotel Abyss</b> starter adventure, all homebrew. The book stays the book. Buying it pays the people who made the game you want to play.</p>
+<p class="cap">This is a fan project, not legal advice. If Renegade publishes a fan content policy or an open licence, this page will follow it.</p>
+</div>
+<div class="note">
+<h3>The one rule</h3>
+<p>Book content you type in stays in <b>your</b> campaign, for <b>your</b> table. Do not share it: no public packs, no GitHub, no uploads of the book or its pages. Export files of such a campaign are your private backup.</p>
+<p style="margin:0">Before a pack is shared, the app checks it for book names and copied passages and stops if it finds any.</p>
+</div>
+</div></section>
+<section class="band alt"><div class="wrap">
+<h2>Set up your private DCC campaign</h2>
+<ol class="steps">
+<li><i>1</i><b>Start a table and a campaign.</b> Start a table → Settings → Campaign &amp; backup → New campaign → pick the crawler ruleset. The ruleset is locked to the campaign.</li>
+<li><i>2</i><b>Set your backup folder first.</b> Settings → Campaign &amp; backup → Choose backup folder (Chrome or Edge on a computer). Your typing is safe from the first minute.</li>
+<li><i>3</i><b>One monster by hand.</b> Library → Monsters → pick the closest homebrew monster → <b>Duplicate and edit</b>. Type HP slots, Evade, DR and attacks from your book; describe it in your own words.</li>
+<li><i>4</i><b>Many at once.</b> Download the <a href="files/my-content-template.json" download>template</a>, fill it in (by hand, or with the prompt below in your own AI), then Library → <b>Import ZIP / JSON</b> → choose the file. Up to 50 entries per file; wrong fields are named in the error.</li>
+<li><i>5</i><b>The adventure.</b> Prep → New evening → add the book's scenes in your own short words: goal, what is in the room, which encounter. Or write Director pages so the System reads them aloud.</li>
+<li><i>6</i><b>Play.</b> Run the scenes, fights and checks as usual. On a phone, Prep and Roll work too.</li>
+</ol>
+<p class="cap">Library → Import also takes a ZIP with pictures (manifest.json plus images/&lt;id&gt;.png). Details in <a href="https://github.com/boart31-ctrl/DCC-AI/blob/main/docs/CONTENT_IMPORT.md">CONTENT_IMPORT.md</a>.</p>
+</div></section>
+<section class="band"><div class="wrap two">
+<div>
+<h2>Prompt for your own AI</h2>
+<p>Paste it into ChatGPT, Claude or Gemini, attach the template and add your own notes. Check the numbers against your book before you import.</p>
+</div>
+<pre class="prompt" style="white-space:pre-wrap;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;font-size:14px">You convert my game notes into a content file for &quot;The System&quot; (format THE_SYSTEM_CONTENT_V1).
+Output ONLY valid JSON, shaped exactly like the template I attach (my-content-template.json). Rules:
+- ids: lowercase, a-z 0-9 _ -, start each with my_ (for example my_goblin_chef).
+- monster: name, desc, floor, hpSlots (1-999), evade, dr, attacks [{name, toHit, damage like &quot;1d6+2&quot;}].
+- boss: like a monster plus phases [{name, text}]; later phases get atHp (HP slots left, descending).
+- npc: name, desc. item: name, rarity (common, uncommon, rare, epic, legendary), desc.
+- No fields that are not in the template. At most 50 entities per file.
+- Write every desc in your own words, short (1-3 sentences). Do not copy sentences from any book.
+My notes:
+[paste your own notes here]</pre>
+</div></section>
+<section class="band sponsor"><div class="wrap coffee">
+<div><h2 style="margin-bottom:.3em">Free forever. Coffee welcome.</h2><p style="margin:0;color:var(--mute)">Donations cover hosting and the voice plan. Nothing is locked behind them.</p></div>
+<div class="row"><a class="btn" href="https://ko-fi.com/crawlerdavid">Buy me a coffee</a><a class="btn ghost" href="https://github.com/sponsors/boart31-ctrl">GitHub Sponsors</a></div>
+</div></section>
+<footer class="band"><div class="wrap cols">
+<div><b style="color:var(--ink)">The System beta</b><br>Free and open source (MIT). Starter-pack licence is listed in the repository.</div>
+<div>Unofficial fan project. Not affiliated with Matt Dinniman, Renegade Game Studios or Wizards of the Coast. Includes material from the System Reference Document 5.2.1 under CC BY 4.0.</div>
+<div><a href="https://github.com/boart31-ctrl/DCC-AI">GitHub</a> · <a href="https://github.com/boart31-ctrl/DCC-AI/issues">Report a bug</a> · <a href="faq.html">FAQ</a> · <a href="about.html">About</a></div>
+</div></footer>
+<script>
+{const A='https://play.crawlontv.com';fetch(A+'/api/info',{mode:'no-cors',cache:'no-store'}).then(()=>{for(const a of document.querySelectorAll('a[data-start]'))a.href=A+'/start';for(const e of document.querySelectorAll('[data-live]'))e.hidden=false;for(const e of document.querySelectorAll('[data-soon]'))e.hidden=true;}).catch(()=>{});}
+</script>
+
+</body>
+</html>

@@ -16,7 +16,7 @@ APP_PROBE = '''<script>
 {const A='%s';fetch(A+'/api/info',{mode:'no-cors',cache:'no-store'}).then(()=>{for(const a of document.querySelectorAll('a[data-start]'))a.href=A+'/start';for(const e of document.querySelectorAll('[data-live]'))e.hidden=false;for(const e of document.querySelectorAll('[data-soon]'))e.hidden=true;}).catch(()=>{});}
 </script>''' % APP
 NAV = [('how.html', 'How it works'), ('adventure.html', 'Adventure'), ('monsters.html', 'Monsters'), ('guides.html', 'Guides'),
-       ('voice.html', 'Voice'), ('book.html', 'Play your book'), ('share.html', 'Share'), ('faq.html', 'FAQ'), ('about.html', 'About')]
+       ('voice.html', 'Voice'), ('dcc.html', 'DCC RPG'), ('book.html', 'Play your book'), ('share.html', 'Share'), ('faq.html', 'FAQ'), ('about.html', 'About')]
 
 HEAD = '''<!DOCTYPE html>
 <html lang="en">
@@ -100,12 +100,12 @@ page('index.html', 'The System beta', 'Free, open-source game-show layer for in-
 <section class="band alt"><div class="wrap">
 <h2>Start here</h2>
 <div class="cards3">
+<a href="dcc.html"><b>Run the official DCC RPG</b><span>Own the Dungeon Crawler Carl RPG books? Type their monsters and bosses into your own private campaign.</span></a>
 <a href="demo.html"><b>See it running</b><span>Watch The System trailer and a full example from the starter adventure.</span></a>
 <a href="adventure.html"><b>Play tonight</b><span>Check-In at the Hotel Abyss: a 4-hour one-shot with four ready crawlers. The System reads every page.</span></a>
 <a href="guides.html"><b>Learn the desk</b><span>Short guides for prep, adventures, maps, combat, loot, sound and voice, with screenshots.</span></a>
 <a href="monsters.html"><b>Meet the monsters</b><span>36 homebrew monsters and 6 bosses, each with art and a System intro.</span></a>
 <a href="book.html"><b>Play your book</b><span>Turn your favourite LitRPG into a campaign with your own AI and private notes.</span></a>
-<a href="about.html"><b>Why it is free</b><span>Who made it, what it cost, and why it stays open source.</span></a>
 </div>
 </div></section>
 ''', HERO_JS)
@@ -423,6 +423,56 @@ page('book.html', 'Play your book', 'Turn your favourite LitRPG into a campaign 
 </div></section>
 ''')
 
+
+# ---------------------------------------------------------------- your DCC books
+import shutil
+(HERE / 'files').mkdir(exist_ok=True)
+shutil.copyfile(HERE.parent / 'docs' / 'examples' / 'my-content-template.json', HERE / 'files' / 'my-content-template.json')
+DCC_PROMPT = escape("""You convert my game notes into a content file for "The System" (format THE_SYSTEM_CONTENT_V1).
+Output ONLY valid JSON, shaped exactly like the template I attach (my-content-template.json). Rules:
+- ids: lowercase, a-z 0-9 _ -, start each with my_ (for example my_goblin_chef).
+- monster: name, desc, floor, hpSlots (1-999), evade, dr, attacks [{name, toHit, damage like "1d6+2"}].
+- boss: like a monster plus phases [{name, text}]; later phases get atHp (HP slots left, descending).
+- npc: name, desc. item: name, rarity (common, uncommon, rare, epic, legendary), desc.
+- No fields that are not in the template. At most 50 entities per file.
+- Write every desc in your own words, short (1-3 sentences). Do not copy sentences from any book.
+My notes:
+[paste your own notes here]""")
+page('dcc.html', 'Your DCC books', 'Run the official Dungeon Crawler Carl RPG in The System with the books you own: a private campaign, step by step.', head('Run the official Dungeon Crawler Carl RPG', 'The System has the engine: phases, slot HP, the seven results, loot boxes, achievements, the System voice. The official book content you bring yourself, from the books you own, into your own private campaign.') + f'''
+<section class="band" style="padding-top:20px"><div class="wrap two">
+<div>
+<h2>Why it is not in the app</h2>
+<p>The Dungeon Crawler Carl RPG is a commercial game by Renegade Game Studios, made under licence from Matt Dinniman. Its rules text, monsters, stat blocks, adventures, names and art belong to them. Unlike 5e, which has the free SRD under CC BY 4.0, there is no open licence (that I could find) that lets a free app ship this content.</p>
+<p>So The System ships three things: the <b>engine</b>, an <b>original crawler-style ruleset</b> and the <b>Hotel Abyss</b> starter adventure, all homebrew. The book stays the book. Buying it pays the people who made the game you want to play.</p>
+<p class="cap">This is a fan project, not legal advice. If Renegade publishes a fan content policy or an open licence, this page will follow it.</p>
+</div>
+<div class="note">
+<h3>The one rule</h3>
+<p>Book content you type in stays in <b>your</b> campaign, for <b>your</b> table. Do not share it: no public packs, no GitHub, no uploads of the book or its pages. Export files of such a campaign are your private backup.</p>
+<p style="margin:0">Before a pack is shared, the app checks it for book names and copied passages and stops if it finds any.</p>
+</div>
+</div></section>
+<section class="band alt"><div class="wrap">
+<h2>Set up your private DCC campaign</h2>
+<ol class="steps">
+<li><i>1</i><b>Start a table and a campaign.</b> Start a table → Settings → Campaign &amp; backup → New campaign → pick the crawler ruleset. The ruleset is locked to the campaign.</li>
+<li><i>2</i><b>Set your backup folder first.</b> Settings → Campaign &amp; backup → Choose backup folder (Chrome or Edge on a computer). Your typing is safe from the first minute.</li>
+<li><i>3</i><b>One monster by hand.</b> Library → Monsters → pick the closest homebrew monster → <b>Duplicate and edit</b>. Type HP slots, Evade, DR and attacks from your book; describe it in your own words.</li>
+<li><i>4</i><b>Many at once.</b> Download the <a href="files/my-content-template.json" download>template</a>, fill it in (by hand, or with the prompt below in your own AI), then Library → <b>Import ZIP / JSON</b> → choose the file. Up to 50 entries per file; wrong fields are named in the error.</li>
+<li><i>5</i><b>The adventure.</b> Prep → New evening → add the book's scenes in your own short words: goal, what is in the room, which encounter. Or write Director pages so the System reads them aloud.</li>
+<li><i>6</i><b>Play.</b> Run the scenes, fights and checks as usual. On a phone, Prep and Roll work too.</li>
+</ol>
+<p class="cap">Library → Import also takes a ZIP with pictures (manifest.json plus images/&lt;id&gt;.png). Details in <a href="{REPO}/blob/main/docs/CONTENT_IMPORT.md">CONTENT_IMPORT.md</a>.</p>
+</div></section>
+<section class="band"><div class="wrap two">
+<div>
+<h2>Prompt for your own AI</h2>
+<p>Paste it into ChatGPT, Claude or Gemini, attach the template and add your own notes. Check the numbers against your book before you import.</p>
+</div>
+<pre class="prompt" style="white-space:pre-wrap;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;font-size:14px">{DCC_PROMPT}</pre>
+</div></section>
+''')
+
 # ---------------------------------------------------------------- share
 page('share.html', 'Create and share', 'Keep your content private or share it by link.', head('Create, keep private, or share', 'Every bit of content is a pack: items, monsters, bosses, achievements, loot tables, adventures. Duplicate anything and tweak it, or generate it with your AI.') + '''
 <section class="band" style="padding-top:20px"><div class="wrap">
@@ -443,9 +493,10 @@ page('share.html', 'Create and share', 'Keep your content private or share it by
 FAQ = [
     ('Is it really free?', 'Yes. Open source, no accounts, no ads, no paywall. If it makes your table happier, you can buy me a coffee. That is the whole business model.'),
     ('Is this official?', 'No. The System is an unofficial fan-made tool. It is not affiliated with or endorsed by Matt Dinniman, Renegade Game Studios, Wizards of the Coast or any author or publisher. It ships no book content.'),
-    ('Do I need the Dungeon Crawler Carl RPG books?', 'Not for the starter adventure: it uses its own homebrew content. To run the official game, use your own books and add their content to your private pack.'),
+    ('Do I need the Dungeon Crawler Carl RPG books?', 'Not for the starter adventure: it uses its own homebrew content. To run the official game, type the content of the books you own into your own private campaign: <a href="dcc.html">step by step</a>.'),
+    ('Why is the official DCC content not included?', 'It belongs to Renegade Game Studios and Matt Dinniman, and there is no open licence for it like the 5e SRD. The System ships the engine and homebrew content; you bring the book. <a href="dcc.html">How to add it privately</a>.'),
     ('Physical or digital dice?', 'Both. Players roll real dice and type what the die shows (bonuses are added, then they confirm), or roll digital dice on the phone. Each player can choose.'),
-    ('What do I need at the table?', 'A TV or projector with a browser, a laptop for the GM, a phone per player and the same Wi-Fi. A soundbar helps a lot.'),
+    ('What do I need at the table?', 'A TV or projector with a browser, a phone per player and the same Wi-Fi. The GM desk runs best on a laptop or tablet; on a phone you get Prep, Show, quick checks (Roll) and Party, with the rest under More. A soundbar on the device that plays the sound helps a lot.'),
     ('Can we play online?', 'Not yet. The System is built for in-person tables first. Online play is on the list.'),
     ('Does it work for D&amp;D 5e?', 'Yes, with 5e rules per campaign and SRD monsters. 5e support is newer and less tested than the crawler ruleset.'),
     ('Do I need an account?', 'No. Start a table and you get a GM link: that link is your key. No e-mail, no password. Players and the TV need no account either.'),

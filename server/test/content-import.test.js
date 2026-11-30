@@ -223,3 +223,17 @@ test('content import rolls back when the write fails and rejects overlapping imp
     fs.rmSync(folder, { recursive: true, force: true });
   }
 });
+
+test('a bare manifest.json from the Library (browser wraps it) and the docs template import as they are', async (t) => {
+  const { manifestZip } = await import('../../web/js/json-zip.js');
+  const dataDir = tmpDir();
+  const packDir = writePack(tmpDir(), { 'ruleset.json': { id: 'table', combat: { flow: 'reaction' } } });
+  const server = await startServer({ packDir, dataDir, port: 0, host: '127.0.0.1', publicHost: '127.0.0.1', env: { GM_KEY: KEY }, log: { log() {}, warn() {}, error() {} } });
+  t.after(async () => { await server.close(); for (const f of [dataDir, packDir]) fs.rmSync(f, { recursive: true, force: true }); });
+  const template = fs.readFileSync(new URL('../../docs/examples/my-content-template.json', import.meta.url), 'utf8');
+  const zip = new Uint8Array(await manifestZip(template).arrayBuffer());
+  const r = await fetch(`http://127.0.0.1:${server.port}/api/content/import`, { method: 'POST', headers: { 'X-System-Campaign-Id': server.state.campaign.id, ...BASE_HEADERS }, body: zip });
+  assert.equal(r.status, 201, await r.clone().text());
+  assert.equal((await r.json()).entries.length, 4);
+  assert.throws(() => manifestZip('{ not json'), SyntaxError);
+});

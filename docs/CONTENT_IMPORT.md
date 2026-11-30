@@ -1,6 +1,6 @@
 # Deterministic content ZIP import
 
-In the GM Library, **Import ZIP** adds homebrew entries to the open campaign. The editor, fight tracker, boss and NPC scenes, and inventory use the existing campaign library. Validation and storage use code and data only.
+In the GM Library, **Import ZIP / JSON** adds homebrew entries to the open campaign. A bare `manifest.json` (no pictures) may be picked directly: the browser wraps it into the one-entry stored ZIP below (`web/js/json-zip.js`), so nobody has to fight an OS zip tool. Starting point: [`docs/examples/my-content-template.json`](examples/my-content-template.json) (monster, boss, NPC, item). Website guide for running the official DCC RPG from your own books: `site/dcc.html`. The editor, fight tracker, boss and NPC scenes, and inventory use the existing campaign library. Validation and storage use code and data only.
 
 ## THE_SYSTEM_CONTENT_V1
 
