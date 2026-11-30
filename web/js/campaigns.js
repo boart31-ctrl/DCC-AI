@@ -67,6 +67,34 @@ async function sendImport(text) {
   return body;
 }
 
+/* ---------- ready adventures from the pack (campaigns/index.json, e.g. Hotel Abyss with pre-made crawlers) ---------- */
+
+let readyList = null;
+async function readyAdventures() {
+  if (readyList) return readyList;
+  try {
+    const res = await fetch('/pack/campaigns/index.json', { cache: 'no-store' });
+    readyList = res.ok ? (await res.json()).filter((x) => x && typeof x.file === 'string' && /^[a-z0-9_-]+\.json$/.test(x.file)) : [];
+  } catch { readyList = []; }
+  return readyList;
+}
+async function loadReady(item) {
+  const msg = view?.players?.length
+    ? `Load ${item.title}? Your running campaign is saved first, so you can switch back.`
+    : `Load ${item.title}? ${item.desc || ''}`;
+  if (!(await ask(msg, { ok: 'Load it', title: item.title }))) return false;
+  try {
+    const res = await fetch(`/pack/campaigns/${item.file}`, { cache: 'no-store' });
+    if (!res.ok) throw new Error(`Could not load ${item.title} (${res.status})`);
+    const r = await sendImport(await res.text());
+    toast(`${r.campaign?.name || item.title} is ready. Prep → Play as director when you start.`, { ms: 6000 });
+    await refresh();
+    return true;
+  } catch (err) { toast(err.message, { error: true, ms: 5000 }); return false; }
+}
+ext.readyAdventures = readyAdventures;
+ext.loadReady = loadReady;
+
 const slug = (s) => String(s || 'campaign').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) || 'campaign';
 const stamp = (t) => new Date(t).toISOString().replace(/[:]/g, '-').replace(/\..+$/, '');
 
@@ -292,6 +320,7 @@ async function draw(force = false) {
   if (!force && s === sig) return;
   sig = s;
   const local = await localList(c.id);
+  const ready = await readyAdventures();
   const multi = !!view.gm?.access?.campaigns;
   const others = list?.campaigns || [];
   const att = view.pack?.ruleset?.system?.attribution;
@@ -308,6 +337,9 @@ async function draw(force = false) {
       h('button.btn.btn-sm', { type: 'button', onclick: () => switchTo(o) }, 'Switch'),
       h('button.btn.btn-sm.btn-quiet', { type: 'button', onclick: () => remove(o) }, 'Delete'))))) : null,
     !multi ? h('p.hint', 'This server keeps one campaign. Your backups below still let you take it anywhere.') : null,
+    ready.length ? h('div.dev-sec', h('h3', 'Ready adventures'), h('ul.dev-list', ready.map((r) => h('li.dev-row',
+      h('div.grow', h('div.dev-name', r.title), h('div.dev-sub', r.desc || '')),
+      h('button.btn.btn-sm', { type: 'button', onclick: () => loadReady(r) }, 'Load'))))) : null,
     h('div.dev-sec',
       h('h3', 'Your backup'),
       h('p.dim', 'The desk saves a copy every 5 minutes and when you close it: in this browser, and in a folder if you pick one. A folder inside OneDrive, Dropbox or Google Drive gives you a cloud copy.'),

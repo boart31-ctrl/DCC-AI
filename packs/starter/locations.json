@@ -1,0 +1,383 @@
+[
+ {
+  "id": "green_room",
+  "name": "The Green Room",
+  "floor": 0,
+  "image": "green_room.webp",
+  "sounds": {
+   "ambience": [
+    "amb_crowd_talk",
+    "amb_tavern_quiet",
+    "amb_tavern_busy"
+   ],
+   "randoms": [
+    "crowd_react",
+    "cat_purr"
+   ],
+   "randomEvery": [
+    45,
+    110
+   ]
+  },
+  "tags": [
+   "location",
+   "safe",
+   "lobby",
+   "homebrew"
+  ],
+  "source": "pack",
+  "readAloud": "You wake up on a sagging leather couch under a sign that says nothing at all. The walls are painted a sick, hospital green. A buffet table holds three-day-old sandwiches and a bowl of mints that are definitely watching you. On the far wall, a row of monitors shows your faces, live, from angles that should not exist. A red light above the only door blinks: ON AIR in three... two...",
+  "features": [
+   "Monitors showing the crawlers live - viewer count ticking up",
+   "Buffet table (one free Mystery Meat on a Stick per crawler; roll CON)",
+   "Mirror with makeup lights (a Perception 12 check spots a hidden camera behind it)",
+   "The door: opens only when the countdown ends",
+   "Fennimore Quill floats in with orientation forms"
+  ],
+  "npcs": [
+   "fennimore_quill"
+  ],
+  "monsters": [],
+  "bosses": [],
+  "art": "a cramped backstage green room with sick green walls, a sagging brown leather couch, a buffet table with stale sandwiches, a bank of glowing monitors showing static, a makeup mirror ringed with bulbs, a single heavy door with a red on-air light above it, harsh fluorescent light and a magenta glow from the monitors"
+ },
+ {
+  "id": "grand_lobby",
+  "name": "Lobby of the Grand Descent",
+  "floor": 1,
+  "image": "grand_lobby.webp",
+  "sounds": {
+   "ambience": [
+    "amb_industrial"
+   ],
+   "randoms": [
+    "door_creak",
+    "footsteps",
+    "chains",
+    "typing"
+   ],
+   "randomEvery": [
+    40,
+    100
+   ]
+  },
+  "tags": [
+   "location",
+   "floor1",
+   "homebrew"
+  ],
+  "source": "pack",
+  "readAloud": "The door opens onto a hotel lobby the size of a cathedral, gone to rot. A chandelier of a thousand cracked crystals hangs above a marble floor slick with something. Behind the reception desk, a bell rings by itself, once, politely. Every key on the key wall is missing except one. Somewhere above, a piano is playing the same four bars, and somebody has just started to sing along.",
+  "features": [
+   "Reception desk with a self-ringing bell (ring it three times and Porter Grim knows you're here)",
+   "Key wall: one key left (opens the Lost Luggage Labyrinth)",
+   "Chandelier: can be dropped (Athletics 14 on the chain) for 3d6 on whatever is below",
+   "Lobby Slime pooled in the dry fountain",
+   "Madame Ottoline Brask's pawn kiosk in a side alcove"
+  ],
+  "npcs": [
+   "ottoline_brask",
+   "kessa_vohl"
+  ],
+  "monsters": [
+   "lobby_slime",
+   "gnashrat",
+   "velvet_rope_serpent"
+  ],
+  "bosses": [],
+  "art": "a vast decaying grand hotel lobby with a huge cracked crystal chandelier, a curved marble reception desk with a brass bell, a wall of empty key hooks, a dry fountain, torn red carpet and velvet rope stanchions, moonlight shafts through tall broken windows mixed with warm orange lamp glow and cyan rim light"
+ },
+ {
+  "id": "lost_luggage_labyrinth",
+  "name": "Lost Luggage Labyrinth",
+  "floor": 1,
+  "image": "lost_luggage_labyrinth.webp",
+  "sounds": {
+   "ambience": [
+    "amb_industrial"
+   ],
+   "randoms": [
+    "chest_slide",
+    "rats",
+    "footsteps",
+    "monster_growl"
+   ],
+   "randomEvery": [
+    35,
+    90
+   ]
+  },
+  "tags": [
+   "location",
+   "floor1",
+   "boss-arena",
+   "homebrew"
+  ],
+  "source": "pack",
+  "readAloud": "Conveyor belts snake off in every direction, stacked with suitcases that have been circling for longer than you've been alive. The belts creak. The suitcases shiver. One of them yawns. At the heart of the maze, under a flickering sign that just says CLAIM, a brass trolley the size of a truck waits in the dark, and someone very tall is folding a towel into the shape of a swan.",
+  "features": [
+   "Moving conveyor belts: ride them (Acrobatics 11) to move double, or fall off",
+   "Piles of luggage - search one (Scavenging 12) for a bronze crate item, or wake a Luggage Snapper",
+   "The CLAIM carousel in the centre is Porter Grim's arena",
+   "Emergency stop lever (Jury-Rigging 12) halts every belt",
+   "Lost-property cage with Nurse Tilda's medicine cabinet"
+  ],
+  "npcs": [
+   "nurse_tilda_vane"
+  ],
+  "monsters": [
+   "luggage_snapper",
+   "drain_gremlin"
+  ],
+  "bosses": [
+   "porter_grim"
+  ],
+  "art": "a sprawling dim airport-style baggage hall turned maze, tangled conveyor belts stacked with old suitcases and trunks winding through darkness, a large luggage carousel in the centre under a flickering neon arrow sign without letters, a giant empty brass luggage trolley, orange work lights and cyan glow"
+ },
+ {
+  "id": "drain_nine_cistern",
+  "name": "Drain Nine Cistern",
+  "floor": 1,
+  "image": "drain_nine_cistern.webp",
+  "sounds": {
+   "ambience": [
+    "amb_underwater",
+    "drip_echo"
+   ],
+   "randoms": [
+    "splash",
+    "rats",
+    "toilet_flush"
+   ],
+   "randomEvery": [
+    40,
+    100
+   ]
+  },
+  "tags": [
+   "location",
+   "floor1",
+   "boss-arena",
+   "homebrew"
+  ],
+  "source": "pack",
+  "readAloud": "The tunnel opens into a domed cistern where the water glows a faint toxic green. Pipes the width of a carriage run across the ceiling, dripping. In the middle of the pool, on an island of rusted plumbing, sits a throne made from an enormous porcelain toilet. A banner hangs behind it. It shows a toad. Every banner in the room shows a toad. A herald gremlin clears its throat.",
+  "features": [
+   "Glowing knee-deep water (Swimming 11 to cross fast; otherwise half Move)",
+   "Pipes along the ceiling: climb (Climb 12) to cross above the water",
+   "Three valves: turning all three (Jury-Rigging 12 each) drains the room",
+   "Pipe openings where Drain Gremlins pop out",
+   "The throne (Regent Burbleton's arena)"
+  ],
+  "npcs": [],
+  "monsters": [
+   "drain_gremlin",
+   "gnashrat",
+   "mop_wraith"
+  ],
+  "bosses": [
+   "regent_burbleton"
+  ],
+  "art": "a domed underground brick cistern flooded with glowing toxic-green water, huge rusty pipes crossing the ceiling and dripping, an island of tangled plumbing in the centre with a throne built from a giant porcelain toilet, tattered banners with a toad emblem, green underlight and magenta highlights"
+ },
+ {
+  "id": "backstage_corridors",
+  "name": "Backstage Corridors",
+  "floor": 2,
+  "image": "backstage_corridors.webp",
+  "sounds": {
+   "ambience": [
+    "amb_industrial"
+   ],
+   "randoms": [
+    "footsteps",
+    "door_creak",
+    "breathing",
+    "ghost_whisper"
+   ],
+   "randomEvery": [
+    35,
+    90
+   ]
+  },
+  "tags": [
+   "location",
+   "floor2",
+   "homebrew"
+  ],
+  "source": "pack",
+  "readAloud": "Black-painted corridors, ropes and sandbags hanging overhead, costume racks full of clothes for bodies that are not human. Tape marks on the floor tell you where to stand. Somewhere ahead, a muffled audience laughs at a joke you didn't hear. A call-board shows a cast list. Your names are on it. You are listed under 'Expendable'.",
+  "features": [
+   "Rigging overhead: Stagehand Shades work from the catwalks",
+   "Costume racks (Scavenging 12: one wearable item, or a disguise for +2 Deception)",
+   "Tape marks: standing on your mark gives +1 to the next roll (the show loves you)",
+   "Prop room full of Prop Knights",
+   "Stage door to Babette Ninefold's theatre",
+   "Break-room kitchen (Chef Barnaby Loam)"
+  ],
+  "npcs": [
+   "chef_barnaby_loam",
+   "brother_ambrose",
+   "pip_the_lost_mascot"
+  ],
+  "monsters": [
+   "stagehand_shade",
+   "prop_knight",
+   "applause_moth",
+   "grease_trap_ooze"
+  ],
+  "bosses": [
+   "babette_ninefold"
+  ],
+  "art": "narrow black-painted theatre backstage corridors with hanging ropes, pulleys and sandbags overhead, costume racks of strange outfits, colourful tape marks on the floor, a glowing stage door at the far end leaking magenta and gold light, dusty work lamps"
+ },
+ {
+  "id": "quiz_pit",
+  "name": "The Quiz Pit",
+  "floor": 2,
+  "image": "quiz_pit.webp",
+  "sounds": {
+   "ambience": [
+    "amb_crowd_talk"
+   ],
+   "randoms": [
+    "crowd_react"
+   ],
+   "randomEvery": [
+    30,
+    80
+   ]
+  },
+  "tags": [
+   "location",
+   "floor2",
+   "boss-arena",
+   "homebrew"
+  ],
+  "source": "pack",
+  "readAloud": "Lights slam on. You're standing behind four glittering contestant podiums on a stage ringed by an audience of grinning mannequins. A giant scoreboard shows four zeroes and one very large number. The floor is a grid of glowing tiles. Some of them are slightly lower than the others. A drum roll starts, from nowhere, and does not stop.",
+  "features": [
+   "Four contestant podiums with buzzers (cover: +2 Evade vs the flamethrower)",
+   "Glowing floor tiles - some are trapdoors",
+   "Mannequin audience (throws tomatoes in phase 2)",
+   "Giant scoreboard: the GM can show quiz scores on the TV",
+   "Host lectern - QUIZMASTER Q-9 rises out of it"
+  ],
+  "npcs": [
+   "dez_marlow"
+  ],
+  "monsters": [
+   "follow_spot_wisp",
+   "laugh_track_hyena",
+   "understudy_mannequin"
+  ],
+  "bosses": [
+   "quizmaster_q9"
+  ],
+  "art": "a gaudy ruined game-show stage with four glittering contestant podiums, a glowing grid of coloured floor tiles, a giant blank scoreboard made of bulbs, rows of grinning mannequins in the audience seats, sweeping spotlights in magenta and cyan, haze and sparks"
+ },
+ {
+  "id": "waxworks_chapel",
+  "name": "The Waxworks Chapel",
+  "floor": 3,
+  "image": "waxworks_chapel.webp",
+  "sounds": {
+   "ambience": [
+    "drip_echo",
+    "amb_scary"
+   ],
+   "randoms": [
+    "breathing",
+    "growl",
+    "heartbeat",
+    "bells_scary",
+    "sobbing",
+    "ghost_whisper"
+   ],
+   "randomEvery": [
+    45,
+    110
+   ]
+  },
+  "tags": [
+   "location",
+   "floor3",
+   "boss-arena",
+   "homebrew"
+  ],
+  "source": "pack",
+  "readAloud": "The air is warm and smells of honey and burnt hair. Pews of melted wax run toward an altar that is no longer there. Candles cover every surface - the floor, the walls, the ceiling - and every one of them has a tiny face, and every face turns to look at you. Then they start to sing. Softly. Beautifully. Your name is in the song.",
+  "features": [
+   "Thousands of candles: open flame everywhere (fire attacks +1 damage here, everyone sweats)",
+   "Slick wax floor in places (Acrobatics 12)",
+   "Chapel bell in the tower (Athletics 13 to ring - interrupts the choir for one round)",
+   "Stained-glass windows that show scenes from the crawlers' past sessions",
+   "Mournwick fills the apse"
+  ],
+  "npcs": [
+   "the_cartographer"
+  ],
+  "monsters": [
+   "waxling",
+   "follow_spot_wisp"
+  ],
+  "bosses": [
+   "mournwick_choir"
+  ],
+  "art": "a gothic chapel interior where every surface is covered with thousands of lit candles, pews of melted wax, tall stained-glass windows in teal and magenta, an empty apse glowing with orange candlelight, wax dripping from the vaulted ceiling, warm haze"
+ },
+ {
+  "id": "midnight_midway",
+  "name": "The Midnight Midway",
+  "floor": 3,
+  "image": "midnight_midway.webp",
+  "sounds": {
+   "ambience": [
+    "thunder_rain",
+    "amb_storm_house"
+   ],
+   "randoms": [
+    "roar_distant",
+    "crowd_react",
+    "squeaky_toy",
+    "wolf_howl",
+    "evil_laugh"
+   ],
+   "randomEvery": [
+    35,
+    90
+   ]
+  },
+  "tags": [
+   "location",
+   "floor3",
+   "boss-arena",
+   "homebrew"
+  ],
+  "source": "pack",
+  "readAloud": "Rain, and neon. A fairground stretches out under a sky that is just a painted ceiling, peeling. The rides still run - a carousel turns with nobody on it, a ferris wheel creaks, a game stall offers prizes to no one. Candyfloss drifts across the path. Over the loudspeakers a cheerful voice announces that the Mascot Parade will begin in five minutes. It has been announcing that for twelve years.",
+  "features": [
+   "Carousel (Carousel Steeds circle it)",
+   "Game stalls: win a prize (Thrown Weapons 13) - bronze crate item",
+   "Ferris wheel: climb for a view of the whole midway (+2 Navigation this floor)",
+   "Ticket booth guarded by a Ticket-Taker Ghoul",
+   "VIP tent with a Doorman Brute",
+   "Parade stage - Big Tuesday's arena"
+  ],
+  "npcs": [
+   "kessa_vohl",
+   "pip_the_lost_mascot"
+  ],
+  "monsters": [
+   "carousel_steed",
+   "ticket_taker_ghoul",
+   "candyfloss_swarm",
+   "balloon_hound",
+   "doorman_brute"
+  ],
+  "bosses": [
+   "big_tuesday"
+  ],
+  "art": "an abandoned night fairground in the rain with a turning empty carousel, a creaking ferris wheel, striped game stalls with stuffed prizes, puddles reflecting neon lights in magenta, teal and orange, drifting pink candyfloss, a peeling painted sky ceiling far above"
+ }
+]

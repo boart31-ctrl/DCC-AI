@@ -1,0 +1,254 @@
+{
+ "id": "starter",
+ "name": "Starter Pack",
+ "version": "1.0.0",
+ "language": "en",
+ "systemName": "The System",
+ "notifyPrefix": "New achievement!",
+ "lootTiers": [
+  {
+   "id": "bronze",
+   "name": "Dented Tin Crate",
+   "color": "#cd7f32"
+  },
+  {
+   "id": "silver",
+   "name": "Slightly Less Dented Crate",
+   "color": "#c0c0c0"
+  },
+  {
+   "id": "gold",
+   "name": "Gilded Crate (Gold-Adjacent)",
+   "color": "#ffd700"
+  },
+  {
+   "id": "platinum",
+   "name": "Platinum Crate of Mild Prestige",
+   "color": "#7fe3ff"
+  },
+  {
+   "id": "legendary",
+   "name": "Crate of Unreasonable Odds",
+   "color": "#ff6a00"
+  },
+  {
+   "id": "celestial",
+   "name": "Celestial Crate of Cosmic Overkill",
+   "color": "#b48cff"
+  },
+  {
+   "id": "sponsor",
+   "name": "Unsolicited Sponsor Parcel",
+   "color": "#ff2bd6"
+  }
+ ],
+ "audience": {
+  "startViewers": 2400,
+  "sponsorHypeThreshold": 0.8
+ },
+ "autoBudget": 6,
+ "stats": [
+  {
+   "id": "str",
+   "label": "Brawn",
+   "abbr": "STR",
+   "default": 3
+  },
+  {
+   "id": "dex",
+   "label": "Reflexes",
+   "abbr": "DEX",
+   "default": 3
+  },
+  {
+   "id": "con",
+   "label": "Grit",
+   "abbr": "CON",
+   "default": 3
+  },
+  {
+   "id": "int",
+   "label": "Smarts",
+   "abbr": "INT",
+   "default": 3
+  },
+  {
+   "id": "cha",
+   "label": "Charm",
+   "abbr": "CHA",
+   "default": 3
+  }
+ ],
+ "resources": [
+  {
+   "id": "hp",
+   "label": "Health",
+   "color": "#ff3355",
+   "default": 10
+  },
+  {
+   "id": "mp",
+   "label": "Mana",
+   "color": "#33aaff",
+   "default": 5
+  }
+ ],
+ "voices": [
+  {
+   "id": "host",
+   "label": "Game-show host",
+   "lang": "en-US",
+   "rate": 1.08,
+   "pitch": 1,
+   "prefer": [
+    "Google US English",
+    "Alex",
+    "Microsoft Guy"
+   ]
+  },
+  {
+   "id": "bureaucrat",
+   "label": "Cold bureaucrat AI",
+   "lang": "en-GB",
+   "rate": 0.95,
+   "pitch": 0.7,
+   "prefer": [
+    "Google UK English Male",
+    "Daniel",
+    "Microsoft Ryan"
+   ]
+  },
+  {
+   "id": "gremlin",
+   "label": "Unhinged gremlin",
+   "lang": "en-US",
+   "rate": 1.2,
+   "pitch": 1.4,
+   "prefer": [
+    "Samantha",
+    "Microsoft Aria"
+   ]
+  }
+ ],
+ "lootPolicy": {
+  "drops": {
+   "mob": {
+    "none": 28,
+    "junk": 30,
+    "common": 30,
+    "uncommon": 10,
+    "rare": 2
+   },
+   "elite": {
+    "none": 5,
+    "junk": 15,
+    "common": 40,
+    "uncommon": 30,
+    "rare": 9,
+    "epic": 1
+   }
+  }
+ },
+ "crawlers": {
+  "label": "Crawlers remaining",
+  "numberLine": "{count} crawlers remain.",
+  "collapseKeep": 0.3,
+  "floors": [
+   {
+    "floor": 1,
+    "start": 1020000000,
+    "perHour": 0.12,
+    "hours": 150
+   },
+   {
+    "floor": 2,
+    "start": 414000000,
+    "perHour": 0.1,
+    "hours": 180
+   },
+   {
+    "floor": 3,
+    "start": 156000000,
+    "perHour": 0.1
+   },
+   {
+    "floor": 4,
+    "start": 28800000,
+    "perHour": 0.08
+   },
+   {
+    "floor": 5,
+    "start": 7200000,
+    "perHour": 0.08
+   },
+   {
+    "floor": 6,
+    "start": 1860000,
+    "perHour": 0.07
+   },
+   {
+    "floor": 7,
+    "start": 492000,
+    "perHour": 0.06
+   },
+   {
+    "floor": 8,
+    "start": 138000,
+    "perHour": 0.06
+   },
+   {
+    "floor": 9,
+    "start": 36600,
+    "perHour": 0.05
+   },
+   {
+    "floor": 10,
+    "start": 9000,
+    "perHour": 0.05
+   }
+  ],
+  "events": [
+   {
+    "id": "boss_elsewhere",
+    "label": "Bosses fell elsewhere",
+    "min": 0.001,
+    "max": 0.004
+   },
+   {
+    "id": "neighborhood",
+    "label": "Neighborhood boss rampage",
+    "min": 0.01,
+    "max": 0.03
+   },
+   {
+    "id": "big_event",
+    "label": "Quest gone wrong",
+    "min": 0.04,
+    "max": 0.09
+   },
+   {
+    "id": "stairwell_rush",
+    "label": "Stairwell stampede",
+    "min": 0.06,
+    "max": 0.12
+   },
+   {
+    "id": "massacre",
+    "label": "Ratings massacre",
+    "min": 0.15,
+    "max": 0.3
+   }
+  ],
+  "dayHours": 30
+ },
+ "origins": {
+  "homebrew_ai": {
+   "label": "Homebrew · AI",
+   "note": "Original content made with AI for The System. Free to use and change (CC-BY-4.0)."
+  },
+  "srd51_dcc": {
+   "label": "5e SRD · crawler",
+   "note": "Crawler-style version of a creature from the System Reference Document 5.1 by Wizards of the Coast LLC, CC-BY-4.0."
+  }
+ }
+}

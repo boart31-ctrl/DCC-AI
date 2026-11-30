@@ -1,0 +1,674 @@
+{
+ "tables": [
+  {
+   "id": "starter_fight_twist",
+   "name": "Fight twist",
+   "group": "Fight",
+   "rows": [
+    {
+     "text": "A sponsor box crashes down mid-fight. It is addressed to whoever is losing worst.",
+     "make": "loot:bronze"
+    },
+    "{1d4} more Mobs arrive, drawn by the noise and the cameras.",
+    "The floor gives way under the biggest Mob. It is now a pit with a very angry Mob in it.",
+    "A rival crawler party watches from a doorway, eating popcorn, deciding whose side to take.",
+    "The System plays boss music. There is no boss. Yet. Everyone fights worse out of nerves.",
+    "A Mob drops its weapon and tries to surrender, offering directions to the stairwell.",
+    "The view count spikes: whoever lands the next hit gets a small Fan Box.",
+    "Something on the ceiling has been watching the whole fight. It drops on round {1d3}.",
+    "A wall explodes. Nobody here caused it. Someone outside thinks this is very funny.",
+    "An admin announcement pauses the fight for five seconds to read out a sponsor message."
+   ],
+   "origin": "homebrew_ai",
+   "scope": {
+    "scenes": [
+     "combat",
+     "boss"
+    ]
+   }
+  },
+  {
+   "id": "starter_safe_room",
+   "name": "Saferoom event",
+   "group": "Saferoom",
+   "rows": [
+    "The bartender mixes a drink \"on the house\". It glows faintly. It is, probably, fine.",
+    "Another crawler party shows up wanting to trade, and they clearly have more than they say.",
+    "The TV in the corner shows the party's last fight with live commentary. The commentary is brutal.",
+    "A crawler sits alone in the corner, refusing to talk, holding a box they cannot open.",
+    "The shower finally has hot water. The queue is a negotiation.",
+    "A sponsor representative appears on the screen and makes one of the party an offer.",
+    "A brawl breaks out over the last bowl of stew. The saferoom stops nobody from shouting.",
+    "Somebody has written the party's names on the wall with a tally next to each. Nobody knows what it counts."
+   ],
+   "origin": "homebrew_ai",
+   "scope": {
+    "scenes": [
+     "explore",
+     "npc"
+    ]
+   }
+  },
+  {
+   "id": "starter_sponsor_offer",
+   "name": "Sponsor offer",
+   "group": "Show",
+   "rows": [
+    "A sponsor will send a box if the crawler wears their logo for the rest of the floor.",
+    "A sponsor wants a crawler to kill something with their bare hands, on camera, today.",
+    "A sponsor offers a potion in exchange for a dramatic speech before the next fight.",
+    "A sponsor will pay well for a betrayal. Any betrayal. They are not picky.",
+    "A sponsor asks a crawler to name their weapon after a product. The product is a soda.",
+    "A sponsor offers protection from one hit, once, if the crawler insults a rival on camera."
+   ],
+   "origin": "homebrew_ai"
+  },
+  {
+   "id": "starter_system_quip",
+   "name": "System line for an odd moment",
+   "group": "Show",
+   "rows": [
+    {
+     "text": "Crawler, the System has reviewed your decision and filed it under \"content\".",
+     "make": "tv"
+    },
+    {
+     "text": "That will be an achievement. The committee is still laughing.",
+     "make": "tv"
+    },
+    {
+     "text": "Reminder: billions of viewers saw that. Some of them took notes.",
+     "make": "tv"
+    },
+    {
+     "text": "Interesting choice. Statistically, it will not kill you. Statistics have been wrong before.",
+     "make": "tv"
+    },
+    {
+     "text": "The dungeon would like you to stop licking it.",
+     "make": "tv"
+    },
+    {
+     "text": "Your view count went up. Your survival odds did not.",
+     "make": "tv"
+    }
+   ],
+   "origin": "homebrew_ai"
+  },
+  {
+   "id": "starter_box_extra",
+   "name": "What else is in the box",
+   "group": "Loot",
+   "rows": [
+    "{1d20} gold and a note from the sponsor: \"Do something stupid with it.\"",
+    "A collectible card of the crawler who opened it. The stats on it are insulting.",
+    "Packing material that whispers spoilers about the next floor. They might be lies.",
+    "A coupon for one free resurrection. Expired.",
+    "A tiny crown. It does nothing. The audience loves it anyway.",
+    "A single sock. It is very clearly from someone you know."
+   ],
+   "origin": "homebrew_ai"
+  },
+  {
+   "id": "starter_trap_quick",
+   "name": "Quick trap (homebrew)",
+   "group": "Trap",
+   "rows": [
+    {
+     "range": [
+      1,
+      2
+     ],
+     "text": "Pressure plate: darts from both walls, {1d6} damage, Dexterity to spot it first.",
+     "make": "trap"
+    },
+    {
+     "range": [
+      3,
+      3
+     ],
+     "text": "A net drops and a little bell rings somewhere. Something is coming to check the net.",
+     "make": "trap"
+    },
+    {
+     "range": [
+      4,
+      4
+     ],
+     "text": "The corridor tilts into a slide that ends in a room full of something sticky.",
+     "make": "trap"
+    },
+    {
+     "range": [
+      5,
+      5
+     ],
+     "text": "A loot box with teeth. It is also a mimic. It is also, technically, loot.",
+     "make": "trap"
+    },
+    {
+     "range": [
+      6,
+      6
+     ],
+     "text": "A sign that says \"Do not press\". The sign is the button. Everyone hears the click.",
+     "make": "trap"
+    }
+   ],
+   "origin": "homebrew_ai",
+   "scope": {
+    "scenes": [
+     "trap",
+     "explore"
+    ]
+   }
+  },
+  {
+   "id": "starter_npc_motive",
+   "name": "NPC motive",
+   "group": "People",
+   "rows": [
+    "wants to get to the next floor and will sell anyone out to do it",
+    "wants revenge on the party that left them to die",
+    "wants to be famous and keeps finding the cameras",
+    "wants to trade something they should not have",
+    "wants the party to deliver a package and not look inside",
+    "wants to bet on which crawler dies first",
+    "wants a team and is terrible at asking",
+    "wants their stolen sponsor box back"
+   ],
+   "origin": "homebrew_ai"
+  },
+  {
+   "id": "starter_npc_quirk",
+   "name": "NPC quirk",
+   "group": "People",
+   "rows": [
+    "narrates their own actions in third person",
+    "laughs at their own jokes before the punchline",
+    "calls everyone by their kill count",
+    "eats constantly, even mid-fight",
+    "speaks only to the cameras, never to people",
+    "whispers the important parts and shouts the rest"
+   ],
+   "origin": "homebrew_ai"
+  },
+  {
+   "id": "starter_quick_npc",
+   "name": "Quick NPC (one line)",
+   "group": "People",
+   "rows": [
+    {
+     "text": "[[starter_crowd_species]] who [[starter_npc_motive]], and [[starter_npc_quirk]].",
+     "make": "npc"
+    }
+   ],
+   "origin": "homebrew_ai"
+  },
+  {
+   "id": "starter_crowd_look",
+   "name": "Look",
+   "group": "People",
+   "rows": [
+    "{name} is a {species} in a bathrobe and combat boots, with a sword that still has the price tag on it",
+    "{name}, a {species}, has a fresh scar and a sponsor sticker right over it",
+    "{name} is a jittery {species} who checks the exits every few seconds",
+    "{name}, a {species}, is covered head to toe in mismatched armour from at least four boxes",
+    "{name} is a cheerful {species} with one missing eyebrow and too many teeth in their smile",
+    "{name}, a {species}, wears a party hat that they clearly took off a corpse",
+    "{name} is a {species} carrying a backpack that moves on its own sometimes",
+    "{name}, an exhausted {species}, has not slept since the stairwell opened"
+   ],
+   "origin": "homebrew_ai",
+   "hidden": true
+  },
+  {
+   "id": "starter_crowd_want",
+   "name": "Want",
+   "group": "People",
+   "rows": [
+    "Right now {name} wants a party for the next floor and is out of time to be picky",
+    "{name} wants to sell a map of this floor and keeps dropping the price",
+    "{name} is looking for a friend who vanished in the last neighbourhood",
+    "{name} wants to find out which of you is on the leaderboard",
+    "{name} is hiding from someone in this room and badly wants a distraction",
+    "{name} wants to make a bet on your next fight, and wants you to lose it",
+    "{name} needs help opening a box that only opens for two people",
+    "{name} just wants a drink that is not glowing"
+   ],
+   "origin": "homebrew_ai",
+   "hidden": true
+  },
+  {
+   "id": "starter_crowd_hook",
+   "name": "Hook",
+   "group": "People",
+   "rows": [
+    "Secret: they saw the neighbourhood boss up close and know where it sleeps",
+    "Offer: a healing potion if you carry a message to the next saferoom",
+    "Rumour: a stairwell opened early somewhere on this floor, and nobody came back from it",
+    "Voice tip: talks fast, ends every sentence with \"you know what I mean?\"",
+    "They say: \"Never trust the cat. Any cat. I mean it.\"",
+    "Secret: another party has a bounty on them and they will lie about their name",
+    "Offer: a key to a locked room, in exchange for something that makes them look dangerous",
+    "Voice tip: very slow, very polite, never blinks, never sits down"
+   ],
+   "origin": "homebrew_ai",
+   "hidden": true
+  },
+  {
+   "id": "starter_corridor_deliveries",
+   "name": "Corridor deliveries",
+   "group": "Explore",
+   "origin": "homebrew_ai",
+   "scope": {
+    "scenes": [
+     "explore"
+    ]
+   },
+   "rows": [
+    {
+     "text": "A dented tin rolls out of the dispenser. Give it to the crawler who catches it.",
+     "make": "item:tin_of_beans"
+    },
+    {
+     "text": "Two gobblin gators follow the delivery cart into the room.",
+     "make": "mob:gobblin_gatorsx2"
+    }
+   ]
+  },
+  {
+   "id": "starter_crowd_species",
+   "name": "Who is it?",
+   "group": "Crowd",
+   "origin": "homebrew",
+   "scope": "any",
+   "desc": "Species for a quick NPC.",
+   "rows": [
+    "human crawler",
+    "goblin",
+    "gnome",
+    "rat-kin",
+    "hobgoblin",
+    "elf",
+    "lizard-folk",
+    "animated object",
+    "ghost of a guest",
+    "very tall frog"
+   ]
+  }
+ ],
+ "names": [
+  {
+   "id": "starter_goblin",
+   "name": "Goblins & Rat-kin",
+   "patterns": [
+    "{first}",
+    "{first} the {last}"
+   ],
+   "first": [
+    "Skrit",
+    "Gubbo",
+    "Nix",
+    "Zagga",
+    "Plik",
+    "Mungo",
+    "Rattle",
+    "Snib",
+    "Krazz",
+    "Fizzwick",
+    "Grub",
+    "Tozzle",
+    "Wikkit",
+    "Brakka"
+   ],
+   "last": [
+    "Sharp",
+    "Unwashed",
+    "Lucky",
+    "Loud",
+    "Second",
+    "Hungry",
+    "Brave-ish",
+    "Small",
+    "Spare",
+    "Sticky"
+   ]
+  },
+  {
+   "id": "starter_show",
+   "name": "Show names",
+   "patterns": [
+    "{first} \"{last}\"",
+    "{first} {last}"
+   ],
+   "first": [
+    "Big",
+    "Lil",
+    "Doctor",
+    "Captain",
+    "Sir",
+    "Madame",
+    "Mister",
+    "Ultra",
+    "Professor",
+    "Baby"
+   ],
+   "last": [
+    "Thunder",
+    "Snacks",
+    "Glitter",
+    "Chaos",
+    "Danger",
+    "Buttons",
+    "Wrecker",
+    "Sunshine",
+    "Meatball",
+    "Kneecaps"
+   ]
+  }
+ ],
+ "crowd": {
+  "species": "starter_crowd_species",
+  "look": "starter_crowd_look",
+  "want": "starter_crowd_want",
+  "hook": "starter_crowd_hook",
+  "places": [
+   {
+    "id": "party",
+    "name": "A party"
+   },
+   {
+    "id": "saferoom",
+    "name": "The saferoom"
+   },
+   {
+    "id": "market",
+    "name": "A market stall row"
+   },
+   {
+    "id": "stairwell",
+    "name": "The stairwell queue"
+   },
+   {
+    "id": "green_room",
+    "name": "A green room"
+   }
+  ],
+  "portraits": [
+   {
+    "image": "crowd/human_01.webp",
+    "species": "human"
+   },
+   {
+    "image": "crowd/human_02.webp",
+    "species": "human"
+   },
+   {
+    "image": "crowd/human_03.webp",
+    "species": "human"
+   },
+   {
+    "image": "crowd/human_04.webp",
+    "species": "human"
+   },
+   {
+    "image": "crowd/human_05.webp",
+    "species": "human"
+   },
+   {
+    "image": "crowd/human_06.webp",
+    "species": "human"
+   },
+   {
+    "image": "crowd/human_07.webp",
+    "species": "human"
+   },
+   {
+    "image": "crowd/human_08.webp",
+    "species": "human"
+   },
+   {
+    "image": "crowd/human_09.webp",
+    "species": "human"
+   },
+   {
+    "image": "crowd/human_10.webp",
+    "species": "human"
+   },
+   {
+    "image": "crowd/human_11.webp",
+    "species": "human"
+   },
+   {
+    "image": "crowd/human_12.webp",
+    "species": "human"
+   },
+   {
+    "image": "crowd/human_13.webp",
+    "species": "human"
+   },
+   {
+    "image": "crowd/human_14.webp",
+    "species": "human"
+   },
+   {
+    "image": "crowd/human_15.webp",
+    "species": "human"
+   },
+   {
+    "image": "crowd/human_16.webp",
+    "species": "human"
+   },
+   {
+    "image": "crowd/human_17.webp",
+    "species": "human"
+   },
+   {
+    "image": "crowd/human_18.webp",
+    "species": "human"
+   },
+   {
+    "image": "crowd/human_19.webp",
+    "species": "human"
+   },
+   {
+    "image": "crowd/human_20.webp",
+    "species": "human"
+   },
+   {
+    "image": "crowd/human_21.webp",
+    "species": "human"
+   },
+   {
+    "image": "crowd/human_22.webp",
+    "species": "human"
+   },
+   {
+    "image": "crowd/elf_01.webp",
+    "species": "elf"
+   },
+   {
+    "image": "crowd/elf_02.webp",
+    "species": "elf"
+   },
+   {
+    "image": "crowd/elf_03.webp",
+    "species": "elf"
+   },
+   {
+    "image": "crowd/elf_04.webp",
+    "species": "elf"
+   },
+   {
+    "image": "crowd/elf_05.webp",
+    "species": "elf"
+   },
+   {
+    "image": "crowd/gnome_01.webp",
+    "species": "gnome"
+   },
+   {
+    "image": "crowd/gnome_02.webp",
+    "species": "gnome"
+   },
+   {
+    "image": "crowd/gnome_03.webp",
+    "species": "gnome"
+   },
+   {
+    "image": "crowd/gnome_04.webp",
+    "species": "gnome"
+   },
+   {
+    "image": "crowd/gnome_05.webp",
+    "species": "gnome"
+   },
+   {
+    "image": "crowd/bopca_01.webp",
+    "species": "bopca"
+   },
+   {
+    "image": "crowd/bopca_02.webp",
+    "species": "bopca"
+   },
+   {
+    "image": "crowd/bopca_03.webp",
+    "species": "bopca"
+   },
+   {
+    "image": "crowd/bopca_04.webp",
+    "species": "bopca"
+   },
+   {
+    "image": "crowd/bopca_05.webp",
+    "species": "bopca"
+   },
+   {
+    "image": "crowd/bopca_06.webp",
+    "species": "bopca"
+   },
+   {
+    "image": "crowd/goblin_01.webp",
+    "species": "goblin"
+   },
+   {
+    "image": "crowd/goblin_02.webp",
+    "species": "goblin"
+   },
+   {
+    "image": "crowd/goblin_03.webp",
+    "species": "goblin"
+   },
+   {
+    "image": "crowd/goblin_04.webp",
+    "species": "goblin"
+   },
+   {
+    "image": "crowd/goblin_05.webp",
+    "species": "goblin"
+   },
+   {
+    "image": "crowd/goblin_06.webp",
+    "species": "goblin"
+   },
+   {
+    "image": "crowd/goblin_07.webp",
+    "species": "goblin"
+   },
+   {
+    "image": "crowd/goblin_08.webp",
+    "species": "goblin"
+   },
+   {
+    "image": "crowd/rat-kin_01.webp",
+    "species": "rat-kin"
+   },
+   {
+    "image": "crowd/rat-kin_02.webp",
+    "species": "rat-kin"
+   },
+   {
+    "image": "crowd/rat-kin_03.webp",
+    "species": "rat-kin"
+   },
+   {
+    "image": "crowd/rat-kin_04.webp",
+    "species": "rat-kin"
+   },
+   {
+    "image": "crowd/rat-kin_05.webp",
+    "species": "rat-kin"
+   },
+   {
+    "image": "crowd/rat-kin_06.webp",
+    "species": "rat-kin"
+   },
+   {
+    "image": "crowd/hobgoblin_01.webp",
+    "species": "hobgoblin"
+   },
+   {
+    "image": "crowd/hobgoblin_02.webp",
+    "species": "hobgoblin"
+   },
+   {
+    "image": "crowd/hobgoblin_03.webp",
+    "species": "hobgoblin"
+   },
+   {
+    "image": "crowd/hobgoblin_04.webp",
+    "species": "hobgoblin"
+   },
+   {
+    "image": "crowd/hobgoblin_05.webp",
+    "species": "hobgoblin"
+   },
+   {
+    "image": "crowd/shopkeeper_01.webp",
+    "species": "shopkeeper"
+   },
+   {
+    "image": "crowd/shopkeeper_02.webp",
+    "species": "shopkeeper"
+   },
+   {
+    "image": "crowd/shopkeeper_03.webp",
+    "species": "shopkeeper"
+   },
+   {
+    "image": "crowd/shopkeeper_04.webp",
+    "species": "shopkeeper"
+   },
+   {
+    "image": "crowd/shopkeeper_05.webp",
+    "species": "shopkeeper"
+   },
+   {
+    "image": "crowd/shopkeeper_06.webp",
+    "species": "shopkeeper"
+   },
+   {
+    "image": "crowd/fallback_01.webp"
+   },
+   {
+    "image": "crowd/fallback_02.webp"
+   },
+   {
+    "image": "crowd/fallback_03.webp"
+   },
+   {
+    "image": "crowd/fallback_04.webp"
+   },
+   {
+    "image": "crowd/fallback_05.webp"
+   },
+   {
+    "image": "crowd/fallback_06.webp"
+   },
+   {
+    "image": "crowd/fallback_07.webp"
+   }
+  ]
+ }
+}

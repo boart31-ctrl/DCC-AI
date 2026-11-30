@@ -1,0 +1,704 @@
+[
+ {
+  "id": "brawling",
+  "name": "Brawling",
+  "stat": "str",
+  "checkType": "Standard",
+  "desc": "Fists, elbows, knees and the occasional headbutt. Everyone starts with it.",
+  "tags": [
+   "starter",
+   "combat",
+   "attack"
+  ],
+  "source": "pack"
+ },
+ {
+  "id": "climbing",
+  "name": "Climbing",
+  "stat": "str",
+  "checkType": "Standard",
+  "desc": "Up walls, ropes, shelves and angry furniture. A failure means you stop; a bad failure means you fall.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack"
+ },
+ {
+  "id": "deception",
+  "name": "Deception",
+  "stat": "cha",
+  "checkType": "Opposed",
+  "desc": "Say something untrue and have it believed. Opposed by the listener's Read People.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack"
+ },
+ {
+  "id": "read_people",
+  "name": "Read People",
+  "stat": "int",
+  "checkType": "Opposed",
+  "desc": "Tell a lie from a nervous truth, spot a bluff, guess what someone actually wants.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack"
+ },
+ {
+  "id": "dodge",
+  "name": "Dodge",
+  "stat": "dex",
+  "checkType": "Passive",
+  "desc": "Trained footwork. Adds +1 to your Evade while it is on your sheet.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack"
+ },
+ {
+  "id": "endurance",
+  "name": "Endurance",
+  "stat": "con",
+  "checkType": "Standard",
+  "desc": "Keep going: long runs, no sleep, held breath, bad food, worse air.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack"
+ },
+ {
+  "id": "first_aid",
+  "name": "First Aid",
+  "stat": "int",
+  "checkType": "Standard",
+  "desc": "Patch someone up out of combat. A success restores one Health slot, a great success two.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack"
+ },
+ {
+  "id": "charm",
+  "name": "Charm",
+  "stat": "cha",
+  "checkType": "Standard",
+  "desc": "Make a good first impression so a wary stranger talks before it bites.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack"
+ },
+ {
+  "id": "investigation",
+  "name": "Investigation",
+  "stat": "int",
+  "checkType": "Standard",
+  "desc": "Take your time with a room, a body or a puzzle and find what is hidden in it.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack"
+ },
+ {
+  "id": "jumping",
+  "name": "Jumping",
+  "stat": "str",
+  "checkType": "Standard",
+  "desc": "Gaps, ledges, tables. With a run-up you clear more; with a bad roll you clear less.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack"
+ },
+ {
+  "id": "lockpicking",
+  "name": "Lockpicking",
+  "stat": "dex",
+  "checkType": "Standard",
+  "desc": "Open a lock quietly. Takes a minute; noisy failures attract attention.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack"
+ },
+ {
+  "id": "perception",
+  "name": "Perception",
+  "stat": "int",
+  "checkType": "Passive",
+  "desc": "Notice things: the tripwire, the eyes in the vent, the exit sign that is lying.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack"
+ },
+ {
+  "id": "performance",
+  "name": "Performance",
+  "stat": "cha",
+  "checkType": "Standard",
+  "desc": "Sing, dance, joke or monologue. The audience decides whether it worked.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack"
+ },
+ {
+  "id": "persuasion",
+  "name": "Persuasion",
+  "stat": "cha",
+  "checkType": "Opposed",
+  "desc": "Talk someone into it with reasons they can live with.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack"
+ },
+ {
+  "id": "repair",
+  "name": "Repair",
+  "stat": "int",
+  "checkType": "Standard",
+  "desc": "Fix something properly, given time and tools. For a quick bodge use Jury-Rigging.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack"
+ },
+ {
+  "id": "running",
+  "name": "Running",
+  "stat": "dex",
+  "checkType": "Standard",
+  "desc": "Sprints, chases and getting away. Used for every leg of a chase.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack"
+ },
+ {
+  "id": "sleight_of_hand",
+  "name": "Sleight of Hand",
+  "stat": "dex",
+  "checkType": "Opposed",
+  "desc": "Palm it, plant it, pocket it, unnoticed.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack"
+ },
+ {
+  "id": "tracking",
+  "name": "Tracking",
+  "stat": "int",
+  "checkType": "Standard",
+  "desc": "Follow footprints, slime trails and the smell of something wet.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack"
+ },
+ {
+  "id": "survival",
+  "name": "Survival",
+  "stat": "con",
+  "checkType": "Standard",
+  "desc": "Find water, food that will not kill you, and a corner to sleep in.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack"
+ },
+ {
+  "id": "stealth",
+  "name": "Stealth",
+  "stat": "dex",
+  "checkType": "Opposed",
+  "desc": "Hide and move unseen. Opposed by the watcher's Perception.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack"
+ },
+ {
+  "id": "acrobatics",
+  "name": "Acrobatics",
+  "stat": "dex",
+  "checkType": "Standard",
+  "desc": "Flip, roll, balance, land without dying.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack",
+  "upgrades": [
+   {
+    "rank": 5,
+    "text": "Standing up from prone costs no Move.",
+    "homebrew": true
+   },
+   {
+    "rank": 10,
+    "text": "Once per fight, roll Acrobatics instead of Evade.",
+    "homebrew": true
+   }
+  ]
+ },
+ {
+  "id": "athletics",
+  "name": "Athletics",
+  "stat": "str",
+  "checkType": "Standard",
+  "desc": "Run, jump, swim, shove, lift.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack",
+  "upgrades": [
+   {
+    "rank": 5,
+    "text": "Jump distance doubles.",
+    "homebrew": true
+   },
+   {
+    "rank": 10,
+    "text": "Shoving an enemy also knocks it prone on a success.",
+    "homebrew": true
+   }
+  ]
+ },
+ {
+  "id": "bartering",
+  "name": "Bartering",
+  "stat": "cha",
+  "checkType": "Opposed",
+  "desc": "Get a better price, or any price at all.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack",
+  "upgrades": [
+   {
+    "rank": 5,
+    "text": "Sell loot for 10% more at any shop.",
+    "homebrew": true
+   },
+   {
+    "rank": 10,
+    "text": "Once per floor, a shopkeeper throws in a common item for free.",
+    "homebrew": true
+   }
+  ]
+ },
+ {
+  "id": "blades",
+  "name": "Blades",
+  "stat": "dex",
+  "checkType": "Standard",
+  "desc": "Knives, shivs, swords, sporks.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack",
+  "upgrades": [
+   {
+    "rank": 5,
+    "text": "Draw a blade as part of your attack.",
+    "homebrew": true
+   },
+   {
+    "rank": 10,
+    "text": "On a natural 20, the target also starts Bleeding.",
+    "homebrew": true
+   }
+  ]
+ },
+ {
+  "id": "bludgeons",
+  "name": "Bludgeons",
+  "stat": "str",
+  "checkType": "Standard",
+  "desc": "Bats, clubs, hammers and pans.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack",
+  "upgrades": [
+   {
+    "rank": 5,
+    "text": "On a natural 20, the target is knocked prone.",
+    "homebrew": true
+   },
+   {
+    "rank": 10,
+    "text": "Ignore 1 point of the target's DR.",
+    "homebrew": true
+   }
+  ]
+ },
+ {
+  "id": "carousing",
+  "name": "Carousing",
+  "stat": "con",
+  "checkType": "Standard",
+  "desc": "Drink, party, gossip and wake up with information.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack",
+  "upgrades": [
+   {
+    "rank": 5,
+    "text": "Hangovers last half as long.",
+    "homebrew": true
+   },
+   {
+    "rank": 10,
+    "text": "Every night out yields one useful rumor.",
+    "homebrew": true
+   }
+  ]
+ },
+ {
+  "id": "channeling",
+  "name": "Channeling",
+  "stat": "int",
+  "checkType": "Standard",
+  "desc": "Aim and shape spells. Used for spell attacks.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack",
+  "upgrades": [
+   {
+    "rank": 5,
+    "text": "Once per fight, reduce a spell's mana cost by 1 (minimum 1).",
+    "homebrew": true
+   },
+   {
+    "rank": 10,
+    "text": "Spell attacks add +1 damage.",
+    "homebrew": true
+   },
+   {
+    "rank": 15,
+    "text": "Cast one spell per session without spending mana.",
+    "homebrew": true
+   }
+  ]
+ },
+ {
+  "id": "concentration",
+  "name": "Concentration",
+  "stat": "con",
+  "checkType": "Standard",
+  "desc": "Hold a spell, a thought or a grip while things go wrong.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack",
+  "upgrades": [
+   {
+    "rank": 5,
+    "text": "Taking damage only breaks concentration on a failed check by 5 or more.",
+    "homebrew": true
+   },
+   {
+    "rank": 10,
+    "text": "Maintain two ongoing spells at once.",
+    "homebrew": true
+   }
+  ]
+ },
+ {
+  "id": "cooking",
+  "name": "Cooking",
+  "stat": "int",
+  "checkType": "Standard",
+  "desc": "Turn dungeon meat into dungeon food.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack",
+  "upgrades": [
+   {
+    "rank": 5,
+    "text": "Meals you cook at a rest heal everyone 1 extra health slot.",
+    "homebrew": true
+   },
+   {
+    "rank": 10,
+    "text": "Cook a dish that grants one ally +1 to a stat check for the next floor segment.",
+    "homebrew": true
+   },
+   {
+    "rank": 15,
+    "text": "Nothing you cook can poison anyone. Probably.",
+    "homebrew": true
+   }
+  ]
+ },
+ {
+  "id": "crafting",
+  "name": "Crafting",
+  "stat": "int",
+  "checkType": "Standard",
+  "desc": "Build or repair things from parts, tape and hope.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack",
+  "upgrades": [
+   {
+    "rank": 5,
+    "text": "Repairs take half the time.",
+    "homebrew": true
+   },
+   {
+    "rank": 10,
+    "text": "Combine two common items into one uncommon item with GM approval.",
+    "homebrew": true
+   },
+   {
+    "rank": 15,
+    "text": "Once per floor, upgrade one item's bonus by +1 permanently.",
+    "homebrew": true
+   }
+  ]
+ },
+ {
+  "id": "demolitions",
+  "name": "Demolitions",
+  "stat": "int",
+  "checkType": "Standard",
+  "desc": "Make things explode on purpose and on schedule.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack",
+  "upgrades": [
+   {
+    "rank": 5,
+    "text": "Choose to exclude one ally from your blast.",
+    "homebrew": true
+   },
+   {
+    "rank": 10,
+    "text": "Explosives you set deal +1 die of damage.",
+    "homebrew": true
+   }
+  ]
+ },
+ {
+  "id": "forced_entry",
+  "name": "Forced Entry",
+  "stat": "str",
+  "checkType": "Standard",
+  "desc": "Open doors, crates and lids the loud way.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack",
+  "upgrades": [
+   {
+    "rank": 5,
+    "text": "Forcing a door no longer alerts the next room on a success.",
+    "homebrew": true
+   },
+   {
+    "rank": 10,
+    "text": "Add your STR Mod again when breaking barricades.",
+    "homebrew": true
+   }
+  ]
+ },
+ {
+  "id": "heavy_weapons",
+  "name": "Heavy Weapons",
+  "stat": "str",
+  "checkType": "Standard",
+  "desc": "Two-handed, loud and overcompensating.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack",
+  "upgrades": [
+   {
+    "rank": 5,
+    "text": "No penalty for swinging in tight corridors.",
+    "homebrew": true
+   },
+   {
+    "rank": 10,
+    "text": "A hit pushes the target back 1 square.",
+    "homebrew": true
+   }
+  ]
+ },
+ {
+  "id": "intimidation",
+  "name": "Intimidation",
+  "stat": "cha",
+  "checkType": "Opposed",
+  "desc": "Make someone believe hurting you is a terrible idea.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack",
+  "upgrades": [
+   {
+    "rank": 5,
+    "text": "Use STR Mod instead of CHA Mod when you are visibly armed.",
+    "homebrew": true
+   },
+   {
+    "rank": 10,
+    "text": "A success makes a weak enemy flee instead of just hesitating.",
+    "homebrew": true
+   }
+  ]
+ },
+ {
+  "id": "jury_rigging",
+  "name": "Jury-Rigging",
+  "stat": "int",
+  "checkType": "Standard",
+  "desc": "Make broken things work for one more minute.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack",
+  "upgrades": [
+   {
+    "rank": 5,
+    "text": "A jury-rigged item lasts the whole scene.",
+    "homebrew": true
+   },
+   {
+    "rank": 10,
+    "text": "Jury-rig a weapon to deal +1 damage for one fight.",
+    "homebrew": true
+   }
+  ]
+ },
+ {
+  "id": "navigation",
+  "name": "Navigation",
+  "stat": "int",
+  "checkType": "Standard",
+  "desc": "Know where you are and how to get out.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack",
+  "upgrades": [
+   {
+    "rank": 5,
+    "text": "Never get lost on a floor you have mapped.",
+    "homebrew": true
+   },
+   {
+    "rank": 10,
+    "text": "Once per floor, sense the direction of the nearest stairwell.",
+    "homebrew": true
+   }
+  ]
+ },
+ {
+  "id": "ranged_weapons",
+  "name": "Ranged Weapons",
+  "stat": "dex",
+  "checkType": "Standard",
+  "desc": "Things that go bang or twang.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack",
+  "upgrades": [
+   {
+    "rank": 5,
+    "text": "Reloading takes one fewer phase.",
+    "homebrew": true
+   },
+   {
+    "rank": 10,
+    "text": "No penalty for shooting into melee.",
+    "homebrew": true
+   }
+  ]
+ },
+ {
+  "id": "scavenging",
+  "name": "Scavenging",
+  "stat": "int",
+  "checkType": "Standard",
+  "desc": "Find useful things in places full of useless things.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack",
+  "upgrades": [
+   {
+    "rank": 5,
+    "text": "Searching a room takes half the time.",
+    "homebrew": true
+   },
+   {
+    "rank": 10,
+    "text": "Once per floor, find one extra common item where others found nothing.",
+    "homebrew": true
+   }
+  ]
+ },
+ {
+  "id": "thrown_weapons",
+  "name": "Thrown Weapons",
+  "stat": "dex",
+  "checkType": "Standard",
+  "desc": "Rocks, flasks, yo-yos and anything you can let go of.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack",
+  "upgrades": [
+   {
+    "rank": 5,
+    "text": "Thrown range doubles.",
+    "homebrew": true
+   },
+   {
+    "rank": 10,
+    "text": "Throw two small items in one attack.",
+    "homebrew": true
+   }
+  ]
+ },
+ {
+  "id": "trap_handling",
+  "name": "Trap Handling",
+  "stat": "int",
+  "checkType": "Standard",
+  "desc": "Spot, disarm, reset and set traps.",
+  "tags": [
+   "starter"
+  ],
+  "source": "pack",
+  "upgrades": [
+   {
+    "rank": 5,
+    "text": "Disarmed traps can be picked up and reused once.",
+    "homebrew": true
+   },
+   {
+    "rank": 10,
+    "text": "Traps you set get +2 to their checks.",
+    "homebrew": true
+   },
+   {
+    "rank": 15,
+    "text": "You may reset a trap to trigger on the next creature that is not you.",
+    "homebrew": true
+   }
+  ]
+ }
+]

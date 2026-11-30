@@ -162,7 +162,7 @@ page('demo.html', 'Demo', 'Watch The System run a real adventure.', head('Demo',
 <p>A hosted demo you can open with one click comes with the public beta. Until then, run it on your own machine:</p>
 <ol class="steps">
 <li><i>1</i><b>Get the code.</b> Download it from GitHub and start it with Node 22 (instructions in the README).</li>
-<li><i>2</i><b>Open the GM desk</b> on your laptop and load the Hotel Abyss campaign from Settings → Backups → Restore from a file.</li>
+<li><i>2</i><b>Open the GM desk</b> on your laptop and click <i>Load Hotel Abyss</i> on the empty desk (or Settings → Campaign &amp; backup → Ready adventures).</li>
 <li><i>3</i><b>Pair the TV.</b> Open the TV address in the TV's browser and type the code the desk shows.</li>
 <li><i>4</i><b>Phones join</b> by scanning the QR on the TV. Pre-made crawlers: Sir Reginald Bonk, Princess Kneecap, Gary, Destroyer of Weekends and Toast Malone.</li>
 <li><i>5</i><b>Prep → Play as director.</b> The System reads the first page. Turn the page when the table is ready.</li>
@@ -450,6 +450,7 @@ FAQ = [
     ('Does it work for D&amp;D 5e?', 'Yes, with 5e rules per campaign and SRD monsters. 5e support is newer and less tested than the crawler ruleset.'),
     ('Do I need an account?', 'No. Start a table and you get a GM link: that link is your key. No e-mail, no password. Players and the TV need no account either.'),
     ('Where is my data?', 'Your table lives on the hosting server so phones and the TV stay in sync. A table nobody opens for 90 days is deleted. Keep your own copy with Auto-save to a folder (pick your Google Drive or Dropbox folder) or Export campaign. Or host your own copy.'),
+    ('How do I save my campaign?', 'It saves itself: every change is kept on the table server. For a copy of your own, open Settings (gear icon) → Campaign & backup → Choose backup folder once and pick a Google Drive, OneDrive or Dropbox folder (Chrome or Edge on a computer): a backup lands there every 10 minutes. On a phone or Safari use Export campaign instead. Restore from a file brings any backup back.'),
     ('I lost my GM link.', 'If this browser opened the table before, the start page lists it under Your tables. Otherwise start a new table and use Restore from a file with your latest folder backup.'),
     ('Is the AI running the game?', 'Only if you want it to. Director mode reads prepared pages aloud. Rolls, rewards and rulings stay with the GM. AI is used for preparing content, with your own AI account.'),
     ('It is a beta. What could break?', 'Plenty. Export before a big session and report bugs on GitHub with what you clicked.'),

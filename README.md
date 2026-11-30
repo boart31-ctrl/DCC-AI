@@ -52,7 +52,7 @@ The same game runs as a Cloudflare Worker with one SQLite-backed Durable Object 
 acknowledged; restore points, a GM restore button and session/campaign export are built in.
 
 ```bash
-node tools/build_cloud.mjs packs/demo dist-cloud   # → dist-cloud/{assets,worker,wrangler.jsonc}
+node tools/build_cloud.mjs packs/starter dist-cloud   # → dist-cloud/{assets,worker,wrangler.jsonc}
 npx wrangler dev --config dist-cloud/wrangler.jsonc --var GM_KEY:pick-a-long-key
 npm run test:cloud                                  # end-to-end: wrangler dev, crash + restart, restore
 ```
@@ -64,7 +64,14 @@ The Node edition accepts the same logins (set `GM_KEY` in `.env`) next to the ro
 
 ## Your own content
 
-Copy `packs/demo`, edit the JSON, start with `PACK_DIR=path/to/your-pack npm start`.
+Two packs ship with the engine:
+- `packs/starter` — the default of the public build: original crawler-style starter rules, the 4-hour one-shot
+  *Hotel Abyss* with 4 pre-made crawlers (the empty GM desk offers **Load Hotel Abyss**), 370 monsters
+  (homebrew + crawler-style SRD 5.1 conversions), items, System lines with voice, audience chat. CC-BY-4.0.
+- `packs/demo` — a tiny setting-neutral template.
+
+Copy one, edit the JSON, start with `PACK_DIR=path/to/your-pack npm start`. Ready campaigns for the desk's
+one-click **Load** go into `<pack>/campaigns/` with a `campaigns/index.json` list.
 The format is documented in [docs/CONTENT_PACKS.md](docs/CONTENT_PACKS.md).
 Packs made from books you own belong in a **private** repo — never publish commercial text or art.
 

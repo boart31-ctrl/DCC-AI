@@ -1,0 +1,1268 @@
+{
+ "bronze": [
+  {
+   "item": "tin_of_beans",
+   "weight": 10
+  },
+  {
+   "item": "ducttape_roll",
+   "weight": 10
+  },
+  {
+   "item": "loud_whistle",
+   "weight": 10
+  },
+  {
+   "item": "damp_sock",
+   "weight": 10
+  },
+  {
+   "item": "bent_crowbar",
+   "weight": 10
+  },
+  {
+   "item": "folding_chair",
+   "weight": 10
+  },
+  {
+   "item": "glowstick_bundle",
+   "weight": 10
+  },
+  {
+   "item": "mystery_meat_skewer",
+   "weight": 10
+  },
+  {
+   "item": "cracked_hand_mirror",
+   "weight": 10
+  },
+  {
+   "item": "bag_of_marbles",
+   "weight": 10
+  },
+  {
+   "item": "rubber_chicken",
+   "weight": 10
+  },
+  {
+   "item": "laminated_map",
+   "weight": 10
+  },
+  {
+   "item": "spork_of_destiny",
+   "weight": 10
+  },
+  {
+   "item": "fistful_of_sand",
+   "weight": 10
+  },
+  {
+   "item": "emergency_flare",
+   "weight": 10
+  },
+  {
+   "item": "moldy_bread",
+   "weight": 10
+  },
+  {
+   "item": "tiny_umbrella",
+   "weight": 10
+  },
+  {
+   "item": "traffic_cone",
+   "weight": 10
+  },
+  {
+   "item": "bandage_roll",
+   "weight": 10
+  },
+  {
+   "item": "rope_50ft",
+   "weight": 10
+  },
+  {
+   "item": "rusty_shiv",
+   "weight": 10
+  },
+  {
+   "item": "party_popper",
+   "weight": 10
+  },
+  {
+   "item": "sticky_note_pad",
+   "weight": 10
+  },
+  {
+   "item": "granny_cardigan",
+   "weight": 10
+  },
+  {
+   "item": "plastic_sword",
+   "weight": 10
+  },
+  {
+   "item": "torch_lighter",
+   "weight": 10
+  },
+  {
+   "item": "energy_drink",
+   "weight": 10
+  },
+  {
+   "item": "shoelace_garrote",
+   "weight": 10
+  },
+  {
+   "item": "participation_trophy",
+   "weight": 10
+  },
+  {
+   "item": "bucket_helm",
+   "weight": 10
+  },
+  {
+   "item": "wet_wipes",
+   "weight": 10
+  },
+  {
+   "item": "jar_of_teeth",
+   "weight": 10
+  },
+  {
+   "item": "spiked_bat",
+   "weight": 10
+  },
+  {
+   "item": "earplugs",
+   "weight": 10
+  },
+  {
+   "item": "ten_coins",
+   "weight": 10
+  },
+  {
+   "item": "grudge_ledger",
+   "weight": 5
+  },
+  {
+   "item": "boomstick_mk1",
+   "weight": 5
+  },
+  {
+   "item": "healing_spray",
+   "weight": 5
+  },
+  {
+   "item": "sneaky_slippers",
+   "weight": 5
+  },
+  {
+   "item": "lockpick_hairpin",
+   "weight": 5
+  },
+  {
+   "item": "pet_rock",
+   "weight": 5
+  },
+  {
+   "item": "bear_trap",
+   "weight": 5
+  },
+  {
+   "item": "monocle_of_insight",
+   "weight": 5
+  },
+  {
+   "item": "hype_megaphone",
+   "weight": 5
+  },
+  {
+   "item": "frying_pan",
+   "weight": 5
+  },
+  {
+   "item": "bubble_wrap_armor",
+   "weight": 5
+  },
+  {
+   "item": "rocket_skates",
+   "weight": 5
+  },
+  {
+   "item": "decoy_dummy",
+   "weight": 5
+  },
+  {
+   "item": "acid_flask",
+   "weight": 5
+  },
+  {
+   "item": "taxidermy_owl",
+   "weight": 5
+  },
+  {
+   "item": "spring_boots",
+   "weight": 5
+  },
+  {
+   "item": "chain_mail_onesie",
+   "weight": 5
+  },
+  {
+   "item": "bribe_envelope",
+   "weight": 5
+  },
+  {
+   "item": "spite_candle",
+   "weight": 5
+  },
+  {
+   "item": "snack_crate",
+   "weight": 5
+  },
+  {
+   "item": "chainsaw_sword",
+   "weight": 2
+  },
+  {
+   "item": "crit_dice_bag",
+   "weight": 2
+  },
+  {
+   "item": "vampire_lipstick",
+   "weight": 2
+  },
+  {
+   "item": "pocket_doorway",
+   "weight": 2
+  },
+  {
+   "item": "confetti_cannon",
+   "weight": 2
+  },
+  {
+   "item": "mimic_backpack",
+   "weight": 2
+  },
+  {
+   "item": "thunder_gauntlet",
+   "weight": 2
+  },
+  {
+   "item": "invisibility_poncho",
+   "weight": 2
+  },
+  {
+   "item": "ghost_lantern",
+   "weight": 2
+  },
+  {
+   "item": "teleport_toilet_plunger",
+   "weight": 2
+  },
+  {
+   "item": "ratings_amulet",
+   "weight": 2
+  },
+  {
+   "item": "berserker_juice",
+   "weight": 2
+  },
+  {
+   "item": "skeleton_key",
+   "weight": 2
+  },
+  {
+   "item": "potion_of_healing",
+   "weight": 6
+  }
+ ],
+ "silver": [
+  {
+   "item": "tin_of_beans",
+   "weight": 4
+  },
+  {
+   "item": "ducttape_roll",
+   "weight": 4
+  },
+  {
+   "item": "loud_whistle",
+   "weight": 4
+  },
+  {
+   "item": "damp_sock",
+   "weight": 4
+  },
+  {
+   "item": "bent_crowbar",
+   "weight": 4
+  },
+  {
+   "item": "folding_chair",
+   "weight": 4
+  },
+  {
+   "item": "glowstick_bundle",
+   "weight": 4
+  },
+  {
+   "item": "mystery_meat_skewer",
+   "weight": 4
+  },
+  {
+   "item": "cracked_hand_mirror",
+   "weight": 4
+  },
+  {
+   "item": "bag_of_marbles",
+   "weight": 4
+  },
+  {
+   "item": "rubber_chicken",
+   "weight": 4
+  },
+  {
+   "item": "laminated_map",
+   "weight": 4
+  },
+  {
+   "item": "spork_of_destiny",
+   "weight": 4
+  },
+  {
+   "item": "fistful_of_sand",
+   "weight": 4
+  },
+  {
+   "item": "emergency_flare",
+   "weight": 4
+  },
+  {
+   "item": "moldy_bread",
+   "weight": 4
+  },
+  {
+   "item": "tiny_umbrella",
+   "weight": 4
+  },
+  {
+   "item": "traffic_cone",
+   "weight": 4
+  },
+  {
+   "item": "bandage_roll",
+   "weight": 4
+  },
+  {
+   "item": "rope_50ft",
+   "weight": 4
+  },
+  {
+   "item": "rusty_shiv",
+   "weight": 4
+  },
+  {
+   "item": "party_popper",
+   "weight": 4
+  },
+  {
+   "item": "sticky_note_pad",
+   "weight": 4
+  },
+  {
+   "item": "granny_cardigan",
+   "weight": 4
+  },
+  {
+   "item": "plastic_sword",
+   "weight": 4
+  },
+  {
+   "item": "torch_lighter",
+   "weight": 4
+  },
+  {
+   "item": "energy_drink",
+   "weight": 4
+  },
+  {
+   "item": "shoelace_garrote",
+   "weight": 4
+  },
+  {
+   "item": "participation_trophy",
+   "weight": 4
+  },
+  {
+   "item": "bucket_helm",
+   "weight": 4
+  },
+  {
+   "item": "wet_wipes",
+   "weight": 4
+  },
+  {
+   "item": "jar_of_teeth",
+   "weight": 4
+  },
+  {
+   "item": "spiked_bat",
+   "weight": 4
+  },
+  {
+   "item": "earplugs",
+   "weight": 4
+  },
+  {
+   "item": "ten_coins",
+   "weight": 4
+  },
+  {
+   "item": "grudge_ledger",
+   "weight": 10
+  },
+  {
+   "item": "boomstick_mk1",
+   "weight": 10
+  },
+  {
+   "item": "healing_spray",
+   "weight": 10
+  },
+  {
+   "item": "sneaky_slippers",
+   "weight": 10
+  },
+  {
+   "item": "lockpick_hairpin",
+   "weight": 10
+  },
+  {
+   "item": "pet_rock",
+   "weight": 10
+  },
+  {
+   "item": "bear_trap",
+   "weight": 10
+  },
+  {
+   "item": "monocle_of_insight",
+   "weight": 10
+  },
+  {
+   "item": "hype_megaphone",
+   "weight": 10
+  },
+  {
+   "item": "frying_pan",
+   "weight": 10
+  },
+  {
+   "item": "bubble_wrap_armor",
+   "weight": 10
+  },
+  {
+   "item": "rocket_skates",
+   "weight": 10
+  },
+  {
+   "item": "decoy_dummy",
+   "weight": 10
+  },
+  {
+   "item": "acid_flask",
+   "weight": 10
+  },
+  {
+   "item": "taxidermy_owl",
+   "weight": 10
+  },
+  {
+   "item": "spring_boots",
+   "weight": 10
+  },
+  {
+   "item": "chain_mail_onesie",
+   "weight": 10
+  },
+  {
+   "item": "bribe_envelope",
+   "weight": 10
+  },
+  {
+   "item": "spite_candle",
+   "weight": 10
+  },
+  {
+   "item": "snack_crate",
+   "weight": 10
+  },
+  {
+   "item": "chainsaw_sword",
+   "weight": 6
+  },
+  {
+   "item": "crit_dice_bag",
+   "weight": 6
+  },
+  {
+   "item": "vampire_lipstick",
+   "weight": 6
+  },
+  {
+   "item": "pocket_doorway",
+   "weight": 6
+  },
+  {
+   "item": "confetti_cannon",
+   "weight": 6
+  },
+  {
+   "item": "mimic_backpack",
+   "weight": 6
+  },
+  {
+   "item": "thunder_gauntlet",
+   "weight": 6
+  },
+  {
+   "item": "invisibility_poncho",
+   "weight": 6
+  },
+  {
+   "item": "ghost_lantern",
+   "weight": 6
+  },
+  {
+   "item": "teleport_toilet_plunger",
+   "weight": 6
+  },
+  {
+   "item": "ratings_amulet",
+   "weight": 6
+  },
+  {
+   "item": "berserker_juice",
+   "weight": 6
+  },
+  {
+   "item": "skeleton_key",
+   "weight": 6
+  },
+  {
+   "item": "meteor_yoyo",
+   "weight": 2
+  },
+  {
+   "item": "spite_armor",
+   "weight": 2
+  },
+  {
+   "item": "clone_jar",
+   "weight": 2
+  },
+  {
+   "item": "time_rewind_watch",
+   "weight": 2
+  },
+  {
+   "item": "dragon_pepper",
+   "weight": 2
+  },
+  {
+   "item": "sponsor_contract",
+   "weight": 2
+  },
+  {
+   "item": "lightning_guitar",
+   "weight": 2
+  },
+  {
+   "item": "shrink_ray",
+   "weight": 2
+  }
+ ],
+ "gold": [
+  {
+   "item": "tin_of_beans",
+   "weight": 1
+  },
+  {
+   "item": "ducttape_roll",
+   "weight": 1
+  },
+  {
+   "item": "loud_whistle",
+   "weight": 1
+  },
+  {
+   "item": "damp_sock",
+   "weight": 1
+  },
+  {
+   "item": "bent_crowbar",
+   "weight": 1
+  },
+  {
+   "item": "folding_chair",
+   "weight": 1
+  },
+  {
+   "item": "glowstick_bundle",
+   "weight": 1
+  },
+  {
+   "item": "mystery_meat_skewer",
+   "weight": 1
+  },
+  {
+   "item": "cracked_hand_mirror",
+   "weight": 1
+  },
+  {
+   "item": "bag_of_marbles",
+   "weight": 1
+  },
+  {
+   "item": "rubber_chicken",
+   "weight": 1
+  },
+  {
+   "item": "laminated_map",
+   "weight": 1
+  },
+  {
+   "item": "spork_of_destiny",
+   "weight": 1
+  },
+  {
+   "item": "fistful_of_sand",
+   "weight": 1
+  },
+  {
+   "item": "emergency_flare",
+   "weight": 1
+  },
+  {
+   "item": "moldy_bread",
+   "weight": 1
+  },
+  {
+   "item": "tiny_umbrella",
+   "weight": 1
+  },
+  {
+   "item": "traffic_cone",
+   "weight": 1
+  },
+  {
+   "item": "bandage_roll",
+   "weight": 1
+  },
+  {
+   "item": "rope_50ft",
+   "weight": 1
+  },
+  {
+   "item": "rusty_shiv",
+   "weight": 1
+  },
+  {
+   "item": "party_popper",
+   "weight": 1
+  },
+  {
+   "item": "sticky_note_pad",
+   "weight": 1
+  },
+  {
+   "item": "granny_cardigan",
+   "weight": 1
+  },
+  {
+   "item": "plastic_sword",
+   "weight": 1
+  },
+  {
+   "item": "torch_lighter",
+   "weight": 1
+  },
+  {
+   "item": "energy_drink",
+   "weight": 1
+  },
+  {
+   "item": "shoelace_garrote",
+   "weight": 1
+  },
+  {
+   "item": "participation_trophy",
+   "weight": 1
+  },
+  {
+   "item": "bucket_helm",
+   "weight": 1
+  },
+  {
+   "item": "wet_wipes",
+   "weight": 1
+  },
+  {
+   "item": "jar_of_teeth",
+   "weight": 1
+  },
+  {
+   "item": "spiked_bat",
+   "weight": 1
+  },
+  {
+   "item": "earplugs",
+   "weight": 1
+  },
+  {
+   "item": "ten_coins",
+   "weight": 1
+  },
+  {
+   "item": "grudge_ledger",
+   "weight": 5
+  },
+  {
+   "item": "boomstick_mk1",
+   "weight": 5
+  },
+  {
+   "item": "healing_spray",
+   "weight": 5
+  },
+  {
+   "item": "sneaky_slippers",
+   "weight": 5
+  },
+  {
+   "item": "lockpick_hairpin",
+   "weight": 5
+  },
+  {
+   "item": "pet_rock",
+   "weight": 5
+  },
+  {
+   "item": "bear_trap",
+   "weight": 5
+  },
+  {
+   "item": "monocle_of_insight",
+   "weight": 5
+  },
+  {
+   "item": "hype_megaphone",
+   "weight": 5
+  },
+  {
+   "item": "frying_pan",
+   "weight": 5
+  },
+  {
+   "item": "bubble_wrap_armor",
+   "weight": 5
+  },
+  {
+   "item": "rocket_skates",
+   "weight": 5
+  },
+  {
+   "item": "decoy_dummy",
+   "weight": 5
+  },
+  {
+   "item": "acid_flask",
+   "weight": 5
+  },
+  {
+   "item": "taxidermy_owl",
+   "weight": 5
+  },
+  {
+   "item": "spring_boots",
+   "weight": 5
+  },
+  {
+   "item": "chain_mail_onesie",
+   "weight": 5
+  },
+  {
+   "item": "bribe_envelope",
+   "weight": 5
+  },
+  {
+   "item": "spite_candle",
+   "weight": 5
+  },
+  {
+   "item": "snack_crate",
+   "weight": 5
+  },
+  {
+   "item": "chainsaw_sword",
+   "weight": 10
+  },
+  {
+   "item": "crit_dice_bag",
+   "weight": 10
+  },
+  {
+   "item": "vampire_lipstick",
+   "weight": 10
+  },
+  {
+   "item": "pocket_doorway",
+   "weight": 10
+  },
+  {
+   "item": "confetti_cannon",
+   "weight": 10
+  },
+  {
+   "item": "mimic_backpack",
+   "weight": 10
+  },
+  {
+   "item": "thunder_gauntlet",
+   "weight": 10
+  },
+  {
+   "item": "invisibility_poncho",
+   "weight": 10
+  },
+  {
+   "item": "ghost_lantern",
+   "weight": 10
+  },
+  {
+   "item": "teleport_toilet_plunger",
+   "weight": 10
+  },
+  {
+   "item": "ratings_amulet",
+   "weight": 10
+  },
+  {
+   "item": "berserker_juice",
+   "weight": 10
+  },
+  {
+   "item": "skeleton_key",
+   "weight": 10
+  },
+  {
+   "item": "meteor_yoyo",
+   "weight": 8
+  },
+  {
+   "item": "spite_armor",
+   "weight": 8
+  },
+  {
+   "item": "clone_jar",
+   "weight": 8
+  },
+  {
+   "item": "time_rewind_watch",
+   "weight": 8
+  },
+  {
+   "item": "dragon_pepper",
+   "weight": 8
+  },
+  {
+   "item": "sponsor_contract",
+   "weight": 8
+  },
+  {
+   "item": "lightning_guitar",
+   "weight": 8
+  },
+  {
+   "item": "shrink_ray",
+   "weight": 8
+  },
+  {
+   "item": "hosts_spare_mic",
+   "weight": 2
+  },
+  {
+   "item": "fourth_wall_hammer",
+   "weight": 2
+  },
+  {
+   "item": "crown_of_reruns",
+   "weight": 2
+  },
+  {
+   "item": "golden_exit_ticket",
+   "weight": 2
+  }
+ ],
+ "platinum": [
+  {
+   "item": "grudge_ledger",
+   "weight": 2
+  },
+  {
+   "item": "boomstick_mk1",
+   "weight": 2
+  },
+  {
+   "item": "healing_spray",
+   "weight": 2
+  },
+  {
+   "item": "sneaky_slippers",
+   "weight": 2
+  },
+  {
+   "item": "lockpick_hairpin",
+   "weight": 2
+  },
+  {
+   "item": "pet_rock",
+   "weight": 2
+  },
+  {
+   "item": "bear_trap",
+   "weight": 2
+  },
+  {
+   "item": "monocle_of_insight",
+   "weight": 2
+  },
+  {
+   "item": "hype_megaphone",
+   "weight": 2
+  },
+  {
+   "item": "frying_pan",
+   "weight": 2
+  },
+  {
+   "item": "bubble_wrap_armor",
+   "weight": 2
+  },
+  {
+   "item": "rocket_skates",
+   "weight": 2
+  },
+  {
+   "item": "decoy_dummy",
+   "weight": 2
+  },
+  {
+   "item": "acid_flask",
+   "weight": 2
+  },
+  {
+   "item": "taxidermy_owl",
+   "weight": 2
+  },
+  {
+   "item": "spring_boots",
+   "weight": 2
+  },
+  {
+   "item": "chain_mail_onesie",
+   "weight": 2
+  },
+  {
+   "item": "bribe_envelope",
+   "weight": 2
+  },
+  {
+   "item": "spite_candle",
+   "weight": 2
+  },
+  {
+   "item": "snack_crate",
+   "weight": 2
+  },
+  {
+   "item": "chainsaw_sword",
+   "weight": 10
+  },
+  {
+   "item": "crit_dice_bag",
+   "weight": 10
+  },
+  {
+   "item": "vampire_lipstick",
+   "weight": 10
+  },
+  {
+   "item": "pocket_doorway",
+   "weight": 10
+  },
+  {
+   "item": "confetti_cannon",
+   "weight": 10
+  },
+  {
+   "item": "mimic_backpack",
+   "weight": 10
+  },
+  {
+   "item": "thunder_gauntlet",
+   "weight": 10
+  },
+  {
+   "item": "invisibility_poncho",
+   "weight": 10
+  },
+  {
+   "item": "ghost_lantern",
+   "weight": 10
+  },
+  {
+   "item": "teleport_toilet_plunger",
+   "weight": 10
+  },
+  {
+   "item": "ratings_amulet",
+   "weight": 10
+  },
+  {
+   "item": "berserker_juice",
+   "weight": 10
+  },
+  {
+   "item": "skeleton_key",
+   "weight": 10
+  },
+  {
+   "item": "meteor_yoyo",
+   "weight": 15
+  },
+  {
+   "item": "spite_armor",
+   "weight": 15
+  },
+  {
+   "item": "clone_jar",
+   "weight": 15
+  },
+  {
+   "item": "time_rewind_watch",
+   "weight": 15
+  },
+  {
+   "item": "dragon_pepper",
+   "weight": 15
+  },
+  {
+   "item": "sponsor_contract",
+   "weight": 15
+  },
+  {
+   "item": "lightning_guitar",
+   "weight": 15
+  },
+  {
+   "item": "shrink_ray",
+   "weight": 15
+  },
+  {
+   "item": "hosts_spare_mic",
+   "weight": 8
+  },
+  {
+   "item": "fourth_wall_hammer",
+   "weight": 8
+  },
+  {
+   "item": "crown_of_reruns",
+   "weight": 8
+  },
+  {
+   "item": "golden_exit_ticket",
+   "weight": 8
+  }
+ ],
+ "legendary": [
+  {
+   "item": "chainsaw_sword",
+   "weight": 5
+  },
+  {
+   "item": "crit_dice_bag",
+   "weight": 5
+  },
+  {
+   "item": "vampire_lipstick",
+   "weight": 5
+  },
+  {
+   "item": "pocket_doorway",
+   "weight": 5
+  },
+  {
+   "item": "confetti_cannon",
+   "weight": 5
+  },
+  {
+   "item": "mimic_backpack",
+   "weight": 5
+  },
+  {
+   "item": "thunder_gauntlet",
+   "weight": 5
+  },
+  {
+   "item": "invisibility_poncho",
+   "weight": 5
+  },
+  {
+   "item": "ghost_lantern",
+   "weight": 5
+  },
+  {
+   "item": "teleport_toilet_plunger",
+   "weight": 5
+  },
+  {
+   "item": "ratings_amulet",
+   "weight": 5
+  },
+  {
+   "item": "berserker_juice",
+   "weight": 5
+  },
+  {
+   "item": "skeleton_key",
+   "weight": 5
+  },
+  {
+   "item": "meteor_yoyo",
+   "weight": 15
+  },
+  {
+   "item": "spite_armor",
+   "weight": 15
+  },
+  {
+   "item": "clone_jar",
+   "weight": 15
+  },
+  {
+   "item": "time_rewind_watch",
+   "weight": 15
+  },
+  {
+   "item": "dragon_pepper",
+   "weight": 15
+  },
+  {
+   "item": "sponsor_contract",
+   "weight": 15
+  },
+  {
+   "item": "lightning_guitar",
+   "weight": 15
+  },
+  {
+   "item": "shrink_ray",
+   "weight": 15
+  },
+  {
+   "item": "hosts_spare_mic",
+   "weight": 40
+  },
+  {
+   "item": "fourth_wall_hammer",
+   "weight": 40
+  },
+  {
+   "item": "crown_of_reruns",
+   "weight": 40
+  },
+  {
+   "item": "golden_exit_ticket",
+   "weight": 40
+  }
+ ],
+ "sponsor": [
+  {
+   "item": "energy_drink",
+   "weight": 10
+  },
+  {
+   "item": "healing_spray",
+   "weight": 10
+  },
+  {
+   "item": "snack_crate",
+   "weight": 8
+  },
+  {
+   "item": "hype_megaphone",
+   "weight": 8
+  },
+  {
+   "item": "bribe_envelope",
+   "weight": 6
+  },
+  {
+   "item": "confetti_cannon",
+   "weight": 5
+  },
+  {
+   "item": "berserker_juice",
+   "weight": 5
+  },
+  {
+   "item": "ratings_amulet",
+   "weight": 4
+  },
+  {
+   "item": "sponsor_contract",
+   "weight": 3
+  },
+  {
+   "item": "hosts_spare_mic",
+   "weight": 1
+  }
+ ],
+ "celestial": [
+  {
+   "item": "hosts_spare_mic",
+   "weight": 5
+  },
+  {
+   "item": "fourth_wall_hammer",
+   "weight": 5
+  },
+  {
+   "item": "crown_of_reruns",
+   "weight": 5
+  },
+  {
+   "item": "golden_exit_ticket",
+   "weight": 5
+  },
+  {
+   "item": "horizon_needle",
+   "weight": 5
+  },
+  {
+   "item": "miracle_clipboard",
+   "weight": 5
+  },
+  {
+   "item": "perfect_alibi",
+   "weight": 5
+  },
+  {
+   "item": "universal_bookmark",
+   "weight": 5
+  }
+ ]
+}

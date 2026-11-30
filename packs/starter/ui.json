@@ -1,0 +1,3127 @@
+{
+ "mascot": {
+  "neutral": "ui/system_neutral.webp",
+  "smug": "ui/system_smug.webp",
+  "delighted": "ui/system_delighted.webp",
+  "angry": "ui/system_angry.webp",
+  "bored": "ui/system_bored.webp",
+  "suspicious": "ui/system_suspicious.webp",
+  "glitch": {
+   "src": "anim/system_glitch_anim.webp",
+   "still": "ui/system_glitch.webp",
+   "strip": "anim/system_glitch_anim_strip.webp",
+   "frames": 10,
+   "fps": 8.33,
+   "w": 384,
+   "h": 384,
+   "loop": true
+  },
+  "shocked": "ui/system_shocked.webp",
+  "fake_sad": "ui/system_fake_sad.webp",
+  "idle": {
+   "src": "anim/system_idle.webp",
+   "still": "anim/system_idle_0.webp",
+   "strip": "anim/system_idle_strip.webp",
+   "frames": 12,
+   "fps": 5.88,
+   "w": 384,
+   "h": 384,
+   "loop": true
+  },
+  "talking": {
+   "src": "anim/system_talk.webp",
+   "still": "anim/system_talk_0.webp",
+   "strip": "anim/system_talk_strip.webp",
+   "frames": 8,
+   "fps": 10.0,
+   "w": 384,
+   "h": 384,
+   "loop": true
+  },
+  "laughing": {
+   "src": "anim/system_laugh.webp",
+   "still": "ui/system_laughing.webp",
+   "strip": "anim/system_laugh_strip.webp",
+   "frames": 8,
+   "fps": 8.33,
+   "w": 384,
+   "h": 384,
+   "loop": true
+  },
+  "pointing": "ui/system_pointing.webp",
+  "presenting": "ui/system_presenting.webp",
+  "facepalm": "ui/system_facepalm.webp",
+  "whisper": "ui/system_whisper.webp",
+  "drumroll": "ui/system_drumroll.webp",
+  "salute": "ui/system_salute.webp",
+  "sleeping": "ui/system_sleeping.webp",
+  "popcorn": "ui/system_popcorn.webp"
+ },
+ "lootBoxes": {
+  "bronze": {
+   "closed": "ui/loot_bronze_closed.webp",
+   "open": "ui/loot_bronze_open.webp"
+  },
+  "silver": {
+   "closed": "ui/loot_silver_closed.webp",
+   "open": "ui/loot_silver_open.webp"
+  },
+  "gold": {
+   "closed": "ui/loot_gold_closed.webp",
+   "open": "ui/loot_gold_open.webp"
+  },
+  "platinum": {
+   "closed": "ui/loot_platinum_closed.webp",
+   "open": "ui/loot_platinum_open.webp"
+  },
+  "legendary": {
+   "closed": "ui/loot_legendary_closed.webp",
+   "open": "ui/loot_legendary_open.webp",
+   "idle": {
+    "src": "anim/loot_legendary_rattle.webp",
+    "still": "anim/loot_legendary_rattle_0.webp",
+    "strip": "anim/loot_legendary_rattle_strip.webp",
+    "frames": 10,
+    "fps": 8.33,
+    "w": 512,
+    "h": 512,
+    "loop": true
+   }
+  },
+  "celestial": {
+   "closed": "ui/loot_celestial_closed.webp",
+   "open": "ui/loot_celestial_open.webp",
+   "idle": {
+    "src": "anim/loot_celestial_rattle.webp",
+    "still": "anim/loot_celestial_rattle_0.webp",
+    "strip": "anim/loot_celestial_rattle_strip.webp",
+    "frames": 10,
+    "fps": 8.33,
+    "w": 512,
+    "h": 512,
+    "loop": true
+   }
+  },
+  "sponsor": {
+   "closed": "ui/loot_sponsor_closed.webp",
+   "open": "ui/loot_sponsor_open.webp",
+   "idle": {
+    "src": "anim/loot_sponsor_rattle.webp",
+    "still": "anim/loot_sponsor_rattle_0.webp",
+    "strip": "anim/loot_sponsor_rattle_strip.webp",
+    "frames": 10,
+    "fps": 8.33,
+    "w": 512,
+    "h": 512,
+    "loop": true
+   }
+  }
+ },
+ "finale": {
+  "victory": "ui/fin_victory.webp",
+  "defeat": "ui/fin_defeat.webp",
+  "runaway": "ui/fin_runaway.webp",
+  "truce": "ui/fin_truce.webp",
+  "special": "ui/fin_special.webp",
+  "sponsor": "ui/fin_sponsor.webp",
+  "timeout": "ui/fin_timeout.webp",
+  "stalemate": "ui/fin_stalemate.webp",
+  "mvp": "ui/fin_mvp.webp"
+ },
+ "fx": {
+  "impact": {
+   "src": "anim/fx_impact_anim.webp",
+   "still": "fx/fx_impact.webp",
+   "strip": "anim/fx_impact_anim_strip.webp",
+   "frames": 8,
+   "fps": 14.29,
+   "w": 512,
+   "h": 512,
+   "loop": false
+  },
+  "crit": "fx/fx_crit.webp",
+  "slash": "fx/fx_slash.webp",
+  "whoosh": "fx/fx_whoosh.webp",
+  "block": "fx/fx_block.webp",
+  "heal": "fx/fx_heal.webp",
+  "poison": "fx/fx_poison.webp",
+  "fire": {
+   "src": "anim/fx_fire_anim.webp",
+   "still": "fx/fx_fire.webp",
+   "strip": "anim/fx_fire_anim_strip.webp",
+   "frames": 8,
+   "fps": 8.33,
+   "w": 512,
+   "h": 512,
+   "loop": false
+  },
+  "ko_stars": "fx/fx_ko_stars.webp",
+  "sponsor_sting": {
+   "src": "anim/sponsor_seal_sting.webp",
+   "still": "anim/sponsor_seal_sting_0.webp",
+   "strip": "anim/sponsor_seal_sting_strip.webp",
+   "frames": 10,
+   "fps": 10.0,
+   "w": 512,
+   "h": 512,
+   "loop": false
+  },
+  "coin": {
+   "src": "anim/coin_spin.webp",
+   "still": "anim/coin_spin_0.webp",
+   "strip": "anim/coin_spin_strip.webp",
+   "frames": 8,
+   "fps": 10.0,
+   "w": 512,
+   "h": 512,
+   "loop": true
+  }
+ },
+ "floors": {
+  "default": {
+   "lobby": "bg_studio.webp"
+  },
+  "1": {
+   "combat": "bg_arena_f1.webp"
+  },
+  "2": {
+   "combat": "bg_arena_f2.webp"
+  },
+  "3": {
+   "combat": "bg_arena_f3.webp"
+  },
+  "0": {
+   "combat": "bg_arena_f0.webp"
+  }
+ },
+ "logoOptions": {
+  "a": "ui/logo_emblem_a.webp",
+  "b": "ui/logo_emblem_b.webp",
+  "c": "ui/logo_emblem_c.webp",
+  "d": "ui/logo_emblem_d.webp"
+ },
+ "conditions": {
+  "bleeding": "ui/cond_bleeding.webp",
+  "hasted": "ui/cond_hasted.webp",
+  "sponsors_blessing": "ui/cond_sponsors_blessing.webp",
+  "hungover": "ui/cond_hungover.webp",
+  "stunned": "ui/cond_stunned.webp",
+  "blinded": "ui/cond_blinded.webp",
+  "prone": "ui/cond_prone.webp",
+  "nauseated": "ui/cond_nauseated.webp",
+  "burning": "ui/cond_burning.webp",
+  "chilled": "ui/cond_chilled.webp",
+  "jinxed": "ui/cond_jinxed.webp",
+  "liquid_panic": "ui/cond_liquid_panic.webp",
+  "berserk": "ui/cond_berserk.webp",
+  "crowd_favorite": "ui/cond_crowd_favorite.webp",
+  "inspired": "ui/cond_inspired.webp",
+  "unseen": "ui/cond_unseen.webp",
+  "warded": "ui/cond_warded.webp",
+  "default": "ui/cond_generic.webp"
+ },
+ "dice": {
+  "d4": {
+   "body": "ui/die_d4.webp"
+  },
+  "d6": {
+   "body": "ui/die_d6.webp"
+  },
+  "d8": {
+   "body": "ui/die_d8.webp"
+  },
+  "d10": {
+   "body": "ui/die_d10.webp"
+  },
+  "d12": {
+   "body": "ui/die_d12.webp"
+  },
+  "d20": {
+   "body": "ui/die_d20.webp",
+   "nat20": "ui/die_d20_nat20.webp",
+   "nat1": "ui/die_d20_nat1.webp",
+   "sponsor": "ui/die_d20_sponsor.webp"
+  }
+ },
+ "medals": {
+  "combat": "ui/medal_combat.webp",
+  "cowardice": "ui/medal_cowardice.webp",
+  "stupidity": "ui/medal_stupidity.webp",
+  "roleplay": "ui/medal_roleplay.webp",
+  "social": "ui/medal_social.webp",
+  "loot": "ui/medal_loot.webp",
+  "death_adjacent": "ui/medal_death_adjacent.webp",
+  "default": "ui/medal_generic.webp",
+  "sponsor": "ui/medal_sponsor.webp"
+ },
+ "stingers": {
+  "boss": "ui/stinger_boss.webp",
+  "loot": "ui/stinger_loot.webp",
+  "break": "ui/stinger_break.webp"
+ },
+ "sponsors": {
+  "cryo_cola": "ui/sponsor_cryo_cola.webp",
+  "mega_meat": "ui/sponsor_mega_meat.webp",
+  "voidwater": "ui/sponsor_voidwater.webp",
+  "mimic_mutual": "ui/sponsor_mimic_mutual.webp",
+  "grimgrin_dental": "ui/sponsor_grimgrin_dental.webp",
+  "second_wind": "ui/sponsor_second_wind.webp",
+  "kraken_kredit": "ui/sponsor_kraken_kredit.webp",
+  "panic_pantry": "ui/sponsor_panic_pantry.webp",
+  "seal": "ui/sponsor_seal.webp"
+ },
+ "avatars": {
+  "01": "ui/avatar_01.webp",
+  "02": "ui/avatar_02.webp",
+  "03": "ui/avatar_03.webp",
+  "04": "ui/avatar_04.webp",
+  "05": "ui/avatar_05.webp",
+  "06": "ui/avatar_06.webp",
+  "07": "ui/avatar_07.webp",
+  "08": "ui/avatar_08.webp",
+  "09": "ui/avatar_09.webp",
+  "10": "ui/avatar_animal_cat.webp",
+  "11": "ui/avatar_animal_dog.webp",
+  "12": "ui/avatar_animal_ferret.webp",
+  "13": "ui/avatar_animal_rat.webp",
+  "14": "ui/avatar_animal_rabbit.webp",
+  "15": "ui/avatar_animal_parrot.webp",
+  "16": "ui/avatar_animal_goat.webp",
+  "17": "ui/avatar_animal_pig.webp",
+  "18": "ui/avatar_animal_lizard.webp"
+ },
+ "rarityFrames": {
+  "common": "ui/orn_common.webp",
+  "uncommon": "ui/orn_uncommon.webp",
+  "rare": "ui/orn_rare.webp",
+  "epic": "ui/orn_epic.webp",
+  "legendary": "ui/orn_legendary.webp",
+  "sponsor": "ui/orn_sponsor.webp"
+ },
+ "reactions": {
+  "like": {
+   "src": "icon_trinket_trophy.webp",
+   "name": "Trophy"
+  },
+  "lol": {
+   "src": "icon_tattoo_smiley.webp",
+   "name": "LOL"
+  },
+  "love": {
+   "src": "icon_tattoo_rose.webp",
+   "name": "Love"
+  },
+  "wow": {
+   "src": "ui/system_shocked.webp",
+   "name": "Shocked"
+  },
+  "sus": {
+   "src": "ui/system_suspicious.webp",
+   "name": "Sus"
+  },
+  "fire": {
+   "src": "ui/cond_burning.webp",
+   "name": "Fire"
+  },
+  "boom": {
+   "src": "icon_explosive_dynamite.webp",
+   "name": "Boom"
+  },
+  "duck": {
+   "src": "icon_trinket_rubber_duck.webp",
+   "name": "Duck"
+  },
+  "rip": {
+   "src": "ui/medal_death_adjacent.webp",
+   "name": "RIP"
+  },
+  "puke": {
+   "src": "ui/cond_nauseated.webp",
+   "name": "Gross"
+  },
+  "party": {
+   "src": "icon_explosive_party_popper.webp",
+   "name": "Party"
+  },
+  "gold": {
+   "src": "icon_potion_golden.webp",
+   "name": "Gold"
+  },
+  "facepalm": {
+   "src": "ui/system_facepalm.webp",
+   "name": "Facepalm"
+  },
+  "popcorn": {
+   "src": "ui/system_popcorn.webp",
+   "name": "Popcorn"
+  }
+ },
+ "stickers": {
+  "system_neutral": {
+   "src": "ui/system_neutral.webp",
+   "name": "The System: neutral"
+  },
+  "system_smug": {
+   "src": "ui/system_smug.webp",
+   "name": "The System: smug"
+  },
+  "system_delighted": {
+   "src": "ui/system_delighted.webp",
+   "name": "The System: delighted"
+  },
+  "system_angry": {
+   "src": "ui/system_angry.webp",
+   "name": "The System: angry"
+  },
+  "system_bored": {
+   "src": "ui/system_bored.webp",
+   "name": "The System: bored"
+  },
+  "system_suspicious": {
+   "src": "ui/system_suspicious.webp",
+   "name": "The System: suspicious"
+  },
+  "system_shocked": {
+   "src": "ui/system_shocked.webp",
+   "name": "The System: shocked"
+  },
+  "system_fake_sad": {
+   "src": "ui/system_fake_sad.webp",
+   "name": "The System: fake sad"
+  },
+  "loot_bronze": {
+   "src": "ui/loot_bronze_closed.webp",
+   "name": "Bronze box"
+  },
+  "loot_silver": {
+   "src": "ui/loot_silver_closed.webp",
+   "name": "Silver box"
+  },
+  "loot_gold": {
+   "src": "ui/loot_gold_closed.webp",
+   "name": "Gold box"
+  },
+  "loot_platinum": {
+   "src": "ui/loot_platinum_closed.webp",
+   "name": "Platinum box"
+  },
+  "loot_legendary": {
+   "src": "ui/loot_legendary_closed.webp",
+   "name": "Legendary box"
+  },
+  "loot_sponsor": {
+   "src": "ui/loot_sponsor_closed.webp",
+   "name": "Sponsor box"
+  },
+  "medal_combat": {
+   "src": "ui/medal_combat.webp",
+   "name": "Combat medal"
+  },
+  "medal_cowardice": {
+   "src": "ui/medal_cowardice.webp",
+   "name": "Cowardice medal"
+  },
+  "medal_death_adjacent": {
+   "src": "ui/medal_death_adjacent.webp",
+   "name": "Death Adjacent medal"
+  },
+  "medal_loot": {
+   "src": "ui/medal_loot.webp",
+   "name": "Loot medal"
+  },
+  "medal_stupidity": {
+   "src": "ui/medal_stupidity.webp",
+   "name": "Stupidity medal"
+  },
+  "medal_sponsor": {
+   "src": "ui/medal_sponsor.webp",
+   "name": "Sponsor medal"
+  },
+  "i_trinket_rubber_duck": {
+   "src": "icon_trinket_rubber_duck.webp",
+   "name": "Duck"
+  },
+  "i_explosive_glitter_bomb": {
+   "src": "icon_explosive_glitter_bomb.webp",
+   "name": "Glitter bomb"
+  },
+  "i_food_cake": {
+   "src": "icon_food_cake.webp",
+   "name": "Cake"
+  },
+  "i_trinket_teeth_jar": {
+   "src": "icon_trinket_teeth_jar.webp",
+   "name": "Teeth jar"
+  },
+  "i_explosive_dynamite": {
+   "src": "icon_explosive_dynamite.webp",
+   "name": "Dynamite"
+  },
+  "i_light_skull_candle": {
+   "src": "icon_light_skull_candle.webp",
+   "name": "Skull candle"
+  },
+  "i_scroll_comic": {
+   "src": "icon_scroll_comic.webp",
+   "name": "Comic"
+  },
+  "i_bag_lunchbox": {
+   "src": "icon_bag_lunchbox.webp",
+   "name": "Lunchbox"
+  },
+  "system_pointing": {
+   "src": "ui/system_pointing.webp",
+   "name": "The System: pointing"
+  },
+  "system_presenting": {
+   "src": "ui/system_presenting.webp",
+   "name": "The System: presenting"
+  },
+  "system_facepalm": {
+   "src": "ui/system_facepalm.webp",
+   "name": "The System: facepalm"
+  },
+  "system_laughing": {
+   "src": "ui/system_laughing.webp",
+   "name": "The System: laughing"
+  },
+  "system_whisper": {
+   "src": "ui/system_whisper.webp",
+   "name": "The System: whisper"
+  },
+  "system_drumroll": {
+   "src": "ui/system_drumroll.webp",
+   "name": "The System: drumroll"
+  },
+  "system_salute": {
+   "src": "ui/system_salute.webp",
+   "name": "The System: salute"
+  },
+  "system_sleeping": {
+   "src": "ui/system_sleeping.webp",
+   "name": "The System: sleeping"
+  },
+  "system_popcorn": {
+   "src": "ui/system_popcorn.webp",
+   "name": "The System: popcorn"
+  }
+ },
+ "anim": {
+  "amb_candle": {
+   "src": "anim/amb_candle.webp",
+   "still": "anim/amb_candle_0.webp",
+   "strip": "anim/amb_candle_strip.webp",
+   "frames": 8,
+   "fps": 8.33,
+   "w": 512,
+   "h": 512,
+   "loop": true
+  },
+  "amb_drip": {
+   "src": "anim/amb_drip.webp",
+   "still": "anim/amb_drip_0.webp",
+   "strip": "anim/amb_drip_strip.webp",
+   "frames": 10,
+   "fps": 8.33,
+   "w": 512,
+   "h": 512,
+   "loop": true
+  }
+ },
+ "empty": {
+  "inventory": "ui/empty_inventory.webp",
+  "achievements": "ui/empty_achievements.webp",
+  "lobby": "ui/empty_lobby.webp",
+  "offline": "ui/empty_offline.webp",
+  "standby": "ui/empty_standby.webp",
+  "combat": "ui/empty_combat.webp"
+ },
+ "avatarFamilies": {
+  "human": {
+   "classic_01": {
+    "src": "ui/avatar_01.webp",
+    "name": "Hoodie scrapper"
+   },
+   "classic_02": {
+    "src": "ui/avatar_02.webp",
+    "name": "Office worker"
+   },
+   "classic_03": {
+    "src": "ui/avatar_03.webp",
+    "name": "Traffic-cone punk"
+   },
+   "classic_04": {
+    "src": "ui/avatar_04.webp",
+    "name": "Knitting grandma"
+   },
+   "classic_05": {
+    "src": "ui/avatar_05.webp",
+    "name": "Gym regular"
+   },
+   "classic_06": {
+    "src": "ui/avatar_06.webp",
+    "name": "Candle goth"
+   },
+   "classic_07": {
+    "src": "ui/avatar_07.webp",
+    "name": "Parcel courier"
+   },
+   "classic_08": {
+    "src": "ui/avatar_08.webp",
+    "name": "Retired magician"
+   },
+   "classic_09": {
+    "src": "ui/avatar_09.webp",
+    "name": "Night-shift nurse"
+   },
+   "robotics_engineer": {
+    "src": "ui/avatar_human_robotics_engineer.webp",
+    "name": "Robotics engineer"
+   },
+   "baker": {
+    "src": "ui/avatar_human_baker.webp",
+    "name": "Baker"
+   },
+   "paramedic": {
+    "src": "ui/avatar_human_paramedic.webp",
+    "name": "Paramedic"
+   },
+   "professor": {
+    "src": "ui/avatar_human_professor.webp",
+    "name": "Professor"
+   },
+   "punk_bassist": {
+    "src": "ui/avatar_human_punk_bassist.webp",
+    "name": "Punk bassist"
+   },
+   "tabletop_gamer": {
+    "src": "ui/avatar_human_tabletop_gamer.webp",
+    "name": "Tabletop gamer"
+   },
+   "stargazer": {
+    "src": "ui/avatar_human_stargazer.webp",
+    "name": "Stargazer"
+   },
+   "welder": {
+    "src": "ui/avatar_human_welder.webp",
+    "name": "Welder"
+   },
+   "gardener": {
+    "src": "ui/avatar_human_gardener.webp",
+    "name": "Gardener"
+   },
+   "librarian": {
+    "src": "ui/avatar_human_librarian.webp",
+    "name": "Librarian"
+   },
+   "synth_player": {
+    "src": "ui/avatar_human_synth_player.webp",
+    "name": "Synth player"
+   },
+   "wildlife_photographer": {
+    "src": "ui/avatar_human_wildlife_photographer.webp",
+    "name": "Wildlife photographer"
+   },
+   "skateboarder": {
+    "src": "ui/avatar_human_skateboarder.webp",
+    "name": "Skateboarder"
+   },
+   "game_developer": {
+    "src": "ui/avatar_human_game_developer.webp",
+    "name": "Game developer"
+   },
+   "ward_nurse": {
+    "src": "ui/avatar_human_ward_nurse.webp",
+    "name": "Ward nurse"
+   },
+   "tailor": {
+    "src": "ui/avatar_human_tailor.webp",
+    "name": "Tailor"
+   },
+   "club_dj": {
+    "src": "ui/avatar_human_club_dj.webp",
+    "name": "Club DJ"
+   },
+   "cosplayer": {
+    "src": "ui/avatar_human_cosplayer.webp",
+    "name": "Cosplayer"
+   },
+   "train_driver": {
+    "src": "ui/avatar_human_train_driver.webp",
+    "name": "Train driver"
+   },
+   "aquarium_keeper": {
+    "src": "ui/avatar_human_aquarium_keeper.webp",
+    "name": "Aquarium keeper"
+   },
+   "chess_player": {
+    "src": "ui/avatar_human_chess_player.webp",
+    "name": "Chess player"
+   },
+   "bike_messenger": {
+    "src": "ui/avatar_human_bike_messenger.webp",
+    "name": "Bike messenger"
+   },
+   "botanist": {
+    "src": "ui/avatar_human_botanist.webp",
+    "name": "Botanist"
+   },
+   "powerlifter": {
+    "src": "ui/avatar_human_powerlifter.webp",
+    "name": "Powerlifter"
+   },
+   "console_gamer": {
+    "src": "ui/avatar_human_console_gamer.webp",
+    "name": "Console gamer"
+   },
+   "film_editor": {
+    "src": "ui/avatar_human_film_editor.webp",
+    "name": "Film editor"
+   },
+   "mechanic": {
+    "src": "ui/avatar_human_mechanic.webp",
+    "name": "Mechanic"
+   },
+   "comic_artist": {
+    "src": "ui/avatar_human_comic_artist.webp",
+    "name": "Comic artist"
+   },
+   "rock_climber": {
+    "src": "ui/avatar_human_rock_climber.webp",
+    "name": "Rock climber"
+   },
+   "card_magician": {
+    "src": "ui/avatar_human_card_magician.webp",
+    "name": "Card magician"
+   },
+   "pastry_chef": {
+    "src": "ui/avatar_human_pastry_chef.webp",
+    "name": "Pastry chef"
+   },
+   "ham_radio_operator": {
+    "src": "ui/avatar_human_ham_radio_operator.webp",
+    "name": "Ham radio operator"
+   },
+   "game_master": {
+    "src": "ui/avatar_human_game_master.webp",
+    "name": "Game master"
+   },
+   "marine_biologist": {
+    "src": "ui/avatar_human_marine_biologist.webp",
+    "name": "Marine biologist"
+   },
+   "punk_sewist": {
+    "src": "ui/avatar_human_punk_sewist.webp",
+    "name": "Punk sewist"
+   },
+   "violinist": {
+    "src": "ui/avatar_human_violinist.webp",
+    "name": "Violinist"
+   },
+   "esports_commentator": {
+    "src": "ui/avatar_human_esports_commentator.webp",
+    "name": "Esports commentator"
+   },
+   "electrician": {
+    "src": "ui/avatar_human_electrician.webp",
+    "name": "Electrician"
+   },
+   "beekeeper": {
+    "src": "ui/avatar_human_beekeeper.webp",
+    "name": "Beekeeper"
+   },
+   "firefighter": {
+    "src": "ui/avatar_human_firefighter.webp",
+    "name": "Firefighter"
+   },
+   "carpenter": {
+    "src": "ui/avatar_human_carpenter.webp",
+    "name": "Carpenter"
+   },
+   "knitting_enthusiast": {
+    "src": "ui/avatar_human_knitting_enthusiast.webp",
+    "name": "Knitting enthusiast"
+   },
+   "arcade_regular": {
+    "src": "ui/avatar_human_arcade_regular.webp",
+    "name": "Arcade regular"
+   },
+   "ballet_dancer": {
+    "src": "ui/avatar_human_ballet_dancer.webp",
+    "name": "Ballet dancer"
+   },
+   "potter": {
+    "src": "ui/avatar_human_potter.webp",
+    "name": "Potter"
+   },
+   "roller_derby_captain": {
+    "src": "ui/avatar_human_roller_derby_captain.webp",
+    "name": "Roller derby captain"
+   },
+   "sculptor": {
+    "src": "ui/avatar_human_sculptor.webp",
+    "name": "Sculptor"
+   },
+   "astronomy_nerd": {
+    "src": "ui/avatar_human_astronomy_nerd.webp",
+    "name": "Astronomy nerd"
+   },
+   "v2_meteorologist": {
+    "name": "Meteorologist",
+    "src": "ui/avatar_human_v2_meteorologist.webp"
+   },
+   "v2_indie_filmmaker": {
+    "name": "Indie filmmaker",
+    "src": "ui/avatar_human_v2_indie_filmmaker.webp"
+   },
+   "v2_retro_computer_collector": {
+    "name": "Retro computer collector",
+    "src": "ui/avatar_human_v2_retro_computer_collector.webp"
+   },
+   "v2_sushi_chef": {
+    "name": "Sushi chef",
+    "src": "ui/avatar_human_v2_sushi_chef.webp"
+   },
+   "v2_ornithologist": {
+    "name": "Ornithologist",
+    "src": "ui/avatar_human_v2_ornithologist.webp"
+   },
+   "v2_watchmaker": {
+    "name": "Watchmaker",
+    "src": "ui/avatar_human_v2_watchmaker.webp"
+   },
+   "v2_emergency_dispatcher": {
+    "name": "Emergency dispatcher",
+    "src": "ui/avatar_human_v2_emergency_dispatcher.webp"
+   },
+   "v2_mushroom_forager": {
+    "name": "Mushroom forager",
+    "src": "ui/avatar_human_v2_mushroom_forager.webp"
+   },
+   "v2_ceramicist": {
+    "name": "Ceramicist",
+    "src": "ui/avatar_human_v2_ceramicist.webp"
+   },
+   "v2_speedrunner": {
+    "name": "Speedrunner",
+    "src": "ui/avatar_human_v2_speedrunner.webp"
+   },
+   "v2_radio_host": {
+    "name": "Radio host",
+    "src": "ui/avatar_human_v2_radio_host.webp"
+   },
+   "v2_climbing_instructor": {
+    "name": "Climbing instructor",
+    "src": "ui/avatar_human_v2_climbing_instructor.webp"
+   },
+   "v2_crossword_setter": {
+    "name": "Crossword setter",
+    "src": "ui/avatar_human_v2_crossword_setter.webp"
+   },
+   "v2_microbiologist": {
+    "name": "Microbiologist",
+    "src": "ui/avatar_human_v2_microbiologist.webp"
+   },
+   "v2_bicycle_mechanic": {
+    "name": "Bicycle mechanic",
+    "src": "ui/avatar_human_v2_bicycle_mechanic.webp"
+   },
+   "v2_diving_instructor": {
+    "name": "Diving instructor",
+    "src": "ui/avatar_human_v2_diving_instructor.webp"
+   },
+   "v2_origami_artist": {
+    "name": "Origami artist",
+    "src": "ui/avatar_human_v2_origami_artist.webp"
+   },
+   "v2_satellite_technician": {
+    "name": "Satellite technician",
+    "src": "ui/avatar_human_v2_satellite_technician.webp"
+   },
+   "v2_broadway_singer": {
+    "name": "Broadway singer",
+    "src": "ui/avatar_human_v2_broadway_singer.webp"
+   },
+   "v2_barista": {
+    "name": "Barista",
+    "src": "ui/avatar_human_v2_barista.webp"
+   },
+   "v2_landscape_architect": {
+    "name": "Landscape architect",
+    "src": "ui/avatar_human_v2_landscape_architect.webp"
+   },
+   "v2_fencer": {
+    "name": "Fencer",
+    "src": "ui/avatar_human_v2_fencer.webp"
+   },
+   "v2_science_teacher": {
+    "name": "Science teacher",
+    "src": "ui/avatar_human_v2_science_teacher.webp"
+   },
+   "v2_bassoonist": {
+    "name": "Bassoonist",
+    "src": "ui/avatar_human_v2_bassoonist.webp"
+   },
+   "v2_sign_painter": {
+    "name": "Sign painter",
+    "src": "ui/avatar_human_v2_sign_painter.webp"
+   },
+   "v2_tattoo_artist": {
+    "name": "Tattoo artist",
+    "src": "ui/avatar_human_v2_tattoo_artist.webp"
+   },
+   "v2_bookbinder": {
+    "name": "Bookbinder",
+    "src": "ui/avatar_human_v2_bookbinder.webp"
+   },
+   "v2_hockey_goalie": {
+    "name": "Hockey goalie",
+    "src": "ui/avatar_human_v2_hockey_goalie.webp"
+   },
+   "v2_puzzle_designer": {
+    "name": "Puzzle designer",
+    "src": "ui/avatar_human_v2_puzzle_designer.webp"
+   },
+   "v2_florist": {
+    "name": "Florist",
+    "src": "ui/avatar_human_v2_florist.webp"
+   },
+   "v2_jazz_drummer": {
+    "name": "Jazz drummer",
+    "src": "ui/avatar_human_v2_jazz_drummer.webp"
+   },
+   "v2_metro_operator": {
+    "name": "Metro operator",
+    "src": "ui/avatar_human_v2_metro_operator.webp"
+   },
+   "v2_costume_historian": {
+    "name": "Costume historian",
+    "src": "ui/avatar_human_v2_costume_historian.webp"
+   },
+   "v2_bird_rescue_volunteer": {
+    "name": "Bird rescue volunteer",
+    "src": "ui/avatar_human_v2_bird_rescue_volunteer.webp"
+   },
+   "v2_audio_engineer": {
+    "name": "Audio engineer",
+    "src": "ui/avatar_human_v2_audio_engineer.webp"
+   },
+   "v2_falconer": {
+    "name": "Falconer",
+    "src": "ui/avatar_human_v2_falconer.webp"
+   },
+   "v2_optician": {
+    "name": "Optician",
+    "src": "ui/avatar_human_v2_optician.webp"
+   },
+   "v2_speedcuber": {
+    "name": "Speedcuber",
+    "src": "ui/avatar_human_v2_speedcuber.webp"
+   },
+   "v2_street_dancer": {
+    "name": "Street dancer",
+    "src": "ui/avatar_human_v2_street_dancer.webp"
+   },
+   "v2_museum_conservator": {
+    "name": "Museum conservator",
+    "src": "ui/avatar_human_v2_museum_conservator.webp"
+   },
+   "v2_kite_maker": {
+    "name": "Kite maker",
+    "src": "ui/avatar_human_v2_kite_maker.webp"
+   },
+   "v2_meteorite_hunter": {
+    "name": "Meteorite hunter",
+    "src": "ui/avatar_human_v2_meteorite_hunter.webp"
+   },
+   "v2_stagehand": {
+    "name": "Stagehand",
+    "src": "ui/avatar_human_v2_stagehand.webp"
+   },
+   "v2_kayak_guide": {
+    "name": "Kayak guide",
+    "src": "ui/avatar_human_v2_kayak_guide.webp"
+   },
+   "v2_model_railway_builder": {
+    "name": "Model railway builder",
+    "src": "ui/avatar_human_v2_model_railway_builder.webp"
+   },
+   "v2_ceremonial_drummer": {
+    "name": "Ceremonial drummer",
+    "src": "ui/avatar_human_v2_ceremonial_drummer.webp"
+   },
+   "v2_field_geologist": {
+    "name": "Field geologist",
+    "src": "ui/avatar_human_v2_field_geologist.webp"
+   },
+   "v2_comic_convention_organizer": {
+    "name": "Comic convention organizer",
+    "src": "ui/avatar_human_v2_comic_convention_organizer.webp"
+   },
+   "v2_pixel_artist": {
+    "name": "Pixel artist",
+    "src": "ui/avatar_human_v2_pixel_artist.webp"
+   },
+   "v2_choir_director": {
+    "name": "Choir director",
+    "src": "ui/avatar_human_v2_choir_director.webp"
+   }
+  },
+  "cat": {
+   "natural_01": {
+    "src": "ui/avatar_cat_natural_01.webp",
+    "name": "Ginger tabby"
+   },
+   "natural_02": {
+    "src": "ui/avatar_cat_natural_02.webp",
+    "name": "Tuxedo shorthair"
+   },
+   "natural_03": {
+    "src": "ui/avatar_cat_natural_03.webp",
+    "name": "Silver classic tabby"
+   },
+   "natural_04": {
+    "src": "ui/avatar_cat_natural_04.webp",
+    "name": "Tiny calico"
+   },
+   "natural_05": {
+    "src": "ui/avatar_cat_natural_05.webp",
+    "name": "Seal-point longhair"
+   },
+   "natural_06": {
+    "src": "ui/avatar_cat_natural_06.webp",
+    "name": "Blue British shorthair"
+   },
+   "natural_07": {
+    "src": "ui/avatar_cat_natural_07.webp",
+    "name": "Fluffy black"
+   },
+   "natural_08": {
+    "src": "ui/avatar_cat_natural_08.webp",
+    "name": "White odd-eyed"
+   },
+   "natural_09": {
+    "src": "ui/avatar_cat_natural_09.webp",
+    "name": "Tortoiseshell"
+   },
+   "natural_10": {
+    "src": "ui/avatar_cat_natural_10.webp",
+    "name": "Cream Maine Coon"
+   },
+   "natural_11": {
+    "src": "ui/avatar_cat_natural_11.webp",
+    "name": "Spotted Bengal"
+   },
+   "natural_12": {
+    "src": "ui/avatar_cat_natural_12.webp",
+    "name": "Brown ticked Abyssinian"
+   },
+   "01": {
+    "src": "ui/avatar_animal_cat.webp",
+    "name": "Cat 1"
+   },
+   "02": {
+    "src": "ui/avatar_animal_cat_family_02.webp",
+    "name": "Cat 2"
+   },
+   "03": {
+    "src": "ui/avatar_animal_cat_family_03.webp",
+    "name": "Cat 3"
+   },
+   "04": {
+    "src": "ui/avatar_animal_cat_family_04.webp",
+    "name": "Cat 4"
+   },
+   "05": {
+    "src": "ui/avatar_animal_cat_family_05.webp",
+    "name": "Cat 5"
+   },
+   "06": {
+    "src": "ui/avatar_animal_cat_family_06.webp",
+    "name": "Cat 6"
+   },
+   "07": {
+    "src": "ui/avatar_animal_cat_family_07.webp",
+    "name": "Cat 7"
+   },
+   "08": {
+    "src": "ui/avatar_animal_cat_family_08.webp",
+    "name": "Cat 8"
+   },
+   "09": {
+    "src": "ui/avatar_animal_cat_family_09.webp",
+    "name": "Cat 9"
+   },
+   "v2_trail_guide": {
+    "name": "Cat trail guide",
+    "src": "ui/avatar_cat_v2_trail_guide.webp"
+   },
+   "v2_alchemist": {
+    "name": "Cat alchemist",
+    "src": "ui/avatar_cat_v2_alchemist.webp"
+   },
+   "v2_mapmaker": {
+    "name": "Cat mapmaker",
+    "src": "ui/avatar_cat_v2_mapmaker.webp"
+   }
+  },
+  "dog": {
+   "natural_01": {
+    "src": "ui/avatar_dog_natural_01.webp",
+    "name": "Golden retriever"
+   },
+   "natural_02": {
+    "src": "ui/avatar_dog_natural_02.webp",
+    "name": "Blue merle collie"
+   },
+   "natural_03": {
+    "src": "ui/avatar_dog_natural_03.webp",
+    "name": "Cream spitz"
+   },
+   "natural_04": {
+    "src": "ui/avatar_dog_natural_04.webp",
+    "name": "Black Labrador"
+   },
+   "natural_05": {
+    "src": "ui/avatar_dog_natural_05.webp",
+    "name": "Fawn pug"
+   },
+   "natural_06": {
+    "src": "ui/avatar_dog_natural_06.webp",
+    "name": "Spotted Dalmatian"
+   },
+   "natural_07": {
+    "src": "ui/avatar_dog_natural_07.webp",
+    "name": "Salt-and-pepper schnauzer"
+   },
+   "natural_08": {
+    "src": "ui/avatar_dog_natural_08.webp",
+    "name": "Tricolour beagle"
+   },
+   "natural_09": {
+    "src": "ui/avatar_dog_natural_09.webp",
+    "name": "Tan rescue mutt with one floppy ear"
+   },
+   "natural_10": {
+    "src": "ui/avatar_dog_natural_10.webp",
+    "name": "Red dachshund"
+   },
+   "natural_11": {
+    "src": "ui/avatar_dog_natural_11.webp",
+    "name": "Silvery poodle"
+   },
+   "natural_12": {
+    "src": "ui/avatar_dog_natural_12.webp",
+    "name": "Shaggy sheepdog"
+   },
+   "01": {
+    "src": "ui/avatar_animal_dog.webp",
+    "name": "Dog 1"
+   },
+   "02": {
+    "src": "ui/avatar_animal_dog_family_02.webp",
+    "name": "Dog 2"
+   },
+   "03": {
+    "src": "ui/avatar_animal_dog_family_03.webp",
+    "name": "Dog 3"
+   },
+   "04": {
+    "src": "ui/avatar_animal_dog_family_04.webp",
+    "name": "Dog 4"
+   },
+   "05": {
+    "src": "ui/avatar_animal_dog_family_05.webp",
+    "name": "Dog 5"
+   },
+   "06": {
+    "src": "ui/avatar_animal_dog_family_06.webp",
+    "name": "Dog 6"
+   },
+   "07": {
+    "src": "ui/avatar_animal_dog_family_07.webp",
+    "name": "Dog 7"
+   },
+   "08": {
+    "src": "ui/avatar_animal_dog_family_08.webp",
+    "name": "Dog 8"
+   },
+   "09": {
+    "src": "ui/avatar_animal_dog_family_09.webp",
+    "name": "Dog 9"
+   },
+   "v2_trail_guide": {
+    "name": "Dog trail guide",
+    "src": "ui/avatar_dog_v2_trail_guide.webp"
+   },
+   "v2_alchemist": {
+    "name": "Dog alchemist",
+    "src": "ui/avatar_dog_v2_alchemist.webp"
+   },
+   "v2_mapmaker": {
+    "name": "Dog mapmaker",
+    "src": "ui/avatar_dog_v2_mapmaker.webp"
+   }
+  },
+  "ferret": {
+   "natural_01": {
+    "src": "ui/avatar_ferret_natural_01.webp",
+    "name": "Dark sable"
+   },
+   "natural_02": {
+    "src": "ui/avatar_ferret_natural_02.webp",
+    "name": "Champagne"
+   },
+   "natural_03": {
+    "src": "ui/avatar_ferret_natural_03.webp",
+    "name": "Cinnamon"
+   },
+   "natural_04": {
+    "src": "ui/avatar_ferret_natural_04.webp",
+    "name": "Albino white"
+   },
+   "natural_05": {
+    "src": "ui/avatar_ferret_natural_05.webp",
+    "name": "Black sable"
+   },
+   "natural_06": {
+    "src": "ui/avatar_ferret_natural_06.webp",
+    "name": "Silver mitt"
+   },
+   "natural_07": {
+    "src": "ui/avatar_ferret_natural_07.webp",
+    "name": "Chocolate"
+   },
+   "natural_08": {
+    "src": "ui/avatar_ferret_natural_08.webp",
+    "name": "Sandy"
+   },
+   "natural_09": {
+    "src": "ui/avatar_ferret_natural_09.webp",
+    "name": "White bib sable"
+   },
+   "natural_10": {
+    "src": "ui/avatar_ferret_natural_10.webp",
+    "name": "Dark-eyed white"
+   },
+   "natural_11": {
+    "src": "ui/avatar_ferret_natural_11.webp",
+    "name": "Roan"
+   },
+   "natural_12": {
+    "src": "ui/avatar_ferret_natural_12.webp",
+    "name": "Panda blaze"
+   },
+   "01": {
+    "src": "ui/avatar_animal_ferret.webp",
+    "name": "Ferret 1"
+   },
+   "02": {
+    "src": "ui/avatar_animal_ferret_family_02.webp",
+    "name": "Ferret 2"
+   },
+   "03": {
+    "src": "ui/avatar_animal_ferret_family_03.webp",
+    "name": "Ferret 3"
+   },
+   "04": {
+    "src": "ui/avatar_animal_ferret_family_04.webp",
+    "name": "Ferret 4"
+   },
+   "05": {
+    "src": "ui/avatar_animal_ferret_family_05.webp",
+    "name": "Ferret 5"
+   },
+   "06": {
+    "src": "ui/avatar_animal_ferret_family_06.webp",
+    "name": "Ferret 6"
+   },
+   "07": {
+    "src": "ui/avatar_animal_ferret_family_07.webp",
+    "name": "Ferret 7"
+   },
+   "08": {
+    "src": "ui/avatar_animal_ferret_family_08.webp",
+    "name": "Ferret 8"
+   },
+   "09": {
+    "src": "ui/avatar_animal_ferret_family_09.webp",
+    "name": "Ferret 9"
+   },
+   "v2_trail_guide": {
+    "name": "Ferret trail guide",
+    "src": "ui/avatar_ferret_v2_trail_guide.webp"
+   },
+   "v2_alchemist": {
+    "name": "Ferret alchemist",
+    "src": "ui/avatar_ferret_v2_alchemist.webp"
+   },
+   "v2_mapmaker": {
+    "name": "Ferret mapmaker",
+    "src": "ui/avatar_ferret_v2_mapmaker.webp"
+   }
+  },
+  "rat": {
+   "natural_01": {
+    "src": "ui/avatar_rat_natural_01.webp",
+    "name": "Black hooded"
+   },
+   "natural_02": {
+    "src": "ui/avatar_rat_natural_02.webp",
+    "name": "Cinnamon agouti"
+   },
+   "natural_03": {
+    "src": "ui/avatar_rat_natural_03.webp",
+    "name": "Cream dumbo"
+   },
+   "natural_04": {
+    "src": "ui/avatar_rat_natural_04.webp",
+    "name": "Blue-grey"
+   },
+   "natural_05": {
+    "src": "ui/avatar_rat_natural_05.webp",
+    "name": "White pink-eyed"
+   },
+   "natural_06": {
+    "src": "ui/avatar_rat_natural_06.webp",
+    "name": "Fawn"
+   },
+   "natural_07": {
+    "src": "ui/avatar_rat_natural_07.webp",
+    "name": "Curly rex"
+   },
+   "natural_08": {
+    "src": "ui/avatar_rat_natural_08.webp",
+    "name": "Black berkshire"
+   },
+   "natural_09": {
+    "src": "ui/avatar_rat_natural_09.webp",
+    "name": "Silver agouti"
+   },
+   "natural_10": {
+    "src": "ui/avatar_rat_natural_10.webp",
+    "name": "Chocolate hooded"
+   },
+   "natural_11": {
+    "src": "ui/avatar_rat_natural_11.webp",
+    "name": "Mink"
+   },
+   "natural_12": {
+    "src": "ui/avatar_rat_natural_12.webp",
+    "name": "Champagne capped"
+   },
+   "01": {
+    "src": "ui/avatar_animal_rat.webp",
+    "name": "Rat 1"
+   },
+   "02": {
+    "src": "ui/avatar_animal_rat_family_02.webp",
+    "name": "Rat 2"
+   },
+   "03": {
+    "src": "ui/avatar_animal_rat_family_03.webp",
+    "name": "Rat 3"
+   },
+   "04": {
+    "src": "ui/avatar_animal_rat_family_04.webp",
+    "name": "Rat 4"
+   },
+   "05": {
+    "src": "ui/avatar_animal_rat_family_05.webp",
+    "name": "Rat 5"
+   },
+   "06": {
+    "src": "ui/avatar_animal_rat_family_06.webp",
+    "name": "Rat 6"
+   },
+   "07": {
+    "src": "ui/avatar_animal_rat_family_07.webp",
+    "name": "Rat 7"
+   },
+   "08": {
+    "src": "ui/avatar_animal_rat_family_08.webp",
+    "name": "Rat 8"
+   },
+   "09": {
+    "src": "ui/avatar_animal_rat_family_09.webp",
+    "name": "Rat 9"
+   },
+   "v2_trail_guide": {
+    "name": "Rat trail guide",
+    "src": "ui/avatar_rat_v2_trail_guide.webp"
+   },
+   "v2_alchemist": {
+    "name": "Rat alchemist",
+    "src": "ui/avatar_rat_v2_alchemist.webp"
+   },
+   "v2_mapmaker": {
+    "name": "Rat mapmaker",
+    "src": "ui/avatar_rat_v2_mapmaker.webp"
+   }
+  },
+  "rabbit": {
+   "natural_01": {
+    "src": "ui/avatar_rabbit_natural_01.webp",
+    "name": "Black mini lop"
+   },
+   "natural_02": {
+    "src": "ui/avatar_rabbit_natural_02.webp",
+    "name": "Cream lionhead"
+   },
+   "natural_03": {
+    "src": "ui/avatar_rabbit_natural_03.webp",
+    "name": "Chocolate rex"
+   },
+   "natural_04": {
+    "src": "ui/avatar_rabbit_natural_04.webp",
+    "name": "Spotted English"
+   },
+   "natural_05": {
+    "src": "ui/avatar_rabbit_natural_05.webp",
+    "name": "Blue-grey dwarf"
+   },
+   "natural_06": {
+    "src": "ui/avatar_rabbit_natural_06.webp",
+    "name": "Ginger lop"
+   },
+   "natural_07": {
+    "src": "ui/avatar_rabbit_natural_07.webp",
+    "name": "Himalayan"
+   },
+   "natural_08": {
+    "src": "ui/avatar_rabbit_natural_08.webp",
+    "name": "Dutch black and white"
+   },
+   "natural_09": {
+    "src": "ui/avatar_rabbit_natural_09.webp",
+    "name": "Chinchilla grey"
+   },
+   "natural_10": {
+    "src": "ui/avatar_rabbit_natural_10.webp",
+    "name": "Fluffy white angora"
+   },
+   "natural_11": {
+    "src": "ui/avatar_rabbit_natural_11.webp",
+    "name": "Sandy Flemish"
+   },
+   "natural_12": {
+    "src": "ui/avatar_rabbit_natural_12.webp",
+    "name": "Tortoiseshell"
+   },
+   "01": {
+    "src": "ui/avatar_animal_rabbit.webp",
+    "name": "Rabbit 1"
+   },
+   "02": {
+    "src": "ui/avatar_animal_rabbit_family_02.webp",
+    "name": "Rabbit 2"
+   },
+   "03": {
+    "src": "ui/avatar_animal_rabbit_family_03.webp",
+    "name": "Rabbit 3"
+   },
+   "04": {
+    "src": "ui/avatar_animal_rabbit_family_04.webp",
+    "name": "Rabbit 4"
+   },
+   "05": {
+    "src": "ui/avatar_animal_rabbit_family_05.webp",
+    "name": "Rabbit 5"
+   },
+   "06": {
+    "src": "ui/avatar_animal_rabbit_family_06.webp",
+    "name": "Rabbit 6"
+   },
+   "07": {
+    "src": "ui/avatar_animal_rabbit_family_07.webp",
+    "name": "Rabbit 7"
+   },
+   "08": {
+    "src": "ui/avatar_animal_rabbit_family_08.webp",
+    "name": "Rabbit 8"
+   },
+   "09": {
+    "src": "ui/avatar_animal_rabbit_family_09.webp",
+    "name": "Rabbit 9"
+   },
+   "v2_trail_guide": {
+    "name": "Rabbit trail guide",
+    "src": "ui/avatar_rabbit_v2_trail_guide.webp"
+   },
+   "v2_alchemist": {
+    "name": "Rabbit alchemist",
+    "src": "ui/avatar_rabbit_v2_alchemist.webp"
+   },
+   "v2_mapmaker": {
+    "name": "Rabbit mapmaker",
+    "src": "ui/avatar_rabbit_v2_mapmaker.webp"
+   }
+  },
+  "parrot": {
+   "natural_01": {
+    "src": "ui/avatar_parrot_natural_01.webp",
+    "name": "Emerald budgie"
+   },
+   "natural_02": {
+    "src": "ui/avatar_parrot_natural_02.webp",
+    "name": "Blue budgie"
+   },
+   "natural_03": {
+    "src": "ui/avatar_parrot_natural_03.webp",
+    "name": "Rosy peach-faced lovebird"
+   },
+   "natural_04": {
+    "src": "ui/avatar_parrot_natural_04.webp",
+    "name": "Yellow cockatiel"
+   },
+   "natural_05": {
+    "src": "ui/avatar_parrot_natural_05.webp",
+    "name": "Grey parrot"
+   },
+   "natural_06": {
+    "src": "ui/avatar_parrot_natural_06.webp",
+    "name": "Scarlet macaw"
+   },
+   "natural_07": {
+    "src": "ui/avatar_parrot_natural_07.webp",
+    "name": "Blue gold macaw"
+   },
+   "natural_08": {
+    "src": "ui/avatar_parrot_natural_08.webp",
+    "name": "Green-cheek conure"
+   },
+   "natural_09": {
+    "src": "ui/avatar_parrot_natural_09.webp",
+    "name": "Sulphur crested cockatoo"
+   },
+   "natural_10": {
+    "src": "ui/avatar_parrot_natural_10.webp",
+    "name": "Salmon galah"
+   },
+   "natural_11": {
+    "src": "ui/avatar_parrot_natural_11.webp",
+    "name": "Rainbow lorikeet"
+   },
+   "natural_12": {
+    "src": "ui/avatar_parrot_natural_12.webp",
+    "name": "Deep blue ringneck"
+   },
+   "01": {
+    "src": "ui/avatar_animal_parrot.webp",
+    "name": "Parrot 1"
+   },
+   "02": {
+    "src": "ui/avatar_animal_parrot_family_02.webp",
+    "name": "Parrot 2"
+   },
+   "03": {
+    "src": "ui/avatar_animal_parrot_family_03.webp",
+    "name": "Parrot 3"
+   },
+   "04": {
+    "src": "ui/avatar_animal_parrot_family_04.webp",
+    "name": "Parrot 4"
+   },
+   "05": {
+    "src": "ui/avatar_animal_parrot_family_05.webp",
+    "name": "Parrot 5"
+   },
+   "06": {
+    "src": "ui/avatar_animal_parrot_family_06.webp",
+    "name": "Parrot 6"
+   },
+   "07": {
+    "src": "ui/avatar_animal_parrot_family_07.webp",
+    "name": "Parrot 7"
+   },
+   "08": {
+    "src": "ui/avatar_animal_parrot_family_08.webp",
+    "name": "Parrot 8"
+   },
+   "09": {
+    "src": "ui/avatar_animal_parrot_family_09.webp",
+    "name": "Parrot 9"
+   },
+   "v2_trail_guide": {
+    "name": "Parrot trail guide",
+    "src": "ui/avatar_parrot_v2_trail_guide.webp"
+   },
+   "v2_alchemist": {
+    "name": "Parrot alchemist",
+    "src": "ui/avatar_parrot_v2_alchemist.webp"
+   },
+   "v2_mapmaker": {
+    "name": "Parrot mapmaker",
+    "src": "ui/avatar_parrot_v2_mapmaker.webp"
+   }
+  },
+  "goat": {
+   "natural_01": {
+    "src": "ui/avatar_goat_natural_01.webp",
+    "name": "White kid"
+   },
+   "natural_02": {
+    "src": "ui/avatar_goat_natural_02.webp",
+    "name": "Chocolate lop-eared Nubian"
+   },
+   "natural_03": {
+    "src": "ui/avatar_goat_natural_03.webp",
+    "name": "Silver shaggy"
+   },
+   "natural_04": {
+    "src": "ui/avatar_goat_natural_04.webp",
+    "name": "Black Alpine"
+   },
+   "natural_05": {
+    "src": "ui/avatar_goat_natural_05.webp",
+    "name": "Tan dwarf"
+   },
+   "natural_06": {
+    "src": "ui/avatar_goat_natural_06.webp",
+    "name": "Cream hornless"
+   },
+   "natural_07": {
+    "src": "ui/avatar_goat_natural_07.webp",
+    "name": "Tricolour spotted"
+   },
+   "natural_08": {
+    "src": "ui/avatar_goat_natural_08.webp",
+    "name": "Ginger with white blaze"
+   },
+   "natural_09": {
+    "src": "ui/avatar_goat_natural_09.webp",
+    "name": "Dark brown bearded"
+   },
+   "natural_10": {
+    "src": "ui/avatar_goat_natural_10.webp",
+    "name": "Grey speckled kid"
+   },
+   "natural_11": {
+    "src": "ui/avatar_goat_natural_11.webp",
+    "name": "Long-haired angora"
+   },
+   "natural_12": {
+    "src": "ui/avatar_goat_natural_12.webp",
+    "name": "Tawny spiral-horned"
+   },
+   "01": {
+    "src": "ui/avatar_animal_goat.webp",
+    "name": "Goat 1"
+   },
+   "02": {
+    "src": "ui/avatar_animal_goat_family_02.webp",
+    "name": "Goat 2"
+   },
+   "03": {
+    "src": "ui/avatar_animal_goat_family_03.webp",
+    "name": "Goat 3"
+   },
+   "04": {
+    "src": "ui/avatar_animal_goat_family_04.webp",
+    "name": "Goat 4"
+   },
+   "05": {
+    "src": "ui/avatar_animal_goat_family_05.webp",
+    "name": "Goat 5"
+   },
+   "06": {
+    "src": "ui/avatar_animal_goat_family_06.webp",
+    "name": "Goat 6"
+   },
+   "07": {
+    "src": "ui/avatar_animal_goat_family_07.webp",
+    "name": "Goat 7"
+   },
+   "08": {
+    "src": "ui/avatar_animal_goat_family_08.webp",
+    "name": "Goat 8"
+   },
+   "09": {
+    "src": "ui/avatar_animal_goat_family_09.webp",
+    "name": "Goat 9"
+   },
+   "v2_trail_guide": {
+    "name": "Goat trail guide",
+    "src": "ui/avatar_goat_v2_trail_guide.webp"
+   },
+   "v2_alchemist": {
+    "name": "Goat alchemist",
+    "src": "ui/avatar_goat_v2_alchemist.webp"
+   },
+   "v2_mapmaker": {
+    "name": "Goat mapmaker",
+    "src": "ui/avatar_goat_v2_mapmaker.webp"
+   }
+  },
+  "pig": {
+   "natural_01": {
+    "src": "ui/avatar_pig_natural_01.webp",
+    "name": "Pink piglet"
+   },
+   "natural_02": {
+    "src": "ui/avatar_pig_natural_02.webp",
+    "name": "Black potbelly"
+   },
+   "natural_03": {
+    "src": "ui/avatar_pig_natural_03.webp",
+    "name": "Ginger curly Mangalica"
+   },
+   "natural_04": {
+    "src": "ui/avatar_pig_natural_04.webp",
+    "name": "Black and white spotted"
+   },
+   "natural_05": {
+    "src": "ui/avatar_pig_natural_05.webp",
+    "name": "Tan Tamworth"
+   },
+   "natural_06": {
+    "src": "ui/avatar_pig_natural_06.webp",
+    "name": "White floppy ears"
+   },
+   "natural_07": {
+    "src": "ui/avatar_pig_natural_07.webp",
+    "name": "Charcoal miniature"
+   },
+   "natural_08": {
+    "src": "ui/avatar_pig_natural_08.webp",
+    "name": "Red spotted kunekune"
+   },
+   "natural_09": {
+    "src": "ui/avatar_pig_natural_09.webp",
+    "name": "Pale grey"
+   },
+   "natural_10": {
+    "src": "ui/avatar_pig_natural_10.webp",
+    "name": "Belted black and white"
+   },
+   "natural_11": {
+    "src": "ui/avatar_pig_natural_11.webp",
+    "name": "Golden bristled"
+   },
+   "natural_12": {
+    "src": "ui/avatar_pig_natural_12.webp",
+    "name": "Black piglet pink snout"
+   },
+   "01": {
+    "src": "ui/avatar_animal_pig.webp",
+    "name": "Pig 1"
+   },
+   "02": {
+    "src": "ui/avatar_animal_pig_family_02.webp",
+    "name": "Pig 2"
+   },
+   "03": {
+    "src": "ui/avatar_animal_pig_family_03.webp",
+    "name": "Pig 3"
+   },
+   "04": {
+    "src": "ui/avatar_animal_pig_family_04.webp",
+    "name": "Pig 4"
+   },
+   "05": {
+    "src": "ui/avatar_animal_pig_family_05.webp",
+    "name": "Pig 5"
+   },
+   "06": {
+    "src": "ui/avatar_animal_pig_family_06.webp",
+    "name": "Pig 6"
+   },
+   "07": {
+    "src": "ui/avatar_animal_pig_family_07.webp",
+    "name": "Pig 7"
+   },
+   "08": {
+    "src": "ui/avatar_animal_pig_family_08.webp",
+    "name": "Pig 8"
+   },
+   "09": {
+    "src": "ui/avatar_animal_pig_family_09.webp",
+    "name": "Pig 9"
+   },
+   "v2_trail_guide": {
+    "name": "Pig trail guide",
+    "src": "ui/avatar_pig_v2_trail_guide.webp"
+   },
+   "v2_alchemist": {
+    "name": "Pig alchemist",
+    "src": "ui/avatar_pig_v2_alchemist.webp"
+   },
+   "v2_mapmaker": {
+    "name": "Pig mapmaker",
+    "src": "ui/avatar_pig_v2_mapmaker.webp"
+   }
+  },
+  "lizard": {
+   "natural_01": {
+    "src": "ui/avatar_lizard_natural_01.webp",
+    "name": "Amber leopard gecko"
+   },
+   "natural_02": {
+    "src": "ui/avatar_lizard_natural_02.webp",
+    "name": "Green anole"
+   },
+   "natural_03": {
+    "src": "ui/avatar_lizard_natural_03.webp",
+    "name": "Blue-tongued skink"
+   },
+   "natural_04": {
+    "src": "ui/avatar_lizard_natural_04.webp",
+    "name": "Sand bearded dragon"
+   },
+   "natural_05": {
+    "src": "ui/avatar_lizard_natural_05.webp",
+    "name": "Orange crested gecko"
+   },
+   "natural_06": {
+    "src": "ui/avatar_lizard_natural_06.webp",
+    "name": "Veiled chameleon"
+   },
+   "natural_07": {
+    "src": "ui/avatar_lizard_natural_07.webp",
+    "name": "Emerald day gecko"
+   },
+   "natural_08": {
+    "src": "ui/avatar_lizard_natural_08.webp",
+    "name": "Spiny uromastyx"
+   },
+   "natural_09": {
+    "src": "ui/avatar_lizard_natural_09.webp",
+    "name": "Black-and-white tegu"
+   },
+   "natural_10": {
+    "src": "ui/avatar_lizard_natural_10.webp",
+    "name": "Brown anole"
+   },
+   "natural_11": {
+    "src": "ui/avatar_lizard_natural_11.webp",
+    "name": "Red bearded dragon"
+   },
+   "natural_12": {
+    "src": "ui/avatar_lizard_natural_12.webp",
+    "name": "Blue panther chameleon"
+   },
+   "01": {
+    "src": "ui/avatar_animal_lizard.webp",
+    "name": "Lizard 1"
+   },
+   "02": {
+    "src": "ui/avatar_animal_lizard_family_02.webp",
+    "name": "Lizard 2"
+   },
+   "03": {
+    "src": "ui/avatar_animal_lizard_family_03.webp",
+    "name": "Lizard 3"
+   },
+   "04": {
+    "src": "ui/avatar_animal_lizard_family_04.webp",
+    "name": "Lizard 4"
+   },
+   "05": {
+    "src": "ui/avatar_animal_lizard_family_05.webp",
+    "name": "Lizard 5"
+   },
+   "06": {
+    "src": "ui/avatar_animal_lizard_family_06.webp",
+    "name": "Lizard 6"
+   },
+   "07": {
+    "src": "ui/avatar_animal_lizard_family_07.webp",
+    "name": "Lizard 7"
+   },
+   "08": {
+    "src": "ui/avatar_animal_lizard_family_08.webp",
+    "name": "Lizard 8"
+   },
+   "09": {
+    "src": "ui/avatar_animal_lizard_family_09.webp",
+    "name": "Lizard 9"
+   },
+   "v2_trail_guide": {
+    "name": "Lizard trail guide",
+    "src": "ui/avatar_lizard_v2_trail_guide.webp"
+   },
+   "v2_alchemist": {
+    "name": "Lizard alchemist",
+    "src": "ui/avatar_lizard_v2_alchemist.webp"
+   },
+   "v2_mapmaker": {
+    "name": "Lizard mapmaker",
+    "src": "ui/avatar_lizard_v2_mapmaker.webp"
+   }
+  },
+  "raccoon": {
+   "natural_01": {
+    "src": "ui/avatar_raccoon_natural_01.webp",
+    "name": "Silver grey classic mask"
+   },
+   "natural_02": {
+    "src": "ui/avatar_raccoon_natural_02.webp",
+    "name": "Tawny brown with wide mask"
+   },
+   "natural_03": {
+    "src": "ui/avatar_raccoon_natural_03.webp",
+    "name": "Ivory leucistic"
+   },
+   "natural_04": {
+    "src": "ui/avatar_raccoon_natural_04.webp",
+    "name": "Smoky charcoal"
+   },
+   "natural_05": {
+    "src": "ui/avatar_raccoon_natural_05.webp",
+    "name": "Cinnamon"
+   },
+   "natural_06": {
+    "src": "ui/avatar_raccoon_natural_06.webp",
+    "name": "Grizzled silver elder"
+   },
+   "natural_07": {
+    "src": "ui/avatar_raccoon_natural_07.webp",
+    "name": "Fluffy dusky kit"
+   },
+   "natural_08": {
+    "src": "ui/avatar_raccoon_natural_08.webp",
+    "name": "Warm russet"
+   },
+   "natural_09": {
+    "src": "ui/avatar_raccoon_natural_09.webp",
+    "name": "Pale blonde"
+   },
+   "natural_10": {
+    "src": "ui/avatar_raccoon_natural_10.webp",
+    "name": "Dark chocolate"
+   },
+   "natural_11": {
+    "src": "ui/avatar_raccoon_natural_11.webp",
+    "name": "Salt and pepper"
+   },
+   "natural_12": {
+    "src": "ui/avatar_raccoon_natural_12.webp",
+    "name": "Grey with asymmetric mask"
+   },
+   "raccoon_explorer": {
+    "src": "ui/avatar_animal_raccoon_explorer.webp",
+    "name": "Raccoon explorer"
+   },
+   "raccoon_tinkerer": {
+    "src": "ui/avatar_animal_raccoon_tinkerer.webp",
+    "name": "Raccoon tinkerer"
+   },
+   "red_scarf_raccoon": {
+    "src": "ui/avatar_animal_red_scarf_raccoon.webp",
+    "name": "Red-scarf raccoon"
+   },
+   "raincoat_raccoon": {
+    "src": "ui/avatar_animal_raincoat_raccoon.webp",
+    "name": "Raincoat raccoon"
+   },
+   "v2_trail_guide": {
+    "name": "Raccoon trail guide",
+    "src": "ui/avatar_raccoon_v2_trail_guide.webp"
+   },
+   "v2_alchemist": {
+    "name": "Raccoon alchemist",
+    "src": "ui/avatar_raccoon_v2_alchemist.webp"
+   },
+   "v2_mapmaker": {
+    "name": "Raccoon mapmaker",
+    "src": "ui/avatar_raccoon_v2_mapmaker.webp"
+   },
+   "v2_detective": {
+    "name": "Raccoon detective",
+    "src": "ui/avatar_raccoon_v2_detective.webp"
+   },
+   "v2_astronomer": {
+    "name": "Raccoon astronomer",
+    "src": "ui/avatar_raccoon_v2_astronomer.webp"
+   },
+   "v2_gardener": {
+    "name": "Raccoon gardener",
+    "src": "ui/avatar_raccoon_v2_gardener.webp"
+   },
+   "v2_courier": {
+    "name": "Raccoon courier",
+    "src": "ui/avatar_raccoon_v2_courier.webp"
+   },
+   "v2_clockmaker": {
+    "name": "Raccoon clockmaker",
+    "src": "ui/avatar_raccoon_v2_clockmaker.webp"
+   }
+  },
+  "boar": {
+   "natural_01": {
+    "src": "ui/avatar_boar_natural_01.webp",
+    "name": "Striped piglet"
+   },
+   "natural_02": {
+    "src": "ui/avatar_boar_natural_02.webp",
+    "name": "Cinnamon sow"
+   },
+   "natural_03": {
+    "src": "ui/avatar_boar_natural_03.webp",
+    "name": "Charcoal tusked adult"
+   },
+   "natural_04": {
+    "src": "ui/avatar_boar_natural_04.webp",
+    "name": "Golden bristled juvenile"
+   },
+   "natural_05": {
+    "src": "ui/avatar_boar_natural_05.webp",
+    "name": "Muddy brown"
+   },
+   "natural_06": {
+    "src": "ui/avatar_boar_natural_06.webp",
+    "name": "Frosty grey"
+   },
+   "natural_07": {
+    "src": "ui/avatar_boar_natural_07.webp",
+    "name": "Rusty black"
+   },
+   "natural_08": {
+    "src": "ui/avatar_boar_natural_08.webp",
+    "name": "Silver snouted elder"
+   },
+   "natural_09": {
+    "src": "ui/avatar_boar_natural_09.webp",
+    "name": "Chocolate"
+   },
+   "natural_10": {
+    "src": "ui/avatar_boar_natural_10.webp",
+    "name": "Tawny"
+   },
+   "natural_11": {
+    "src": "ui/avatar_boar_natural_11.webp",
+    "name": "Dark grizzle"
+   },
+   "natural_12": {
+    "src": "ui/avatar_boar_natural_12.webp",
+    "name": "Pale sandy"
+   },
+   "boar": {
+    "src": "ui/avatar_animal_boar.webp",
+    "name": "Boar"
+   },
+   "v2_trail_guide": {
+    "name": "Boar trail guide",
+    "src": "ui/avatar_boar_v2_trail_guide.webp"
+   },
+   "v2_alchemist": {
+    "name": "Boar alchemist",
+    "src": "ui/avatar_boar_v2_alchemist.webp"
+   },
+   "v2_mapmaker": {
+    "name": "Boar mapmaker",
+    "src": "ui/avatar_boar_v2_mapmaker.webp"
+   },
+   "v2_detective": {
+    "name": "Boar detective",
+    "src": "ui/avatar_boar_v2_detective.webp"
+   },
+   "v2_astronomer": {
+    "name": "Boar astronomer",
+    "src": "ui/avatar_boar_v2_astronomer.webp"
+   },
+   "v2_gardener": {
+    "name": "Boar gardener",
+    "src": "ui/avatar_boar_v2_gardener.webp"
+   },
+   "v2_courier": {
+    "name": "Boar courier",
+    "src": "ui/avatar_boar_v2_courier.webp"
+   },
+   "v2_clockmaker": {
+    "name": "Boar clockmaker",
+    "src": "ui/avatar_boar_v2_clockmaker.webp"
+   },
+   "v2_bard": {
+    "name": "Boar bard",
+    "src": "ui/avatar_boar_v2_bard.webp"
+   },
+   "v2_sailor": {
+    "name": "Boar sailor",
+    "src": "ui/avatar_boar_v2_sailor.webp"
+   },
+   "v2_scholar": {
+    "name": "Boar scholar",
+    "src": "ui/avatar_boar_v2_scholar.webp"
+   }
+  },
+  "chimpanzee": {
+   "natural_01": {
+    "src": "ui/avatar_chimpanzee_natural_01.webp",
+    "name": "Round-eared dark juvenile"
+   },
+   "natural_02": {
+    "src": "ui/avatar_chimpanzee_natural_02.webp",
+    "name": "Silver-chinned elder"
+   },
+   "natural_03": {
+    "src": "ui/avatar_chimpanzee_natural_03.webp",
+    "name": "Brown juvenile"
+   },
+   "natural_04": {
+    "src": "ui/avatar_chimpanzee_natural_04.webp",
+    "name": "Black with pale freckles"
+   },
+   "natural_05": {
+    "src": "ui/avatar_chimpanzee_natural_05.webp",
+    "name": "Charcoal with wide ears"
+   },
+   "natural_06": {
+    "src": "ui/avatar_chimpanzee_natural_06.webp",
+    "name": "Brown with small ears"
+   },
+   "natural_07": {
+    "src": "ui/avatar_chimpanzee_natural_07.webp",
+    "name": "Black with silver temple tufts"
+   },
+   "natural_08": {
+    "src": "ui/avatar_chimpanzee_natural_08.webp",
+    "name": "Warm brown infant"
+   },
+   "natural_09": {
+    "src": "ui/avatar_chimpanzee_natural_09.webp",
+    "name": "Black with rounded muzzle"
+   },
+   "natural_10": {
+    "src": "ui/avatar_chimpanzee_natural_10.webp",
+    "name": "Dark brown with white chin"
+   },
+   "natural_11": {
+    "src": "ui/avatar_chimpanzee_natural_11.webp",
+    "name": "Grey-browed elder"
+   },
+   "natural_12": {
+    "src": "ui/avatar_chimpanzee_natural_12.webp",
+    "name": "Black short-coated young adult"
+   },
+   "chimpanzee": {
+    "src": "ui/avatar_animal_chimpanzee.webp",
+    "name": "Chimpanzee"
+   },
+   "v2_trail_guide": {
+    "name": "Chimpanzee trail guide",
+    "src": "ui/avatar_chimpanzee_v2_trail_guide.webp"
+   },
+   "v2_alchemist": {
+    "name": "Chimpanzee alchemist",
+    "src": "ui/avatar_chimpanzee_v2_alchemist.webp"
+   },
+   "v2_mapmaker": {
+    "name": "Chimpanzee mapmaker",
+    "src": "ui/avatar_chimpanzee_v2_mapmaker.webp"
+   },
+   "v2_detective": {
+    "name": "Chimpanzee detective",
+    "src": "ui/avatar_chimpanzee_v2_detective.webp"
+   },
+   "v2_astronomer": {
+    "name": "Chimpanzee astronomer",
+    "src": "ui/avatar_chimpanzee_v2_astronomer.webp"
+   },
+   "v2_gardener": {
+    "name": "Chimpanzee gardener",
+    "src": "ui/avatar_chimpanzee_v2_gardener.webp"
+   },
+   "v2_courier": {
+    "name": "Chimpanzee courier",
+    "src": "ui/avatar_chimpanzee_v2_courier.webp"
+   },
+   "v2_clockmaker": {
+    "name": "Chimpanzee clockmaker",
+    "src": "ui/avatar_chimpanzee_v2_clockmaker.webp"
+   },
+   "v2_bard": {
+    "name": "Chimpanzee bard",
+    "src": "ui/avatar_chimpanzee_v2_bard.webp"
+   },
+   "v2_sailor": {
+    "name": "Chimpanzee sailor",
+    "src": "ui/avatar_chimpanzee_v2_sailor.webp"
+   },
+   "v2_scholar": {
+    "name": "Chimpanzee scholar",
+    "src": "ui/avatar_chimpanzee_v2_scholar.webp"
+   }
+  },
+  "wolf": {
+   "natural_01": {
+    "src": "ui/avatar_wolf_natural_01.webp",
+    "name": "Timber grey"
+   },
+   "natural_02": {
+    "src": "ui/avatar_wolf_natural_02.webp",
+    "name": "White Arctic"
+   },
+   "natural_03": {
+    "src": "ui/avatar_wolf_natural_03.webp",
+    "name": "Charcoal black"
+   },
+   "natural_04": {
+    "src": "ui/avatar_wolf_natural_04.webp",
+    "name": "Tawny"
+   },
+   "natural_05": {
+    "src": "ui/avatar_wolf_natural_05.webp",
+    "name": "Silvery grizzled"
+   },
+   "natural_06": {
+    "src": "ui/avatar_wolf_natural_06.webp",
+    "name": "Russet"
+   },
+   "natural_07": {
+    "src": "ui/avatar_wolf_natural_07.webp",
+    "name": "Golden grey"
+   },
+   "natural_08": {
+    "src": "ui/avatar_wolf_natural_08.webp",
+    "name": "Dark-faced grey"
+   },
+   "natural_09": {
+    "src": "ui/avatar_wolf_natural_09.webp",
+    "name": "Sandy juvenile"
+   },
+   "natural_10": {
+    "src": "ui/avatar_wolf_natural_10.webp",
+    "name": "Peppered silver"
+   },
+   "natural_11": {
+    "src": "ui/avatar_wolf_natural_11.webp",
+    "name": "Smoky brown"
+   },
+   "natural_12": {
+    "src": "ui/avatar_wolf_natural_12.webp",
+    "name": "Cream Arctic"
+   },
+   "wolf": {
+    "src": "ui/avatar_animal_wolf.webp",
+    "name": "Wolf"
+   },
+   "v2_trail_guide": {
+    "name": "Wolf trail guide",
+    "src": "ui/avatar_wolf_v2_trail_guide.webp"
+   },
+   "v2_alchemist": {
+    "name": "Wolf alchemist",
+    "src": "ui/avatar_wolf_v2_alchemist.webp"
+   },
+   "v2_mapmaker": {
+    "name": "Wolf mapmaker",
+    "src": "ui/avatar_wolf_v2_mapmaker.webp"
+   },
+   "v2_detective": {
+    "name": "Wolf detective",
+    "src": "ui/avatar_wolf_v2_detective.webp"
+   },
+   "v2_astronomer": {
+    "name": "Wolf astronomer",
+    "src": "ui/avatar_wolf_v2_astronomer.webp"
+   },
+   "v2_gardener": {
+    "name": "Wolf gardener",
+    "src": "ui/avatar_wolf_v2_gardener.webp"
+   },
+   "v2_courier": {
+    "name": "Wolf courier",
+    "src": "ui/avatar_wolf_v2_courier.webp"
+   },
+   "v2_clockmaker": {
+    "name": "Wolf clockmaker",
+    "src": "ui/avatar_wolf_v2_clockmaker.webp"
+   },
+   "v2_bard": {
+    "name": "Wolf bard",
+    "src": "ui/avatar_wolf_v2_bard.webp"
+   },
+   "v2_sailor": {
+    "name": "Wolf sailor",
+    "src": "ui/avatar_wolf_v2_sailor.webp"
+   },
+   "v2_scholar": {
+    "name": "Wolf scholar",
+    "src": "ui/avatar_wolf_v2_scholar.webp"
+   }
+  },
+  "horse": {
+   "natural_01": {
+    "src": "ui/avatar_horse_natural_01.webp",
+    "name": "Bay with star"
+   },
+   "natural_02": {
+    "src": "ui/avatar_horse_natural_02.webp",
+    "name": "Chestnut blaze"
+   },
+   "natural_03": {
+    "src": "ui/avatar_horse_natural_03.webp",
+    "name": "Dapple grey"
+   },
+   "natural_04": {
+    "src": "ui/avatar_horse_natural_04.webp",
+    "name": "Black Friesian"
+   },
+   "natural_05": {
+    "src": "ui/avatar_horse_natural_05.webp",
+    "name": "Palomino"
+   },
+   "natural_06": {
+    "src": "ui/avatar_horse_natural_06.webp",
+    "name": "Blue roan"
+   },
+   "natural_07": {
+    "src": "ui/avatar_horse_natural_07.webp",
+    "name": "Spotted Appaloosa"
+   },
+   "natural_08": {
+    "src": "ui/avatar_horse_natural_08.webp",
+    "name": "Buckskin"
+   },
+   "natural_09": {
+    "src": "ui/avatar_horse_natural_09.webp",
+    "name": "Flaxen chestnut"
+   },
+   "natural_10": {
+    "src": "ui/avatar_horse_natural_10.webp",
+    "name": "Tobiano paint"
+   },
+   "natural_11": {
+    "src": "ui/avatar_horse_natural_11.webp",
+    "name": "Silver dun"
+   },
+   "natural_12": {
+    "src": "ui/avatar_horse_natural_12.webp",
+    "name": "Shaggy cream pony"
+   },
+   "horse": {
+    "src": "ui/avatar_animal_horse.webp",
+    "name": "Horse"
+   },
+   "v2_trail_guide": {
+    "name": "Horse trail guide",
+    "src": "ui/avatar_horse_v2_trail_guide.webp"
+   },
+   "v2_alchemist": {
+    "name": "Horse alchemist",
+    "src": "ui/avatar_horse_v2_alchemist.webp"
+   },
+   "v2_mapmaker": {
+    "name": "Horse mapmaker",
+    "src": "ui/avatar_horse_v2_mapmaker.webp"
+   },
+   "v2_detective": {
+    "name": "Horse detective",
+    "src": "ui/avatar_horse_v2_detective.webp"
+   },
+   "v2_astronomer": {
+    "name": "Horse astronomer",
+    "src": "ui/avatar_horse_v2_astronomer.webp"
+   },
+   "v2_gardener": {
+    "name": "Horse gardener",
+    "src": "ui/avatar_horse_v2_gardener.webp"
+   },
+   "v2_courier": {
+    "name": "Horse courier",
+    "src": "ui/avatar_horse_v2_courier.webp"
+   },
+   "v2_clockmaker": {
+    "name": "Horse clockmaker",
+    "src": "ui/avatar_horse_v2_clockmaker.webp"
+   },
+   "v2_bard": {
+    "name": "Horse bard",
+    "src": "ui/avatar_horse_v2_bard.webp"
+   },
+   "v2_sailor": {
+    "name": "Horse sailor",
+    "src": "ui/avatar_horse_v2_sailor.webp"
+   },
+   "v2_scholar": {
+    "name": "Horse scholar",
+    "src": "ui/avatar_horse_v2_scholar.webp"
+   }
+  },
+  "fox": {
+   "natural_01": {
+    "src": "ui/avatar_fox_natural_01.webp",
+    "name": "Red white-chinned"
+   },
+   "natural_02": {
+    "src": "ui/avatar_fox_natural_02.webp",
+    "name": "Silver fox"
+   },
+   "natural_03": {
+    "src": "ui/avatar_fox_natural_03.webp",
+    "name": "White Arctic fox"
+   },
+   "natural_04": {
+    "src": "ui/avatar_fox_natural_04.webp",
+    "name": "Fennec"
+   },
+   "natural_05": {
+    "src": "ui/avatar_fox_natural_05.webp",
+    "name": "Cross fox"
+   },
+   "natural_06": {
+    "src": "ui/avatar_fox_natural_06.webp",
+    "name": "Smoky pearl"
+   },
+   "natural_07": {
+    "src": "ui/avatar_fox_natural_07.webp",
+    "name": "Sandy Corsac fox"
+   },
+   "natural_08": {
+    "src": "ui/avatar_fox_natural_08.webp",
+    "name": "Bright red kit"
+   },
+   "natural_09": {
+    "src": "ui/avatar_fox_natural_09.webp",
+    "name": "Blue-phase Arctic fox"
+   },
+   "natural_10": {
+    "src": "ui/avatar_fox_natural_10.webp",
+    "name": "Grey fox"
+   },
+   "natural_11": {
+    "src": "ui/avatar_fox_natural_11.webp",
+    "name": "Black silver-tipped"
+   },
+   "natural_12": {
+    "src": "ui/avatar_fox_natural_12.webp",
+    "name": "Pale gold"
+   },
+   "fox": {
+    "src": "ui/avatar_animal_fox.webp",
+    "name": "Fox"
+   },
+   "v2_trail_guide": {
+    "name": "Fox trail guide",
+    "src": "ui/avatar_fox_v2_trail_guide.webp"
+   },
+   "v2_alchemist": {
+    "name": "Fox alchemist",
+    "src": "ui/avatar_fox_v2_alchemist.webp"
+   },
+   "v2_mapmaker": {
+    "name": "Fox mapmaker",
+    "src": "ui/avatar_fox_v2_mapmaker.webp"
+   },
+   "v2_detective": {
+    "name": "Fox detective",
+    "src": "ui/avatar_fox_v2_detective.webp"
+   },
+   "v2_astronomer": {
+    "name": "Fox astronomer",
+    "src": "ui/avatar_fox_v2_astronomer.webp"
+   },
+   "v2_gardener": {
+    "name": "Fox gardener",
+    "src": "ui/avatar_fox_v2_gardener.webp"
+   },
+   "v2_courier": {
+    "name": "Fox courier",
+    "src": "ui/avatar_fox_v2_courier.webp"
+   },
+   "v2_clockmaker": {
+    "name": "Fox clockmaker",
+    "src": "ui/avatar_fox_v2_clockmaker.webp"
+   },
+   "v2_bard": {
+    "name": "Fox bard",
+    "src": "ui/avatar_fox_v2_bard.webp"
+   },
+   "v2_sailor": {
+    "name": "Fox sailor",
+    "src": "ui/avatar_fox_v2_sailor.webp"
+   },
+   "v2_scholar": {
+    "name": "Fox scholar",
+    "src": "ui/avatar_fox_v2_scholar.webp"
+   }
+  },
+  "otter": {
+   "natural_01": {
+    "src": "ui/avatar_otter_natural_01.webp",
+    "name": "Chocolate river"
+   },
+   "natural_02": {
+    "src": "ui/avatar_otter_natural_02.webp",
+    "name": "Pale grey sea"
+   },
+   "natural_03": {
+    "src": "ui/avatar_otter_natural_03.webp",
+    "name": "Dark brown cub"
+   },
+   "natural_04": {
+    "src": "ui/avatar_otter_natural_04.webp",
+    "name": "Cinnamon small-clawed"
+   },
+   "natural_05": {
+    "src": "ui/avatar_otter_natural_05.webp",
+    "name": "Blackish wet coat"
+   },
+   "natural_06": {
+    "src": "ui/avatar_otter_natural_06.webp",
+    "name": "Golden brown"
+   },
+   "natural_07": {
+    "src": "ui/avatar_otter_natural_07.webp",
+    "name": "Silvery whiskered elder"
+   },
+   "natural_08": {
+    "src": "ui/avatar_otter_natural_08.webp",
+    "name": "Cream-throated river"
+   },
+   "natural_09": {
+    "src": "ui/avatar_otter_natural_09.webp",
+    "name": "Fluffy sea pup"
+   },
+   "natural_10": {
+    "src": "ui/avatar_otter_natural_10.webp",
+    "name": "Chestnut"
+   },
+   "natural_11": {
+    "src": "ui/avatar_otter_natural_11.webp",
+    "name": "Tawny"
+   },
+   "natural_12": {
+    "src": "ui/avatar_otter_natural_12.webp",
+    "name": "Charcoal"
+   },
+   "otter": {
+    "src": "ui/avatar_animal_otter.webp",
+    "name": "Otter"
+   },
+   "v2_trail_guide": {
+    "name": "Otter trail guide",
+    "src": "ui/avatar_otter_v2_trail_guide.webp"
+   },
+   "v2_alchemist": {
+    "name": "Otter alchemist",
+    "src": "ui/avatar_otter_v2_alchemist.webp"
+   },
+   "v2_mapmaker": {
+    "name": "Otter mapmaker",
+    "src": "ui/avatar_otter_v2_mapmaker.webp"
+   },
+   "v2_detective": {
+    "name": "Otter detective",
+    "src": "ui/avatar_otter_v2_detective.webp"
+   },
+   "v2_astronomer": {
+    "name": "Otter astronomer",
+    "src": "ui/avatar_otter_v2_astronomer.webp"
+   },
+   "v2_gardener": {
+    "name": "Otter gardener",
+    "src": "ui/avatar_otter_v2_gardener.webp"
+   },
+   "v2_courier": {
+    "name": "Otter courier",
+    "src": "ui/avatar_otter_v2_courier.webp"
+   },
+   "v2_clockmaker": {
+    "name": "Otter clockmaker",
+    "src": "ui/avatar_otter_v2_clockmaker.webp"
+   },
+   "v2_bard": {
+    "name": "Otter bard",
+    "src": "ui/avatar_otter_v2_bard.webp"
+   },
+   "v2_sailor": {
+    "name": "Otter sailor",
+    "src": "ui/avatar_otter_v2_sailor.webp"
+   },
+   "v2_scholar": {
+    "name": "Otter scholar",
+    "src": "ui/avatar_otter_v2_scholar.webp"
+   }
+  },
+  "owl": {
+   "natural_01": {
+    "src": "ui/avatar_owl_natural_01.webp",
+    "name": "Barn owl"
+   },
+   "natural_02": {
+    "src": "ui/avatar_owl_natural_02.webp",
+    "name": "Snowy owl"
+   },
+   "natural_03": {
+    "src": "ui/avatar_owl_natural_03.webp",
+    "name": "Great horned owl"
+   },
+   "natural_04": {
+    "src": "ui/avatar_owl_natural_04.webp",
+    "name": "Tawny owl"
+   },
+   "natural_05": {
+    "src": "ui/avatar_owl_natural_05.webp",
+    "name": "Long-eared owl"
+   },
+   "natural_06": {
+    "src": "ui/avatar_owl_natural_06.webp",
+    "name": "Burrowing owl"
+   },
+   "natural_07": {
+    "src": "ui/avatar_owl_natural_07.webp",
+    "name": "Little owl"
+   },
+   "natural_08": {
+    "src": "ui/avatar_owl_natural_08.webp",
+    "name": "Barred owl"
+   },
+   "natural_09": {
+    "src": "ui/avatar_owl_natural_09.webp",
+    "name": "Eurasian eagle owl"
+   },
+   "natural_10": {
+    "src": "ui/avatar_owl_natural_10.webp",
+    "name": "Short-eared owl"
+   },
+   "natural_11": {
+    "src": "ui/avatar_owl_natural_11.webp",
+    "name": "Northern saw-whet owl"
+   },
+   "natural_12": {
+    "src": "ui/avatar_owl_natural_12.webp",
+    "name": "Great grey owl"
+   },
+   "owl": {
+    "src": "ui/avatar_animal_owl.webp",
+    "name": "Owl"
+   },
+   "v2_trail_guide": {
+    "name": "Owl trail guide",
+    "src": "ui/avatar_owl_v2_trail_guide.webp"
+   },
+   "v2_alchemist": {
+    "name": "Owl alchemist",
+    "src": "ui/avatar_owl_v2_alchemist.webp"
+   },
+   "v2_mapmaker": {
+    "name": "Owl mapmaker",
+    "src": "ui/avatar_owl_v2_mapmaker.webp"
+   },
+   "v2_detective": {
+    "name": "Owl detective",
+    "src": "ui/avatar_owl_v2_detective.webp"
+   },
+   "v2_astronomer": {
+    "name": "Owl astronomer",
+    "src": "ui/avatar_owl_v2_astronomer.webp"
+   },
+   "v2_gardener": {
+    "name": "Owl gardener",
+    "src": "ui/avatar_owl_v2_gardener.webp"
+   },
+   "v2_courier": {
+    "name": "Owl courier",
+    "src": "ui/avatar_owl_v2_courier.webp"
+   },
+   "v2_clockmaker": {
+    "name": "Owl clockmaker",
+    "src": "ui/avatar_owl_v2_clockmaker.webp"
+   },
+   "v2_bard": {
+    "name": "Owl bard",
+    "src": "ui/avatar_owl_v2_bard.webp"
+   },
+   "v2_sailor": {
+    "name": "Owl sailor",
+    "src": "ui/avatar_owl_v2_sailor.webp"
+   },
+   "v2_scholar": {
+    "name": "Owl scholar",
+    "src": "ui/avatar_owl_v2_scholar.webp"
+   }
+  },
+  "badger": {
+   "natural_01": {
+    "src": "ui/avatar_badger_natural_01.webp",
+    "name": "Black and white European"
+   },
+   "natural_02": {
+    "src": "ui/avatar_badger_natural_02.webp",
+    "name": "Pale honey"
+   },
+   "natural_03": {
+    "src": "ui/avatar_badger_natural_03.webp",
+    "name": "Dusty American"
+   },
+   "natural_04": {
+    "src": "ui/avatar_badger_natural_04.webp",
+    "name": "Dark European"
+   },
+   "natural_05": {
+    "src": "ui/avatar_badger_natural_05.webp",
+    "name": "Brown hog badger"
+   },
+   "natural_06": {
+    "src": "ui/avatar_badger_natural_06.webp",
+    "name": "Silver European"
+   },
+   "natural_07": {
+    "src": "ui/avatar_badger_natural_07.webp",
+    "name": "Sandy American"
+   },
+   "natural_08": {
+    "src": "ui/avatar_badger_natural_08.webp",
+    "name": "Fuzzy striped cub"
+   },
+   "natural_09": {
+    "src": "ui/avatar_badger_natural_09.webp",
+    "name": "Tawny Asian"
+   },
+   "natural_10": {
+    "src": "ui/avatar_badger_natural_10.webp",
+    "name": "White-faced European"
+   },
+   "natural_11": {
+    "src": "ui/avatar_badger_natural_11.webp",
+    "name": "Grizzled dark elder"
+   },
+   "natural_12": {
+    "src": "ui/avatar_badger_natural_12.webp",
+    "name": "Russet hog badger"
+   },
+   "badger": {
+    "src": "ui/avatar_animal_badger.webp",
+    "name": "Badger"
+   },
+   "v2_trail_guide": {
+    "name": "Badger trail guide",
+    "src": "ui/avatar_badger_v2_trail_guide.webp"
+   },
+   "v2_alchemist": {
+    "name": "Badger alchemist",
+    "src": "ui/avatar_badger_v2_alchemist.webp"
+   },
+   "v2_mapmaker": {
+    "name": "Badger mapmaker",
+    "src": "ui/avatar_badger_v2_mapmaker.webp"
+   },
+   "v2_detective": {
+    "name": "Badger detective",
+    "src": "ui/avatar_badger_v2_detective.webp"
+   },
+   "v2_astronomer": {
+    "name": "Badger astronomer",
+    "src": "ui/avatar_badger_v2_astronomer.webp"
+   },
+   "v2_gardener": {
+    "name": "Badger gardener",
+    "src": "ui/avatar_badger_v2_gardener.webp"
+   },
+   "v2_courier": {
+    "name": "Badger courier",
+    "src": "ui/avatar_badger_v2_courier.webp"
+   },
+   "v2_clockmaker": {
+    "name": "Badger clockmaker",
+    "src": "ui/avatar_badger_v2_clockmaker.webp"
+   },
+   "v2_bard": {
+    "name": "Badger bard",
+    "src": "ui/avatar_badger_v2_bard.webp"
+   },
+   "v2_sailor": {
+    "name": "Badger sailor",
+    "src": "ui/avatar_badger_v2_sailor.webp"
+   },
+   "v2_scholar": {
+    "name": "Badger scholar",
+    "src": "ui/avatar_badger_v2_scholar.webp"
+   }
+  },
+  "raven": {
+   "natural_01": {
+    "src": "ui/avatar_raven_natural_01.webp",
+    "name": "Glossy blue black"
+   },
+   "natural_02": {
+    "src": "ui/avatar_raven_natural_02.webp",
+    "name": "Sooty juvenile"
+   },
+   "natural_03": {
+    "src": "ui/avatar_raven_natural_03.webp",
+    "name": "Violet-black"
+   },
+   "natural_04": {
+    "src": "ui/avatar_raven_natural_04.webp",
+    "name": "Silver-naped elder"
+   },
+   "natural_05": {
+    "src": "ui/avatar_raven_natural_05.webp",
+    "name": "Brown-black"
+   },
+   "natural_06": {
+    "src": "ui/avatar_raven_natural_06.webp",
+    "name": "Pale leucistic"
+   },
+   "natural_07": {
+    "src": "ui/avatar_raven_natural_07.webp",
+    "name": "Bottle-green sheen"
+   },
+   "natural_08": {
+    "src": "ui/avatar_raven_natural_08.webp",
+    "name": "Scruffy brown juvenile"
+   },
+   "natural_09": {
+    "src": "ui/avatar_raven_natural_09.webp",
+    "name": "Deep charcoal"
+   },
+   "natural_10": {
+    "src": "ui/avatar_raven_natural_10.webp",
+    "name": "Iridescent indigo"
+   },
+   "natural_11": {
+    "src": "ui/avatar_raven_natural_11.webp",
+    "name": "White-flecked black"
+   },
+   "natural_12": {
+    "src": "ui/avatar_raven_natural_12.webp",
+    "name": "Sleek jet-black"
+   },
+   "raven": {
+    "src": "ui/avatar_animal_raven.webp",
+    "name": "Raven"
+   },
+   "v2_trail_guide": {
+    "name": "Raven trail guide",
+    "src": "ui/avatar_raven_v2_trail_guide.webp"
+   },
+   "v2_alchemist": {
+    "name": "Raven alchemist",
+    "src": "ui/avatar_raven_v2_alchemist.webp"
+   },
+   "v2_mapmaker": {
+    "name": "Raven mapmaker",
+    "src": "ui/avatar_raven_v2_mapmaker.webp"
+   },
+   "v2_detective": {
+    "name": "Raven detective",
+    "src": "ui/avatar_raven_v2_detective.webp"
+   },
+   "v2_astronomer": {
+    "name": "Raven astronomer",
+    "src": "ui/avatar_raven_v2_astronomer.webp"
+   },
+   "v2_gardener": {
+    "name": "Raven gardener",
+    "src": "ui/avatar_raven_v2_gardener.webp"
+   },
+   "v2_courier": {
+    "name": "Raven courier",
+    "src": "ui/avatar_raven_v2_courier.webp"
+   },
+   "v2_clockmaker": {
+    "name": "Raven clockmaker",
+    "src": "ui/avatar_raven_v2_clockmaker.webp"
+   },
+   "v2_bard": {
+    "name": "Raven bard",
+    "src": "ui/avatar_raven_v2_bard.webp"
+   },
+   "v2_sailor": {
+    "name": "Raven sailor",
+    "src": "ui/avatar_raven_v2_sailor.webp"
+   },
+   "v2_scholar": {
+    "name": "Raven scholar",
+    "src": "ui/avatar_raven_v2_scholar.webp"
+   }
+  },
+  "red_panda": {
+   "natural_01": {
+    "src": "ui/avatar_red_panda_natural_01.webp",
+    "name": "Russet with bold white brows"
+   },
+   "natural_02": {
+    "src": "ui/avatar_red_panda_natural_02.webp",
+    "name": "Deep red with dark cheeks"
+   },
+   "natural_03": {
+    "src": "ui/avatar_red_panda_natural_03.webp",
+    "name": "Pale cinnamon"
+   },
+   "natural_04": {
+    "src": "ui/avatar_red_panda_natural_04.webp",
+    "name": "Fluffy cub"
+   },
+   "natural_05": {
+    "src": "ui/avatar_red_panda_natural_05.webp",
+    "name": "Rust with wide cheek patches"
+   },
+   "natural_06": {
+    "src": "ui/avatar_red_panda_natural_06.webp",
+    "name": "Auburn"
+   },
+   "natural_07": {
+    "src": "ui/avatar_red_panda_natural_07.webp",
+    "name": "Orange with dark muzzle"
+   },
+   "natural_08": {
+    "src": "ui/avatar_red_panda_natural_08.webp",
+    "name": "Golden copper"
+   },
+   "natural_09": {
+    "src": "ui/avatar_red_panda_natural_09.webp",
+    "name": "Mahogany"
+   },
+   "natural_10": {
+    "src": "ui/avatar_red_panda_natural_10.webp",
+    "name": "Silver-whiskered elder"
+   },
+   "natural_11": {
+    "src": "ui/avatar_red_panda_natural_11.webp",
+    "name": "Ginger with broad white ears"
+   },
+   "natural_12": {
+    "src": "ui/avatar_red_panda_natural_12.webp",
+    "name": "Chestnut with thin brows"
+   },
+   "red_panda": {
+    "src": "ui/avatar_animal_red_panda.webp",
+    "name": "Red panda"
+   },
+   "v2_trail_guide": {
+    "name": "Red panda trail guide",
+    "src": "ui/avatar_red_panda_v2_trail_guide.webp"
+   },
+   "v2_alchemist": {
+    "name": "Red panda alchemist",
+    "src": "ui/avatar_red_panda_v2_alchemist.webp"
+   },
+   "v2_mapmaker": {
+    "name": "Red panda mapmaker",
+    "src": "ui/avatar_red_panda_v2_mapmaker.webp"
+   },
+   "v2_detective": {
+    "name": "Red panda detective",
+    "src": "ui/avatar_red_panda_v2_detective.webp"
+   },
+   "v2_astronomer": {
+    "name": "Red panda astronomer",
+    "src": "ui/avatar_red_panda_v2_astronomer.webp"
+   },
+   "v2_gardener": {
+    "name": "Red panda gardener",
+    "src": "ui/avatar_red_panda_v2_gardener.webp"
+   },
+   "v2_courier": {
+    "name": "Red panda courier",
+    "src": "ui/avatar_red_panda_v2_courier.webp"
+   },
+   "v2_clockmaker": {
+    "name": "Red panda clockmaker",
+    "src": "ui/avatar_red_panda_v2_clockmaker.webp"
+   },
+   "v2_bard": {
+    "name": "Red panda bard",
+    "src": "ui/avatar_red_panda_v2_bard.webp"
+   },
+   "v2_sailor": {
+    "name": "Red panda sailor",
+    "src": "ui/avatar_red_panda_v2_sailor.webp"
+   },
+   "v2_scholar": {
+    "name": "Red panda scholar",
+    "src": "ui/avatar_red_panda_v2_scholar.webp"
+   }
+  },
+  "hedgehog": {
+   "natural_01": {
+    "src": "ui/avatar_hedgehog_natural_01.webp",
+    "name": "Salt and pepper"
+   },
+   "natural_02": {
+    "src": "ui/avatar_hedgehog_natural_02.webp",
+    "name": "Cinnamon"
+   },
+   "natural_03": {
+    "src": "ui/avatar_hedgehog_natural_03.webp",
+    "name": "Pale apricot"
+   },
+   "natural_04": {
+    "src": "ui/avatar_hedgehog_natural_04.webp",
+    "name": "Chocolate"
+   },
+   "natural_05": {
+    "src": "ui/avatar_hedgehog_natural_05.webp",
+    "name": "Albino"
+   },
+   "natural_06": {
+    "src": "ui/avatar_hedgehog_natural_06.webp",
+    "name": "Grey pinto"
+   },
+   "natural_07": {
+    "src": "ui/avatar_hedgehog_natural_07.webp",
+    "name": "Algerian dark"
+   },
+   "natural_08": {
+    "src": "ui/avatar_hedgehog_natural_08.webp",
+    "name": "Snowflake"
+   },
+   "natural_09": {
+    "src": "ui/avatar_hedgehog_natural_09.webp",
+    "name": "Brown white-face"
+   },
+   "natural_10": {
+    "src": "ui/avatar_hedgehog_natural_10.webp",
+    "name": "Silvery juvenile"
+   },
+   "natural_11": {
+    "src": "ui/avatar_hedgehog_natural_11.webp",
+    "name": "Cinnamon pinto"
+   },
+   "natural_12": {
+    "src": "ui/avatar_hedgehog_natural_12.webp",
+    "name": "Dark masked"
+   },
+   "hedgehog": {
+    "src": "ui/avatar_animal_hedgehog.webp",
+    "name": "Hedgehog"
+   },
+   "v2_trail_guide": {
+    "name": "Hedgehog trail guide",
+    "src": "ui/avatar_hedgehog_v2_trail_guide.webp"
+   },
+   "v2_alchemist": {
+    "name": "Hedgehog alchemist",
+    "src": "ui/avatar_hedgehog_v2_alchemist.webp"
+   },
+   "v2_mapmaker": {
+    "name": "Hedgehog mapmaker",
+    "src": "ui/avatar_hedgehog_v2_mapmaker.webp"
+   },
+   "v2_detective": {
+    "name": "Hedgehog detective",
+    "src": "ui/avatar_hedgehog_v2_detective.webp"
+   },
+   "v2_astronomer": {
+    "name": "Hedgehog astronomer",
+    "src": "ui/avatar_hedgehog_v2_astronomer.webp"
+   },
+   "v2_gardener": {
+    "name": "Hedgehog gardener",
+    "src": "ui/avatar_hedgehog_v2_gardener.webp"
+   },
+   "v2_courier": {
+    "name": "Hedgehog courier",
+    "src": "ui/avatar_hedgehog_v2_courier.webp"
+   },
+   "v2_clockmaker": {
+    "name": "Hedgehog clockmaker",
+    "src": "ui/avatar_hedgehog_v2_clockmaker.webp"
+   },
+   "v2_bard": {
+    "name": "Hedgehog bard",
+    "src": "ui/avatar_hedgehog_v2_bard.webp"
+   },
+   "v2_sailor": {
+    "name": "Hedgehog sailor",
+    "src": "ui/avatar_hedgehog_v2_sailor.webp"
+   },
+   "v2_scholar": {
+    "name": "Hedgehog scholar",
+    "src": "ui/avatar_hedgehog_v2_scholar.webp"
+   }
+  },
+  "capybara": {
+   "natural_01": {
+    "src": "ui/avatar_capybara_natural_01.webp",
+    "name": "Tawny"
+   },
+   "natural_02": {
+    "src": "ui/avatar_capybara_natural_02.webp",
+    "name": "Chestnut"
+   },
+   "natural_03": {
+    "src": "ui/avatar_capybara_natural_03.webp",
+    "name": "Sandy"
+   },
+   "natural_04": {
+    "src": "ui/avatar_capybara_natural_04.webp",
+    "name": "Dark chocolate"
+   },
+   "natural_05": {
+    "src": "ui/avatar_capybara_natural_05.webp",
+    "name": "Golden juvenile"
+   },
+   "natural_06": {
+    "src": "ui/avatar_capybara_natural_06.webp",
+    "name": "Silver-flecked elder"
+   },
+   "natural_07": {
+    "src": "ui/avatar_capybara_natural_07.webp",
+    "name": "Reddish brown"
+   },
+   "natural_08": {
+    "src": "ui/avatar_capybara_natural_08.webp",
+    "name": "Cream"
+   },
+   "natural_09": {
+    "src": "ui/avatar_capybara_natural_09.webp",
+    "name": "Dark wet fur"
+   },
+   "natural_10": {
+    "src": "ui/avatar_capybara_natural_10.webp",
+    "name": "Light copper"
+   },
+   "natural_11": {
+    "src": "ui/avatar_capybara_natural_11.webp",
+    "name": "Fluffy tan pup"
+   },
+   "natural_12": {
+    "src": "ui/avatar_capybara_natural_12.webp",
+    "name": "Deep brown with pale nose"
+   },
+   "capybara": {
+    "src": "ui/avatar_animal_capybara.webp",
+    "name": "Capybara"
+   },
+   "v2_trail_guide": {
+    "name": "Capybara trail guide",
+    "src": "ui/avatar_capybara_v2_trail_guide.webp"
+   },
+   "v2_alchemist": {
+    "name": "Capybara alchemist",
+    "src": "ui/avatar_capybara_v2_alchemist.webp"
+   },
+   "v2_mapmaker": {
+    "name": "Capybara mapmaker",
+    "src": "ui/avatar_capybara_v2_mapmaker.webp"
+   },
+   "v2_detective": {
+    "name": "Capybara detective",
+    "src": "ui/avatar_capybara_v2_detective.webp"
+   },
+   "v2_astronomer": {
+    "name": "Capybara astronomer",
+    "src": "ui/avatar_capybara_v2_astronomer.webp"
+   },
+   "v2_gardener": {
+    "name": "Capybara gardener",
+    "src": "ui/avatar_capybara_v2_gardener.webp"
+   },
+   "v2_courier": {
+    "name": "Capybara courier",
+    "src": "ui/avatar_capybara_v2_courier.webp"
+   },
+   "v2_clockmaker": {
+    "name": "Capybara clockmaker",
+    "src": "ui/avatar_capybara_v2_clockmaker.webp"
+   },
+   "v2_bard": {
+    "name": "Capybara bard",
+    "src": "ui/avatar_capybara_v2_bard.webp"
+   },
+   "v2_sailor": {
+    "name": "Capybara sailor",
+    "src": "ui/avatar_capybara_v2_sailor.webp"
+   },
+   "v2_scholar": {
+    "name": "Capybara scholar",
+    "src": "ui/avatar_capybara_v2_scholar.webp"
+   }
+  }
+ }
+}

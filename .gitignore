@@ -12,3 +12,5 @@ dist-cloud/
 .dev.vars
 __pycache__/
 dist-public/
+!packs/starter/
+dist-public/

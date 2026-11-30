@@ -1,0 +1,544 @@
+[
+ {
+  "id": "heal",
+  "name": "Heal",
+  "desc": "Spend 2 Mana: get 2 Health slots back. Works on yourself only.",
+  "tags": [
+   "starter",
+   "spell",
+   "healing"
+  ],
+  "source": "pack",
+  "cost": 2,
+  "costTrack": "mana",
+  "range": "self",
+  "duration": "instant",
+  "effects": [],
+  "interrupt": true
+ },
+ {
+  "id": "static_slap",
+  "name": "Static Slap",
+  "desc": "Touch attack, 1d6 lightning. Your hair stands up for an hour.",
+  "flavor": "The cheapest spell in the catalog and it shows. You rub your feet on the carpet of reality and high-five someone's face. Refunds are not available for unsatisfied faces.",
+  "tags": [
+   "homebrew",
+   "spell"
+  ],
+  "source": "pack",
+  "cost": 1,
+  "costTrack": "mana",
+  "range": "touch",
+  "duration": "instant",
+  "effects": [],
+  "dice": "1d6",
+  "attack": {
+   "skill": "channeling",
+   "stat": "int",
+   "dice": "1d6",
+   "effects": "lightning"
+  },
+  "rankScaling": "+1 damage per 3 ranks."
+ },
+ {
+  "id": "pocket_sun",
+  "name": "Pocket Sun",
+  "desc": "A floating ball of light follows you. So does everything that likes light.",
+  "flavor": "Warm, bright and loyal, like a dog that can't be petted. Monsters on this floor are attracted to it. That is a feature.",
+  "tags": [
+   "homebrew",
+   "spell"
+  ],
+  "source": "pack",
+  "cost": 1,
+  "costTrack": "mana",
+  "range": "self",
+  "duration": "10 minutes",
+  "effects": [
+   {
+    "target": "skill.perception",
+    "op": "add",
+    "value": 1,
+    "when": "active",
+    "label": "Pocket Sun"
+   }
+  ]
+ },
+ {
+  "id": "greasy_floor",
+  "name": "Greasy Floor",
+  "desc": "Everyone in the area rolls DEX or falls Prone. Everyone.",
+  "flavor": "Summons an amount of grease the System describes as 'restaurant-grade'. The System will not explain which restaurant. Allies are not excluded and never have been.",
+  "tags": [
+   "homebrew",
+   "spell"
+  ],
+  "source": "pack",
+  "cost": 2,
+  "costTrack": "mana",
+  "range": "30 ft, 2-square area",
+  "duration": "1 minute",
+  "effects": [],
+  "applies": "prone"
+ },
+ {
+  "id": "borrowed_spine",
+  "name": "Borrowed Spine",
+  "desc": "+1 CON Mod and +1 DR. The spine's previous owner wants it back eventually.",
+  "flavor": "You feel firmer, taller and owed a favor. The spine is on loan from a donor who signed the waiver without reading it. Terms and conditions apply.",
+  "tags": [
+   "homebrew",
+   "spell"
+  ],
+  "source": "pack",
+  "cost": 2,
+  "costTrack": "mana",
+  "range": "self",
+  "duration": "1 fight",
+  "effects": [
+   {
+    "target": "mod.con",
+    "op": "add",
+    "value": 1,
+    "when": "active",
+    "label": "Borrowed Spine"
+   },
+   {
+    "target": "dr",
+    "op": "add",
+    "value": 1,
+    "when": "active",
+    "label": "Borrowed Spine"
+   }
+  ]
+ },
+ {
+  "id": "quick_feet",
+  "name": "Quick Feet",
+  "desc": "+2 Move, +1 Step, +1 Evade. Your shoes hate you.",
+  "flavor": "Your legs move faster than your brain approves of. Running away has never looked this professional.",
+  "tags": [
+   "homebrew",
+   "spell"
+  ],
+  "source": "pack",
+  "cost": 2,
+  "costTrack": "mana",
+  "range": "self",
+  "duration": "1 fight",
+  "effects": [
+   {
+    "target": "move",
+    "op": "add",
+    "value": 2,
+    "when": "active",
+    "label": "Quick Feet"
+   },
+   {
+    "target": "step",
+    "op": "add",
+    "value": 1,
+    "when": "active",
+    "label": "Quick Feet"
+   },
+   {
+    "target": "evade",
+    "op": "add",
+    "value": 1,
+    "when": "active",
+    "label": "Quick Feet"
+   }
+  ]
+ },
+ {
+  "id": "know_it_all_glance",
+  "name": "Know-It-All Glance",
+  "desc": "+3 Perception. You also feel smug, which is free.",
+  "flavor": "Your eyes do the squinty thing that detectives do on television. It works better than it should. The audience finds it insufferable and keeps watching.",
+  "tags": [
+   "homebrew",
+   "spell"
+  ],
+  "source": "pack",
+  "cost": 1,
+  "costTrack": "mana",
+  "range": "self",
+  "duration": "1 minute",
+  "effects": [
+   {
+    "target": "skill.perception",
+    "op": "add",
+    "value": 3,
+    "when": "active",
+    "label": "Know-It-All Glance"
+   }
+  ]
+ },
+ {
+  "id": "mend_the_meat",
+  "name": "Mend the Meat",
+  "desc": "Restore 1d4 health slots to one creature. Leaves a faint smell of ham.",
+  "flavor": "Flesh knits back together with the enthusiasm of an intern. Results may vary. Results always smell like ham.",
+  "tags": [
+   "homebrew",
+   "spell"
+  ],
+  "source": "pack",
+  "cost": 3,
+  "costTrack": "mana",
+  "range": "touch",
+  "duration": "instant",
+  "effects": [],
+  "dice": "1d4",
+  "rankScaling": "+1 slot at rank 10."
+ },
+ {
+  "id": "shove_of_god",
+  "name": "Shove of Something Large",
+  "desc": "Invisible force: 1d6 damage and push the target 2 squares.",
+  "flavor": "A large invisible hand pushes someone away from you. Nobody knows whose hand it is. It has never asked for credit, which is suspicious.",
+  "tags": [
+   "homebrew",
+   "spell"
+  ],
+  "source": "pack",
+  "cost": 2,
+  "costTrack": "mana",
+  "range": "15 ft",
+  "duration": "instant",
+  "effects": [],
+  "dice": "1d6",
+  "attack": {
+   "skill": "channeling",
+   "stat": "int",
+   "dice": "1d6",
+   "effects": "push 2 squares"
+  }
+ },
+ {
+  "id": "crowd_pleaser",
+  "name": "Crowd Pleaser",
+  "desc": "+3 Performance and +1 CHA Mod. Viewers rise; so do expectations.",
+  "flavor": "Spotlights that do not exist turn toward you. Somewhere a producer nods. Do not waste this on a puzzle room.",
+  "tags": [
+   "homebrew",
+   "spell"
+  ],
+  "source": "pack",
+  "cost": 2,
+  "costTrack": "mana",
+  "range": "self",
+  "duration": "1 scene",
+  "effects": [
+   {
+    "target": "skill.performance",
+    "op": "add",
+    "value": 3,
+    "when": "active",
+    "label": "Crowd Pleaser"
+   },
+   {
+    "target": "mod.cha",
+    "op": "add",
+    "value": 1,
+    "when": "active",
+    "label": "Crowd Pleaser"
+   }
+  ]
+ },
+ {
+  "id": "hex_of_mild_inconvenience",
+  "name": "Hex of Mild Inconvenience",
+  "desc": "Target is Jinxed: -2 to hit, -2 Evade. Its shoelaces untie.",
+  "flavor": "The weakest curse in the catalog and the most beloved. The target's day is just slightly worse in every possible way. Petty is a school of magic.",
+  "tags": [
+   "homebrew",
+   "spell"
+  ],
+  "source": "pack",
+  "cost": 2,
+  "costTrack": "mana",
+  "range": "30 ft",
+  "duration": "1 fight",
+  "effects": [],
+  "applies": "jinxed"
+ },
+ {
+  "id": "fizzle_bolt",
+  "name": "Fizzle Bolt",
+  "desc": "Ranged spell attack, 2d6 fire. On a natural 1 it fizzles on you.",
+  "flavor": "A bolt of fire with the confidence of a firework bought from a gas station. It usually goes where you point it. Usually.",
+  "tags": [
+   "homebrew",
+   "spell"
+  ],
+  "source": "pack",
+  "cost": 3,
+  "costTrack": "mana",
+  "range": "60 ft",
+  "duration": "instant",
+  "effects": [],
+  "dice": "2d6",
+  "attack": {
+   "skill": "channeling",
+   "stat": "int",
+   "dice": "2d6",
+   "effects": "fire; nat 1 hits you for 1d4"
+  }
+ },
+ {
+  "id": "acid_spit",
+  "name": "Acid Spit",
+  "desc": "Spit acid, 1d8 damage. Socially devastating.",
+  "flavor": "Magic that comes out of your mouth. The System is legally required to say this spell is not recommended before dates.",
+  "tags": [
+   "homebrew",
+   "spell"
+  ],
+  "source": "pack",
+  "cost": 2,
+  "costTrack": "mana",
+  "range": "20 ft",
+  "duration": "instant",
+  "effects": [],
+  "dice": "1d8",
+  "attack": {
+   "skill": "channeling",
+   "stat": "int",
+   "dice": "1d8",
+   "effects": "acid"
+  }
+ },
+ {
+  "id": "frost_handshake",
+  "name": "Frost Handshake",
+  "desc": "1d6 cold damage and the target is Chilled.",
+  "flavor": "A firm, icy business greeting. The target's joints lock up, much like their opinion of you.",
+  "tags": [
+   "homebrew",
+   "spell"
+  ],
+  "source": "pack",
+  "cost": 2,
+  "costTrack": "mana",
+  "range": "touch",
+  "duration": "instant",
+  "effects": [],
+  "dice": "1d6",
+  "attack": {
+   "skill": "channeling",
+   "stat": "int",
+   "dice": "1d6",
+   "effects": "cold; target Chilled"
+  },
+  "applies": "chilled"
+ },
+ {
+  "id": "smoke_and_mirrors",
+  "name": "Smoke and Mirrors",
+  "desc": "+3 Evade as three copies of you wave at the enemy.",
+  "flavor": "Several of you appear, all equally confused. Enemies must guess which one is real. The real one is the one sweating.",
+  "tags": [
+   "homebrew",
+   "spell"
+  ],
+  "source": "pack",
+  "cost": 2,
+  "costTrack": "mana",
+  "range": "self",
+  "duration": "1 round",
+  "effects": [
+   {
+    "target": "evade",
+    "op": "add",
+    "value": 3,
+    "when": "active",
+    "label": "Smoke and Mirrors"
+   }
+  ]
+ },
+ {
+  "id": "bubble_ward",
+  "name": "Bubble Ward",
+  "desc": "Target is Warded: +2 DR. Pops loudly when it ends.",
+  "flavor": "A soap bubble with ambitions. It stops claws, teeth and light insults. It does not stop heavy insults.",
+  "tags": [
+   "homebrew",
+   "spell"
+  ],
+  "source": "pack",
+  "cost": 3,
+  "costTrack": "mana",
+  "range": "self or touch",
+  "duration": "1 fight",
+  "effects": [],
+  "applies": "warded"
+ },
+ {
+  "id": "leech_tap",
+  "name": "Leech Tap",
+  "desc": "1d4 damage; you heal the same number of health slots, max 1.",
+  "flavor": "You borrow life from someone who was not using it well anyway. The System classifies this as recycling.",
+  "tags": [
+   "homebrew",
+   "spell"
+  ],
+  "source": "pack",
+  "cost": 2,
+  "costTrack": "mana",
+  "range": "touch",
+  "duration": "instant",
+  "effects": [],
+  "dice": "1d4",
+  "attack": {
+   "skill": "channeling",
+   "stat": "int",
+   "dice": "1d4",
+   "effects": "heal 1 slot on hit"
+  }
+ },
+ {
+  "id": "shadow_hop",
+  "name": "Shadow Hop",
+  "desc": "Teleport from one shadow to another within range. +2 Sneak until your next turn.",
+  "flavor": "You step into a shadow and out of a different one. Somewhere in between is a hallway nobody is supposed to see. Do not look at the hallway.",
+  "tags": [
+   "homebrew",
+   "spell"
+  ],
+  "source": "pack",
+  "cost": 2,
+  "costTrack": "mana",
+  "range": "30 ft",
+  "duration": "instant",
+  "effects": [
+   {
+    "target": "skill.stealth",
+    "op": "add",
+    "value": 2,
+    "when": "active",
+    "label": "Shadow Hop"
+   }
+  ]
+ },
+ {
+  "id": "iron_stomach",
+  "name": "Iron Stomach",
+  "desc": "+3 Endurance against anything you eat or drink. Cancels Nauseated.",
+  "flavor": "Your digestive tract is temporarily reinforced to industrial standards. Mystery meat becomes merely meat. Bread becomes merely furry.",
+  "tags": [
+   "homebrew",
+   "spell"
+  ],
+  "source": "pack",
+  "cost": 1,
+  "costTrack": "mana",
+  "range": "self",
+  "duration": "1 hour",
+  "effects": [
+   {
+    "target": "skill.endurance",
+    "op": "add",
+    "value": 3,
+    "when": "active",
+    "label": "Iron Stomach"
+   }
+  ]
+ },
+ {
+  "id": "loud_noises",
+  "name": "Loud Noises",
+  "desc": "2d4 thunder in a cone. Tiny creatures are Stunned.",
+  "flavor": "You open your mouth and a stadium speaker comes out. Every creature in range regrets having ears, including you.",
+  "tags": [
+   "homebrew",
+   "spell"
+  ],
+  "source": "pack",
+  "cost": 3,
+  "costTrack": "mana",
+  "range": "15 ft cone",
+  "duration": "instant",
+  "effects": [],
+  "dice": "2d4",
+  "attack": {
+   "skill": "channeling",
+   "stat": "int",
+   "dice": "2d4",
+   "effects": "cone; tiny creatures Stunned"
+  },
+  "applies": "stunned"
+ },
+ {
+  "id": "lockjaw_unlock",
+  "name": "Unhelpful Locksmith",
+  "desc": "+5 to your next Lockpicking check.",
+  "flavor": "A tiny ghostly locksmith appears, sighs, and points at the right pin. He charges nothing. He judges everything.",
+  "tags": [
+   "homebrew",
+   "spell"
+  ],
+  "source": "pack",
+  "cost": 1,
+  "costTrack": "mana",
+  "range": "touch",
+  "duration": "1 attempt",
+  "effects": [
+   {
+    "target": "skill.lockpicking",
+    "op": "add",
+    "value": 5,
+    "when": "active",
+    "label": "Unhelpful Locksmith"
+   }
+  ]
+ },
+ {
+  "id": "sticky_fingers",
+  "name": "Sticky Fingers",
+  "desc": "+3 Sleight of Hand. Everything sticks to you, including coins.",
+  "flavor": "Your fingertips become magically tacky. Pickpocketing becomes easy and shaking hands becomes a commitment.",
+  "tags": [
+   "homebrew",
+   "spell"
+  ],
+  "source": "pack",
+  "cost": 1,
+  "costTrack": "mana",
+  "range": "self",
+  "duration": "1 minute",
+  "effects": [
+   {
+    "target": "skill.sleight_of_hand",
+    "op": "add",
+    "value": 3,
+    "when": "active",
+    "label": "Sticky Fingers"
+   }
+  ]
+ },
+ {
+  "id": "chain_zap",
+  "name": "Chain Zap",
+  "desc": "3d6 lightning to one target, then 1d6 to up to two others nearby. Allies count.",
+  "flavor": "Lightning leaps from enemy to enemy like gossip. It does not care whose side anyone is on. Neither does the audience.",
+  "tags": [
+   "homebrew",
+   "spell"
+  ],
+  "source": "pack",
+  "cost": 5,
+  "costTrack": "mana",
+  "range": "60 ft",
+  "duration": "instant",
+  "effects": [],
+  "dice": "3d6",
+  "attack": {
+   "skill": "channeling",
+   "stat": "int",
+   "dice": "3d6",
+   "effects": "jumps to 2 more targets for 1d6"
+  },
+  "rankScaling": "+1 jump at rank 10."
+ }
+]

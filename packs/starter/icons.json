@@ -1,0 +1,2928 @@
+{
+ "version": "2.0.0",
+ "note": "Item icon library. Every item has iconCategory + icon (a base or variant id). Image file = images/<icon id>.webp (1:1). An item's own 'image' wins if that file exists; otherwise the UI uses 'icon', then the category base, then the 'fallback'. 'hint' doubles as the art prompt subject (see art/ART_BIBLE_v2.md). V4: 'mundane' variants = plain D&D 5e SRD / 2e gear (cut-out icons, the app paints the rarity tile), 'generic' variants = colour families for custom items.",
+ "fallback": "icon_trinket",
+ "categories": [
+  {
+   "id": "boots",
+   "name": "Boots & Footwear",
+   "slots": [
+    "feet"
+   ],
+   "base": "icon_boots",
+   "hint": "a pair of sturdy worn leather adventurer boots with brass buckles and scuffed toes",
+   "variants": [
+    {
+     "id": "icon_boots_winged",
+     "name": "Winged Boots",
+     "hint": "a pair of light blue leather boots with small white feathered wings sprouting from the ankles, faint wind swirls around the soles"
+    },
+    {
+     "id": "icon_boots_spiked",
+     "name": "Spiked Boots",
+     "hint": "a pair of black iron-shod boots studded with rows of short sharp steel spikes"
+    },
+    {
+     "id": "icon_boots_runed",
+     "name": "Rune-Etched Boots",
+     "hint": "a pair of dark leather boots with glowing cyan runes stitched along the sides, symbols only, no letters"
+    },
+    {
+     "id": "icon_boots_rocket",
+     "name": "Rocket Boots",
+     "hint": "a pair of chunky riveted metal boots with small rocket thrusters on the heels spitting orange flame"
+    },
+    {
+     "id": "icon_boots_frog_slippers",
+     "name": "Frog-Feet Slippers",
+     "hint": "a pair of fluffy green frog-shaped slippers with big googly eyes and webbed toes"
+    },
+    {
+     "id": "icon_boots_spring",
+     "name": "Spring Boots",
+     "hint": "a pair of clunky work boots mounted on big coiled steel springs"
+    },
+    {
+     "id": "icon_boots_roller_skate",
+     "name": "Roller Skate",
+     "hint": "a single battered retro roller skate with mismatched wheels and a sparking duct-taped motor"
+    },
+    {
+     "id": "icon_boots_fuzzy_slippers",
+     "name": "Fuzzy Slippers",
+     "hint": "a pair of plush pink fuzzy house slippers with tiny bunny ears"
+    },
+    {
+     "id": "icon_boots_sock",
+     "name": "Lonely Sock",
+     "hint": "a single wet striped wool sock with a hole in the toe, drooping limply"
+    },
+    {
+     "id": "icon_boots_lava_sabatons",
+     "name": "Lava Sabatons",
+     "hint": "a pair of heavy obsidian armoured boots with glowing orange lava cracks"
+    }
+   ]
+  },
+  {
+   "id": "helmet",
+   "name": "Helmets & Headgear",
+   "slots": [
+    "head"
+   ],
+   "base": "icon_helmet",
+   "hint": "a dented iron open-face helmet with a riveted brow band",
+   "variants": [
+    {
+     "id": "icon_helmet_traffic_cone",
+     "name": "Traffic Cone Helm",
+     "hint": "an orange-and-white traffic cone with two rough eye holes cut into it, worn as a helmet"
+    },
+    {
+     "id": "icon_helmet_bucket",
+     "name": "Bucket Helm",
+     "hint": "a dented galvanised metal bucket turned upside down with two eye holes punched through"
+    },
+    {
+     "id": "icon_helmet_crown",
+     "name": "Gaudy Crown",
+     "hint": "an oversized gold crown with chunky ruby and sapphire gems and a slightly bent spike"
+    },
+    {
+     "id": "icon_helmet_horned",
+     "name": "Horned Helm",
+     "hint": "a dark steel helmet with two big curved horns and a nose guard"
+    },
+    {
+     "id": "icon_helmet_monocle",
+     "name": "Monocle",
+     "hint": "a brass monocle on a thin chain with a swirling purple lens"
+    },
+    {
+     "id": "icon_helmet_plague_beak",
+     "name": "Beaked Mask",
+     "hint": "a leather beaked mask with round brass-rimmed glass eyes"
+    },
+    {
+     "id": "icon_helmet_diving_helm",
+     "name": "Diving Helm",
+     "hint": "a round brass diving helmet with three porthole windows and a barnacle on top"
+    },
+    {
+     "id": "icon_helmet_party_hat",
+     "name": "Party Hat",
+     "hint": "a crumpled striped cone party hat with a frayed pom-pom and a snapped elastic"
+    },
+    {
+     "id": "icon_helmet_foil_cap",
+     "name": "Foil Cap",
+     "hint": "a crinkled tinfoil cap shaped into a pointy dome with a tiny antenna"
+    },
+    {
+     "id": "icon_helmet_neon_visor",
+     "name": "Neon Visor",
+     "hint": "a sleek black helmet with a glowing magenta visor slit"
+    },
+    {
+     "id": "icon_helmet_leather_cap",
+     "name": "Leather Cap",
+     "hint": "a simple padded leather cap with ear flaps",
+     "mundane": true
+    },
+    {
+     "id": "icon_helmet_open_helm",
+     "name": "Open Helm",
+     "hint": "an open-faced steel helmet with a nasal bar",
+     "mundane": true
+    },
+    {
+     "id": "icon_helmet_great_helm",
+     "name": "Great Helm",
+     "hint": "a bucket-shaped steel great helm with eye slits and breathing holes",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "armor",
+   "name": "Body Armour & Clothing",
+   "slots": [
+    "torso"
+   ],
+   "base": "icon_armor",
+   "hint": "a brown leather chest armour with stitched plates and shoulder straps",
+   "variants": [
+    {
+     "id": "icon_armor_cardigan",
+     "name": "Knitted Cardigan",
+     "hint": "a lumpy hand-knitted mustard cardigan with mismatched buttons and loose threads"
+    },
+    {
+     "id": "icon_armor_onesie_mail",
+     "name": "Chainmail Onesie",
+     "hint": "a full-body chainmail onesie with a hood and floppy feet"
+    },
+    {
+     "id": "icon_armor_bubble_wrap",
+     "name": "Bubble Wrap Vest",
+     "hint": "a vest made of layered bubble wrap held together with tape"
+    },
+    {
+     "id": "icon_armor_spite_plate",
+     "name": "Spiteful Plate",
+     "hint": "a black plate armour chestpiece covered in jagged spikes with a snarling face embossed on the chest"
+    },
+    {
+     "id": "icon_armor_poncho",
+     "name": "Shimmer Poncho",
+     "hint": "a translucent shimmering poncho that partly fades into the background at its edges"
+    },
+    {
+     "id": "icon_armor_leather_jerkin",
+     "name": "Patched Jerkin",
+     "hint": "a patched leather jerkin with mismatched sewn-on squares and a torn sleeve"
+    },
+    {
+     "id": "icon_armor_sequin_jacket",
+     "name": "Sequin Showman Jacket",
+     "hint": "a glittering red sequin showman jacket with gold epaulettes"
+    },
+    {
+     "id": "icon_armor_barrel",
+     "name": "Barrel Armour",
+     "hint": "a wooden barrel with arm holes and shoulder straps, worn as armour"
+    },
+    {
+     "id": "icon_armor_bone_plate",
+     "name": "Bone Plate",
+     "hint": "a chestpiece made of lashed-together bleached bones and a ribcage front"
+    },
+    {
+     "id": "icon_armor_crystal_cuirass",
+     "name": "Crystal Cuirass",
+     "hint": "a cuirass of faceted teal crystal plates with glowing seams"
+    },
+    {
+     "id": "icon_armor_padded_armour",
+     "name": "Padded Armour",
+     "hint": "a quilted padded gambeson jacket in faded cloth",
+     "mundane": true
+    },
+    {
+     "id": "icon_armor_leather_armour",
+     "name": "Leather Armour",
+     "hint": "a boiled leather cuirass with shoulder straps",
+     "mundane": true
+    },
+    {
+     "id": "icon_armor_studded_leather",
+     "name": "Studded Leather",
+     "hint": "a leather jerkin covered in rows of steel rivets",
+     "mundane": true
+    },
+    {
+     "id": "icon_armor_hide_armour",
+     "name": "Hide Armour",
+     "hint": "a crude armour of thick furs and stitched animal hides",
+     "mundane": true
+    },
+    {
+     "id": "icon_armor_chain_shirt",
+     "name": "Chain Shirt",
+     "hint": "a short-sleeved chain mail shirt",
+     "mundane": true
+    },
+    {
+     "id": "icon_armor_scale_mail",
+     "name": "Scale Mail",
+     "hint": "a coat of overlapping steel scales like a fish",
+     "mundane": true
+    },
+    {
+     "id": "icon_armor_breastplate",
+     "name": "Breastplate",
+     "hint": "a polished steel breastplate with leather straps",
+     "mundane": true
+    },
+    {
+     "id": "icon_armor_half_plate",
+     "name": "Half Plate",
+     "hint": "a steel half plate: breastplate, pauldrons and tassets",
+     "mundane": true
+    },
+    {
+     "id": "icon_armor_ring_mail",
+     "name": "Ring Mail",
+     "hint": "a leather coat with heavy iron rings sewn on",
+     "mundane": true
+    },
+    {
+     "id": "icon_armor_chain_mail",
+     "name": "Chain Mail",
+     "hint": "a full long-sleeved chain mail hauberk",
+     "mundane": true
+    },
+    {
+     "id": "icon_armor_splint_armour",
+     "name": "Splint Armour",
+     "hint": "a splint armour of vertical metal strips on leather",
+     "mundane": true
+    },
+    {
+     "id": "icon_armor_plate_armour",
+     "name": "Plate Armour",
+     "hint": "a full gothic plate armour cuirass with fluted steel",
+     "mundane": true
+    },
+    {
+     "id": "icon_armor_banded_mail",
+     "name": "Banded Mail",
+     "hint": "a banded mail of horizontal overlapping steel bands",
+     "mundane": true
+    },
+    {
+     "id": "icon_armor_brigandine",
+     "name": "Brigandine",
+     "hint": "a brigandine: red cloth coat with small rivets showing the plates inside",
+     "mundane": true
+    },
+    {
+     "id": "icon_armor_field_plate",
+     "name": "Field Plate",
+     "hint": "a fitted field plate armour cuirass with articulated steel",
+     "mundane": true
+    },
+    {
+     "id": "icon_armor_bronze_plate",
+     "name": "Bronze Plate",
+     "hint": "an ancient bronze muscle cuirass",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "gloves",
+   "name": "Gloves & Gauntlets",
+   "slots": [
+    "arms",
+    "hands"
+   ],
+   "base": "icon_gloves",
+   "hint": "a pair of worn brown leather work gloves",
+   "variants": [
+    {
+     "id": "icon_gloves_thunder",
+     "name": "Thunder Gauntlet",
+     "hint": "a single heavy steel gauntlet with copper coils and crackling blue lightning between the knuckles"
+    },
+    {
+     "id": "icon_gloves_boxing",
+     "name": "Boxing Gloves",
+     "hint": "a pair of red boxing gloves tied together by the laces, one patched with tape"
+    },
+    {
+     "id": "icon_gloves_oven_mitt",
+     "name": "Oven Mitt",
+     "hint": "a single quilted oven mitt with scorch marks and a cheerful chicken pattern"
+    },
+    {
+     "id": "icon_gloves_claw",
+     "name": "Claw Glove",
+     "hint": "a black glove with long curved steel claws on each finger"
+    },
+    {
+     "id": "icon_gloves_rubber",
+     "name": "Rubber Gloves",
+     "hint": "a pair of bright yellow rubber dish gloves, slightly inflated"
+    },
+    {
+     "id": "icon_gloves_spiked_knuckles",
+     "name": "Spiked Knuckles",
+     "hint": "a set of brass knuckles with short spikes on a fingerless glove"
+    },
+    {
+     "id": "icon_gloves_rune_bracer",
+     "name": "Rune Bracer",
+     "hint": "a leather bracer with a glowing green rune stone set in the middle"
+    },
+    {
+     "id": "icon_gloves_slime",
+     "name": "Slime Glove",
+     "hint": "a glove made of dripping translucent green slime with bubbles inside"
+    },
+    {
+     "id": "icon_gloves_gilded",
+     "name": "Gilded Gauntlet",
+     "hint": "an ornate gold gauntlet with filigree and a gem on the back of the hand"
+    },
+    {
+     "id": "icon_gloves_fingerless",
+     "name": "Fingerless Gloves",
+     "hint": "a pair of black fingerless gloves with worn knuckles"
+    },
+    {
+     "id": "icon_gloves_cestus",
+     "name": "Cestus",
+     "hint": "a leather fist wrap studded with iron plates",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "ring",
+   "name": "Rings",
+   "slots": [
+    "accessories"
+   ],
+   "base": "icon_ring",
+   "hint": "a plain silver ring with a single round blue gem",
+   "variants": [
+    {
+     "id": "icon_ring_skull",
+     "name": "Skull Ring",
+     "hint": "a chunky silver ring shaped like a grinning skull with red gem eyes"
+    },
+    {
+     "id": "icon_ring_eye",
+     "name": "Eye Ring",
+     "hint": "a gold ring set with a gem that looks like a blinking eye"
+    },
+    {
+     "id": "icon_ring_mood",
+     "name": "Mood Ring",
+     "hint": "a ring with a large oval stone swirling between purple and green"
+    },
+    {
+     "id": "icon_ring_onion",
+     "name": "Onion Ring",
+     "hint": "a crispy golden fried onion ring set with a tiny gem, wearable"
+    },
+    {
+     "id": "icon_ring_thorn",
+     "name": "Thorn Ring",
+     "hint": "a ring of twisted dark vine covered in tiny thorns"
+    },
+    {
+     "id": "icon_ring_signet",
+     "name": "Signet Ring",
+     "hint": "a heavy gold signet ring with an engraved crescent moon, no letters"
+    },
+    {
+     "id": "icon_ring_serpent",
+     "name": "Serpent Ring",
+     "hint": "a ring of two coiled green-scaled snakes biting each other's tails"
+    },
+    {
+     "id": "icon_ring_molten",
+     "name": "Molten Ring",
+     "hint": "a ring of glowing molten metal that drips but never shrinks"
+    },
+    {
+     "id": "icon_ring_candy",
+     "name": "Candy Ring",
+     "hint": "a cheap plastic ring with a huge red candy gem"
+    },
+    {
+     "id": "icon_ring_void",
+     "name": "Void Ring",
+     "hint": "a black ring holding a tiny swirling starfield instead of a gem"
+    },
+    {
+     "id": "icon_ring_gold",
+     "name": "Ring: gold",
+     "hint": "a plain gold band ring",
+     "generic": true
+    },
+    {
+     "id": "icon_ring_silver_gem",
+     "name": "Ring: silver with gem",
+     "hint": "a silver ring with a small blue gem",
+     "generic": true
+    },
+    {
+     "id": "icon_ring_iron",
+     "name": "Ring: iron",
+     "hint": "a rough black iron ring",
+     "generic": true
+    },
+    {
+     "id": "icon_ring_signet_ring",
+     "name": "Signet Ring",
+     "hint": "a heavy gold signet ring with a flat engraved face",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "amulet",
+   "name": "Amulets & Necklaces",
+   "slots": [
+    "accessories"
+   ],
+   "base": "icon_amulet",
+   "hint": "a bronze amulet on a leather cord with an amber stone",
+   "variants": [
+    {
+     "id": "icon_amulet_tv_screen",
+     "name": "TV Screen Amulet",
+     "hint": "a pendant shaped like a tiny retro television with a glowing static screen, on a gold chain"
+    },
+    {
+     "id": "icon_amulet_locket",
+     "name": "Heart Locket",
+     "hint": "a dented silver heart-shaped locket slightly open"
+    },
+    {
+     "id": "icon_amulet_tooth",
+     "name": "Tooth Necklace",
+     "hint": "a cord necklace strung with big jagged monster teeth"
+    },
+    {
+     "id": "icon_amulet_gear",
+     "name": "Gear Pendant",
+     "hint": "a brass cogwheel pendant with tiny moving gears inside"
+    },
+    {
+     "id": "icon_amulet_skull",
+     "name": "Skull Pendant",
+     "hint": "a small carved bone skull pendant on a black chain"
+    },
+    {
+     "id": "icon_amulet_crystal",
+     "name": "Crystal Shard",
+     "hint": "a raw glowing teal crystal shard wrapped in copper wire on a cord"
+    },
+    {
+     "id": "icon_amulet_medal",
+     "name": "Champion Medal",
+     "hint": "a big gold medal on a striped ribbon with a star stamped in the middle"
+    },
+    {
+     "id": "icon_amulet_bottlecaps",
+     "name": "Bottle-Cap Chain",
+     "hint": "a necklace of flattened colourful bottle caps on a string"
+    },
+    {
+     "id": "icon_amulet_moon",
+     "name": "Moon Charm",
+     "hint": "a silver crescent moon charm with a tiny star dangling from it"
+    },
+    {
+     "id": "icon_amulet_eye",
+     "name": "Watching Eye",
+     "hint": "a pendant with a single realistic eyeball in a gold setting, looking sideways"
+    },
+    {
+     "id": "icon_amulet_plain",
+     "name": "Amulet: plain",
+     "hint": "a simple round bronze amulet on a cord",
+     "generic": true
+    }
+   ]
+  },
+  {
+   "id": "cloak",
+   "name": "Cloaks & Capes",
+   "slots": [
+    "torso"
+   ],
+   "base": "icon_cloak",
+   "hint": "a hooded dark green travelling cloak with a bronze clasp",
+   "variants": [
+    {
+     "id": "icon_cloak_tattered",
+     "name": "Tattered Cloak",
+     "hint": "a ragged grey cloak with shredded hems and holes"
+    },
+    {
+     "id": "icon_cloak_feathered",
+     "name": "Feather Cloak",
+     "hint": "a cloak made of glossy black and teal feathers"
+    },
+    {
+     "id": "icon_cloak_starfield",
+     "name": "Starfield Cloak",
+     "hint": "a deep blue cloak whose fabric shows a moving starry night sky"
+    },
+    {
+     "id": "icon_cloak_shadow",
+     "name": "Shadow Cloak",
+     "hint": "a cloak of living smoky shadow with wisps curling off the edges"
+    },
+    {
+     "id": "icon_cloak_hero_cape",
+     "name": "Hero Cape",
+     "hint": "a bright red superhero cape with a gold collar clasp"
+    },
+    {
+     "id": "icon_cloak_flame_trim",
+     "name": "Flame-Trim Cloak",
+     "hint": "a black cloak with real orange flames dancing along its hem"
+    },
+    {
+     "id": "icon_cloak_moss",
+     "name": "Moss Cloak",
+     "hint": "a cloak overgrown with soft moss, tiny mushrooms and ferns"
+    },
+    {
+     "id": "icon_cloak_shower_curtain",
+     "name": "Shower-Curtain Cape",
+     "hint": "a cape made from a plastic shower curtain with a rubber duck pattern and curtain rings at the neck"
+    },
+    {
+     "id": "icon_cloak_ermine",
+     "name": "Royal Mantle",
+     "hint": "a heavy purple royal mantle with white spotted fur trim"
+    },
+    {
+     "id": "icon_cloak_bat_wing",
+     "name": "Bat-Wing Cloak",
+     "hint": "a leathery cloak shaped like folded bat wings with claw tips"
+    }
+   ]
+  },
+  {
+   "id": "belt",
+   "name": "Belts & Sashes",
+   "slots": [
+    "accessories"
+   ],
+   "base": "icon_belt",
+   "hint": "a thick brown leather belt with a square iron buckle",
+   "variants": [
+    {
+     "id": "icon_belt_utility",
+     "name": "Utility Belt",
+     "hint": "a utility belt crammed with pouches, a small flashlight and a coil of wire"
+    },
+    {
+     "id": "icon_belt_champion",
+     "name": "Champion Belt",
+     "hint": "a huge gold championship belt with a giant gem centrepiece, no text"
+    },
+    {
+     "id": "icon_belt_bandolier",
+     "name": "Potion Bandolier",
+     "hint": "a bandolier belt holding six small colourful potion vials"
+    },
+    {
+     "id": "icon_belt_chain",
+     "name": "Chain Belt",
+     "hint": "a belt made of heavy iron chain with a padlock as buckle"
+    },
+    {
+     "id": "icon_belt_rope",
+     "name": "Rope Belt",
+     "hint": "a frayed rope tied as a belt with a knot and a dangling tassel"
+    },
+    {
+     "id": "icon_belt_skull_buckle",
+     "name": "Skull-Buckle Belt",
+     "hint": "a black leather belt with a large silver skull buckle"
+    },
+    {
+     "id": "icon_belt_tool",
+     "name": "Tool Belt",
+     "hint": "a canvas tool belt with a hammer, screwdriver and wrench in loops"
+    },
+    {
+     "id": "icon_belt_ammo",
+     "name": "Ammo Belt",
+     "hint": "a belt of oversized brass shells and a couple of bolts"
+    },
+    {
+     "id": "icon_belt_rune_sash",
+     "name": "Rune Sash",
+     "hint": "a silk sash in purple with glowing gold rune patterns, symbols only"
+    },
+    {
+     "id": "icon_belt_snake",
+     "name": "Snake Belt",
+     "hint": "a living green snake coiled into a belt, biting its own tail as the buckle"
+    }
+   ]
+  },
+  {
+   "id": "sword",
+   "name": "Swords & Blades",
+   "slots": [
+    "hands"
+   ],
+   "base": "icon_sword",
+   "hint": "a plain steel short sword with a leather-wrapped grip",
+   "variants": [
+    {
+     "id": "icon_sword_shiv",
+     "name": "Rusty Shiv",
+     "hint": "a crude rusty shiv made from scrap metal with tape wrapped around the handle"
+    },
+    {
+     "id": "icon_sword_chainsaw",
+     "name": "Chainsaw Greatsword",
+     "hint": "a huge two-handed greatsword whose blade is a chainsaw track, smoke puffing from the engine at the hilt"
+    },
+    {
+     "id": "icon_sword_foam",
+     "name": "Foam Sword",
+     "hint": "a bright blue foam practice sword with a bendy blade"
+    },
+    {
+     "id": "icon_sword_cleaver",
+     "name": "Butcher Cleaver",
+     "hint": "a heavy meat cleaver with a chipped edge and a bone handle"
+    },
+    {
+     "id": "icon_sword_katana",
+     "name": "Neon Katana",
+     "hint": "a slender curved sword with a magenta glowing edge and a black wrapped hilt"
+    },
+    {
+     "id": "icon_sword_flaming",
+     "name": "Flaming Sword",
+     "hint": "a longsword wreathed in orange flame along the whole blade"
+    },
+    {
+     "id": "icon_sword_crystal",
+     "name": "Crystal Blade",
+     "hint": "a sword with a translucent teal crystal blade and gold crossguard"
+    },
+    {
+     "id": "icon_sword_bone",
+     "name": "Bone Saw-Blade",
+     "hint": "a serrated blade carved from a giant jawbone with teeth along the edge"
+    },
+    {
+     "id": "icon_sword_bottle",
+     "name": "Broken Bottle",
+     "hint": "a broken green glass bottle held by the neck with jagged sharp edges"
+    },
+    {
+     "id": "icon_sword_cutlery",
+     "name": "Sharpened Cutlery",
+     "hint": "an oversized spork filed down into a wicked little blade"
+    },
+    {
+     "id": "icon_sword_dagger",
+     "name": "Dagger",
+     "hint": "a plain steel dagger with a short cross-guard and a leather-wrapped grip",
+     "mundane": true
+    },
+    {
+     "id": "icon_sword_sickle",
+     "name": "Sickle",
+     "hint": "a curved farm sickle with a crescent steel blade and a wooden handle",
+     "mundane": true
+    },
+    {
+     "id": "icon_sword_greatsword",
+     "name": "Greatsword",
+     "hint": "a long two-handed greatsword with a wide cross-guard and long grip",
+     "mundane": true
+    },
+    {
+     "id": "icon_sword_longsword",
+     "name": "Longsword",
+     "hint": "a classic straight steel longsword with a simple cross-guard and round pommel",
+     "mundane": true
+    },
+    {
+     "id": "icon_sword_rapier",
+     "name": "Rapier",
+     "hint": "an elegant rapier with a swept cup hilt and a long thin blade",
+     "mundane": true
+    },
+    {
+     "id": "icon_sword_scimitar",
+     "name": "Scimitar",
+     "hint": "a curved scimitar with a broad curved blade and a simple guard",
+     "mundane": true
+    },
+    {
+     "id": "icon_sword_shortsword",
+     "name": "Shortsword",
+     "hint": "a short straight double-edged shortsword",
+     "mundane": true
+    },
+    {
+     "id": "icon_sword_bastard_sword",
+     "name": "Bastard Sword",
+     "hint": "a hand-and-a-half bastard sword with a long grip and straight blade",
+     "mundane": true
+    },
+    {
+     "id": "icon_sword_two_handed_sword",
+     "name": "Two-Handed Sword",
+     "hint": "a giant zweihander with a ricasso and parrying lugs",
+     "mundane": true
+    },
+    {
+     "id": "icon_sword_khopesh",
+     "name": "Khopesh",
+     "hint": "an ancient bronze khopesh sickle-sword with a hooked blade",
+     "mundane": true
+    },
+    {
+     "id": "icon_sword_main_gauche",
+     "name": "Main-Gauche",
+     "hint": "a parrying dagger with a wide shell guard",
+     "mundane": true
+    },
+    {
+     "id": "icon_sword_stiletto",
+     "name": "Stiletto",
+     "hint": "a thin needle-pointed stiletto",
+     "mundane": true
+    },
+    {
+     "id": "icon_sword_knife",
+     "name": "Knife",
+     "hint": "a plain work knife with a wooden handle",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "axe",
+   "name": "Axes",
+   "slots": [
+    "hands"
+   ],
+   "base": "icon_axe",
+   "hint": "a sturdy wood-handled single-bit axe",
+   "variants": [
+    {
+     "id": "icon_axe_hatchet",
+     "name": "Hatchet",
+     "hint": "a small camping hatchet with a red handle and a nicked blade"
+    },
+    {
+     "id": "icon_axe_double",
+     "name": "Double Battleaxe",
+     "hint": "a big double-bladed battleaxe with engraved crescent blades"
+    },
+    {
+     "id": "icon_axe_guitar",
+     "name": "Axe-Guitar",
+     "hint": "an electric guitar whose body is a double-bladed axe head, crackling with blue lightning"
+    },
+    {
+     "id": "icon_axe_fire",
+     "name": "Fire Axe",
+     "hint": "a red emergency fire axe with a pick spike on the back"
+    },
+    {
+     "id": "icon_axe_stone",
+     "name": "Stone Axe",
+     "hint": "a primitive stone axe lashed to a crooked branch with sinew"
+    },
+    {
+     "id": "icon_axe_ice",
+     "name": "Frost Axe",
+     "hint": "an axe with a blade of pale blue ice and frost creeping up the handle"
+    },
+    {
+     "id": "icon_axe_bearded",
+     "name": "Bearded Axe",
+     "hint": "a long-bearded axe head on a dark wooden haft wrapped in leather"
+    },
+    {
+     "id": "icon_axe_crystal",
+     "name": "Crystal Axe",
+     "hint": "an axe with a purple crystal head that glows from within"
+    },
+    {
+     "id": "icon_axe_pizza",
+     "name": "Pizza-Cutter Axe",
+     "hint": "a giant pizza-cutter wheel mounted on an axe handle"
+    },
+    {
+     "id": "icon_axe_lava",
+     "name": "Lava Axe",
+     "hint": "an obsidian axe head with glowing orange magma cracks"
+    },
+    {
+     "id": "icon_axe_handaxe",
+     "name": "Handaxe",
+     "hint": "a small one-handed hatchet with a steel head and a short ash haft",
+     "mundane": true
+    },
+    {
+     "id": "icon_axe_battleaxe",
+     "name": "Battleaxe",
+     "hint": "a single-bladed steel battleaxe with a broad crescent blade",
+     "mundane": true
+    },
+    {
+     "id": "icon_axe_greataxe",
+     "name": "Greataxe",
+     "hint": "a huge double-bitted two-handed greataxe",
+     "mundane": true
+    },
+    {
+     "id": "icon_axe_war_pick",
+     "name": "War Pick",
+     "hint": "a war pick: a long spike on one side of a hammer-like head",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "blunt",
+   "name": "Blunt & Improvised Weapons",
+   "slots": [
+    "hands"
+   ],
+   "base": "icon_blunt",
+   "hint": "a knobbly wooden club with iron bands",
+   "variants": [
+    {
+     "id": "icon_blunt_crowbar",
+     "name": "Crowbar",
+     "hint": "a bent red-painted crowbar with chipped paint"
+    },
+    {
+     "id": "icon_blunt_folding_chair",
+     "name": "Folding Chair",
+     "hint": "a dented grey metal folding chair, half folded"
+    },
+    {
+     "id": "icon_blunt_rubber_chicken",
+     "name": "Rubber Chicken",
+     "hint": "a floppy yellow rubber chicken with a wide-open beak"
+    },
+    {
+     "id": "icon_blunt_nail_bat",
+     "name": "Nail Bat",
+     "hint": "a wooden baseball bat with one big crooked nail through the end"
+    },
+    {
+     "id": "icon_blunt_frying_pan",
+     "name": "Frying Pan",
+     "hint": "a heavy black cast-iron frying pan with a slightly dented rim"
+    },
+    {
+     "id": "icon_blunt_warhammer",
+     "name": "Warhammer",
+     "hint": "a massive warhammer with a cracked stone head and glowing seams"
+    },
+    {
+     "id": "icon_blunt_plunger",
+     "name": "Plunger",
+     "hint": "a red rubber plunger on a wooden handle, faintly glowing purple inside the cup"
+    },
+    {
+     "id": "icon_blunt_morningstar",
+     "name": "Morningstar",
+     "hint": "a spiked iron ball on a short chain and handle"
+    },
+    {
+     "id": "icon_blunt_femur",
+     "name": "Femur Club",
+     "hint": "a giant bleached femur bone used as a club"
+    },
+    {
+     "id": "icon_blunt_mop",
+     "name": "Battle Mop",
+     "hint": "a grey stringy mop with a metal bucket clamp still attached"
+    },
+    {
+     "id": "icon_blunt_club",
+     "name": "Club",
+     "hint": "a plain knobbly wooden club, thicker at the striking end, leather grip wrap",
+     "mundane": true
+    },
+    {
+     "id": "icon_blunt_greatclub",
+     "name": "Greatclub",
+     "hint": "a huge two-handed wooden greatclub banded with iron rings",
+     "mundane": true
+    },
+    {
+     "id": "icon_blunt_light_hammer",
+     "name": "Light Hammer",
+     "hint": "a small one-handed war hammer with a square steel head",
+     "mundane": true
+    },
+    {
+     "id": "icon_blunt_mace",
+     "name": "Mace",
+     "hint": "a steel flanged mace with seven straight flanges on a short iron shaft",
+     "mundane": true
+    },
+    {
+     "id": "icon_blunt_flail",
+     "name": "Flail",
+     "hint": "a flail: wooden handle, short chain, spiked iron ball",
+     "mundane": true
+    },
+    {
+     "id": "icon_blunt_maul",
+     "name": "Maul",
+     "hint": "a massive two-handed maul with a big block-shaped iron head",
+     "mundane": true
+    },
+    {
+     "id": "icon_blunt_footmans_flail",
+     "name": "Footman's Flail",
+     "hint": "a long two-handed flail with a spiked bar on a chain",
+     "mundane": true
+    },
+    {
+     "id": "icon_blunt_horsemans_mace",
+     "name": "Horseman's Mace",
+     "hint": "a short slim flanged mace with a wrist strap",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "polearm",
+   "name": "Polearms & Spears",
+   "slots": [
+    "hands"
+   ],
+   "base": "icon_polearm",
+   "hint": "a wooden spear with a leaf-shaped iron head",
+   "variants": [
+    {
+     "id": "icon_polearm_halberd",
+     "name": "Halberd",
+     "hint": "a halberd with an axe blade and hook on a long ash pole"
+    },
+    {
+     "id": "icon_polearm_trident",
+     "name": "Trident",
+     "hint": "a three-pronged bronze trident with seaweed tangled on it"
+    },
+    {
+     "id": "icon_polearm_broom",
+     "name": "War Broom",
+     "hint": "a witch's broom with a sharpened iron spike at the handle end"
+    },
+    {
+     "id": "icon_polearm_pitchfork",
+     "name": "Pitchfork",
+     "hint": "a rusty three-tine pitchfork with a cracked handle"
+    },
+    {
+     "id": "icon_polearm_scythe",
+     "name": "Scythe",
+     "hint": "a long scythe with a curved black blade and bone grip"
+    },
+    {
+     "id": "icon_polearm_roller",
+     "name": "Paint-Roller Pike",
+     "hint": "a paint roller dripping neon pink paint on a long extension pole"
+    },
+    {
+     "id": "icon_polearm_banner_spear",
+     "name": "Banner Spear",
+     "hint": "a spear with a tattered magenta banner tied below the head, blank fabric"
+    },
+    {
+     "id": "icon_polearm_lance",
+     "name": "Jousting Lance",
+     "hint": "a striped jousting lance with a cone guard"
+    },
+    {
+     "id": "icon_polearm_glaive",
+     "name": "Glaive",
+     "hint": "a glaive with a long curved single-edged blade on a pole"
+    },
+    {
+     "id": "icon_polearm_harpoon",
+     "name": "Harpoon",
+     "hint": "a barbed harpoon with a coil of rope tied to the shaft"
+    },
+    {
+     "id": "icon_polearm_spear",
+     "name": "Spear",
+     "hint": "a simple spear: wooden shaft, leaf-shaped iron head bound with cord",
+     "mundane": true
+    },
+    {
+     "id": "icon_polearm_pike",
+     "name": "Pike",
+     "hint": "a very long infantry pike with a small narrow steel point",
+     "mundane": true
+    },
+    {
+     "id": "icon_polearm_bardiche",
+     "name": "Bardiche",
+     "hint": "a bardiche: long crescent axe blade fixed at two points on a pole",
+     "mundane": true
+    },
+    {
+     "id": "icon_polearm_bill_guisarme",
+     "name": "Bill-Guisarme",
+     "hint": "a bill-guisarme: hooked blade with a spike and a back hook on a pole",
+     "mundane": true
+    },
+    {
+     "id": "icon_polearm_partisan",
+     "name": "Partisan",
+     "hint": "a partisan: broad spearhead with two small side wings on a pole",
+     "mundane": true
+    },
+    {
+     "id": "icon_polearm_ranseur",
+     "name": "Ranseur",
+     "hint": "a ranseur: long spike with two curved side prongs on a pole",
+     "mundane": true
+    },
+    {
+     "id": "icon_polearm_voulge",
+     "name": "Voulge",
+     "hint": "a voulge: cleaver-like blade lashed to a pole",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "bow",
+   "name": "Bows & Launchers",
+   "slots": [
+    "hands"
+   ],
+   "base": "icon_bow",
+   "hint": "a simple wooden recurve bow with a hemp string",
+   "variants": [
+    {
+     "id": "icon_bow_longbow",
+     "name": "Longbow",
+     "hint": "a tall yew longbow with leather grip"
+    },
+    {
+     "id": "icon_bow_crossbow",
+     "name": "Crossbow",
+     "hint": "a heavy wooden crossbow with an iron stirrup and a loaded bolt"
+    },
+    {
+     "id": "icon_bow_slingshot",
+     "name": "Slingshot",
+     "hint": "a forked-branch slingshot with a red rubber band"
+    },
+    {
+     "id": "icon_bow_compound",
+     "name": "Compound Bow",
+     "hint": "a black compound bow with pulleys and cables"
+    },
+    {
+     "id": "icon_bow_bone",
+     "name": "Bone Bow",
+     "hint": "a bow carved from two ribs joined with sinew"
+    },
+    {
+     "id": "icon_bow_vine",
+     "name": "Vine Bow",
+     "hint": "a living bow of green vine with a flower blooming on the grip"
+    },
+    {
+     "id": "icon_bow_flame",
+     "name": "Flame Bow",
+     "hint": "a bow whose string is a thin line of fire"
+    },
+    {
+     "id": "icon_bow_hand_crossbow",
+     "name": "Hand Crossbow",
+     "hint": "a small one-handed crossbow with brass fittings"
+    },
+    {
+     "id": "icon_bow_toy",
+     "name": "Toy Dart Blaster",
+     "hint": "a bright orange and blue toy dart blaster with suction-cup darts, unbranded"
+    },
+    {
+     "id": "icon_bow_ballista",
+     "name": "Pocket Ballista",
+     "hint": "a miniature ballista with a giant bolt, comically oversized for its size"
+    },
+    {
+     "id": "icon_bow_light_crossbow",
+     "name": "Light Crossbow",
+     "hint": "a light wooden crossbow with a steel bow and a loaded bolt",
+     "mundane": true
+    },
+    {
+     "id": "icon_bow_shortbow",
+     "name": "Shortbow",
+     "hint": "a short curved wooden bow with a leather grip",
+     "mundane": true
+    },
+    {
+     "id": "icon_bow_heavy_crossbow",
+     "name": "Heavy Crossbow",
+     "hint": "a big heavy crossbow with a steel bow and a crank winch",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "thrown",
+   "name": "Thrown Weapons",
+   "slots": [
+    "hands"
+   ],
+   "base": "icon_thrown",
+   "hint": "a set of three iron throwing knives tied with twine",
+   "variants": [
+    {
+     "id": "icon_thrown_pet_rock",
+     "name": "Pet Rock",
+     "hint": "a round grey rock with googly eyes and a tiny red knitted scarf"
+    },
+    {
+     "id": "icon_thrown_yoyo",
+     "name": "Meteor Yo-Yo",
+     "hint": "a yo-yo whose body is a small flaming meteor on a glowing string"
+    },
+    {
+     "id": "icon_thrown_shuriken",
+     "name": "Shuriken",
+     "hint": "a four-pointed steel throwing star"
+    },
+    {
+     "id": "icon_thrown_darts",
+     "name": "Darts",
+     "hint": "three feathered darts fanned out"
+    },
+    {
+     "id": "icon_thrown_boomerang",
+     "name": "Boomerang",
+     "hint": "a painted wooden boomerang with swirl patterns"
+    },
+    {
+     "id": "icon_thrown_bola",
+     "name": "Bola",
+     "hint": "a bola of three stone weights on braided cords"
+    },
+    {
+     "id": "icon_thrown_javelin",
+     "name": "Javelin",
+     "hint": "a short iron-tipped javelin with a feathered end"
+    },
+    {
+     "id": "icon_thrown_brick",
+     "name": "Brick",
+     "hint": "a single red clay brick with a chipped corner"
+    },
+    {
+     "id": "icon_thrown_sand",
+     "name": "Handful of Sand",
+     "hint": "a small cloth twist overflowing with glittering sand"
+    },
+    {
+     "id": "icon_thrown_acid_orb",
+     "name": "Acid Orb",
+     "hint": "a glass sphere full of bubbling green acid with a cork plug"
+    },
+    {
+     "id": "icon_thrown_dart",
+     "name": "Darts",
+     "hint": "three small weighted throwing darts with short feather flights",
+     "mundane": true
+    },
+    {
+     "id": "icon_thrown_sling",
+     "name": "Sling",
+     "hint": "a leather sling with a cradle pouch holding a round stone",
+     "mundane": true
+    },
+    {
+     "id": "icon_thrown_whip",
+     "name": "Whip",
+     "hint": "a coiled leather bullwhip with a braided handle",
+     "mundane": true
+    },
+    {
+     "id": "icon_thrown_blowgun",
+     "name": "Blowgun",
+     "hint": "a slim bamboo blowgun with a few needle darts beside it",
+     "mundane": true
+    },
+    {
+     "id": "icon_thrown_net",
+     "name": "Net",
+     "hint": "a weighted fishing net bundled in a loose heap with lead weights",
+     "mundane": true
+    },
+    {
+     "id": "icon_thrown_harpoon",
+     "name": "Harpoon",
+     "hint": "a barbed whaling harpoon with a rope tied to its end",
+     "mundane": true
+    },
+    {
+     "id": "icon_thrown_staff_sling",
+     "name": "Staff Sling",
+     "hint": "a staff sling: wooden pole with a leather sling cup at one end",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "gun",
+   "name": "Guns & Improvised Tech",
+   "slots": [
+    "hands"
+   ],
+   "base": "icon_gun",
+   "hint": "a crude scrap-metal pistol held together with bolts and wire",
+   "variants": [
+    {
+     "id": "icon_gun_boomstick",
+     "name": "Boom Stick",
+     "hint": "a homemade shotgun of pipes, tape and a wooden broom-handle stock, a wisp of smoke from the barrel"
+    },
+    {
+     "id": "icon_gun_ray_gun",
+     "name": "Ray Gun",
+     "hint": "a retro chrome ray gun with a glowing green bulb and fins"
+    },
+    {
+     "id": "icon_gun_confetti_cannon",
+     "name": "Confetti Cannon",
+     "hint": "a shoulder-mounted party cannon with a flared brass mouth spilling confetti"
+    },
+    {
+     "id": "icon_gun_megaphone",
+     "name": "Megaphone",
+     "hint": "a dented red megaphone with a cracked handle"
+    },
+    {
+     "id": "icon_gun_golden_mic",
+     "name": "Golden Microphone",
+     "hint": "a vintage golden studio microphone with a small glowing star in the grille"
+    },
+    {
+     "id": "icon_gun_flamethrower",
+     "name": "Flamethrower",
+     "hint": "a jury-rigged flamethrower made from a fire extinguisher and garden hose with a pilot flame"
+    },
+    {
+     "id": "icon_gun_nail_gun",
+     "name": "Nail Gun",
+     "hint": "a yellow industrial nail gun with a belt of nails"
+    },
+    {
+     "id": "icon_gun_blunderbuss",
+     "name": "Blunderbuss",
+     "hint": "a flared brass blunderbuss with a carved wooden stock"
+    },
+    {
+     "id": "icon_gun_taser",
+     "name": "Shock Prod",
+     "hint": "a stubby black shock prod with two prongs crackling with electricity"
+    },
+    {
+     "id": "icon_gun_water_pistol",
+     "name": "Water Pistol",
+     "hint": "a translucent purple water pistol filled with fizzing liquid"
+    }
+   ]
+  },
+  {
+   "id": "staff",
+   "name": "Staves & Wands",
+   "slots": [
+    "hands"
+   ],
+   "base": "icon_staff",
+   "hint": "a gnarled wooden staff with a glowing blue orb caught in its roots",
+   "variants": [
+    {
+     "id": "icon_staff_crystal",
+     "name": "Crystal Staff",
+     "hint": "a tall silver staff topped with a floating faceted purple crystal"
+    },
+    {
+     "id": "icon_staff_bone_wand",
+     "name": "Bone Wand",
+     "hint": "a short wand carved from a finger bone with a tiny skull tip"
+    },
+    {
+     "id": "icon_staff_star_wand",
+     "name": "Star Wand",
+     "hint": "a sparkly toy-like wand with a pink star on top"
+    },
+    {
+     "id": "icon_staff_candy_cane",
+     "name": "Candy-Cane Staff",
+     "hint": "a giant red-and-white striped candy cane staff with a bite taken out"
+    },
+    {
+     "id": "icon_staff_antenna",
+     "name": "Antenna Staff",
+     "hint": "a staff made of an old TV antenna with a glowing static ball on top"
+    },
+    {
+     "id": "icon_staff_snake",
+     "name": "Serpent Staff",
+     "hint": "a staff shaped like a coiled snake with glowing green eyes"
+    },
+    {
+     "id": "icon_staff_branch",
+     "name": "Plain Branch",
+     "hint": "a crooked broken tree branch with three leaves still attached"
+    },
+    {
+     "id": "icon_staff_ice",
+     "name": "Ice Staff",
+     "hint": "a staff of blue ice with a frozen snowflake crystal at the top"
+    },
+    {
+     "id": "icon_staff_lightning_rod",
+     "name": "Lightning Rod",
+     "hint": "a copper rod staff with arcs of lightning jumping between its prongs"
+    },
+    {
+     "id": "icon_staff_mushroom",
+     "name": "Mushroom Staff",
+     "hint": "a staff topped with a glowing spotted toadstool"
+    },
+    {
+     "id": "icon_staff_quarterstaff",
+     "name": "Quarterstaff",
+     "hint": "a long plain wooden quarterstaff with iron-capped ends",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "shield",
+   "name": "Shields",
+   "slots": [
+    "hands"
+   ],
+   "base": "icon_shield",
+   "hint": "a round wooden shield with an iron boss and rim",
+   "variants": [
+    {
+     "id": "icon_shield_pot_lid",
+     "name": "Pot-Lid Shield",
+     "hint": "a dented steel saucepan lid used as a shield, with a strap"
+    },
+    {
+     "id": "icon_shield_cocktail_umbrella",
+     "name": "Cocktail Umbrella",
+     "hint": "a tiny paper cocktail umbrella in bright pink and yellow, opened"
+    },
+    {
+     "id": "icon_shield_door",
+     "name": "Door Shield",
+     "hint": "a small wooden door ripped off its hinges with a handle on the back"
+    },
+    {
+     "id": "icon_shield_tower",
+     "name": "Tower Shield",
+     "hint": "a tall rectangular iron tower shield with rivets and scratches"
+    },
+    {
+     "id": "icon_shield_spiked_buckler",
+     "name": "Spiked Buckler",
+     "hint": "a small round buckler with a long central spike"
+    },
+    {
+     "id": "icon_shield_turtle",
+     "name": "Turtle Shell",
+     "hint": "a large green turtle shell with leather straps"
+    },
+    {
+     "id": "icon_shield_riot",
+     "name": "Riot Shield",
+     "hint": "a scratched transparent riot shield with a black handle, no text"
+    },
+    {
+     "id": "icon_shield_face",
+     "name": "Screaming Face Shield",
+     "hint": "a kite shield with a carved screaming face on the front"
+    },
+    {
+     "id": "icon_shield_crystal",
+     "name": "Crystal Shield",
+     "hint": "a hexagonal shield of glowing teal crystal panels"
+    },
+    {
+     "id": "icon_shield_trash_lid",
+     "name": "Bin-Lid Shield",
+     "hint": "a dented metal trash-can lid with a handle"
+    },
+    {
+     "id": "icon_shield_shield",
+     "name": "Shield",
+     "hint": "a round wooden shield with an iron boss and rim",
+     "mundane": true
+    },
+    {
+     "id": "icon_shield_buckler",
+     "name": "Buckler",
+     "hint": "a small round steel buckler with a central boss",
+     "mundane": true
+    },
+    {
+     "id": "icon_shield_kite_shield",
+     "name": "Kite Shield",
+     "hint": "a tall kite-shaped shield painted in plain colours",
+     "mundane": true
+    },
+    {
+     "id": "icon_shield_tower_shield",
+     "name": "Tower Shield",
+     "hint": "a huge rectangular tower shield of wood and iron bands",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "potion",
+   "name": "Potions & Drinks",
+   "slots": [],
+   "base": "icon_potion",
+   "hint": "a round glass potion flask with bubbling red liquid and a cork stopper",
+   "variants": [
+    {
+     "id": "icon_potion_spray",
+     "name": "Spray Bottle",
+     "hint": "a plastic spray bottle of mint-green healing mist, mid-spritz"
+    },
+    {
+     "id": "icon_potion_acid",
+     "name": "Acid Flask",
+     "hint": "a conical lab flask with smoking bright green liquid"
+    },
+    {
+     "id": "icon_potion_can",
+     "name": "Energy Can",
+     "hint": "a dented aluminium energy drink can with lightning-bolt stripes, no text"
+    },
+    {
+     "id": "icon_potion_juice_box",
+     "name": "Juice Box",
+     "hint": "a small cardboard juice box with a bent straw and an angry face drawn on it"
+    },
+    {
+     "id": "icon_potion_specimen_jar",
+     "name": "Specimen Jar",
+     "hint": "a big glass specimen jar with a floating tiny sleeping humanoid figure in green liquid"
+    },
+    {
+     "id": "icon_potion_skull_bottle",
+     "name": "Skull Bottle",
+     "hint": "a skull-shaped purple glass bottle with a cork"
+    },
+    {
+     "id": "icon_potion_test_tube",
+     "name": "Test Tube",
+     "hint": "a single test tube of glowing blue liquid in a little wire stand"
+    },
+    {
+     "id": "icon_potion_galaxy",
+     "name": "Galaxy Potion",
+     "hint": "a teardrop potion bottle containing a swirling miniature galaxy"
+    },
+    {
+     "id": "icon_potion_jug",
+     "name": "Murky Jug",
+     "hint": "a clay jug with a cork, oozing grey-brown bubbling liquid with a fish bone sticking out"
+    },
+    {
+     "id": "icon_potion_golden",
+     "name": "Golden Elixir",
+     "hint": "an ornate crystal decanter with shimmering golden liquid"
+    },
+    {
+     "id": "icon_potion_red",
+     "name": "Potion: red",
+     "hint": "a round potion bottle of glowing red liquid",
+     "generic": true
+    },
+    {
+     "id": "icon_potion_blue",
+     "name": "Potion: blue",
+     "hint": "a round potion bottle of glowing blue liquid",
+     "generic": true
+    },
+    {
+     "id": "icon_potion_green_dark",
+     "name": "Potion: dark green",
+     "hint": "a round potion bottle of dark olive-green bubbling liquid (dark olive, not bright green)",
+     "generic": true
+    },
+    {
+     "id": "icon_potion_yellow",
+     "name": "Potion: yellow",
+     "hint": "a round potion bottle of glowing yellow liquid",
+     "generic": true
+    },
+    {
+     "id": "icon_potion_purple",
+     "name": "Potion: purple",
+     "hint": "a round potion bottle of glowing purple liquid",
+     "generic": true
+    },
+    {
+     "id": "icon_potion_black",
+     "name": "Potion: black",
+     "hint": "a round potion bottle of black liquid with a skull-shaped stopper",
+     "generic": true
+    },
+    {
+     "id": "icon_potion_white",
+     "name": "Potion: milky white",
+     "hint": "a tall potion bottle of milky white liquid",
+     "generic": true
+    },
+    {
+     "id": "icon_potion_orange",
+     "name": "Potion: orange",
+     "hint": "a round potion bottle of glowing orange liquid",
+     "generic": true
+    },
+    {
+     "id": "icon_potion_glass_bottle",
+     "name": "Glass Bottle",
+     "hint": "an empty clear glass bottle with a cork",
+     "mundane": true
+    },
+    {
+     "id": "icon_potion_flask",
+     "name": "Flask",
+     "hint": "a small metal hip flask",
+     "mundane": true
+    },
+    {
+     "id": "icon_potion_holy_water",
+     "name": "Holy Water",
+     "hint": "a glass flask of glowing pale-blue holy water with a wax seal",
+     "mundane": true
+    },
+    {
+     "id": "icon_potion_oil_flask",
+     "name": "Oil Flask",
+     "hint": "a clay flask of lamp oil with a rag stuffed in the neck",
+     "mundane": true
+    },
+    {
+     "id": "icon_potion_perfume",
+     "name": "Perfume",
+     "hint": "an ornate pink perfume bottle with a squeeze bulb",
+     "mundane": true
+    },
+    {
+     "id": "icon_potion_potion_of_healing",
+     "name": "Potion of Healing",
+     "hint": "a round glass potion bottle of glowing red liquid with a cork",
+     "mundane": true
+    },
+    {
+     "id": "icon_potion_vial",
+     "name": "Vial",
+     "hint": "a small empty glass vial with a stopper",
+     "mundane": true
+    },
+    {
+     "id": "icon_potion_poisoners_kit",
+     "name": "Poisoner's Kit",
+     "hint": "a small dark case of vials of sickly coloured liquids",
+     "mundane": true
+    },
+    {
+     "id": "icon_potion_alchemists_supplies",
+     "name": "Alchemist's Supplies",
+     "hint": "an alchemist's set: glass alembic, flasks and a small burner",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "name": "Food & Snacks",
+   "slots": [],
+   "base": "icon_food",
+   "hint": "a crusty loaf of bread next to a wedge of cheese",
+   "variants": [
+    {
+     "id": "icon_food_can",
+     "name": "Tin Can",
+     "hint": "a dented tin can of beans with a peeled-back lid and a bent fork stuck inside"
+    },
+    {
+     "id": "icon_food_skewer",
+     "name": "Meat Skewer",
+     "hint": "a stick of grilled mystery meat chunks of different colours"
+    },
+    {
+     "id": "icon_food_moldy_bread",
+     "name": "Furry Bread",
+     "hint": "a slice of bread with fuzzy green and blue mould patches"
+    },
+    {
+     "id": "icon_food_snack_crate",
+     "name": "Snack Crate",
+     "hint": "a small wooden crate overflowing with crisp bags and candy bars, no text"
+    },
+    {
+     "id": "icon_food_pepper",
+     "name": "Dragon Pepper",
+     "hint": "a glowing red chilli pepper with tiny flames licking from its tip"
+    },
+    {
+     "id": "icon_food_mushroom",
+     "name": "Mushroom",
+     "hint": "a fat purple-spotted mushroom with a smiley face"
+    },
+    {
+     "id": "icon_food_cheese",
+     "name": "Cheese Wheel",
+     "hint": "a wheel of cheese with a slice missing and suspicious holes"
+    },
+    {
+     "id": "icon_food_drumstick",
+     "name": "Drumstick",
+     "hint": "a huge roasted meat drumstick with a bone handle"
+    },
+    {
+     "id": "icon_food_cake",
+     "name": "Cake Slice",
+     "hint": "a slice of layered birthday cake with a single lit candle"
+    },
+    {
+     "id": "icon_food_fish",
+     "name": "Dried Fish",
+     "hint": "a dried fish on a string with a startled expression"
+    },
+    {
+     "id": "icon_food_rations",
+     "name": "Rations (1 day)",
+     "hint": "a cloth-wrapped bundle of jerky, hardtack and dried fruit",
+     "mundane": true
+    },
+    {
+     "id": "icon_food_waterskin",
+     "name": "Waterskin",
+     "hint": "a leather waterskin with a wooden stopper",
+     "mundane": true
+    },
+    {
+     "id": "icon_food_cooks_utensils",
+     "name": "Cook's Utensils",
+     "hint": "a ladle, a cleaver and a small pan hanging together",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "scroll",
+   "name": "Scrolls, Books & Papers",
+   "slots": [],
+   "base": "icon_scroll",
+   "hint": "a rolled parchment scroll tied with a red ribbon and a wax seal, no readable text",
+   "variants": [
+    {
+     "id": "icon_scroll_ledger",
+     "name": "Grudge Ledger",
+     "hint": "a thick black leather ledger with a red bookmark ribbon and angry scratch marks, no readable text"
+    },
+    {
+     "id": "icon_scroll_map",
+     "name": "Laminated Map",
+     "hint": "a folded laminated map with coloured routes and a coffee stain, no readable text"
+    },
+    {
+     "id": "icon_scroll_notepad",
+     "name": "Notepad",
+     "hint": "a pad of yellow sticky notes with an angry scribbled doodle, no readable text"
+    },
+    {
+     "id": "icon_scroll_contract",
+     "name": "Contract Scroll",
+     "hint": "a long unrolled contract scroll with a glowing magenta wax seal, squiggle lines instead of text"
+    },
+    {
+     "id": "icon_scroll_golden_ticket",
+     "name": "Golden Ticket",
+     "hint": "a shining golden ticket with a torn perforated edge and a star emblem, no text"
+    },
+    {
+     "id": "icon_scroll_envelope",
+     "name": "Fat Envelope",
+     "hint": "a fat brown envelope with paper money peeking out, no text"
+    },
+    {
+     "id": "icon_scroll_chained_tome",
+     "name": "Chained Tome",
+     "hint": "a heavy tome bound in iron chains and a padlock, its cover rattling"
+    },
+    {
+     "id": "icon_scroll_burning_scroll",
+     "name": "Burning Scroll",
+     "hint": "a scroll with its edges burning in blue flame without being consumed"
+    },
+    {
+     "id": "icon_scroll_eye_tome",
+     "name": "Watching Tome",
+     "hint": "a leather book with a single blinking eye in the cover"
+    },
+    {
+     "id": "icon_scroll_comic",
+     "name": "Pulp Comic",
+     "hint": "a battered rolled-up pulp comic book with a monster on the cover, no text"
+    },
+    {
+     "id": "icon_scroll_red",
+     "name": "Scroll: red seal",
+     "hint": "a rolled scroll tied with a red ribbon and red wax seal",
+     "generic": true
+    },
+    {
+     "id": "icon_scroll_blue",
+     "name": "Scroll: blue seal",
+     "hint": "a rolled scroll tied with a blue ribbon and blue wax seal",
+     "generic": true
+    },
+    {
+     "id": "icon_scroll_gold",
+     "name": "Scroll: gold seal",
+     "hint": "a rolled scroll tied with a gold ribbon and gold wax seal",
+     "generic": true
+    },
+    {
+     "id": "icon_scroll_black",
+     "name": "Scroll: black seal",
+     "hint": "a rolled scroll tied with a black ribbon and black wax seal",
+     "generic": true
+    }
+   ]
+  },
+  {
+   "id": "tool",
+   "name": "Tools & Utility",
+   "slots": [],
+   "base": "icon_tool",
+   "hint": "a rusty adjustable wrench and screwdriver crossed together",
+   "variants": [
+    {
+     "id": "icon_tool_tape",
+     "name": "Duct Tape",
+     "hint": "a thick roll of silver duct tape with a torn trailing end"
+    },
+    {
+     "id": "icon_tool_rope",
+     "name": "Coiled Rope",
+     "hint": "a coil of thick hemp rope with a frayed end"
+    },
+    {
+     "id": "icon_tool_lighter",
+     "name": "Lighter",
+     "hint": "a battered flip-top lighter with a tall orange flame"
+    },
+    {
+     "id": "icon_tool_lockpick",
+     "name": "Lockpick",
+     "hint": "a bent hairpin and a thin pick fanned like lockpicks"
+    },
+    {
+     "id": "icon_tool_wipes",
+     "name": "Wet Wipes",
+     "hint": "a soft pack of wet wipes with one wipe pulled out, no text"
+    },
+    {
+     "id": "icon_tool_bandage",
+     "name": "Bandage Roll",
+     "hint": "a roll of white bandage partly unrolled with a suspicious stain"
+    },
+    {
+     "id": "icon_tool_bear_trap",
+     "name": "Bear Trap",
+     "hint": "a small open steel jaw trap with sharp teeth"
+    },
+    {
+     "id": "icon_tool_wrench",
+     "name": "Wrench",
+     "hint": "a big heavy pipe wrench with a red grip"
+    },
+    {
+     "id": "icon_tool_shovel",
+     "name": "Shovel",
+     "hint": "a short folding shovel with mud on the blade"
+    },
+    {
+     "id": "icon_tool_multitool",
+     "name": "Multi-Tool",
+     "hint": "a pocket multi-tool with every blade, saw and corkscrew unfolded at once"
+    },
+    {
+     "id": "icon_tool_block_and_tackle",
+     "name": "Block and Tackle",
+     "hint": "a pulley block and tackle with coiled rope and a hook",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_bucket",
+     "name": "Bucket",
+     "hint": "a wooden bucket with iron bands and a rope handle",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_chain",
+     "name": "Chain (10 ft)",
+     "hint": "a coiled length of heavy iron chain",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_chalk",
+     "name": "Chalk",
+     "hint": "a few sticks of white chalk",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_climbers_kit",
+     "name": "Climber's Kit",
+     "hint": "a climbing harness with pitons, hammer and spiked boot tips",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_crowbar",
+     "name": "Crowbar",
+     "hint": "an iron crowbar with a forked end",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_fishing_tackle",
+     "name": "Fishing Tackle",
+     "hint": "a wooden fishing rod with line, hook and a small float",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_grappling_hook",
+     "name": "Grappling Hook",
+     "hint": "a three-pronged iron grappling hook tied to a coil of rope",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_hammer",
+     "name": "Hammer",
+     "hint": "a plain carpenter's claw hammer",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_healers_kit",
+     "name": "Healer's Kit",
+     "hint": "a leather satchel with a plain brass clasp, bandage rolls and salve jars peeking out",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_magnifying_glass",
+     "name": "Magnifying Glass",
+     "hint": "a brass magnifying glass with a wooden handle",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_manacles",
+     "name": "Manacles",
+     "hint": "a pair of iron manacles joined by a short chain",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_miners_pick",
+     "name": "Miner's Pick",
+     "hint": "a miner's pickaxe with a wooden handle",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_pitons",
+     "name": "Pitons (10)",
+     "hint": "a handful of iron climbing pitons with rings",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_pole",
+     "name": "Pole (10 ft)",
+     "hint": "a long plain wooden pole",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_portable_ram",
+     "name": "Portable Ram",
+     "hint": "a short iron-capped battering ram with handles",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_hempen_rope",
+     "name": "Hempen Rope (50 ft)",
+     "hint": "a coil of thick hempen rope",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_silk_rope",
+     "name": "Silk Rope (50 ft)",
+     "hint": "a coil of fine silk rope with a sheen",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_merchants_scale",
+     "name": "Merchant's Scale",
+     "hint": "a small brass balance scale with two pans",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_iron_spikes",
+     "name": "Iron Spikes (10)",
+     "hint": "a bundle of iron spikes",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_spyglass",
+     "name": "Spyglass",
+     "hint": "a brass telescoping spyglass",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_whetstone",
+     "name": "Whetstone",
+     "hint": "a grey whetstone sharpening block",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_thieves_tools",
+     "name": "Thieves' Tools",
+     "hint": "a rolled leather kit with lockpicks, small file and tiny mirror",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_disguise_kit",
+     "name": "Disguise Kit",
+     "hint": "a small case with a wig, face paints and a fake moustache",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_forgery_kit",
+     "name": "Forgery Kit",
+     "hint": "a case of inks, quills and small blank seals",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_navigators_tools",
+     "name": "Navigator's Tools",
+     "hint": "a brass sextant and compass on a folded chart",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_smiths_tools",
+     "name": "Smith's Tools",
+     "hint": "a blacksmith's hammer and tongs crossed",
+     "mundane": true
+    },
+    {
+     "id": "icon_tool_tinkers_tools",
+     "name": "Tinker's Tools",
+     "hint": "a roll of small tinker's tools: pliers, screwdrivers, wire",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "trinket",
+   "name": "Trinkets & Junk",
+   "slots": [
+    "accessories"
+   ],
+   "base": "icon_trinket",
+   "hint": "a small pile of junk: a button, a bent spoon, a marble and a bottle cap",
+   "variants": [
+    {
+     "id": "icon_trinket_whistle",
+     "name": "Whistle",
+     "hint": "a chunky brass whistle on a frayed red lanyard"
+    },
+    {
+     "id": "icon_trinket_trophy",
+     "name": "Plastic Trophy",
+     "hint": "a cheap gold plastic participation trophy with a tiny figure on top, no text"
+    },
+    {
+     "id": "icon_trinket_teeth_jar",
+     "name": "Jar of Teeth",
+     "hint": "a glass jar full of assorted teeth of different sizes"
+    },
+    {
+     "id": "icon_trinket_owl",
+     "name": "Stuffed Owl",
+     "hint": "a taxidermy owl on a little wooden perch with glowing eyes and slightly crooked head"
+    },
+    {
+     "id": "icon_trinket_dice",
+     "name": "Dice Bag",
+     "hint": "a velvet dice bag spilling a few glinting multi-sided dice"
+    },
+    {
+     "id": "icon_trinket_mirror",
+     "name": "Cracked Mirror",
+     "hint": "a cracked oval hand mirror with a tarnished silver frame"
+    },
+    {
+     "id": "icon_trinket_earplugs",
+     "name": "Earplugs",
+     "hint": "a pair of bright orange foam earplugs on a cord"
+    },
+    {
+     "id": "icon_trinket_pocket_watch",
+     "name": "Pocket Watch",
+     "hint": "an ornate silver pocket watch with its hands spinning backwards and gears visible through a glass back"
+    },
+    {
+     "id": "icon_trinket_lipstick",
+     "name": "Fang Lipstick",
+     "hint": "a black lipstick tube with blood-red lipstick shaped like a tiny fang"
+    },
+    {
+     "id": "icon_trinket_rubber_duck",
+     "name": "Rubber Duck",
+     "hint": "a slightly damp yellow rubber duck with a smug face"
+    },
+    {
+     "id": "icon_trinket_bell",
+     "name": "Bell",
+     "hint": "a small brass hand bell",
+     "mundane": true
+    },
+    {
+     "id": "icon_trinket_hourglass",
+     "name": "Hourglass",
+     "hint": "a wooden hourglass with sand running",
+     "mundane": true
+    },
+    {
+     "id": "icon_trinket_signal_whistle",
+     "name": "Signal Whistle",
+     "hint": "a small brass signal whistle on a cord",
+     "mundane": true
+    },
+    {
+     "id": "icon_trinket_soap",
+     "name": "Soap",
+     "hint": "a bar of soap with a few bubbles",
+     "mundane": true
+    },
+    {
+     "id": "icon_trinket_dice_set",
+     "name": "Dice Set",
+     "hint": "a few bone gaming dice with dots",
+     "mundane": true
+    },
+    {
+     "id": "icon_trinket_playing_cards",
+     "name": "Playing Cards",
+     "hint": "a fanned worn deck of playing cards with symbols, no letters",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "key",
+   "name": "Keys & Passes",
+   "slots": [
+    "accessories"
+   ],
+   "base": "icon_key",
+   "hint": "a large old iron key with a ring bow",
+   "variants": [
+    {
+     "id": "icon_key_skeleton",
+     "name": "Skeleton Key",
+     "hint": "a key shaped like a tiny skeleton whose legs form the bit"
+    },
+    {
+     "id": "icon_key_rusty",
+     "name": "Rusty Key",
+     "hint": "a rusty bent iron key with flaking orange corrosion and a crooked bit"
+    },
+    {
+     "id": "icon_key_golden",
+     "name": "Golden Key",
+     "hint": "an ornate golden key with a ruby in the bow"
+    },
+    {
+     "id": "icon_key_crystal",
+     "name": "Crystal Key",
+     "hint": "a translucent crystal key glowing faintly cyan"
+    },
+    {
+     "id": "icon_key_keycard",
+     "name": "Keycard",
+     "hint": "a plastic keycard with a magnetic stripe and a magenta hologram, no text"
+    },
+    {
+     "id": "icon_key_bone",
+     "name": "Bone Key",
+     "hint": "a key carved from bone with tooth-like teeth"
+    },
+    {
+     "id": "icon_key_gear",
+     "name": "Clockwork Key",
+     "hint": "a key with tiny turning cogs in its bow"
+    },
+    {
+     "id": "icon_key_fold_out_door",
+     "name": "Fold-Out Door",
+     "hint": "a folded paper-thin doorway with a tiny brass doorknob, half unfolded"
+    },
+    {
+     "id": "icon_key_keyring",
+     "name": "Keyring",
+     "hint": "a big iron keyring jangling with many mismatched keys"
+    },
+    {
+     "id": "icon_key_eye_key",
+     "name": "Eye Key",
+     "hint": "a black key whose bow is an open eye"
+    },
+    {
+     "id": "icon_key_plain",
+     "name": "Key: plain",
+     "hint": "a plain iron key",
+     "generic": true
+    },
+    {
+     "id": "icon_key_lock",
+     "name": "Lock",
+     "hint": "a heavy iron padlock with a key in it",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "bag",
+   "name": "Bags & Containers",
+   "slots": [
+    "accessories"
+   ],
+   "base": "icon_bag",
+   "hint": "a brown canvas adventurer backpack with a bedroll strapped on top",
+   "variants": [
+    {
+     "id": "icon_bag_mimic",
+     "name": "Mimic Backpack",
+     "hint": "a backpack with a toothy mouth for a zipper and a long pink tongue lolling out"
+    },
+    {
+     "id": "icon_bag_coin_pouch",
+     "name": "Coin Pouch",
+     "hint": "a small sad drawstring pouch with one coin and some buttons spilling out"
+    },
+    {
+     "id": "icon_bag_marble_pouch",
+     "name": "Marble Bag",
+     "hint": "a mesh bag of colourful glass marbles, a few rolling out"
+    },
+    {
+     "id": "icon_bag_sack",
+     "name": "Burlap Sack",
+     "hint": "a lumpy burlap sack tied with string, something poking the fabric"
+    },
+    {
+     "id": "icon_bag_satchel",
+     "name": "Satchel",
+     "hint": "a leather satchel with a brass clasp and scrolls sticking out"
+    },
+    {
+     "id": "icon_bag_hip_pack",
+     "name": "Hip Pack",
+     "hint": "a neon hip pack with two zipper pulls"
+    },
+    {
+     "id": "icon_bag_bindle",
+     "name": "Bindle",
+     "hint": "a polka-dot cloth bindle tied to a stick"
+    },
+    {
+     "id": "icon_bag_lunchbox",
+     "name": "Lunchbox",
+     "hint": "a dented tin lunchbox with a monster painted on the lid, no text"
+    },
+    {
+     "id": "icon_bag_mini_chest",
+     "name": "Mini Chest",
+     "hint": "a small iron-banded treasure chest slightly open with gold glow inside"
+    },
+    {
+     "id": "icon_bag_handbag",
+     "name": "Handbag",
+     "hint": "a glittery purple handbag with a gold chain strap"
+    },
+    {
+     "id": "icon_bag_pouch",
+     "name": "Pouch: plain",
+     "hint": "a small plain leather pouch",
+     "generic": true
+    },
+    {
+     "id": "icon_bag_backpack",
+     "name": "Backpack",
+     "hint": "a sturdy canvas adventurer's backpack with a rolled blanket strapped on top",
+     "mundane": true
+    },
+    {
+     "id": "icon_bag_component_pouch",
+     "name": "Component Pouch",
+     "hint": "a small belt pouch with many tiny compartments and a feather sticking out",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "tattoo",
+   "name": "Tattoos & Patches",
+   "slots": [
+    "accessories"
+   ],
+   "base": "icon_tattoo",
+   "hint": "a round embroidered cloth patch with a crossed sword and torch emblem, no text",
+   "variants": [
+    {
+     "id": "icon_tattoo_skull",
+     "name": "Skull Patch",
+     "hint": "an embroidered patch with a grinning skull and crossbones"
+    },
+    {
+     "id": "icon_tattoo_flame",
+     "name": "Flame Tattoo",
+     "hint": "a temporary tattoo sheet with a stylised orange flame design, peeling corner"
+    },
+    {
+     "id": "icon_tattoo_heart",
+     "name": "Heart Tattoo",
+     "hint": "a classic heart-and-dagger tattoo flash design on skin-tone paper, no banner text"
+    },
+    {
+     "id": "icon_tattoo_eye",
+     "name": "Eye Patch",
+     "hint": "an embroidered patch of a single open eye with lashes"
+    },
+    {
+     "id": "icon_tattoo_sponsor",
+     "name": "Sponsor Patch",
+     "hint": "a shiny rectangular sponsor patch with an abstract swirl logo shape, no text"
+    },
+    {
+     "id": "icon_tattoo_star",
+     "name": "Star Patch",
+     "hint": "a gold star-shaped embroidered patch with a frayed edge"
+    },
+    {
+     "id": "icon_tattoo_lightning",
+     "name": "Lightning Tattoo",
+     "hint": "a lightning-bolt tattoo design glowing faintly blue"
+    },
+    {
+     "id": "icon_tattoo_rose",
+     "name": "Rose Tattoo",
+     "hint": "a red rose tattoo design with thorny stem"
+    },
+    {
+     "id": "icon_tattoo_anchor",
+     "name": "Anchor Patch",
+     "hint": "a navy anchor embroidered patch with rope"
+    },
+    {
+     "id": "icon_tattoo_smiley",
+     "name": "Unsettling Smiley",
+     "hint": "a yellow smiley-face patch with too many teeth"
+    }
+   ]
+  },
+  {
+   "id": "light",
+   "name": "Light Sources",
+   "slots": [],
+   "base": "icon_light",
+   "hint": "a burning wooden torch with an oily rag wrapped at the top",
+   "variants": [
+    {
+     "id": "icon_light_glowsticks",
+     "name": "Glowsticks",
+     "hint": "a bundle of bright green, pink and blue glowsticks held by a rubber band"
+    },
+    {
+     "id": "icon_light_flare",
+     "name": "Road Flare",
+     "hint": "a red emergency flare spitting bright magenta sparks"
+    },
+    {
+     "id": "icon_light_ghost_lantern",
+     "name": "Ghost Lantern",
+     "hint": "an old iron lantern with tiny pale ghost faces swirling inside the glass"
+    },
+    {
+     "id": "icon_light_candle",
+     "name": "Spite Candle",
+     "hint": "a squat black candle with an angry red flame and a frowning wax face"
+    },
+    {
+     "id": "icon_light_oil_lamp",
+     "name": "Oil Lamp",
+     "hint": "a brass genie-style oil lamp with a small flame"
+    },
+    {
+     "id": "icon_light_firefly_jar",
+     "name": "Firefly Jar",
+     "hint": "a mason jar full of glowing yellow fireflies"
+    },
+    {
+     "id": "icon_light_flashlight",
+     "name": "Flashlight",
+     "hint": "a chunky yellow flashlight with a flickering beam"
+    },
+    {
+     "id": "icon_light_crystal_lamp",
+     "name": "Crystal Lamp",
+     "hint": "a glowing teal crystal on an iron lamp stand"
+    },
+    {
+     "id": "icon_light_skull_candle",
+     "name": "Skull Candle",
+     "hint": "a skull with a candle melting on top, wax dripping into the eye sockets"
+    },
+    {
+     "id": "icon_light_lava_lamp",
+     "name": "Lava Lamp",
+     "hint": "a retro lava lamp with drifting magenta blobs"
+    },
+    {
+     "id": "icon_light_lamp",
+     "name": "Lamp",
+     "hint": "a simple brass oil lamp with a small flame",
+     "mundane": true
+    },
+    {
+     "id": "icon_light_bullseye_lantern",
+     "name": "Bullseye Lantern",
+     "hint": "a metal bullseye lantern with a single lens and a beam of light",
+     "mundane": true
+    },
+    {
+     "id": "icon_light_hooded_lantern",
+     "name": "Hooded Lantern",
+     "hint": "a hooded lantern with a glass chimney and a carry ring",
+     "mundane": true
+    },
+    {
+     "id": "icon_light_tinderbox",
+     "name": "Tinderbox",
+     "hint": "a small tin tinderbox with flint and steel",
+     "mundane": true
+    },
+    {
+     "id": "icon_light_torch",
+     "name": "Torch",
+     "hint": "a burning wooden torch with an oily rag head",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "explosive",
+   "name": "Explosives & Grenades",
+   "slots": [],
+   "base": "icon_explosive",
+   "hint": "a round black bomb with a short lit fuse",
+   "variants": [
+    {
+     "id": "icon_explosive_party_popper",
+     "name": "Party Popper",
+     "hint": "a giant party popper with a pull string, confetti bulging out"
+    },
+    {
+     "id": "icon_explosive_dynamite",
+     "name": "Dynamite",
+     "hint": "a bundle of red dynamite sticks tied with tape and a fizzing fuse"
+    },
+    {
+     "id": "icon_explosive_grenade",
+     "name": "Grenade",
+     "hint": "a pineapple-style frag grenade with the pin halfway out"
+    },
+    {
+     "id": "icon_explosive_firework",
+     "name": "Firework Rocket",
+     "hint": "a big striped firework rocket on a stick"
+    },
+    {
+     "id": "icon_explosive_smoke_bomb",
+     "name": "Smoke Bomb",
+     "hint": "a grey sphere leaking purple smoke"
+    },
+    {
+     "id": "icon_explosive_sticky_bomb",
+     "name": "Sticky Bomb",
+     "hint": "a glob of green goo with a blinking red light inside"
+    },
+    {
+     "id": "icon_explosive_glitter_bomb",
+     "name": "Glitter Bomb",
+     "hint": "a heart-shaped pink bomb with glitter leaking out of the fuse hole"
+    },
+    {
+     "id": "icon_explosive_mine",
+     "name": "Land Mine",
+     "hint": "a flat round mine with a pressure button on top"
+    },
+    {
+     "id": "icon_explosive_gift_box",
+     "name": "Gift-Box Bomb",
+     "hint": "a cheerful wrapped gift box with a ticking clock taped to the bow"
+    },
+    {
+     "id": "icon_explosive_potion_bomb",
+     "name": "Potion Bomb",
+     "hint": "a corked round flask of glowing orange liquid with a fuse in the cork"
+    }
+   ]
+  },
+  {
+   "id": "ammo",
+   "name": "Ammunition",
+   "slots": [],
+   "base": "icon_ammo",
+   "hint": "a bundle of three plain arrows tied with string",
+   "variants": [
+    {
+     "id": "icon_ammo_arrows",
+     "name": "Arrows (20)",
+     "hint": "a leather quiver full of arrows with white fletching",
+     "mundane": true
+    },
+    {
+     "id": "icon_ammo_crossbow_bolts",
+     "name": "Crossbow Bolts (20)",
+     "hint": "a small bundle of short crossbow bolts tied with string",
+     "mundane": true
+    },
+    {
+     "id": "icon_ammo_sling_bullets",
+     "name": "Sling Bullets (20)",
+     "hint": "a small pouch spilling round lead sling bullets",
+     "mundane": true
+    },
+    {
+     "id": "icon_ammo_blowgun_needles",
+     "name": "Blowgun Needles (50)",
+     "hint": "a tiny wooden case of thin needles with tufts",
+     "mundane": true
+    },
+    {
+     "id": "icon_ammo_quiver",
+     "name": "Quiver",
+     "hint": "an empty leather quiver with a shoulder strap",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "coin",
+   "name": "Coins & Money",
+   "slots": [],
+   "base": "icon_coin",
+   "hint": "a single big gold coin standing on edge with a blank face",
+   "variants": [
+    {
+     "id": "icon_coin_copper_coins",
+     "name": "Copper Coins",
+     "hint": "a small pile of copper coins",
+     "mundane": true
+    },
+    {
+     "id": "icon_coin_silver_coins",
+     "name": "Silver Coins",
+     "hint": "a small pile of silver coins",
+     "mundane": true
+    },
+    {
+     "id": "icon_coin_gold_coins",
+     "name": "Gold Coins",
+     "hint": "a small pile of gold coins",
+     "mundane": true
+    },
+    {
+     "id": "icon_coin_platinum_coins",
+     "name": "Platinum Coins",
+     "hint": "a small pile of pale platinum coins",
+     "mundane": true
+    },
+    {
+     "id": "icon_coin_coin_purse",
+     "name": "Coin Purse",
+     "hint": "a bulging leather coin purse with a gold coin peeking out",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "gem",
+   "name": "Gems & Jewels",
+   "slots": [],
+   "base": "icon_gem",
+   "hint": "a cut white diamond-like gem",
+   "variants": [
+    {
+     "id": "icon_gem_ruby",
+     "name": "Gem: ruby",
+     "hint": "a cut red ruby",
+     "generic": true
+    },
+    {
+     "id": "icon_gem_sapphire",
+     "name": "Gem: sapphire",
+     "hint": "a cut blue sapphire",
+     "generic": true
+    },
+    {
+     "id": "icon_gem_emerald",
+     "name": "Gem: emerald",
+     "hint": "a cut deep emerald (dark jewel green, not bright)",
+     "generic": true
+    },
+    {
+     "id": "icon_gem_topaz",
+     "name": "Gem: topaz",
+     "hint": "a cut yellow topaz",
+     "generic": true
+    },
+    {
+     "id": "icon_gem_amethyst",
+     "name": "Gem: amethyst",
+     "hint": "a cut purple amethyst",
+     "generic": true
+    },
+    {
+     "id": "icon_gem_onyx",
+     "name": "Gem: onyx",
+     "hint": "a polished black onyx cabochon",
+     "generic": true
+    }
+   ]
+  },
+  {
+   "id": "book",
+   "name": "Books & Tomes",
+   "slots": [],
+   "base": "icon_book",
+   "hint": "a closed thick brown book",
+   "variants": [
+    {
+     "id": "icon_book_red",
+     "name": "Tome: red",
+     "hint": "a thick tome with a red leather cover and metal corners",
+     "generic": true
+    },
+    {
+     "id": "icon_book_blue",
+     "name": "Tome: blue",
+     "hint": "a thick tome with a blue leather cover and metal corners",
+     "generic": true
+    },
+    {
+     "id": "icon_book_black",
+     "name": "Tome: black",
+     "hint": "a thick tome with a black leather cover and silver corners",
+     "generic": true
+    },
+    {
+     "id": "icon_book_book",
+     "name": "Book",
+     "hint": "a plain leather-bound book",
+     "mundane": true
+    },
+    {
+     "id": "icon_book_spellbook",
+     "name": "Spellbook",
+     "hint": "a thick spellbook with a clasp and arcane-looking blank symbols on the cover, no letters",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "instrument",
+   "name": "Musical Instruments",
+   "slots": [],
+   "base": "icon_instrument",
+   "hint": "a small wooden lute",
+   "variants": [
+    {
+     "id": "icon_instrument_lute",
+     "name": "Lute",
+     "hint": "a wooden lute with a bent-back pegbox",
+     "mundane": true
+    },
+    {
+     "id": "icon_instrument_flute",
+     "name": "Flute",
+     "hint": "a wooden flute",
+     "mundane": true
+    },
+    {
+     "id": "icon_instrument_drum",
+     "name": "Drum",
+     "hint": "a small hand drum with rope tension",
+     "mundane": true
+    },
+    {
+     "id": "icon_instrument_horn",
+     "name": "Horn",
+     "hint": "a curved brass horn",
+     "mundane": true
+    },
+    {
+     "id": "icon_instrument_lyre",
+     "name": "Lyre",
+     "hint": "a wooden lyre with curved arms",
+     "mundane": true
+    },
+    {
+     "id": "icon_instrument_bagpipes",
+     "name": "Bagpipes",
+     "hint": "a set of bagpipes with tartan bag",
+     "mundane": true
+    },
+    {
+     "id": "icon_instrument_pan_flute",
+     "name": "Pan Flute",
+     "hint": "a reed pan flute tied with cord",
+     "mundane": true
+    },
+    {
+     "id": "icon_instrument_viol",
+     "name": "Viol",
+     "hint": "a viol with a bow",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "focus",
+   "name": "Magic Foci",
+   "slots": [
+    "hands",
+    "accessories"
+   ],
+   "base": "icon_focus",
+   "hint": "a glowing crystal set in a short metal holder",
+   "variants": [
+    {
+     "id": "icon_focus_holy_symbol",
+     "name": "Holy Symbol",
+     "hint": "a silver sun-disc holy symbol amulet on a chain",
+     "mundane": true
+    },
+    {
+     "id": "icon_focus_wand",
+     "name": "Wand",
+     "hint": "a slim polished wooden wand with a small crystal tip",
+     "mundane": true
+    },
+    {
+     "id": "icon_focus_crystal_focus",
+     "name": "Crystal",
+     "hint": "a clear faceted quartz crystal",
+     "mundane": true
+    },
+    {
+     "id": "icon_focus_orb",
+     "name": "Orb",
+     "hint": "a smooth glass orb on a small bronze stand",
+     "mundane": true
+    },
+    {
+     "id": "icon_focus_rod",
+     "name": "Rod",
+     "hint": "a short metal rod with a knob end",
+     "mundane": true
+    },
+    {
+     "id": "icon_focus_totem",
+     "name": "Totem",
+     "hint": "a carved wooden totem with feathers",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "container",
+   "name": "Containers",
+   "slots": [],
+   "base": "icon_container",
+   "hint": "a small wooden crate with a lid",
+   "variants": [
+    {
+     "id": "icon_container_chest",
+     "name": "Chest",
+     "hint": "a sturdy wooden chest with iron bands and a lock plate",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "clothing",
+   "name": "Clothing",
+   "slots": [
+    "torso"
+   ],
+   "base": "icon_clothing",
+   "hint": "a folded plain tunic",
+   "variants": [
+    {
+     "id": "icon_clothing_robes",
+     "name": "Robes",
+     "hint": "plain long hooded robes folded",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "camp",
+   "name": "Camping Gear",
+   "slots": [],
+   "base": "icon_camp",
+   "hint": "a rolled bedroll with a small cooking pot",
+   "variants": [
+    {
+     "id": "icon_camp_bedroll",
+     "name": "Bedroll",
+     "hint": "a rolled-up bedroll tied with two leather straps",
+     "mundane": true
+    },
+    {
+     "id": "icon_camp_blanket",
+     "name": "Blanket",
+     "hint": "a folded wool blanket with a checked pattern",
+     "mundane": true
+    },
+    {
+     "id": "icon_camp_mess_kit",
+     "name": "Mess Kit",
+     "hint": "a tin mess kit: plate, cup and spoon nested together",
+     "mundane": true
+    },
+    {
+     "id": "icon_camp_iron_pot",
+     "name": "Iron Pot",
+     "hint": "a black cast-iron cooking pot with a handle",
+     "mundane": true
+    },
+    {
+     "id": "icon_camp_tent",
+     "name": "Tent",
+     "hint": "a small folded canvas tent with poles",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "trap",
+   "name": "Traps",
+   "slots": [],
+   "base": "icon_trap",
+   "hint": "a small steel jaw trap",
+   "variants": [
+    {
+     "id": "icon_trap_caltrops",
+     "name": "Caltrops (bag)",
+     "hint": "a cloth bag spilling sharp four-pointed iron caltrops",
+     "mundane": true
+    },
+    {
+     "id": "icon_trap_hunting_trap",
+     "name": "Hunting Trap",
+     "hint": "an open steel jaw hunting trap with a chain and stake",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "herb",
+   "name": "Herbs & Plants",
+   "slots": [],
+   "base": "icon_herb",
+   "hint": "a bunch of fresh herbs tied with string",
+   "variants": [
+    {
+     "id": "icon_herb_herbalism_kit",
+     "name": "Herbalism Kit",
+     "hint": "a mortar and pestle with dried herbs and small jars",
+     "mundane": true
+    },
+    {
+     "id": "icon_herb_mistletoe",
+     "name": "Sprig of Mistletoe",
+     "hint": "a sprig of mistletoe with white berries, olive-green leaves",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "document",
+   "name": "Letters, Maps & Paper",
+   "slots": [],
+   "base": "icon_document",
+   "hint": "a folded letter with a red wax seal",
+   "variants": [
+    {
+     "id": "icon_document_map_case",
+     "name": "Map or Scroll Case",
+     "hint": "a cylindrical leather map case with a brass cap",
+     "mundane": true
+    },
+    {
+     "id": "icon_document_ink_and_pen",
+     "name": "Ink and Pen",
+     "hint": "a small ink bottle with a quill pen",
+     "mundane": true
+    },
+    {
+     "id": "icon_document_parchment",
+     "name": "Parchment",
+     "hint": "a small stack of parchment sheets",
+     "mundane": true
+    },
+    {
+     "id": "icon_document_sealing_wax",
+     "name": "Sealing Wax",
+     "hint": "a stick of red sealing wax and a sealed letter",
+     "mundane": true
+    }
+   ]
+  },
+  {
+   "id": "material",
+   "name": "Crafting Materials",
+   "slots": [],
+   "base": "icon_material",
+   "hint": "a rough ore chunk with metal veins",
+   "variants": []
+  },
+  {
+   "id": "trophy_part",
+   "name": "Monster Parts",
+   "slots": [],
+   "base": "icon_trophy_part",
+   "hint": "a big curved monster fang",
+   "variants": []
+  },
+  {
+   "id": "quest",
+   "name": "Quest Items",
+   "slots": [],
+   "base": "icon_quest",
+   "hint": "a mysterious small box with a glowing question-mark-shaped keyhole glow, no letters",
+   "variants": []
+  },
+  {
+   "id": "misc",
+   "name": "Miscellaneous",
+   "slots": [],
+   "base": "icon_misc",
+   "hint": "a small wooden box with odds and ends sticking out",
+   "variants": []
+  }
+ ]
+}

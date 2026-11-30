@@ -1,0 +1,322 @@
+[
+ {
+  "id": "fennimore_quill",
+  "name": "Fennimore Quill",
+  "role": "Guest Relations Liaison (the System's floor clerk)",
+  "floor": 0,
+  "sounds": {
+   "intro": [
+    "typing"
+   ]
+  },
+  "image": "fennimore_quill.webp",
+  "tags": [
+   "npc",
+   "homebrew"
+  ],
+  "source": "pack",
+  "personality": "A floating clipboard with a pair of reading glasses and a tiny bow tie. Relentlessly polite, utterly unhelpful, loves forms. Genuinely believes the crawl is a hospitality experience.",
+  "intro": "Please welcome your Guest Relations Liaison, Fennimore Quill! He is a floating clipboard with a bow tie, he loves forms, and he truly believes this is a hospitality experience. Do not tell him otherwise. He will make you fill in a complaint.",
+  "voice": "Soft, fast, slightly nasal; ends sentences with 'per policy'. Never says 'no' - says 'that is not something we offer at this time'. Tap a pen on the table when he 'writes'.",
+  "hooks": [
+   "Hands out the Floor 0 orientation pack and the first quest: 'complete your guest satisfaction survey' (it is a dungeon map).",
+   "Can file a complaint for a crawler - complaints sometimes turn into small rewards a session later.",
+   "Knows the opening hours of every Commercial Break Room."
+  ],
+  "secrets": [
+   "He is not part of the System at all: he is an old intake program the System forgot to delete, and he is terrified of being noticed.",
+   "His clipboard holds the real crawler roster - including names crossed out that the party knew."
+  ],
+  "art": "a floating wooden clipboard with a sheet of paper (scribbles only), wearing small round reading glasses and a tiny red bow tie, two thin pen-arms, an anxious polite expression drawn on the paper"
+ },
+ {
+  "id": "ottoline_brask",
+  "name": "Madame Ottoline Brask",
+  "role": "Pawn-kiosk shopkeeper",
+  "floor": 1,
+  "sounds": {
+   "intro": [
+    "coin"
+   ]
+  },
+  "image": "ottoline_brask.webp",
+  "tags": [
+   "npc",
+   "shop",
+   "homebrew"
+  ],
+  "source": "pack",
+  "personality": "A four-armed tortoise-woman with a jeweller's loupe in each eye. Shrewd, slow, never in a hurry, adores haggling, despises people who don't haggle.",
+  "intro": "Shopping time! Madame Ottoline Brask has four arms, two jeweller's loupes, and all the time in the world. Haggle with her. She loves it. Pay full price, and she will never respect you again.",
+  "voice": "Very slow, low, warm. Long pauses before naming a price. Calls everyone 'little one'. Counts coins out loud with satisfaction.",
+  "hooks": [
+   "Buys any junk at half price and sells it back at double; will trade for stories about bosses.",
+   "Pays well for Jar of Assorted Teeth - 'for the soup'.",
+   "Offers a 'layaway plan' for one rare item: pay a little each session."
+  ],
+  "secrets": [
+   "Her shell is hollow and holds a pocket dimension stockroom - she is running from a debt to something on floor 4.",
+   "She has the deed to the Lobby of the Grand Descent and wants someone to get it notarised by Porter Grim's corpse."
+  ],
+  "art": "an elderly tortoise woman with four arms, a wrinkled kind but calculating face, jeweller's loupes over both eyes, strings of beads and keys hanging from her ornate shell covered in tiny shelves of trinkets, a shawl"
+ },
+ {
+  "id": "gus_haverly",
+  "name": "Gus \"Two-Coupons\" Haverly",
+  "role": "Fellow crawler, ex-accountant, conspiracy theorist",
+  "floor": 1,
+  "image": "gus_haverly.webp",
+  "tags": [
+   "npc",
+   "crawler",
+   "homebrew"
+  ],
+  "source": "pack",
+  "personality": "A sweaty middle-aged man in a cardigan of pockets, each full of coupons he took from the dungeon. Kind, paranoid, sure the show has an accounting loophole.",
+  "intro": "A fellow crawler approaches! Gus Two-Coupons Haverly: former accountant, current conspiracy theorist, owner of more pockets than any man should have. He thinks he found a loophole in the show. Our lawyers would like to know where.",
+  "voice": "Talks in fast whispers, looks over his shoulder at 'the cameras', explains everything with percentages. Says 'technically' a lot.",
+  "hooks": [
+   "Wants to join the party 'for one floor' - he is useless in a fight but finds hidden caches (+2 Scavenging for the party).",
+   "Has a coupon for every shop. Most are expired. One isn't.",
+   "Claims the Golden Exit Ticket is a real item and wants help finding one."
+  ],
+  "secrets": [
+   "He is right: there IS an accounting loophole, and pursuing it will get the System's attention.",
+   "He already sold out one party to a boss for a coupon. He feels terrible about it."
+  ],
+  "art": "a sweaty balding middle-aged man with thick glasses and a worried smile, wearing a beige cardigan with dozens of stuffed pockets full of paper coupons, a pencil behind his ear, nervous eyes glancing sideways"
+ },
+ {
+  "id": "nurse_tilda_vane",
+  "name": "Nurse Tilda Vane",
+  "role": "Medic of the Commercial Break Room",
+  "floor": 1,
+  "sounds": {
+   "intro": [
+    "spell_holy"
+   ]
+  },
+  "image": "nurse_tilda_vane.webp",
+  "tags": [
+   "npc",
+   "healer",
+   "homebrew"
+  ],
+  "source": "pack",
+  "personality": "A mummified nurse wrapped in fresh, cheerful bandages with a tiny nurse's cap. Unshakably positive. Has seen every injury. Has caused a few.",
+  "intro": "Feeling poorly? Nurse Tilda Vane is here to help! She is cheerful, she is wrapped in fresh bandages, and she has seen every injury in this dungeon. She has also caused a few. Say ah.",
+  "voice": "Bright sing-song voice, calls everyone 'sweetie' and 'brave little crawler', clicks her tongue at wounds. Laughs a bit too long.",
+  "hooks": [
+   "Heals 3 health slots per crawler per visit - for a price: a funny story, a secret, or a body part 'you're not using'.",
+   "Sells Questionable Bandage Rolls and Healing Spray.",
+   "Needs someone to fetch a lost medicine cabinet from the Lost Luggage Labyrinth."
+  ],
+  "secrets": [
+   "The bandages are hers - she unwraps a little more of herself for every crawler she heals. She is running out.",
+   "She keeps a list of every crawler who died on her table and reads it to herself every night."
+  ],
+  "art": "a cheerful mummy woman wrapped in clean white bandages with a little starched nurse's cap and a red cross pin, one eye visible and twinkling, holding a giant syringe and a clipboard, warm smile visible through the wraps"
+ },
+ {
+  "id": "pip_the_lost_mascot",
+  "name": "Pip",
+  "role": "Lost sock-puppet mascot, wants to go home",
+  "floor": 2,
+  "sounds": {
+   "intro": [
+    "squeaky_toy"
+   ]
+  },
+  "image": "pip_the_lost_mascot.webp",
+  "tags": [
+   "npc",
+   "companion",
+   "homebrew"
+  ],
+  "source": "pack",
+  "personality": "A tiny sock puppet with button eyes and no hand inside it - it moves on its own. Sweet, brave, very lost. Thinks the crawlers are the heroes of a kids' show.",
+  "intro": "Oh no. Somebody lost their mascot. This is Pip, a brave little sock puppet with no hand inside. He thinks you are the heroes of a children's show. Please do not ruin this for him.",
+  "voice": "High, squeaky, earnest. Gasps at everything. Asks 'are we the good guys?' at the worst possible moments.",
+  "hooks": [
+   "Asks the party to take it home to the Midnight Midway (floor 3) - a long escort that pays off.",
+   "Can squeeze through any gap and open doors from the other side.",
+   "Gets +viewers for the party: the audience loves Pip."
+  ],
+  "secrets": [
+   "Pip is the last piece of Monday, one of Big Tuesday's lost siblings, and the only thing Big Tuesday is afraid of.",
+   "If Pip is hurt, the audience turns on the party for the rest of the floor."
+  ],
+  "art": "a small faded blue sock puppet with mismatched button eyes, a felt tongue and a tiny yarn tuft of hair, standing upright on its own with no hand inside, hopeful wide-eyed expression"
+ },
+ {
+  "id": "brother_ambrose",
+  "name": "Brother Ambrose of the Unwatched",
+  "role": "Cult leader who preaches escape from the cameras",
+  "floor": 2,
+  "sounds": {
+   "intro": [
+    "music_dark_mystery"
+   ]
+  },
+  "image": "brother_ambrose.webp",
+  "tags": [
+   "npc",
+   "faction",
+   "homebrew"
+  ],
+  "source": "pack",
+  "personality": "A gaunt man in a robe stitched from black-out curtains, eyes painted over his eyelids. Calm, charismatic, half right about everything.",
+  "intro": "Ladies and gentlemen, a cult leader! Brother Ambrose of the Unwatched preaches escape from the cameras, wears a robe made of black-out curtains, and is half right about everything. We are legally required to keep filming him.",
+  "voice": "Whispers, slow and gentle. Never looks at anything directly. Ends sermons with 'they cannot love what they cannot see'.",
+  "hooks": [
+   "Offers the party a blind spot: one room on each floor the cameras can't see (no viewers, but no System interference).",
+   "Wants the party to smash the cameras in the Backstage Corridors.",
+   "His followers trade food for good deeds done off-camera."
+  ],
+  "secrets": [
+   "His blind spots are real - but the System keeps them on purpose, as a ratings experiment called 'Hope'.",
+   "He used to be a producer on the show."
+  ],
+  "art": "a gaunt bald man in a hooded robe sewn from heavy black theatre curtains, eyes closed with wide-open eyes painted on his eyelids, serene smile, holding a smashed camera lens on a cord like a holy relic"
+ },
+ {
+  "id": "dez_marlow",
+  "name": "Dez Marlow",
+  "role": "Panicking showrunner's intern",
+  "floor": 2,
+  "sounds": {
+   "intro": [
+    "ui_pop"
+   ]
+  },
+  "image": "dez_marlow.webp",
+  "tags": [
+   "npc",
+   "informant",
+   "homebrew"
+  ],
+  "source": "pack",
+  "personality": "A young blue-skinned alien with three eyes and a headset, buried in a pile of tablets. Overworked, underpaid, leaking everything. Not evil. Just very tired.",
+  "intro": "Oh. That's Dez. Dez is an intern. Dez has three eyes, nine tablets, and no idea who let a crawler into the production office. Dez, go back to work. Dez, stop telling them things.",
+  "voice": "Talks a mile a minute, interrupts themself, 'okay okay okay', glances at an invisible boss. Stress-laughs.",
+  "hooks": [
+   "Leaks one piece of boss info per favour (attacks, phase triggers).",
+   "Needs the party to 'make something exciting happen' in a specific room before the ad break.",
+   "Can 'misplace' one crate upgrade - bronze to silver - once per floor."
+  ],
+  "secrets": [
+   "Dez is the one who greenlit Q-9's return, and will be fired (eaten) if the party kills it too fast - or too slow.",
+   "Dez has been secretly giving one crawler extra screen time. Which one is the GM's choice."
+  ],
+  "art": "a frazzled young alien with pale blue skin, three tired eyes with dark circles, a headset with a bent microphone, a lanyard badge (blank), arms full of glowing tablets and coffee cups"
+ },
+ {
+  "id": "the_cartographer",
+  "name": "The Cartographer",
+  "role": "Ancient crawler living inside the walls",
+  "floor": 1,
+  "image": "the_cartographer.webp",
+  "tags": [
+   "npc",
+   "information",
+   "homebrew"
+  ],
+  "source": "pack",
+  "personality": "A tiny old woman with ink-stained fingers and a beard of rolled-up maps, who lives in the crawlspaces. She never finished the crawl and never left. Grumpy, precise, lonely.",
+  "intro": "Somewhere inside the walls lives the Cartographer. She started the crawl a very long time ago, and she never finished it, and she never left. She knows every corridor in this place. Be nice. She doesn't get many visitors.",
+  "voice": "Croaky, sharp, impatient. Measures everything ('that's eleven paces, you ruffians'). Only warms up when someone asks about her old party.",
+  "hooks": [
+   "Trades accurate maps for stories - the better the story, the better the map (Laminated Maps that are finally for the right floor).",
+   "Knows every secret door on floors 1-2.",
+   "Wants someone to deliver a letter to her old party's last known location."
+  ],
+  "secrets": [
+   "She is technically still a crawler - the System still counts her viewers. She has the highest viewer count on the floor.",
+   "Her old party is the candle choir. She knows. She draws them on every map."
+  ],
+  "art": "a tiny wrinkled old woman with ink-stained fingers, a long beard-like scarf of rolled-up parchment maps, big magnifying spectacles, a quill behind each ear, peering out from a gap in a stone wall"
+ },
+ {
+  "id": "kessa_vohl",
+  "name": "Kessa Vohl",
+  "role": "Rival crawler and popular streamer",
+  "floor": 1,
+  "sounds": {
+   "intro": [
+    "crowd_cheer"
+   ]
+  },
+  "image": "kessa_vohl.webp",
+  "tags": [
+   "npc",
+   "rival",
+   "crawler",
+   "homebrew"
+  ],
+  "source": "pack",
+  "personality": "Glamorous, sharp, ruthless about ratings, secretly decent. Live-commentates her own life. Treats the party as co-stars, rivals or content, depending on the episode.",
+  "intro": "Look who it is! Kessa Vohl, rival crawler and one of the most watched streamers on the show. She is glamorous, she is ruthless, and she is narrating this meeting live to millions. Smile. You're content now.",
+  "voice": "Bright, punchy influencer cadence, talks to an invisible camera ('hey crawl fam!'), switches to a flat honest voice when the cameras 'look away'.",
+  "hooks": [
+   "Offers an alliance for one boss fight - she wants the last hit (and the viewers).",
+   "Challenges a crawler to a ratings duel: whoever gets more viewers this floor wins the other's best item.",
+   "Sometimes she shows up in a room just before the party and loots it."
+  ],
+  "secrets": [
+   "Her sponsor owns her contract - every item she gets, they can take back. She wants out.",
+   "She saved a crawler from the party's past (pick a dead NPC) and never told anyone."
+  ],
+  "art": "a glamorous confident woman in her late twenties with a sharp undercut dyed magenta, glittering eyeliner, a cropped armoured jacket covered in sponsor patches (abstract shapes, no text), a selfie drone hovering at her shoulder, smirk"
+ },
+ {
+  "id": "chef_barnaby_loam",
+  "name": "Chef Barnaby Loam",
+  "role": "Break-room cook and recipe trader",
+  "floor": 2,
+  "sounds": {
+   "intro": [
+    "splash"
+   ]
+  },
+  "image": "chef_barnaby_loam.webp",
+  "tags": [
+   "npc",
+   "shop",
+   "homebrew"
+  ],
+  "source": "pack",
+  "personality": "A stout mushroom-man with a tall chef's hat that is actually his cap. Jolly, proud, deeply offended by bad seasoning. Cooks monsters.",
+  "intro": "Something smells amazing, and for once it isn't a corpse. Well, it's partly a corpse. Chef Barnaby Loam is a mushroom with a dream, a hat that is actually his head, and very strong opinions about seasoning. He cooks monsters. Bring him one.",
+  "voice": "Booming, theatrical, kisses his fingers. Rolls his Rs. Calls the party 'my little dumplings'.",
+  "hooks": [
+   "Cooks monster parts into buff meals: bring 3 parts of the same monster, get a one-session buff.",
+   "Teaches the Cooking skill (one rank per session, for a story).",
+   "Needs a sample of Grease Trap Ooze for 'the stock'."
+  ],
+  "secrets": [
+   "His hat is his actual head. If it is knocked off, he spores the whole room.",
+   "He feeds leftovers to something in the vents that is not a pet."
+  ],
+  "art": "a stout jolly mushroom-man chef with a tall white spotted mushroom cap shaped like a chef's hat, rosy round cheeks, a magnificent moustache, apron stained with colourful sauces, holding a ladle and a spatula"
+ },
+ {
+  "id": "ha_bones",
+  "name": "Bones the Bellhop",
+  "role": "Skeleton bellhop, 200 years on shift, never tipped",
+  "floor": 1,
+  "image": "skeleton_bellhop.webp",
+  "tags": [
+   "npc",
+   "homebrew",
+   "hotel_abyss"
+  ],
+  "source": "pack",
+  "personality": "Polite, bitter and very literal. Knows every corridor of the hotel and every one of Porter Grim's habits. Wants exactly one thing: a tip.",
+  "intro": "A skeleton in a red bellhop jacket leans on an empty luggage cart. His name tag says BONES. His jaw drops, which is how he smiles.",
+  "voice": "Clacks his teeth between words. Says \"sir\" to everyone, including the furniture.",
+  "hooks": [
+   "Tip him anything and he tells you how to stop the trolley.",
+   "He hates Porter Grim: Grim took every tip for two centuries."
+  ]
+ }
+]

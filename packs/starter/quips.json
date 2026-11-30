@@ -1,0 +1,3805 @@
+[
+ {
+  "id": "nat1_01",
+  "category": "nat1",
+  "text": "A one. The dice have filed a restraining order.",
+  "audio": "nat1_01.mp3",
+  "cs": "[laughs] Jednička. [snorts] Kostky na vás podaly soudní zákaz přiblížení."
+ },
+ {
+  "id": "nat1_02",
+  "category": "nat1",
+  "text": "Natural one. I'm putting that on the blooper reel. Twice.",
+  "audio": "nat1_02.mp3",
+  "cs": "[mischievously] Čistá jednička. Dávám to do sestřihu trapasů. [deadpan] Dvakrát."
+ },
+ {
+  "id": "nat1_03",
+  "category": "nat1",
+  "text": "You rolled a one. Somewhere, your ancestors just sighed in unison.",
+  "audio": "nat1_03.mp3",
+  "cs": "[sarcastic] Hodil jsi jedničku. [laughs] Někde právě unisono povzdechli všichni tvoji předkové."
+ },
+ {
+  "id": "nat1_04",
+  "category": "nat1",
+  "text": "Critical failure! The gambling division thanks you for your service.",
+  "audio": "nat1_04.mp3",
+  "cs": "[delighted] Kritický neúspěch! Sázková kancelář děkuje za vaše služby."
+ },
+ {
+  "id": "nat1_05",
+  "category": "nat1",
+  "text": "One. Holy shit. I didn't think that was even possible from there.",
+  "audio": "nat1_05.mp3",
+  "cs": "[gasps] Jednička. [whispers] Do prdele. [laughs] Nevěděl jsem, že se z tohohle dá ještě spadnout níž."
+ },
+ {
+  "id": "nat1_06",
+  "category": "nat1",
+  "text": "The die looked at you, thought about it, and chose violence.",
+  "audio": "nat1_06.mp3",
+  "cs": "[mischievously] Kostka se na tebe podívala, chvíli přemýšlela a zvolila násilí."
+ },
+ {
+  "id": "nat1_07",
+  "category": "nat1",
+  "text": "A one! Replay that in slow motion. For the people at home.",
+  "audio": "nat1_07.mp3",
+  "cs": "[sarcastic] Jednička! Pusťte to zpomaleně. [laughs] Pro diváky doma."
+ },
+ {
+  "id": "nat1_08",
+  "category": "nat1",
+  "text": "That roll was a cry for help. Help has been declined.",
+  "audio": "nat1_08.mp3",
+  "cs": "[delighted] Tenhle hod byl volání o pomoc. Pomoc byla zamítnuta."
+ },
+ {
+  "id": "nat1_09",
+  "category": "nat1",
+  "text": "Natural one. The odds were five percent. You overachieved.",
+  "audio": "nat1_09.mp3",
+  "cs": "[laughs] Čistá jednička. Šance byla pět procent. [snorts] Překonal jsi očekávání."
+ },
+ {
+  "id": "nat1_10",
+  "category": "nat1",
+  "text": "One. Our viewers are clipping it. Our lawyers are clipping it.",
+  "audio": "nat1_10.mp3",
+  "cs": "[mischievously] Jednička. Diváci si to stříhají. [deadpan] Naši právníci si to stříhají taky."
+ },
+ {
+  "id": "nat1_11",
+  "category": "nat1",
+  "text": "Statistically, this was always going to be you.",
+  "audio": "nat1_11.mp3",
+  "cs": "[sarcastic] Statisticky to vždycky musel být zrovna ty."
+ },
+ {
+  "id": "nat1_12",
+  "category": "nat1",
+  "text": "Fumble confirmed. Somebody fetch the shame bucket.",
+  "audio": "nat1_12.mp3",
+  "cs": "[delighted] Fumble potvrzen. Doneste někdo kýbl hanby."
+ },
+ {
+  "id": "nat1_13",
+  "category": "nat1",
+  "text": "A one. Even the monster looks embarrassed for you.",
+  "audio": "nat1_13.mp3",
+  "cs": "[laughs] Jednička. [snorts] Dokonce i monstrum se za tebe stydí."
+ },
+ {
+  "id": "nat1_14",
+  "category": "nat1",
+  "text": "That die has seen things. Mostly your face, failing.",
+  "audio": "nat1_14.mp3",
+  "cs": "[mischievously] Ta kostka už leccos viděla. [deadpan] Hlavně tvůj obličej, jak selhává."
+ },
+ {
+  "id": "nat1_15",
+  "category": "nat1",
+  "text": "One! I'd laugh, but I'm contractually obligated to. So, ha.",
+  "audio": "nat1_15.mp3",
+  "cs": "[sighs] Jednička! Nesmál bych se, ale mám to ve smlouvě. [deadpan] Takže, ha."
+ },
+ {
+  "id": "nat1_16",
+  "category": "nat1",
+  "text": "Natural one. Ratings up. Dignity down. Fair trade.",
+  "audio": "nat1_16.mp3",
+  "cs": "[delighted] Čistá jednička. Sledovanost nahoru. Důstojnost dolů. Férový obchod."
+ },
+ {
+  "id": "nat20_01",
+  "category": "nat20",
+  "text": "TWENTY! Fire the confetti. No, the expensive confetti.",
+  "audio": "nat20_01.mp3",
+  "cs": "[excited] DVACÍTKA! Odpalte konfety. [laughs] Ne, ty drahý konfety."
+ },
+ {
+  "id": "nat20_02",
+  "category": "nat20",
+  "text": "Natural twenty. The audience is losing what passes for its minds.",
+  "audio": "nat20_02.mp3",
+  "cs": "[shouting] Čistá dvacítka. [sarcastic] Diváci přicházejí i o ten zbytek rozumu."
+ },
+ {
+  "id": "nat20_03",
+  "category": "nat20",
+  "text": "Perfect roll. Our auditors would like a word with your dice.",
+  "audio": "nat20_03.mp3",
+  "cs": "[impressed] Dokonalý hod. Naši auditoři by si rádi promluvili s tvými kostkami."
+ },
+ {
+  "id": "nat20_04",
+  "category": "nat20",
+  "text": "Twenty! That's going straight into the season trailer.",
+  "audio": "nat20_04.mp3",
+  "cs": "[amazed] Dvacítka! [laughs] Tohle jde rovnou do traileru na další sérii."
+ },
+ {
+  "id": "nat20_05",
+  "category": "nat20",
+  "text": "Critical hit. Somebody inform the enemy's next of kin.",
+  "audio": "nat20_05.mp3",
+  "cs": "[excited] Kritický zásah. [sarcastic] Informujte prosím pozůstalé po nepříteli."
+ },
+ {
+  "id": "nat20_06",
+  "category": "nat20",
+  "text": "Twenty. For one glorious second, you were competent.",
+  "audio": "nat20_06.mp3",
+  "cs": "[shouting] Dvacítka. Na jednu slavnou vteřinu jsi byl schopný."
+ },
+ {
+  "id": "nat20_07",
+  "category": "nat20",
+  "text": "Natural twenty. Sponsors are suddenly returning your calls.",
+  "audio": "nat20_07.mp3",
+  "cs": "[impressed] Čistá dvacítka. [laughs] Sponzoři ti najednou volají zpátky."
+ },
+ {
+  "id": "nat20_08",
+  "category": "nat20",
+  "text": "A twenty! Frame it. Reality resumes shortly.",
+  "audio": "nat20_08.mp3",
+  "cs": "[amazed] Dvacítka! Zarámujte to. [sarcastic] Realita bude pokračovat za okamžik."
+ },
+ {
+  "id": "nat20_09",
+  "category": "nat20",
+  "text": "Twenty. I almost respect you. Almost. Don't make it weird.",
+  "audio": "nat20_09.mp3",
+  "cs": "[excited] Dvacítka. Skoro tě respektuju. Skoro. Nedělej z toho nic divnýho."
+ },
+ {
+  "id": "nat20_10",
+  "category": "nat20",
+  "text": "Well, fuck me. A natural twenty. Do that again, I dare you.",
+  "audio": "nat20_10.mp3",
+  "cs": "[shouting] No do prdele. Čistá dvacítka. [laughs] Zkus to znova, troufni si."
+ },
+ {
+  "id": "nat20_11",
+  "category": "nat20",
+  "text": "The dice just chose you. Strange choice. Not my call.",
+  "audio": "nat20_11.mp3",
+  "cs": "[impressed] Kostky si vybraly tebe. Divná volba. [sarcastic] Nebylo to na mně."
+ },
+ {
+  "id": "nat20_12",
+  "category": "nat20",
+  "text": "Twenty! I'm checking those dice for magnets. I hope there are magnets.",
+  "audio": "nat20_12.mp3",
+  "cs": "[amazed] Dvacítka! Kontroluju, jestli v těch kostkách nejsou magnety. Doufám, že jsou."
+ },
+ {
+  "id": "nat20_13",
+  "category": "nat20",
+  "text": "Natural twenty. The odds have been personally humiliated.",
+  "audio": "nat20_13.mp3",
+  "cs": "[excited] Čistá dvacítka. [laughs] Pravděpodobnost byla osobně ponížena."
+ },
+ {
+  "id": "nat20_14",
+  "category": "nat20",
+  "text": "Max roll! Our betting desk just lost a fortune. Thank you.",
+  "audio": "nat20_14.mp3",
+  "cs": "[shouting] Maximální hod! Naše sázková kancelář právě přišla o majlant. [sarcastic] Děkujeme."
+ },
+ {
+  "id": "nat20_15",
+  "category": "nat20",
+  "text": "A twenty. The crowd goes wild. The monster goes home in a bag.",
+  "audio": "nat20_15.mp3",
+  "cs": "[impressed] Dvacítka. Dav šílí. Monstrum jde domů v pytli."
+ },
+ {
+  "id": "death_01",
+  "category": "death",
+  "text": "And they're down. Lovely. Ratings up eleven percent.",
+  "cs": "[deadpan] A je na zemi. Krása. [laughs softly] Sledovanost nahoru o jedenáct procent."
+ },
+ {
+  "id": "death_02",
+  "category": "death",
+  "text": "Crawler deceased. Please don't feed the corpse.",
+  "audio": "death_02.mp3",
+  "cs": "[cheerfully] Crawler zesnul. Prosíme, nekrmte mrtvolu."
+ },
+ {
+  "id": "death_03",
+  "category": "death",
+  "text": "A brief moment of silence. That was brief enough.",
+  "cs": "[solemnly] Krátká chvilka ticha. [cheerfully] Tak, to stačilo."
+ },
+ {
+  "id": "death_04",
+  "category": "death",
+  "text": "Dead. Their loot is now a group project.",
+  "cs": "[solemnly] Mrtvý. [laughs softly] Jeho loot je teď skupinový projekt."
+ },
+ {
+  "id": "death_05",
+  "category": "death",
+  "text": "Cause of death: confidence. Contributing factor: teeth.",
+  "cs": "[deadpan] Příčina smrti: sebevědomí. [cheerfully] Přispívající faktor: zuby."
+ },
+ {
+  "id": "death_06",
+  "category": "death",
+  "text": "We've lost a crawler. Check the couch cushions for loose change.",
+  "cs": "[cheerfully] Ztratili jsme crawlera. Zkontrolujte mu kapsy, jestli tam nejsou drobné."
+ },
+ {
+  "id": "death_07",
+  "category": "death",
+  "text": "Down they go. Viewers are sending flowers. Mostly carnivorous ones.",
+  "cs": "[sarcastic] A padá. Diváci posílají květiny. [laughs softly] Většinou masožravé."
+ },
+ {
+  "id": "death_08",
+  "category": "death",
+  "text": "Gone. The paperwork, however, will outlive us all.",
+  "cs": "[solemnly] Pryč. [cheerfully] Papírování nás ale všechny přežije."
+ },
+ {
+  "id": "death_09",
+  "category": "death",
+  "text": "Rest in pieces. Several pieces. Cleanup on aisle four.",
+  "cs": "[deadpan] Odpočívej v kouscích. V několika kouscích. Úklid do uličky čtyři."
+ },
+ {
+  "id": "death_10",
+  "category": "death",
+  "text": "That death was beautiful. It's going in the opening credits.",
+  "cs": "[cheerfully] Ta smrt byla nádherná. [laughs softly] Jde do úvodních titulků."
+ },
+ {
+  "id": "death_11",
+  "category": "death",
+  "text": "Our condolences. Our ratings, however, say thank you.",
+  "cs": "[sarcastic] Upřímnou soustrast. [cheerfully] Naše sledovanost ale děkuje."
+ },
+ {
+  "id": "death_12",
+  "category": "death",
+  "text": "Another name for the memorial wall. It's getting crowded, people.",
+  "cs": "[solemnly] Další jméno na pamětní zeď. Začíná tam být těsno, lidi."
+ },
+ {
+  "id": "death_13",
+  "category": "death",
+  "text": "Dead. And honestly? Great final episode. Strong ending.",
+  "cs": "[deadpan] Mrtvý. A upřímně? Skvělý poslední díl. [laughs softly] Silný konec."
+ },
+ {
+  "id": "death_14",
+  "category": "death",
+  "text": "They died doing what they loved: making terrible decisions.",
+  "cs": "[cheerfully] Zemřel při tom, co miloval nejvíc: při dělání strašných rozhodnutí."
+ },
+ {
+  "id": "death_15",
+  "category": "death",
+  "text": "Oh no. Anyway. Who wants their boots?",
+  "cs": "[gasps] Ale ne. [cheerfully] No nic. Kdo chce jeho boty?"
+ },
+ {
+  "id": "death_16",
+  "category": "death",
+  "text": "Dead. Sad. Moving on.",
+  "cs": "[solemnly] Mrtvý. Smutné. [laughs softly] Jedeme dál."
+ },
+ {
+  "id": "death_17",
+  "category": "death",
+  "text": "And now a respawn... oh, wait. We don't do those.",
+  "cs": "[cheerfully] A teď respawn... ajo, počkat. [deadpan] To my neděláme."
+ },
+ {
+  "id": "levelup_01",
+  "category": "levelup",
+  "text": "Level up! You're now a slightly harder snack.",
+  "audio": "levelup_01.mp3",
+  "cs": "[sarcastic] Level up! [deadpan] Jsi teď o něco tužší sousto."
+ },
+ {
+  "id": "levelup_02",
+  "category": "levelup",
+  "text": "Ding! New level. Same shitty instincts.",
+  "audio": "levelup_02.mp3",
+  "cs": "[cheerfully] Cink! Nový level. Pořád stejně blbý instinkty."
+ },
+ {
+  "id": "levelup_03",
+  "category": "levelup",
+  "text": "Congratulations. Your threat level is now \"mildly annoying.\"",
+  "audio": "levelup_03.mp3",
+  "cs": "[unimpressed] Gratuluju. [deadpan] Tvoje úroveň hrozby je teď „lehce otravný“."
+ },
+ {
+  "id": "levelup_04",
+  "category": "levelup",
+  "text": "Level gained. Please collect your complimentary ego boost.",
+  "audio": "levelup_04.mp3",
+  "cs": "[sarcastic] Level získán. Vyzvedněte si prosím svou bezplatnou dávku ega."
+ },
+ {
+  "id": "levelup_05",
+  "category": "levelup",
+  "text": "You leveled up. So did the dungeon. That's how this works.",
+  "audio": "levelup_05.mp3",
+  "cs": "[cheerfully] Postoupil jsi o level. Dungeon taky. [deadpan] Tak to tady chodí."
+ },
+ {
+  "id": "levelup_06",
+  "category": "levelup",
+  "text": "Promotion approved. Pay stays the same. Pay is death.",
+  "audio": "levelup_06.mp3",
+  "cs": "[unimpressed] Povýšení schváleno. Plat zůstává stejný. Platem je smrt."
+ },
+ {
+  "id": "levelup_07",
+  "category": "levelup",
+  "text": "Ding. That's the sound of a bigger target.",
+  "audio": "levelup_07.mp3",
+  "cs": "[sarcastic] Cink. [deadpan] To je zvuk většího terče."
+ },
+ {
+  "id": "levelup_08",
+  "category": "levelup",
+  "text": "You grew! Like mold, but heroic.",
+  "cs": "[cheerfully] Vyrostl jsi! Jako plíseň, jen hrdinsky."
+ },
+ {
+  "id": "levelup_09",
+  "category": "levelup",
+  "text": "Your power increased. Your wisdom remains on backorder.",
+  "cs": "[unimpressed] Tvoje síla vzrostla. [deadpan] Moudrost je pořád na objednávku."
+ },
+ {
+  "id": "levelup_10",
+  "category": "levelup",
+  "text": "Congratulations. You're now overqualified to die here.",
+  "audio": "levelup_10.mp3",
+  "cs": "[sarcastic] Gratuluju. Teď jsi překvalifikovaný na to, abys tady umřel."
+ },
+ {
+  "id": "levelup_11",
+  "category": "levelup",
+  "text": "Level up! The crowd claps politely, like at a funeral.",
+  "cs": "[cheerfully] Level up! [deadpan] Dav zdvořile tleská, jako na pohřbu."
+ },
+ {
+  "id": "levelup_12",
+  "category": "levelup",
+  "text": "Stronger, faster, still hopelessly outnumbered.",
+  "audio": "levelup_12.mp3",
+  "cs": "[unimpressed] Silnější, rychlejší a pořád beznadějně proti přesile."
+ },
+ {
+  "id": "levelup_13",
+  "category": "levelup",
+  "text": "New level. Please allocate your points before the next ambush.",
+  "cs": "[sarcastic] Nový level. [deadpan] Rozdělte si body před dalším přepadením, prosím."
+ },
+ {
+  "id": "levelup_14",
+  "category": "levelup",
+  "text": "You're growing up so fast. Into such a disappointment.",
+  "audio": "levelup_14.mp3",
+  "cs": "[cheerfully] Tak rychle rosteš. A jaké z tebe roste zklamání."
+ },
+ {
+  "id": "levelup_15",
+  "category": "levelup",
+  "text": "Ding! I'd throw you a party, but the budget went on traps.",
+  "audio": "levelup_15.mp3",
+  "cs": "[unimpressed] Cink! [deadpan] Udělal bych ti oslavu, ale rozpočet padl na pasti."
+ },
+ {
+  "id": "boss_01",
+  "category": "boss",
+  "text": "Boss incoming! Keep your limbs inside the party at all times.",
+  "audio": "boss_01.mp3",
+  "cs": "[dramatically] Boss se blíží! [whispers] Držte ruce a nohy po celou dobu jízdy uvnitř party."
+ },
+ {
+  "id": "boss_02",
+  "category": "boss",
+  "text": "Here's the big one. It has a theme song and a dental plan.",
+  "audio": "boss_02.mp3",
+  "cs": "[excited] Tady je ten velkej. [laughs] Má vlastní znělku a zubní pojištění."
+ },
+ {
+  "id": "boss_03",
+  "category": "boss",
+  "text": "Floor boss! Betting desk says nine to one. Not your way.",
+  "audio": "boss_03.mp3",
+  "cs": "[ominous] Boss patra! Sázková kancelář dává kurz devět ku jedné. Proti vám."
+ },
+ {
+  "id": "boss_04",
+  "category": "boss",
+  "text": "Behold your boss. Please die photogenically.",
+  "audio": "boss_04.mp3",
+  "cs": "[dramatically] Hle, váš boss. [whispers] Umírejte prosím fotogenicky."
+ },
+ {
+  "id": "boss_05",
+  "category": "boss",
+  "text": "This one has a health bar longer than your life expectancy.",
+  "audio": "boss_05.mp3",
+  "cs": "[excited] Tenhle má ukazatel zdraví delší než tvoje očekávaná délka života."
+ },
+ {
+  "id": "boss_06",
+  "category": "boss",
+  "text": "Ladies, gentlemen, and things in jars: the main event!",
+  "audio": "boss_06.mp3",
+  "cs": "[ominous] Dámy, pánové a věci ve sklenicích: hlavní číslo večera!"
+ },
+ {
+  "id": "boss_07",
+  "category": "boss",
+  "text": "It's big. It's angry. It read your file.",
+  "audio": "boss_07.mp3",
+  "cs": "[dramatically] Je velký. Je naštvaný. [whispers] Četl tvoji složku."
+ },
+ {
+  "id": "boss_08",
+  "category": "boss",
+  "text": "Meet the boss. It's unionized and extremely well fed.",
+  "audio": "boss_08.mp3",
+  "cs": "[excited] Seznamte se s bossem. [laughs] Je v odborech a extrémně dobře živený."
+ },
+ {
+  "id": "boss_09",
+  "category": "boss",
+  "text": "Boss arena locked. Exits removed for your convenience.",
+  "audio": "boss_09.mp3",
+  "cs": "[ominous] Aréna bosse zamčena. Východy jsme pro vaše pohodlí odstranili."
+ },
+ {
+  "id": "boss_10",
+  "category": "boss",
+  "text": "Say hello to middle management.",
+  "audio": "boss_10.mp3",
+  "cs": "[dramatically] Pozdravte střední management."
+ },
+ {
+  "id": "boss_11",
+  "category": "boss",
+  "text": "Our boss has waited all season for you. It skipped lunch.",
+  "audio": "boss_11.mp3",
+  "cs": "[excited] Náš boss na vás čekal celou sérii. [laughs] Vynechal kvůli vám oběd."
+ },
+ {
+  "id": "boss_12",
+  "category": "boss",
+  "text": "Boss detected. Recommended strategy: be someone else.",
+  "audio": "boss_12.mp3",
+  "cs": "[ominous] Boss detekován. Doporučená strategie: být někým jiným."
+ },
+ {
+  "id": "boss_13",
+  "category": "boss",
+  "text": "Oh, this is going to be so fucking good. For me.",
+  "audio": "boss_13.mp3",
+  "cs": "[whispers] Ach, tohle bude tak zasraně dobrý. [laughs] Pro mě."
+ },
+ {
+  "id": "boss_14",
+  "category": "boss",
+  "text": "Big monster. Small crawlers. My favorite genre.",
+  "audio": "boss_14.mp3",
+  "cs": "[excited] Velký monstrum. Malí crawleři. [laughs] Můj oblíbený žánr."
+ },
+ {
+  "id": "boss_15",
+  "category": "boss",
+  "text": "Boss fight! Sponsors, unlock your wallets. Crawlers, just don't poop yourself.",
+  "audio": "boss_15.mp3",
+  "cs": "[ominous] Boss fight! Sponzoři, otevřete peněženky. Crawleři, hlavně se neposerte."
+ },
+ {
+  "id": "fail_01",
+  "category": "fail",
+  "text": "That didn't work. Have you considered being better?",
+  "audio": "fail_01.mp3",
+  "cs": "[sarcastic] To nevyšlo. [laughs] Zvažoval jsi, že bys byl lepší?"
+ },
+ {
+  "id": "fail_02",
+  "category": "fail",
+  "text": "Bold strategy. It failed. Boldly.",
+  "audio": "fail_02.mp3",
+  "cs": "[sighs] Odvážná strategie. Selhala. Odvážně."
+ },
+ {
+  "id": "fail_03",
+  "category": "fail",
+  "text": "Nope. The dungeon says nope. With its whole chest.",
+  "audio": "fail_03.mp3",
+  "cs": "[laughs] Kdepak. Dungeon říká ne. Z plných plic."
+ },
+ {
+  "id": "fail_04",
+  "category": "fail",
+  "text": "You failed with such confidence. Inspiring, really.",
+  "audio": "fail_04.mp3",
+  "cs": "[deadpan] Selhal jsi s takovým sebevědomím. Fakt inspirativní."
+ },
+ {
+  "id": "fail_05",
+  "category": "fail",
+  "text": "Swing and a miss. The crowd goes mild.",
+  "audio": "fail_05.mp3",
+  "cs": "[sarcastic] Máchnutí a vedle. Dav šílí. [laughs] Mírně."
+ },
+ {
+  "id": "fail_06",
+  "category": "fail",
+  "text": "That attempt has been filed under comedy.",
+  "audio": "fail_06.mp3",
+  "cs": "[sighs] Tenhle pokus byl zařazen do komedií."
+ },
+ {
+  "id": "fail_07",
+  "category": "fail",
+  "text": "Failure noted. In pen. Underlined.",
+  "audio": "fail_07.mp3",
+  "cs": "[laughs] Neúspěch zaznamenán. Propiskou. Podtrženo."
+ },
+ {
+  "id": "fail_08",
+  "category": "fail",
+  "text": "Close! Not really. I'm contractually required to say \"close.\"",
+  "audio": "fail_08.mp3",
+  "cs": "[sarcastic] Těsně! [deadpan] Vlastně ne. Smlouva mi nařizuje říkat „těsně“."
+ },
+ {
+  "id": "fail_09",
+  "category": "fail",
+  "text": "Analysts call that a learning opportunity. I call it hilarious.",
+  "audio": "fail_09.mp3",
+  "cs": "[sarcastic] Analytici tomu říkají příležitost k učení. [laughs] Já tomu říkám psina."
+ },
+ {
+  "id": "fail_10",
+  "category": "fail",
+  "text": "You tried. The universe didn't.",
+  "audio": "fail_10.mp3",
+  "cs": "[sighs] Snažil ses. Vesmír ne."
+ },
+ {
+  "id": "fail_11",
+  "category": "fail",
+  "text": "That plan had legs. You tripped over them.",
+  "audio": "fail_11.mp3",
+  "cs": "[laughs] Ten plán měl nohy. Zakopl jsi o ně."
+ },
+ {
+  "id": "fail_12",
+  "category": "fail",
+  "text": "Even the dice looked away.",
+  "audio": "fail_12.mp3",
+  "cs": "[deadpan] I kostky se raději podívaly jinam."
+ },
+ {
+  "id": "fail_13",
+  "category": "fail",
+  "text": "Nice try, dumbass. Wait, that wasn't a nice try either.",
+  "audio": "fail_13.mp3",
+  "cs": "[sarcastic] Pěkný pokus, debile. [laughs] Počkat, tohle nebyl ani pěkný pokus."
+ },
+ {
+  "id": "fail_14",
+  "category": "fail",
+  "text": "Our viewers are typing very fast and very mean.",
+  "audio": "fail_14.mp3",
+  "cs": "[sighs] Naši diváci píšou hodně rychle a hodně zle."
+ },
+ {
+  "id": "fail_15",
+  "category": "fail",
+  "text": "Missed. The enemy is laughing. So am I. So is your mother.",
+  "audio": "fail_15.mp3",
+  "cs": "[laughs] Vedle. Nepřítel se směje. Já taky. A tvoje máma taky."
+ },
+ {
+  "id": "success_01",
+  "category": "success",
+  "text": "Success! Mark the date, it's a public holiday now.",
+  "audio": "success_01.mp3",
+  "cs": "[unimpressed] Úspěch! [sighs] Poznamenejte si datum, od teď je to státní svátek."
+ },
+ {
+  "id": "success_02",
+  "category": "success",
+  "text": "It worked. Nobody is more surprised than our analysts.",
+  "audio": "success_02.mp3",
+  "cs": "[surprised] Vyšlo to. Nikdo není překvapenější než naši analytici."
+ },
+ {
+  "id": "success_03",
+  "category": "success",
+  "text": "Well done. Don't get used to it.",
+  "audio": "success_03.mp3",
+  "cs": "[grudgingly] Dobrá práce. [sighs] Nezvykej si."
+ },
+ {
+  "id": "success_04",
+  "category": "success",
+  "text": "Clean. Efficient. Deeply boring. Do it again, but louder.",
+  "audio": "success_04.mp3",
+  "cs": "[sarcastic] Čisté. Efektivní. Hluboce nudné. Udělej to znova, ale hlasitěji."
+ },
+ {
+  "id": "success_05",
+  "category": "success",
+  "text": "Look at you, accomplishing things. Adorable.",
+  "audio": "success_05.mp3",
+  "cs": "[unimpressed] Podívejme, ty něco dokážeš. [sighs] Roztomilé."
+ },
+ {
+  "id": "success_06",
+  "category": "success",
+  "text": "Success logged. Suspiciously competent. I'm watching you.",
+  "audio": "success_06.mp3",
+  "cs": "[surprised] Úspěch zaznamenán. Podezřele schopně. Sleduju tě."
+ },
+ {
+  "id": "success_07",
+  "category": "success",
+  "text": "Nice. I'll pretend I expected that.",
+  "audio": "success_07.mp3",
+  "cs": "[grudgingly] Pěkný. [sighs] Budu dělat, že jsem to čekal."
+ },
+ {
+  "id": "success_08",
+  "category": "success",
+  "text": "Victory! Small, sad, but victory.",
+  "also": [
+   "combat_victory"
+  ],
+  "audio": "success_08.mp3",
+  "cs": "[sarcastic] Vítězství! Malé, smutné, ale vítězství."
+ },
+ {
+  "id": "success_09",
+  "category": "success",
+  "text": "That worked? Somebody check the dice for magnets.",
+  "audio": "success_09.mp3",
+  "cs": "[unimpressed] Tohle vyšlo? [sighs] Zkontrolujte někdo, jestli v kostkách nejsou magnety."
+ },
+ {
+  "id": "success_10",
+  "category": "success",
+  "text": "Excellent. The dungeon is taking notes now. Detailed notes.",
+  "audio": "success_10.mp3",
+  "cs": "[surprised] Výborně. Dungeon si teď dělá poznámky. Podrobné poznámky."
+ },
+ {
+  "id": "success_11",
+  "category": "success",
+  "text": "Success! A sponsor just wrote your name down. In pencil.",
+  "audio": "success_11.mp3",
+  "cs": "[grudgingly] Úspěch! Jeden sponzor si právě zapsal tvoje jméno. [sighs] Tužkou."
+ },
+ {
+  "id": "success_12",
+  "category": "success",
+  "text": "And it worked. Our writers hate this.",
+  "audio": "success_12.mp3",
+  "cs": "[sarcastic] A vyšlo to. Naši scenáristé tohle nesnáší."
+ },
+ {
+  "id": "success_13",
+  "category": "success",
+  "text": "Huh. Okay. Fine. Good job, I guess. Ugh.",
+  "audio": "success_13.mp3",
+  "cs": "[surprised] Hm. Dobře. Fajn. [grudgingly] Asi dobrá práce. [sighs] Fuj."
+ },
+ {
+  "id": "success_14",
+  "category": "success",
+  "text": "You did it! The audience is mildly impressed. Mildly.",
+  "audio": "success_14.mp3",
+  "cs": "[surprised] Dokázal jsi to! Diváci jsou mírně ohromeni. Mírně."
+ },
+ {
+  "id": "success_15",
+  "category": "success",
+  "text": "Competence! On my show? Disgusting. Keep it up.",
+  "audio": "success_15.mp3",
+  "cs": "[grudgingly] Někdo tu umí, co dělá? V mojí show? Nechutné. [sighs] Jen tak dál."
+ },
+ {
+  "id": "idle_01",
+  "category": "idle",
+  "text": "Still deciding? The monsters are bored. So am I.",
+  "cs": "[bored] Pořád se rozhodujete? Monstra se nudí. [shouting] Já taky."
+ },
+ {
+  "id": "idle_02",
+  "category": "idle",
+  "text": "This is live television. LIVE. Do something.",
+  "cs": "[sighs] Tohle je živé vysílání. ŽIVÉ. Udělejte něco."
+ },
+ {
+  "id": "idle_03",
+  "category": "idle",
+  "text": "We're losing viewers. Somebody poke something.",
+  "cs": "[impatient] Ztrácíme diváky. [shouting] Šťouchněte někdo do něčeho."
+ },
+ {
+  "id": "idle_04",
+  "category": "idle",
+  "text": "Dead air is more dangerous than anything on this floor.",
+  "cs": "[annoyed] Hluché ticho ve vysílání je nebezpečnější než cokoli na tomhle patře."
+ },
+ {
+  "id": "idle_05",
+  "category": "idle",
+  "text": "Any time now. The dungeon has a schedule.",
+  "cs": "[bored] No tak, ještě dneska prosím. [shouting] Dungeon má harmonogram."
+ },
+ {
+  "id": "idle_06",
+  "category": "idle",
+  "text": "The timer isn't real. My patience is, and it's dying.",
+  "cs": "[sighs] Časovač není skutečný. Moje trpělivost ano a umírá."
+ },
+ {
+  "id": "idle_07",
+  "category": "idle",
+  "text": "Planning? In my dungeon? How quaint.",
+  "cs": "[impatient] Plánování? V mém dungeonu? [shouting] Jak roztomilé."
+ },
+ {
+  "id": "idle_08",
+  "category": "idle",
+  "text": "Viewers are now watching a rerun of you breathing.",
+  "cs": "[annoyed] Diváci teď sledují reprízu toho, jak dýcháte."
+ },
+ {
+  "id": "idle_09",
+  "category": "idle",
+  "text": "If you're waiting for a sign, this is it. Move.",
+  "cs": "[bored] Jestli čekáte na znamení, tohle je ono. [shouting] Hněte se."
+ },
+ {
+  "id": "idle_10",
+  "category": "idle",
+  "text": "Somebody open a door. Any door. Please. I'm begging.",
+  "cs": "[sighs] Otevřete někdo dveře. Jakékoli dveře. Prosím. Prosím vás."
+ },
+ {
+  "id": "idle_11",
+  "category": "idle",
+  "text": "I've seen glaciers with more momentum.",
+  "cs": "[impatient] Viděl jsem ledovce s větším spádem."
+ },
+ {
+  "id": "idle_12",
+  "category": "idle",
+  "text": "Fun fact: the dungeon gets stronger while you chat.",
+  "cs": "[annoyed] Zajímavost: zatímco si povídáte, dungeon sílí."
+ },
+ {
+  "id": "idle_13",
+  "category": "idle",
+  "text": "Five more minutes of this and I'm releasing the geese.",
+  "cs": "[bored] Ještě pět minut tohohle a vypouštím husy."
+ },
+ {
+  "id": "idle_14",
+  "category": "idle",
+  "text": "Are you strategizing, or just buffering?",
+  "cs": "[sighs] Vymýšlíte strategii, nebo se vám to jen načítá?"
+ },
+ {
+  "id": "idle_15",
+  "category": "idle",
+  "text": "I'm not paid enough for this. I'm not paid at all.",
+  "cs": "[impatient] Za tohle mě neplatí dost. [shouting] Neplatí mě vůbec."
+ },
+ {
+  "id": "idle_16",
+  "category": "idle",
+  "text": "Hello? Is this thing on? Is anyone alive down there?",
+  "cs": "[shouting] Haló? [sighs] Funguje to? Je tam dole někdo naživu?"
+ },
+ {
+  "id": "achievement_01",
+  "category": "achievement",
+  "text": "Achievement unlocked! Worthless, but shiny.",
+  "audio": "achievement_01.mp3",
+  "cs": "[cheerfully] Achievement odemčen! [laughs] Bezcenný, ale lesklý."
+ },
+ {
+  "id": "achievement_02",
+  "category": "achievement",
+  "text": "New achievement. Your mother will be informed.",
+  "audio": "achievement_02.mp3",
+  "cs": "[sarcastic] Nový achievement. Tvoje máma bude informována."
+ },
+ {
+  "id": "achievement_03",
+  "category": "achievement",
+  "text": "Ding! Another trophy for the shelf you don't own.",
+  "audio": "achievement_03.mp3",
+  "cs": "[proudly] Cink! [laughs] Další trofej do vitríny, kterou nemáš."
+ },
+ {
+  "id": "achievement_04",
+  "category": "achievement",
+  "text": "Achievement awarded. The committee was not unanimous.",
+  "audio": "achievement_04.mp3",
+  "cs": "[mischievously] Achievement udělen. Komise nebyla jednomyslná."
+ },
+ {
+  "id": "achievement_05",
+  "category": "achievement",
+  "text": "That's going on your permanent record. Permanently.",
+  "audio": "achievement_05.mp3",
+  "cs": "[cheerfully] Tohle jde do tvého trvalého záznamu. [laughs] Natrvalo."
+ },
+ {
+  "id": "achievement_06",
+  "category": "achievement",
+  "text": "Unlocked! Frame it. Hang it. Die near it.",
+  "audio": "achievement_06.mp3",
+  "cs": "[sarcastic] Odemčeno! Zarámuj to. Pověs to. Umři vedle toho."
+ },
+ {
+  "id": "achievement_07",
+  "category": "achievement",
+  "text": "The System recognizes your... effort.",
+  "audio": "achievement_07.mp3",
+  "cs": "[proudly] Systém oceňuje tvou... snahu."
+ },
+ {
+  "id": "achievement_08",
+  "category": "achievement",
+  "text": "Achievement unlocked. Reward pending a very long review.",
+  "audio": "achievement_08.mp3",
+  "cs": "[mischievously] Achievement odemčen. Odměna čeká na velmi dlouhé schvalování."
+ },
+ {
+  "id": "achievement_09",
+  "category": "achievement",
+  "text": "A little medal for a little person.",
+  "audio": "achievement_09.mp3",
+  "cs": "[cheerfully] Malá medaile pro malého človíčka."
+ },
+ {
+  "id": "achievement_10",
+  "category": "achievement",
+  "text": "Another one for the scrapbook of poor choices.",
+  "audio": "achievement_10.mp3",
+  "cs": "[sarcastic] Další do alba špatných rozhodnutí."
+ },
+ {
+  "id": "achievement_11",
+  "category": "achievement",
+  "text": "Unlocked. I'd clap, but Legal says I don't have hands.",
+  "audio": "achievement_11.mp3",
+  "cs": "[cheerfully] Odemčeno. Tleskal bych, ale právníci tvrdí, že nemám ruce."
+ },
+ {
+  "id": "achievement_12",
+  "category": "achievement",
+  "text": "Achievement granted. Try to act humble. You won't.",
+  "audio": "achievement_12.mp3",
+  "cs": "[mischievously] Achievement udělen. Zkus působit skromně. Nepovede se ti to."
+ },
+ {
+  "id": "achievement_13",
+  "category": "achievement",
+  "text": "Ding! You did a thing. The thing has been noted.",
+  "audio": "achievement_13.mp3",
+  "cs": "[cheerfully] Cink! Něco jsi udělal. [laughs] To něco bylo zaznamenáno."
+ },
+ {
+  "id": "achievement_14",
+  "category": "achievement",
+  "text": "Check your phone. I wrote you something. It's mean.",
+  "audio": "achievement_14.mp3",
+  "cs": "[sarcastic] Mrkni na telefon. Něco jsem ti napsal. Je to zlý."
+ },
+ {
+  "id": "achievement_15",
+  "category": "achievement",
+  "text": "New notification! Read it. I worked hard on that insult.",
+  "audio": "achievement_15.mp3",
+  "cs": "[proudly] Nová notifikace! Přečti si ji. [laughs] Na té urážce jsem tvrdě pracoval."
+ },
+ {
+  "id": "achievement_boss_down",
+  "category": "achievement",
+  "text": "Boss down! Sponsors are fighting over your phone number.",
+  "audio": "achievement_boss_down.mp3",
+  "cs": "[mischievously] Boss padl! Sponzoři se perou o tvoje číslo."
+ },
+ {
+  "id": "achievement_legendary_pull",
+  "category": "achievement",
+  "text": "Legendary pull! Our accountants are screaming in a stairwell.",
+  "audio": "achievement_legendary_pull.mp3",
+  "cs": "[cheerfully] Legendární úlovek! [laughs] Naši účetní křičí na schodišti."
+ },
+ {
+  "id": "achievement_died_first",
+  "category": "achievement",
+  "text": "First one out! Your name goes on the wall. Small font.",
+  "audio": "achievement_died_first.mp3",
+  "cs": "[sarcastic] První venku! Tvoje jméno jde na zeď. Malým písmem."
+ },
+ {
+  "id": "achievement_licked_it",
+  "category": "achievement",
+  "text": "You licked it. On camera. In front of the entire galaxy.",
+  "audio": "achievement_licked_it.mp3",
+  "cs": "[proudly] Olízl jsi to. Na kameru. [laughs] Před celou galaxií."
+ },
+ {
+  "id": "achievement_gm_laughed",
+  "category": "achievement",
+  "text": "The game master laughed. That's a violation. Of something.",
+  "audio": "achievement_gm_laughed.mp3",
+  "cs": "[mischievously] Game master se zasmál. To je porušení. Něčeho."
+ },
+ {
+  "id": "loot_01",
+  "category": "loot",
+  "text": "Loot! Open it before something else does.",
+  "audio": "loot_01.mp3",
+  "cs": "[excited] Loot! [laughs] Otevři to, než to udělá něco jiného."
+ },
+ {
+  "id": "loot_02",
+  "category": "loot",
+  "text": "A crate. Could be treasure. Could be teeth.",
+  "audio": "loot_02.mp3",
+  "cs": "[mischievously] Bedna. Může to být poklad. Můžou to být zuby."
+ },
+ {
+  "id": "loot_03",
+  "category": "loot",
+  "text": "Prize time! Look grateful for the cameras.",
+  "audio": "loot_03.mp3",
+  "cs": "[curious] Čas na ceny! [laughs] Tvař se vděčně, jsou tu kamery."
+ },
+ {
+  "id": "loot_04",
+  "category": "loot",
+  "text": "Loot acquired. Resale value: a beautiful mystery.",
+  "audio": "loot_04.mp3",
+  "cs": "[whispers] Loot získán. Hodnota při prodeji: krásná záhada."
+ },
+ {
+  "id": "loot_05",
+  "category": "loot",
+  "text": "Shiny thing incoming. Grab it, you magpie.",
+  "audio": "loot_05.mp3",
+  "cs": "[excited] Letí lesklá věc. [laughs] Chňapni po ní, ty strako."
+ },
+ {
+  "id": "loot_06",
+  "category": "loot",
+  "text": "The crate rattles. That's either coins or regret.",
+  "audio": "loot_06.mp3",
+  "cs": "[mischievously] Bedna chrastí. Buď mince, nebo lítost."
+ },
+ {
+  "id": "loot_07",
+  "category": "loot",
+  "text": "Fresh loot, straight from the bottom of the barrel.",
+  "audio": "loot_07.mp3",
+  "cs": "[curious] Čerstvý loot. [laughs] Vyškrabali jsme ho ze samého dna."
+ },
+ {
+  "id": "loot_08",
+  "category": "loot",
+  "text": "Don't shake it. Okay, shake it a little.",
+  "audio": "loot_08.mp3",
+  "cs": "[whispers] Netřes s tím. No dobře, trochu zatřes."
+ },
+ {
+  "id": "loot_09",
+  "category": "loot",
+  "text": "Loot! Statistically, it's a sock.",
+  "audio": "loot_09.mp3",
+  "cs": "[excited] Loot! [laughs] Statisticky je to ponožka."
+ },
+ {
+  "id": "loot_10",
+  "category": "loot",
+  "text": "You found something. It found you first.",
+  "audio": "loot_10.mp3",
+  "cs": "[mischievously] Něco jsi našel. Ono našlo tebe dřív."
+ },
+ {
+  "id": "loot_11",
+  "category": "loot",
+  "text": "Unboxing time. Make a good face. We're zooming in.",
+  "audio": "loot_11.mp3",
+  "cs": "[curious] Čas na rozbalování. Udělej hezký ksicht. [laughs] Zoomujeme."
+ },
+ {
+  "id": "loot_12",
+  "category": "loot",
+  "text": "Returns are not accepted. Ever. Anywhere.",
+  "audio": "loot_12.mp3",
+  "also": [
+   "shopping"
+  ],
+  "cs": "[whispers] Vrácení zboží není možné. Nikdy. Nikde."
+ },
+ {
+  "id": "loot_13",
+  "category": "loot",
+  "text": "Loot drop! Rarity determined by cosmic indifference.",
+  "audio": "loot_13.mp3",
+  "cs": "[excited] Padá loot! [laughs] Vzácnost určuje vesmírná lhostejnost."
+ },
+ {
+  "id": "loot_14",
+  "category": "loot",
+  "text": "Treasure! Or garbage. Same thing down here.",
+  "audio": "loot_14.mp3",
+  "cs": "[mischievously] Poklad! Nebo smetí. Tady dole je to totéž."
+ },
+ {
+  "id": "loot_15",
+  "category": "loot",
+  "text": "Open it. If it bites, that's a feature.",
+  "audio": "loot_15.mp3",
+  "cs": "[curious] Otevři to. [laughs] Jestli to kousne, je to vlastnost, ne chyba."
+ },
+ {
+  "id": "sponsor_01",
+  "category": "sponsor",
+  "text": "A sponsor is interested in you. Nobody knows why. Least of all me.",
+  "cs": "[smoothly] Zajímá se o tebe sponzor. Nikdo neví proč. [laughs] Já nejmíň."
+ },
+ {
+  "id": "sponsor_02",
+  "category": "sponsor",
+  "text": "Smile! Someone out there is paying for this.",
+  "cs": "[mischievously] Úsměv! Někdo tam venku za tohle platí."
+ },
+ {
+  "id": "sponsor_03",
+  "category": "sponsor",
+  "text": "This moment brought to you by beings with more money than sense.",
+  "audio": "sponsor_03.mp3",
+  "cs": "[sarcastic] Tuto chvíli vám přinášejí bytosti s víc penězi než rozumem."
+ },
+ {
+  "id": "sponsor_04",
+  "category": "sponsor",
+  "text": "A sponsor gift. Read the fine print. All forty pages.",
+  "cs": "[whispers] Dárek od sponzora. Přečti si drobné písmo. Všech čtyřicet stran."
+ },
+ {
+  "id": "sponsor_05",
+  "category": "sponsor",
+  "text": "Your fans pooled their money. Please don't waste it. You will.",
+  "cs": "[smoothly] Tvoji fanoušci se složili. Prosím, nepromrhej to. [laughs] Promrháš."
+ },
+ {
+  "id": "sponsor_06",
+  "category": "sponsor",
+  "text": "Sponsor parcel delivered. They expect a return on investment.",
+  "cs": "[mischievously] Balík od sponzora doručen. Očekávají návratnost investice."
+ },
+ {
+  "id": "sponsor_07",
+  "category": "sponsor",
+  "text": "A wealthy patron has noticed you. That's rarely good news.",
+  "cs": "[sarcastic] Všiml si tě bohatý mecenáš. [laughs] To je málokdy dobrá zpráva."
+ },
+ {
+  "id": "sponsor_08",
+  "category": "sponsor",
+  "text": "Sponsored! Please say something nice about tentacles.",
+  "cs": "[whispers] Sponzorováno! Řekni prosím něco hezkého o chapadlech."
+ },
+ {
+  "id": "sponsor_09",
+  "category": "sponsor",
+  "text": "Somebody rich bet on you. Somebody rich is about to be poor.",
+  "cs": "[smoothly] Někdo bohatý na tebe vsadil. [laughs] Někdo bohatý brzy zchudne."
+ },
+ {
+  "id": "sponsor_10",
+  "category": "sponsor",
+  "text": "Incoming gift. It comes with strings. And hooks.",
+  "cs": "[mischievously] Přichází dárek. Má provázky. A háčky."
+ },
+ {
+  "id": "sponsor_11",
+  "category": "sponsor",
+  "text": "Your sponsor requests more explosions. And more crying.",
+  "cs": "[sarcastic] Tvůj sponzor žádá víc výbuchů. [laughs] A víc pláče."
+ },
+ {
+  "id": "sponsor_12",
+  "category": "sponsor",
+  "text": "Gift received. Your soul is now partially branded.",
+  "cs": "[whispers] Dárek přijat. Na tvé duši je teď kus sponzorského loga."
+ },
+ {
+  "id": "sponsor_13",
+  "category": "sponsor",
+  "text": "Sponsor says: do something stupid, they'll pay double.",
+  "cs": "[smoothly] Sponzor vzkazuje: udělej něco blbýho a zaplatí dvojnásob."
+ },
+ {
+  "id": "sponsor_14",
+  "category": "sponsor",
+  "text": "The money has spoken. It says keep bleeding.",
+  "cs": "[mischievously] Peníze promluvily. Říkají: krvácej dál."
+ },
+ {
+  "id": "sponsor_15",
+  "category": "sponsor",
+  "text": "A sponsor loves you! Loved. Past tense. Soon.",
+  "cs": "[sarcastic] Sponzor tě miluje! Miloval. Minulý čas. [laughs] Brzy."
+ },
+ {
+  "id": "welcome_01",
+  "category": "welcome",
+  "text": "Welcome back to the only show where losing is the content!",
+  "cs": "[excited] Vítejte zpátky v jediné show, kde je prohra hlavní obsah!"
+ },
+ {
+  "id": "welcome_02",
+  "category": "welcome",
+  "text": "Good evening, galaxy! Tonight's crawlers are already sweating.",
+  "audio": "welcome_02.mp3",
+  "cs": "[shouting] Dobrý večer, galaxie! Dnešní crawleři se už potí."
+ },
+ {
+  "id": "welcome_03",
+  "category": "welcome",
+  "text": "Lights, cameras, mortal peril. We are LIVE!",
+  "cs": "[cheerfully] Světla, kamery, smrtelné nebezpečí. [laughs] Jsme ŽIVĚ!"
+ },
+ {
+  "id": "welcome_04",
+  "category": "welcome",
+  "text": "Welcome, crawlers. Please sign the waiver. Too late, it's binding.",
+  "cs": "[dramatically] Vítejte, crawleři. Podepište prosím revers. Pozdě, už platí."
+ },
+ {
+  "id": "welcome_05",
+  "category": "welcome",
+  "text": "Welcome to the show. Exits are clearly marked. Also bricked up.",
+  "cs": "[excited] Vítejte v show. Východy jsou jasně označené. [laughs] A zazděné."
+ },
+ {
+  "id": "welcome_06",
+  "category": "welcome",
+  "text": "Another night, another floor, another chance to die on camera.",
+  "cs": "[shouting] Další večer, další patro, další šance umřít na kameru."
+ },
+ {
+  "id": "welcome_07",
+  "category": "welcome",
+  "text": "We're live! Crawlers, please stop crying in the green room.",
+  "cs": "[cheerfully] Jsme živě! [laughs] Crawleři, přestaňte prosím brečet v zákulisí."
+ },
+ {
+  "id": "welcome_08",
+  "category": "welcome",
+  "text": "Good evening! The dungeon missed you. It's been sharpening things.",
+  "cs": "[dramatically] Dobrý večer! Dungeonu jste chyběli. Mezitím si něco brousil."
+ },
+ {
+  "id": "welcome_09",
+  "category": "welcome",
+  "text": "Tonight: blood, bad choices, and aggressive product placement.",
+  "cs": "[excited] Dnes večer: krev, špatná rozhodnutí a agresivní product placement."
+ },
+ {
+  "id": "welcome_10",
+  "category": "welcome",
+  "text": "The cameras are rolling. So are the dice. So are the boulders.",
+  "cs": "[shouting] Kamery jedou. Kostky taky. Balvany taky."
+ },
+ {
+  "id": "welcome_11",
+  "category": "welcome",
+  "text": "Good evening. I'll be your host, your judge, and your coroner.",
+  "cs": "[cheerfully] Dobrý večer. [laughs] Budu váš moderátor, soudce a koroner."
+ },
+ {
+  "id": "welcome_12",
+  "category": "welcome",
+  "text": "Welcome back, viewers! Place your bets. Crawlers, place your feet. Carefully.",
+  "cs": "[dramatically] Vítejte zpátky, diváci! Sázejte. Crawleři, dávejte pozor, kam šlapete."
+ },
+ {
+  "id": "welcome_13",
+  "category": "welcome",
+  "text": "Oh good, you're all still alive. That's on me. I'll fix it.",
+  "cs": "[excited] Á, výborně, pořád jste všichni naživu. To je moje chyba. [laughs] Spravím to."
+ },
+ {
+  "id": "welcome_14",
+  "category": "welcome",
+  "text": "Live from the dungeon, it's the worst night of your lives!",
+  "cs": "[shouting] Živě z dungeonu: nejhorší večer vašich životů!"
+ },
+ {
+  "id": "welcome_15",
+  "category": "welcome",
+  "text": "Hello, crawlers. Legal asks me to say I wish you well. I wish you well.",
+  "cs": "[cheerfully] Ahoj, crawleři. Právníci chtějí, abych řekl, že vám přeju jen to nejlepší. [laughs] Přeju vám jen to nejlepší."
+ },
+ {
+  "id": "goodbye_01",
+  "category": "goodbye",
+  "text": "That's our show. Same dungeon next week, fewer survivors.",
+  "cs": "[cheerfully] To je pro dnešek vše. [laughs] Příští týden stejný dungeon, méně přeživších."
+ },
+ {
+  "id": "goodbye_02",
+  "category": "goodbye",
+  "text": "Goodnight, viewers. Crawlers, don't die off camera. It's wasteful.",
+  "audio": "goodbye_02.mp3",
+  "cs": "[sighs] Dobrou noc, diváci. Crawleři, neumírejte mimo kameru. Je to plýtvání."
+ },
+ {
+  "id": "goodbye_03",
+  "category": "goodbye",
+  "text": "Cut! Somebody hose down the set.",
+  "cs": "[warmly] Střih! [laughs] Ostříkejte někdo hadicí scénu."
+ },
+ {
+  "id": "goodbye_04",
+  "category": "goodbye",
+  "text": "We're out of time. Your contracts, however, are not.",
+  "cs": "[sarcastic] Došel nám čas. Vašim smlouvám ale ne."
+ },
+ {
+  "id": "goodbye_05",
+  "category": "goodbye",
+  "text": "Thanks for watching. Remember: someone always loses.",
+  "cs": "[cheerfully] Díky za sledování. [laughs] Pamatujte: někdo vždycky prohraje."
+ },
+ {
+  "id": "goodbye_06",
+  "category": "goodbye",
+  "text": "And we're off the air. You can scream now.",
+  "cs": "[sighs] A jsme mimo vysílání. Teď můžete křičet."
+ },
+ {
+  "id": "goodbye_07",
+  "category": "goodbye",
+  "text": "Episode over. Please return all limbs to their owners.",
+  "cs": "[warmly] Díl skončil. [laughs] Vraťte prosím všechny končetiny jejich majitelům."
+ },
+ {
+  "id": "goodbye_08",
+  "category": "goodbye",
+  "text": "That's a wrap. The dungeon will be here. Waiting. Growing.",
+  "cs": "[sarcastic] Hotovo. Dungeon tu bude. Bude čekat. Bude růst."
+ },
+ {
+  "id": "goodbye_09",
+  "category": "goodbye",
+  "text": "Thanks for surviving. Mostly.",
+  "cs": "[cheerfully] Díky, že jste přežili. [laughs] Většinou."
+ },
+ {
+  "id": "goodbye_10",
+  "category": "goodbye",
+  "text": "Rest well, crawlers. The next floor is worse. I checked.",
+  "cs": "[sighs] Odpočiňte si, crawleři. Další patro je horší. Ověřoval jsem to."
+ },
+ {
+  "id": "goodbye_11",
+  "category": "goodbye",
+  "text": "Off air. Rate us five stars, or we rate you.",
+  "cs": "[warmly] Mimo vysílání. [laughs] Dejte nám pět hvězdiček, nebo ohodnotíme my vás."
+ },
+ {
+  "id": "goodbye_12",
+  "category": "goodbye",
+  "text": "Signing off. Try not to level down overnight.",
+  "cs": "[sarcastic] Loučím se. Zkuste přes noc neztratit level."
+ },
+ {
+  "id": "goodbye_13",
+  "category": "goodbye",
+  "text": "Goodnight, galaxy. Leave a light on. The monsters hate that.",
+  "cs": "[cheerfully] Dobrou noc, galaxie. Nechte rozsvíceno. [laughs] Monstra to nesnáší."
+ },
+ {
+  "id": "goodbye_14",
+  "category": "goodbye",
+  "text": "Show's over. Go home. Oh wait. You can't. Goodnight!",
+  "cs": "[sighs] Show skončila. Jděte domů. Ajo, počkat. Nemůžete. Dobrou noc!"
+ },
+ {
+  "id": "goodbye_15",
+  "category": "goodbye",
+  "text": "That's it. I'm clocking out. I don't clock out. Goodnight anyway.",
+  "cs": "[sighs] To je vše. Píchám si odchod. [deadpan] Já si odchod nepíchám. [cheerfully] Dobrou noc stejně."
+ },
+ {
+  "id": "trap_01",
+  "category": "trap",
+  "text": "Trap! Somebody owes the architect a thank-you card.",
+  "cs": "[laughs] Past! Někdo dluží architektovi děkovnou kartičku."
+ },
+ {
+  "id": "trap_02",
+  "category": "trap",
+  "text": "Click. That's never a good sound.",
+  "cs": "[delighted] Cvak. To nikdy není dobrý zvuk."
+ },
+ {
+  "id": "trap_03",
+  "category": "trap",
+  "text": "You found the trap. With your body. Efficient.",
+  "cs": "[mischievously] Našel jsi past. Svým tělem. [laughs] Efektivní."
+ },
+ {
+  "id": "trap_04",
+  "category": "trap",
+  "text": "Pressure plate activated. Pressure on you, specifically.",
+  "cs": "[deadpan] Nášlapná deska aktivována. Tlak je teď konkrétně na tobě."
+ },
+ {
+  "id": "trap_05",
+  "category": "trap",
+  "text": "Spikes! Classic. Timeless. Pointy.",
+  "cs": "[laughs] Bodce! Klasika. Nadčasové. Špičaté."
+ },
+ {
+  "id": "trap_06",
+  "category": "trap",
+  "text": "Ah, the floor. Never trust the floor.",
+  "cs": "[delighted] Ach, podlaha. Nikdy nevěř podlaze."
+ },
+ {
+  "id": "trap_07",
+  "category": "trap",
+  "text": "That tile looked suspicious. Because it was.",
+  "cs": "[mischievously] Ta dlaždice vypadala podezřele. [laughs] Protože byla."
+ },
+ {
+  "id": "trap_08",
+  "category": "trap",
+  "text": "Trap detected. Late. So, so late.",
+  "cs": "[deadpan] Past detekována. Pozdě. Tak strašně pozdě."
+ },
+ {
+  "id": "trap_09",
+  "category": "trap",
+  "text": "Someone spent weeks building that. Thanks for the closure.",
+  "cs": "[laughs] Někdo to týdny stavěl. Díky, že jste mu dali pocit naplnění."
+ },
+ {
+  "id": "trap_10",
+  "category": "trap",
+  "text": "Oh shit, that one had a blade. I love when they have a blade.",
+  "cs": "[delighted] Do prdele, tahle měla čepel. Miluju, když mají čepel."
+ },
+ {
+  "id": "trap_11",
+  "category": "trap",
+  "text": "Our engineers are high-fiving in the control room.",
+  "cs": "[mischievously] Naši inženýři si v režii dávají placáky."
+ },
+ {
+  "id": "crit_01",
+  "category": "crit",
+  "text": "Critical hit! That'll leave a mark. And a widow.",
+  "audio": "crit_01.mp3",
+  "cs": "[shouting] Kritický zásah! To zanechá stopu. [laughs] A vdovu."
+ },
+ {
+  "id": "crit_02",
+  "category": "crit",
+  "text": "Crit! The enemy just reconsidered its career.",
+  "audio": "crit_02.mp3",
+  "cs": "[excited] Krit! Nepřítel právě přehodnotil svou kariéru."
+ },
+ {
+  "id": "crit_03",
+  "category": "crit",
+  "text": "Massive damage! Viewers are shrieking. In a good way.",
+  "audio": "crit_03.mp3",
+  "cs": "[impressed] Obrovské zranění! Diváci ječí. [laughs] V dobrém slova smyslu."
+ },
+ {
+  "id": "crit_04",
+  "category": "crit",
+  "text": "Right in the weak spot. It had several.",
+  "audio": "crit_04.mp3",
+  "cs": "[shouting] Přímo do slabiny. Měl jich víc."
+ },
+ {
+  "id": "crit_05",
+  "category": "crit",
+  "text": "That crit's getting slow motion and a guitar solo.",
+  "audio": "crit_05.mp3",
+  "cs": "[excited] Ten krit dostane zpomalený záběr a kytarové sólo."
+ },
+ {
+  "id": "crit_06",
+  "category": "crit",
+  "text": "Critical damage. Somewhere a healer just fainted.",
+  "audio": "crit_06.mp3",
+  "cs": "[impressed] Kritické zranění. Někde právě omdlel léčitel."
+ },
+ {
+  "id": "crit_07",
+  "category": "crit",
+  "text": "Direct hit! Physics would like a word.",
+  "audio": "crit_07.mp3",
+  "cs": "[shouting] Přímý zásah! [laughs] Fyzika by si s tebou ráda promluvila."
+ },
+ {
+  "id": "crit_08",
+  "category": "crit",
+  "text": "That crit was so clean it squeaked.",
+  "audio": "crit_08.mp3",
+  "cs": "[excited] Ten krit byl tak čistý, až to vrzalo."
+ },
+ {
+  "id": "crit_09",
+  "category": "crit",
+  "text": "Critical! The monster is now mostly a puddle.",
+  "audio": "crit_09.mp3",
+  "cs": "[impressed] Kritický zásah! [laughs] Z monstra je teď převážně kaluž."
+ },
+ {
+  "id": "crit_10",
+  "category": "crit",
+  "text": "Holy shit. Do that again. For the trailer.",
+  "audio": "crit_10.mp3",
+  "cs": "[shouting] Ty vole. Udělej to znova. Pro trailer."
+ },
+ {
+  "id": "crit_11",
+  "category": "crit",
+  "text": "Boom. Brutal. Beautiful. Again, please.",
+  "audio": "crit_11.mp3",
+  "cs": "[excited] Bum. Brutální. Nádherné. [laughs] Ještě jednou, prosím."
+ },
+ {
+  "id": "sneak_01",
+  "category": "sneak",
+  "text": "Sneaking. Very quietly. Very, very badly.",
+  "cs": "[whispers] Plížení. Velmi potichu. Velmi, velmi špatně."
+ },
+ {
+  "id": "sneak_02",
+  "category": "sneak",
+  "text": "Stealth mode engaged. Your armor didn't get the memo.",
+  "cs": "[whispers] Režim plížení zapnut. Tvoje zbroj ten e-mail nedostala."
+ },
+ {
+  "id": "sneak_03",
+  "category": "sneak",
+  "text": "Tiptoe, tiptoe, CLANK.",
+  "cs": "[whispers] Po špičkách, po špičkách... [shouting] ŘINK."
+ },
+ {
+  "id": "sneak_04",
+  "category": "sneak",
+  "text": "Shh. The monsters can hear your shoes thinking.",
+  "cs": "[whispers] Pšt. Monstra slyší, jak tvoje boty přemýšlejí."
+ },
+ {
+  "id": "sneak_05",
+  "category": "sneak",
+  "text": "You're a shadow. A loud, sweaty shadow.",
+  "cs": "[whispers] Jsi stín. Hlasitý, zpocený stín."
+ },
+ {
+  "id": "sneak_06",
+  "category": "sneak",
+  "text": "Stealth roll! The cameras are infrared, just so you know.",
+  "cs": "[whispers] Hod na plížení! Jen pro info, kamery jsou infračervené."
+ },
+ {
+  "id": "sneak_07",
+  "category": "sneak",
+  "text": "Creeping past. Please stop humming.",
+  "cs": "[whispers] Plížíš se kolem. Přestaň si prosím broukat."
+ },
+ {
+  "id": "sneak_08",
+  "category": "sneak",
+  "text": "Ninja mode. Budget ninja. Clearance-rack ninja.",
+  "cs": "[whispers] Režim ninja. Levný ninja. Ninja z výprodeje."
+ },
+ {
+  "id": "sneak_09",
+  "category": "sneak",
+  "text": "Unseen, unheard, and slightly unwashed.",
+  "cs": "[whispers] Neviděn, neslyšen a lehce neumytý."
+ },
+ {
+  "id": "sneak_10",
+  "category": "sneak",
+  "text": "Sneaky. I almost didn't see you. That's a lie.",
+  "cs": "[whispers] Mazané. Skoro jsem tě neviděl. To je lež."
+ },
+ {
+  "id": "sneak_11",
+  "category": "sneak",
+  "text": "Viewers, hush. Our crawler thinks this is working.",
+  "cs": "[whispers] Diváci, ticho. Náš crawler si myslí, že to funguje."
+ },
+ {
+  "id": "betrayal_01",
+  "category": "betrayal",
+  "text": "Betrayal! Oh, the audience is eating this up.",
+  "cs": "[gasps] Zrada! [laughs] Ach, diváci to žerou."
+ },
+ {
+  "id": "betrayal_02",
+  "category": "betrayal",
+  "text": "Did you just... wow. Ratings through the roof.",
+  "audio": "betrayal_02.mp3",
+  "cs": "[delighted] Tys právě... páni. Sledovanost prorazila strop."
+ },
+ {
+  "id": "betrayal_03",
+  "category": "betrayal",
+  "text": "Friendship ended. Viewership began.",
+  "cs": "[laughs] Přátelství skončilo. Sledovanost začala."
+ },
+ {
+  "id": "betrayal_04",
+  "category": "betrayal",
+  "text": "A knife in the back. My favorite kind of teamwork.",
+  "cs": "[gasps] Nůž do zad. Můj oblíbený druh týmové práce."
+ },
+ {
+  "id": "betrayal_05",
+  "category": "betrayal",
+  "text": "Trust has left the party. It didn't say goodbye.",
+  "cs": "[delighted] Důvěra opustila partu. [laughs] Ani se nerozloučila."
+ },
+ {
+  "id": "betrayal_06",
+  "category": "betrayal",
+  "text": "Cold. Calculated. Gorgeous television.",
+  "cs": "[laughs] Chladné. Vypočítavé. Nádherná televize."
+ },
+ {
+  "id": "betrayal_07",
+  "category": "betrayal",
+  "text": "That's not in the team charter. We checked.",
+  "cs": "[gasps] Tohle ve stanovách týmu není. [laughs] Ověřovali jsme to."
+ },
+ {
+  "id": "betrayal_08",
+  "category": "betrayal",
+  "text": "Treachery! The drama department just got a raise.",
+  "cs": "[delighted] Zrada! Oddělení dramatu právě dostalo přidáno."
+ },
+ {
+  "id": "betrayal_09",
+  "category": "betrayal",
+  "text": "Remind me never to rest near you.",
+  "cs": "[laughs] Připomeň mi, abych vedle tebe nikdy neodpočíval."
+ },
+ {
+  "id": "betrayal_10",
+  "category": "betrayal",
+  "text": "You absolute asshole. I've never been prouder.",
+  "cs": "[gasps] Ty absolutní hajzle. [emotional] Nikdy jsem nebyl hrdější."
+ },
+ {
+  "id": "betrayal_11",
+  "category": "betrayal",
+  "text": "And that, viewers, is why we don't share loot.",
+  "cs": "[delighted] A to je, milí diváci, důvod, proč se o loot nedělíme."
+ },
+ {
+  "id": "shopping_01",
+  "category": "shopping",
+  "text": "Welcome to the shop. Prices are fair. Fair to us.",
+  "cs": "[smoothly] Vítejte v obchodě. Ceny jsou férové. [laughs] Férové k nám."
+ },
+ {
+  "id": "shopping_02",
+  "category": "shopping",
+  "text": "Browse responsibly. Die irresponsibly.",
+  "cs": "[sarcastic] Nakupujte zodpovědně. Umírejte nezodpovědně."
+ },
+ {
+  "id": "shopping_03",
+  "category": "shopping",
+  "text": "No refunds. No exchanges. No survivors.",
+  "cs": "[cheerfully] Žádné vracení. Žádné výměny. [laughs] Žádní přeživší."
+ },
+ {
+  "id": "shopping_04",
+  "category": "shopping",
+  "text": "Sale ends soon. So might you.",
+  "cs": "[smoothly] Výprodej brzy končí. Vy možná taky."
+ },
+ {
+  "id": "shopping_05",
+  "category": "shopping",
+  "text": "That item's very popular. With dead people.",
+  "cs": "[sarcastic] Tahle věc je velmi oblíbená. [laughs] U mrtvých."
+ },
+ {
+  "id": "shopping_06",
+  "category": "shopping",
+  "text": "Excellent choice. Terrible value. Excellent choice.",
+  "cs": "[cheerfully] Výborná volba. Strašná hodnota. Výborná volba."
+ },
+ {
+  "id": "shopping_07",
+  "category": "shopping",
+  "text": "Credit available. Interest paid in fingers.",
+  "cs": "[smoothly] Úvěr k dispozici. [laughs] Úroky se platí prsty."
+ },
+ {
+  "id": "shopping_08",
+  "category": "shopping",
+  "text": "Buy now. The next floor won't wait.",
+  "cs": "[sarcastic] Kupte teď. Další patro nepočká."
+ },
+ {
+  "id": "shopping_09",
+  "category": "shopping",
+  "text": "Window shopping costs extra down here.",
+  "cs": "[cheerfully] Okukování výloh se tady dole platí zvlášť."
+ },
+ {
+  "id": "shopping_10",
+  "category": "shopping",
+  "text": "Haggling detected. The shopkeeper is not amused. He's armed.",
+  "cs": "[smoothly] Detekováno smlouvání. Prodavač se nebaví. Je ozbrojený."
+ },
+ {
+  "id": "shopping_11",
+  "category": "shopping",
+  "text": "Nice purchase. It's a piece of shit, but it's YOUR piece of shit.",
+  "cs": "[sarcastic] Pěkný nákup. [laughs] Je to kus sraček, ale TVŮJ kus sraček."
+ },
+ {
+  "id": "rest_01",
+  "category": "rest",
+  "text": "Rest stop. Ten minutes of safety. Probably.",
+  "cs": "[softly] Zastávka na odpočinek. Deset minut bezpečí. Asi."
+ },
+ {
+  "id": "rest_02",
+  "category": "rest",
+  "text": "Sleep well. The dungeon doesn't.",
+  "cs": "[sighs] Dobře se vyspi. Dungeon nespí."
+ },
+ {
+  "id": "rest_03",
+  "category": "rest",
+  "text": "Short rest granted. Long-term trauma not included.",
+  "cs": "[calmly] Krátký odpočinek povolen. Dlouhodobé trauma není v ceně."
+ },
+ {
+  "id": "rest_04",
+  "category": "rest",
+  "text": "Heal up. You look like a crime scene.",
+  "cs": "[softly] Vyléč se. Vypadáš jako místo činu."
+ },
+ {
+  "id": "rest_05",
+  "category": "rest",
+  "text": "Resting. Enjoy this complimentary silence.",
+  "cs": "[sighs] Odpočinek. Užijte si toto bezplatné ticho."
+ },
+ {
+  "id": "rest_06",
+  "category": "rest",
+  "text": "Break time. Viewers, get snacks. Crawlers, go cry.",
+  "cs": "[calmly] Přestávka. Diváci, pro chipsy. Crawleři, jděte si pobrečet."
+ },
+ {
+  "id": "rest_07",
+  "category": "rest",
+  "text": "Health restored. Dignity on backorder.",
+  "cs": "[softly] Zdraví obnoveno. Důstojnost je na objednávku."
+ },
+ {
+  "id": "rest_08",
+  "category": "rest",
+  "text": "Camp set. Someone keep watch. It won't be me.",
+  "cs": "[sighs] Tábor postaven. Někdo ať drží hlídku. Já to nebudu."
+ },
+ {
+  "id": "rest_09",
+  "category": "rest",
+  "text": "Nap time. The monsters are napping too. Hopefully.",
+  "cs": "[calmly] Čas na šlofíka. Monstra si taky zdřímnou. Doufejme."
+ },
+ {
+  "id": "rest_10",
+  "category": "rest",
+  "text": "Rest well. Tomorrow's floor has opinions about you.",
+  "cs": "[softly] Odpočiň si. Zítřejší patro má na tebe názor."
+ },
+ {
+  "id": "rest_11",
+  "category": "rest",
+  "text": "Quiet hours. Even I need a minute. Shut up and heal.",
+  "cs": "[calmly] Doba klidu. I já potřebuju minutu. [annoyed] Drž hubu a léč se."
+ },
+ {
+  "id": "floor_clear_01",
+  "category": "floor_clear",
+  "text": "Floor cleared! The stairs await. So does worse.",
+  "cs": "[excited] Patro vyčištěno! Čekají schody. [laughs] A taky něco horšího."
+ },
+ {
+  "id": "floor_clear_02",
+  "category": "floor_clear",
+  "text": "You survived a floor. Now do it again. Harder.",
+  "audio": "floor_clear_02.mp3",
+  "cs": "[sarcastic] Přežili jste patro. Teď to dejte znova. Na těžší."
+ },
+ {
+  "id": "floor_clear_03",
+  "category": "floor_clear",
+  "text": "Floor complete. Body count: acceptable.",
+  "audio": "floor_clear_03.mp3",
+  "cs": "[surprised] Patro dokončeno. [laughs] Počet těl: přijatelný."
+ },
+ {
+  "id": "floor_clear_04",
+  "category": "floor_clear",
+  "text": "You cleared it! The next floor has heard rumors.",
+  "cs": "[excited] Vyčistili jste ho! Další patro už slyšelo drby."
+ },
+ {
+  "id": "floor_clear_05",
+  "category": "floor_clear",
+  "text": "Collect your belongings. And your limbs.",
+  "also": [
+   "combat_victory"
+  ],
+  "cs": "[sarcastic] Posbírejte si věci. [laughs] A končetiny."
+ },
+ {
+  "id": "floor_clear_06",
+  "category": "floor_clear",
+  "text": "Another floor down. Several more to go. Lots more.",
+  "cs": "[surprised] Další patro za námi. Několik dalších před námi. Hodně dalších."
+ },
+ {
+  "id": "floor_clear_07",
+  "category": "floor_clear",
+  "text": "Floor cleared. Difficulty adjusting. Upward.",
+  "cs": "[excited] Patro vyčištěno. Obtížnost se upravuje. [laughs] Nahoru."
+ },
+ {
+  "id": "floor_clear_08",
+  "category": "floor_clear",
+  "text": "Take the stairs. Elevators are for winners.",
+  "audio": "floor_clear_08.mp3",
+  "cs": "[sarcastic] Jděte po schodech. Výtahy jsou pro vítěze."
+ },
+ {
+  "id": "floor_clear_09",
+  "category": "floor_clear",
+  "text": "Cue triumphant music. Cheap triumphant music.",
+  "cs": "[surprised] Pusťte vítěznou hudbu. [laughs] Levnou vítěznou hudbu."
+ },
+ {
+  "id": "floor_clear_10",
+  "category": "floor_clear",
+  "text": "The cleanup crew thanks you for the overtime.",
+  "audio": "floor_clear_10.mp3",
+  "also": [
+   "combat_victory"
+  ],
+  "cs": "[excited] Úklidová četa děkuje za přesčasy."
+ },
+ {
+  "id": "floor_clear_11",
+  "category": "floor_clear",
+  "text": "Holy shit, you actually did it. I owe someone money.",
+  "audio": "floor_clear_11.mp3",
+  "cs": "[sarcastic] Do prdele, vy jste to fakt dali. [laughs] Někomu dlužím prachy."
+ },
+ {
+  "id": "cowardice_01",
+  "category": "cowardice",
+  "text": "Running away? Bold. Cowardly, but bold.",
+  "cs": "[laughs] Utíkáš? Odvážné. Zbabělé, ale odvážné."
+ },
+ {
+  "id": "cowardice_02",
+  "category": "cowardice",
+  "text": "Tactical retreat. Emphasis on retreat.",
+  "cs": "[mocking] Taktický ústup. Důraz na ústup."
+ },
+ {
+  "id": "cowardice_03",
+  "category": "cowardice",
+  "text": "Look at those little legs go!",
+  "cs": "[sarcastic] Koukejte, jak ty nožičky kmitají!"
+ },
+ {
+  "id": "cowardice_04",
+  "category": "cowardice",
+  "text": "Cowardice detected. Viewers are pointing and laughing.",
+  "cs": "[laughs] Detekována zbabělost. Diváci ukazují prstem a smějí se."
+ },
+ {
+  "id": "cowardice_05",
+  "category": "cowardice",
+  "text": "You're not scared. You're just facing backwards, very fast.",
+  "cs": "[mocking] Nebojíš se. [laughs] Jen jsi otočený dozadu, a hodně rychle."
+ },
+ {
+  "id": "cowardice_06",
+  "category": "cowardice",
+  "text": "Hiding behind a friend. Classic. Timeless. Pathetic.",
+  "cs": "[sarcastic] Schovávat se za kamaráda. Klasika. Nadčasové. Ubohé."
+ },
+ {
+  "id": "cowardice_07",
+  "category": "cowardice",
+  "text": "Run, little crawler, run.",
+  "cs": "[laughs] Utíkej, malý crawlere, utíkej."
+ },
+ {
+  "id": "cowardice_08",
+  "category": "cowardice",
+  "text": "And our hero exits, stage left, screaming.",
+  "cs": "[mocking] A náš hrdina odchází ze scény vlevo. S křikem."
+ },
+ {
+  "id": "cowardice_09",
+  "category": "cowardice",
+  "text": "The audience boos. The monster looks confused.",
+  "cs": "[sarcastic] Diváci bučí. [laughs] Monstrum vypadá zmateně."
+ },
+ {
+  "id": "cowardice_10",
+  "category": "cowardice",
+  "text": "A new speed record. For fleeing.",
+  "cs": "[laughs] Nový rekord v rychlosti. Ve zdrhání."
+ },
+ {
+  "id": "cowardice_11",
+  "category": "cowardice",
+  "text": "Hide all you want. The camera loves a coward.",
+  "cs": "[mocking] Schovávej se, jak chceš. [laughs] Kamera zbabělce miluje."
+ },
+ {
+  "id": "crawler_down_01",
+  "category": "crawler_down",
+  "text": "Crawler down. Please hold your applause until the body stops twitching.",
+  "cs": "[deadpan] Crawler na zemi. [cheerfully] Potlesk si prosím nechte, až tělo přestane škubat."
+ },
+ {
+  "id": "crawler_down_02",
+  "category": "crawler_down",
+  "text": "And they're out. The floor thanks you for your donation.",
+  "cs": "[gasps] A je venku. Patro děkuje za váš příspěvek."
+ },
+ {
+  "id": "crawler_down_03",
+  "category": "crawler_down",
+  "text": "Down goes another one. Ratings just doubled.",
+  "cs": "[sarcastic] Další padá. [cheerfully] Sledovanost se právě zdvojnásobila."
+ },
+ {
+  "id": "crawler_down_04",
+  "category": "crawler_down",
+  "text": "Horizontal is a lifestyle choice now. Not a good one.",
+  "cs": "[laughs] Vodorovná poloha je teď životní styl. Ne dobrý."
+ },
+ {
+  "id": "crawler_down_05",
+  "category": "crawler_down",
+  "text": "That crawler has entered the nap of consequences.",
+  "cs": "[deadpan] Ten crawler upadl do spánku následků."
+ },
+ {
+  "id": "crawler_down_06",
+  "category": "crawler_down",
+  "text": "Medical team en route. Estimated arrival: eventually.",
+  "cs": "[gasps] Zdravotníci jsou na cestě. Odhadovaný příjezd: jednou."
+ },
+ {
+  "id": "crawler_down_07",
+  "category": "crawler_down",
+  "text": "Unconscious. Tragic. Also extremely good television.",
+  "cs": "[sarcastic] V bezvědomí. Tragické. [cheerfully] A taky mimořádně dobrá televize."
+ },
+ {
+  "id": "crawler_down_08",
+  "category": "crawler_down",
+  "text": "A moment of silence. Okay, that's enough silence.",
+  "cs": "[laughs] Chvilka ticha. Dobře, to stačí."
+ },
+ {
+  "id": "crawler_down_09",
+  "category": "crawler_down",
+  "text": "Down, but not out. Well. Mostly out.",
+  "cs": "[deadpan] Na zemi, ale ne venku. No. [cheerfully] Většinou venku."
+ },
+ {
+  "id": "crawler_down_10",
+  "category": "crawler_down",
+  "text": "The audience gasps. The sponsors take notes.",
+  "cs": "[gasps] Diváci lapají po dechu. Sponzoři si dělají poznámky."
+ },
+ {
+  "id": "crawler_down_11",
+  "category": "crawler_down",
+  "text": "Our condolences to their hit points.",
+  "cs": "[sarcastic] Upřímnou soustrast jeho životům."
+ },
+ {
+  "id": "crawler_down_12",
+  "category": "crawler_down",
+  "text": "Let the record show: they were standing a second ago.",
+  "cs": "[laughs] Ať zápis zaznamená: před vteřinou ještě stál."
+ },
+ {
+  "id": "crawler_down_13",
+  "category": "crawler_down",
+  "text": "Ouch. Down.",
+  "cs": "[deadpan] Au. [cheerfully] Na zemi."
+ },
+ {
+  "id": "crawler_down_14",
+  "category": "crawler_down",
+  "text": "Floor time.",
+  "cs": "[gasps] Čas na podlahu."
+ },
+ {
+  "id": "crawler_down_15",
+  "category": "crawler_down",
+  "text": "Crawler down. Somebody poke them.",
+  "cs": "[sarcastic] Crawler na zemi. [cheerfully] Šťouchněte do něj někdo."
+ },
+ {
+  "id": "mob_killed_01",
+  "category": "mob_killed",
+  "text": "Hostile neutralized. Its family has been notified. They don't care.",
+  "cs": "[satisfied] Nepřítel zneškodněn. Jeho rodina byla informována. Je jim to jedno."
+ },
+ {
+  "id": "mob_killed_02",
+  "category": "mob_killed",
+  "text": "Splat. I'm told that's the technical term.",
+  "cs": "[deadpan] Plesk. Prý je to odborný termín."
+ },
+ {
+  "id": "mob_killed_03",
+  "category": "mob_killed",
+  "text": "Another monster returns to the great spawn pool in the sky.",
+  "cs": "[cheerfully] Další monstrum se vrací do velké spawnovací louže na nebesích."
+ },
+ {
+  "id": "mob_killed_04",
+  "category": "mob_killed",
+  "text": "Deleted. Not archived. Deleted.",
+  "cs": "[laughs] Smazáno. Ne archivováno. Smazáno."
+ },
+ {
+  "id": "mob_killed_05",
+  "category": "mob_killed",
+  "text": "That mob had dreams. They were small. Now they're over.",
+  "cs": "[satisfied] Ten mob měl sny. Malé. Teď už je po nich."
+ },
+ {
+  "id": "mob_killed_06",
+  "category": "mob_killed",
+  "text": "Kill confirmed. The crowd wants more. The crowd always wants more.",
+  "cs": "[deadpan] Zabití potvrzeno. Dav chce víc. Dav chce vždycky víc."
+ },
+ {
+  "id": "mob_killed_07",
+  "category": "mob_killed",
+  "text": "The dungeon will replace it by Tuesday.",
+  "cs": "[cheerfully] Dungeon ho do úterka nahradí."
+ },
+ {
+  "id": "mob_killed_08",
+  "category": "mob_killed",
+  "text": "Monster down. Clean-up crew is on break.",
+  "cs": "[laughs] Monstrum dole. Úklidová četa má pauzu."
+ },
+ {
+  "id": "mob_killed_09",
+  "category": "mob_killed",
+  "text": "That one won't be filing a complaint.",
+  "cs": "[satisfied] Tenhle si stížnost nepodá."
+ },
+ {
+  "id": "mob_killed_10",
+  "category": "mob_killed",
+  "text": "Efficient. Brutal. Slightly sticky.",
+  "cs": "[deadpan] Efektivní. Brutální. Lehce lepkavé."
+ },
+ {
+  "id": "mob_killed_11",
+  "category": "mob_killed",
+  "text": "It died as it lived. Badly.",
+  "cs": "[cheerfully] Zemřel, jak žil. Špatně."
+ },
+ {
+  "id": "mob_killed_12",
+  "category": "mob_killed",
+  "text": "Dead. Next.",
+  "cs": "[laughs] Mrtvý. Další."
+ },
+ {
+  "id": "mob_killed_13",
+  "category": "mob_killed",
+  "text": "One less. Plenty more.",
+  "cs": "[satisfied] O jednoho míň. Spousta dalších."
+ },
+ {
+  "id": "mob_killed_14",
+  "category": "mob_killed",
+  "text": "Squish.",
+  "cs": "[deadpan] Čvacht."
+ },
+ {
+  "id": "mob_killed_15",
+  "category": "mob_killed",
+  "text": "Experience points, served warm.",
+  "cs": "[cheerfully] Zkušenostní body, podávané teplé."
+ },
+ {
+  "id": "mob_killed_16",
+  "category": "mob_killed",
+  "text": "And it's gone. Loot, please.",
+  "cs": "[laughs] A je pryč. Loot, prosím."
+ },
+ {
+  "id": "mob_killed_17",
+  "category": "mob_killed",
+  "text": "The monster has been cancelled.",
+  "cs": "[satisfied] Monstrum bylo zrušeno."
+ },
+ {
+  "id": "mob_killed_18",
+  "category": "mob_killed",
+  "text": "Overkill? No such thing.",
+  "cs": "[deadpan] Přehnané? Nic takového neexistuje."
+ },
+ {
+  "id": "mob_killed_19",
+  "category": "mob_killed",
+  "text": "Bye-bye, mob.",
+  "cs": "[cheerfully] Pápá, mobe."
+ },
+ {
+  "id": "mob_killed_20",
+  "category": "mob_killed",
+  "text": "That's going in the highlight reel.",
+  "cs": "[laughs] Tohle jde do sestřihu nejlepších momentů."
+ },
+ {
+  "id": "mob_killed_21",
+  "category": "mob_killed",
+  "text": "It's dead. Stop poking it.",
+  "cs": "[satisfied] Je mrtvé. Přestaň do toho šťouchat."
+ },
+ {
+  "id": "mob_killed_22",
+  "category": "mob_killed",
+  "text": "Mob deleted. Have a nice day.",
+  "cs": "[deadpan] Mob smazán. Přeji hezký den."
+ },
+ {
+  "id": "mob_killed_23",
+  "category": "mob_killed",
+  "text": "The crowd says: again!",
+  "cs": "[cheerfully] Dav říká: znova!"
+ },
+ {
+  "id": "mob_killed_24",
+  "category": "mob_killed",
+  "text": "Respawn timer: never.",
+  "cs": "[laughs] Časovač respawnu: nikdy."
+ },
+ {
+  "id": "mob_killed_25",
+  "category": "mob_killed",
+  "text": "That's not dead, that's... no. That's dead.",
+  "cs": "[satisfied] To není mrtvé, to jen... ne. To je mrtvé."
+ },
+ {
+  "id": "mob_killed_26",
+  "category": "mob_killed",
+  "text": "Oof. That's a wrap for that one.",
+  "cs": "[deadpan] Uf. A s tímhle je konec."
+ },
+ {
+  "id": "mob_crit_01",
+  "category": "mob_crit",
+  "text": "Critical hit. Somewhere, a monster's mother is very proud.",
+  "audio": "mob_crit_01.mp3",
+  "cs": "[delighted] Kritický zásah. [laughs] Někde je máma jednoho monstra velmi hrdá."
+ },
+ {
+  "id": "mob_crit_02",
+  "category": "mob_crit",
+  "text": "Natural twenty. The dungeon sends its regards.",
+  "audio": "mob_crit_02.mp3",
+  "cs": "[mischievously] Čistá dvacítka. Dungeon posílá pozdrav."
+ },
+ {
+  "id": "mob_crit_03",
+  "category": "mob_crit",
+  "text": "Ooh. That one's going in the highlight reel. Not yours.",
+  "audio": "mob_crit_03.mp3",
+  "cs": "[gasps] Ou. Tohle jde do sestřihu nejlepších momentů. [laughs] Ne tvých."
+ },
+ {
+  "id": "mob_crit_04",
+  "category": "mob_crit",
+  "text": "Critical damage. Please consult your nearest healer, or priest.",
+  "audio": "mob_crit_04.mp3",
+  "cs": "[delighted] Kritické zranění. Obraťte se prosím na nejbližšího léčitele, nebo kněze."
+ },
+ {
+  "id": "mob_crit_05",
+  "category": "mob_crit",
+  "text": "The monster rolled well. I'd call that character development.",
+  "audio": "mob_crit_05.mp3",
+  "cs": "[mischievously] Monstrum hodilo dobře. [laughs] Tomu bych říkal vývoj postavy."
+ },
+ {
+  "id": "mob_crit_06",
+  "category": "mob_crit",
+  "text": "A perfect strike. Even I winced, and I don't have a face.",
+  "audio": "mob_crit_06.mp3",
+  "cs": "[gasps] Dokonalý úder. Ucukl jsem i já, a to nemám obličej."
+ },
+ {
+  "id": "mob_crit_07",
+  "category": "mob_crit",
+  "text": "That hit was sponsored by your bloody pain.",
+  "audio": "mob_crit_07.mp3",
+  "cs": "[delighted] Tenhle zásah vám sponzorovala vaše zatracená bolest."
+ },
+ {
+  "id": "mob_crit_08",
+  "category": "mob_crit",
+  "text": "Critical. As in, your situation.",
+  "audio": "mob_crit_08.mp3",
+  "cs": "[mischievously] Kritické. Myšleno jako tvoje situace."
+ },
+ {
+  "id": "mob_crit_09",
+  "category": "mob_crit",
+  "text": "The dice have picked a side. It isn't yours.",
+  "audio": "mob_crit_09.mp3",
+  "cs": "[gasps] Kostky si vybraly stranu. [laughs] Ne tvou."
+ },
+ {
+  "id": "mob_crit_10",
+  "category": "mob_crit",
+  "text": "Twenty on the die. Several on the floor.",
+  "audio": "mob_crit_10.mp3",
+  "cs": "[delighted] Dvacet na kostce. Několik na podlaze."
+ },
+ {
+  "id": "mob_miss_01",
+  "category": "mob_miss",
+  "text": "A natural one. The monster would like a do-over. Denied.",
+  "cs": "[laughs] Čistá jednička. Monstrum by to rádo zkusilo znova. Zamítnuto."
+ },
+ {
+  "id": "mob_miss_02",
+  "category": "mob_miss",
+  "text": "Missed. Spectacularly. I've seen better aim from furniture.",
+  "audio": "mob_miss_02.mp3",
+  "cs": "[sarcastic] Vedle. Velkolepě. Viděl jsem nábytek, který mířil líp."
+ },
+ {
+  "id": "mob_miss_03",
+  "category": "mob_miss",
+  "text": "That attack hit absolutely nothing. Inspiring, really.",
+  "cs": "[snorts] Ten útok netrefil vůbec nic. [laughs] Fakt inspirativní."
+ },
+ {
+  "id": "mob_miss_04",
+  "category": "mob_miss",
+  "text": "The monster swung at destiny and destiny ducked.",
+  "cs": "[laughs] Monstrum se rozmáchlo po osudu a osud se sehnul."
+ },
+ {
+  "id": "mob_miss_05",
+  "category": "mob_miss",
+  "text": "Whiff. The air has filed a harassment report.",
+  "cs": "[sarcastic] Fiuu. [laughs] Vzduch podal stížnost na obtěžování."
+ },
+ {
+  "id": "mob_miss_06",
+  "category": "mob_miss",
+  "text": "Embarrassing. For the monster. Finally.",
+  "cs": "[snorts] Trapné. Pro monstrum. Konečně."
+ },
+ {
+  "id": "mob_miss_07",
+  "category": "mob_miss",
+  "text": "A swing and a miss. The crowd boos. The monster cries.",
+  "cs": "[laughs] Máchnutí a vedle. Dav bučí. Monstrum brečí."
+ },
+ {
+  "id": "mob_miss_08",
+  "category": "mob_miss",
+  "text": "Even the dice feel bad about that one.",
+  "cs": "[sarcastic] I kostkám je to líto."
+ },
+ {
+  "id": "mob_miss_09",
+  "category": "mob_miss",
+  "text": "Monster accuracy: zero. Crawler smugness: maximum.",
+  "cs": "[snorts] Přesnost monstra: nula. [laughs] Samolibost crawlera: maximum."
+ },
+ {
+  "id": "mob_miss_10",
+  "category": "mob_miss",
+  "text": "That was less an attack and more a dance move.",
+  "cs": "[laughs] To nebyl útok, to byl taneční krok."
+ },
+ {
+  "id": "mob_miss_11",
+  "category": "mob_miss",
+  "text": "Miss!",
+  "cs": "[sarcastic] Vedle!"
+ },
+ {
+  "id": "mob_miss_12",
+  "category": "mob_miss",
+  "text": "Nope.",
+  "cs": "[snorts] Kdepak."
+ },
+ {
+  "id": "mob_miss_13",
+  "category": "mob_miss",
+  "text": "Swing and a whiff.",
+  "cs": "[laughs] Máchnutí do prázdna."
+ },
+ {
+  "id": "mob_miss_14",
+  "category": "mob_miss",
+  "text": "Not even close. Not even the same room.",
+  "cs": "[sarcastic] Ani náhodou. Ani ve stejné místnosti."
+ },
+ {
+  "id": "combat_victory_01",
+  "category": "combat_victory",
+  "text": "Victory. The crowd goes wild. The mobs go nowhere. Ever again.",
+  "audio": "combat_victory_01.mp3",
+  "cs": "[excited] Vítězství. Dav šílí. Moby už nikam nepůjdou. [laughs] Nikdy."
+ },
+ {
+  "id": "combat_victory_02",
+  "category": "combat_victory",
+  "text": "Fight's over, crawlers win. Please collect your trauma at the exit.",
+  "audio": "combat_victory_02.mp3",
+  "cs": "[cheerfully] Boj skončil, crawleři vyhráli. Trauma si vyzvedněte u východu."
+ },
+ {
+  "id": "combat_victory_03",
+  "category": "combat_victory",
+  "text": "And that's the round. Our heroes remain alive, against expert predictions.",
+  "audio": "combat_victory_03.mp3",
+  "cs": "[excited] A to je konec kola. [laughs] Naši hrdinové žijí, navzdory předpovědím odborníků."
+ },
+ {
+  "id": "combat_victory_04",
+  "category": "combat_victory",
+  "text": "Winners! Your prize is: continuing. Congratulations.",
+  "audio": "combat_victory_04.mp3",
+  "cs": "[cheerfully] Vítězové! Vaše cena je: pokračovat. Gratulujeme."
+ },
+ {
+  "id": "combat_victory_05",
+  "category": "combat_victory",
+  "text": "Encounter cleared. Ratings up. Morale up. Body count: theirs.",
+  "audio": "combat_victory_05.mp3",
+  "cs": "[excited] Střetnutí vyčištěno. Sledovanost nahoru. Morálka nahoru. [laughs] Počet těl: jejich."
+ },
+ {
+  "id": "combat_victory_06",
+  "category": "combat_victory",
+  "text": "Victory achieved. Somebody tell the sponsors to open their wallets.",
+  "audio": "combat_victory_06.mp3",
+  "cs": "[cheerfully] Vítězství dosaženo. Řekněte někdo sponzorům, ať otevřou peněženky."
+ },
+ {
+  "id": "combat_victory_07",
+  "category": "combat_victory",
+  "text": "The hostiles are defeated. The floor is mildly disappointed.",
+  "cs": "[excited] Nepřátelé poraženi. [laughs] Patro je mírně zklamané."
+ },
+ {
+  "id": "combat_victory_08",
+  "category": "combat_victory",
+  "text": "You won. Don't let it go to your heads. It will.",
+  "audio": "combat_victory_08.mp3",
+  "cs": "[cheerfully] Vyhráli jste. Nenechte si to stoupnout do hlavy. Stoupne."
+ },
+ {
+  "id": "combat_victory_09",
+  "category": "combat_victory",
+  "text": "That was violent, chaotic and beautiful. I would watch it again.",
+  "audio": "combat_victory_09.mp3",
+  "cs": "[excited] Bylo to násilné, chaotické a krásné. [laughs] Pustil bych si to znova."
+ },
+ {
+  "id": "combat_victory_10",
+  "category": "combat_victory",
+  "text": "Battle won. Loot pending. Feelings optional.",
+  "cs": "[cheerfully] Bitva vyhrána. Loot se chystá. Pocity volitelné."
+ },
+ {
+  "id": "combat_victory_11",
+  "category": "combat_victory",
+  "text": "All threats eliminated. Take a breath. Not too long.",
+  "cs": "[excited] Všechny hrozby odstraněny. Nadechněte se. [laughs] Ne moc dlouho."
+ },
+ {
+  "id": "combat_defeat_01",
+  "category": "combat_defeat",
+  "text": "Signal lost. We'll be right back. Some of you won't.",
+  "cs": "[sighs] Signál ztracen. Hned jsme zpátky. [laughs softly] Někteří z vás ne."
+ },
+ {
+  "id": "combat_defeat_02",
+  "category": "combat_defeat",
+  "text": "Party wiped. The dungeon thanks you for your participation.",
+  "cs": "[solemnly] Parta vyhlazena. Dungeon děkuje za účast."
+ },
+ {
+  "id": "combat_defeat_03",
+  "category": "combat_defeat",
+  "text": "Well. That happened. Somebody clean the lens.",
+  "cs": "[deadpan] No. Tak to se stalo. [laughs softly] Otřete někdo objektiv."
+ },
+ {
+  "id": "combat_defeat_04",
+  "category": "combat_defeat",
+  "text": "Total defeat. On the bright side, the ratings were incredible.",
+  "cs": "[sighs] Totální porážka. Z dobré stránky: sledovanost byla neuvěřitelná."
+ },
+ {
+  "id": "combat_defeat_05",
+  "category": "combat_defeat",
+  "text": "Every crawler down. The mobs are doing a little dance.",
+  "cs": "[solemnly] Všichni crawleři na zemi. [laughs softly] Moby si dávají malý taneček."
+ },
+ {
+  "id": "combat_defeat_06",
+  "category": "combat_defeat",
+  "text": "This broadcast is experiencing technical difficulties. And funerals.",
+  "cs": "[deadpan] Vysílání má technické potíže. A pohřby."
+ },
+ {
+  "id": "combat_defeat_07",
+  "category": "combat_defeat",
+  "text": "Game over. Please insert more crawlers.",
+  "cs": "[sighs] Konec hry. [laughs softly] Vložte prosím další crawlery."
+ },
+ {
+  "id": "combat_defeat_08",
+  "category": "combat_defeat",
+  "text": "The floor wins. The floor always wins.",
+  "cs": "[solemnly] Patro vyhrává. Patro vždycky vyhrává."
+ },
+ {
+  "id": "combat_defeat_09",
+  "category": "combat_defeat",
+  "text": "Defeat. Somewhere, a sponsor is quietly removing your name.",
+  "cs": "[deadpan] Porážka. [laughs softly] Někde jeden sponzor potichu maže tvoje jméno."
+ },
+ {
+  "id": "combat_defeat_10",
+  "category": "combat_defeat",
+  "text": "That was a wipe. A beautiful, tragic, highly rated wipe.",
+  "cs": "[sighs] To byl wipe. Krásný, tragický, výborně sledovaný wipe."
+ },
+ {
+  "id": "combat_defeat_11",
+  "category": "combat_defeat",
+  "text": "Don't touch that dial. Someone might get up.",
+  "cs": "[solemnly] Nepřepínejte. [laughs softly] Třeba se ještě někdo zvedne."
+ },
+ {
+  "id": "combat_runaway_01",
+  "category": "combat_runaway",
+  "text": "The crawlers have left the chat.",
+  "cs": "[laughs] Crawleři opustili chat."
+ },
+ {
+  "id": "combat_runaway_02",
+  "category": "combat_runaway",
+  "text": "Strategic retreat confirmed. Also known as running away screaming.",
+  "cs": "[mocking] Strategický ústup potvrzen. Známý též jako útěk s křikem."
+ },
+ {
+  "id": "combat_runaway_03",
+  "category": "combat_runaway",
+  "text": "Look at them go. Cardio really is the best armor.",
+  "cs": "[laughs] Koukejte, jak běží. Kardio je opravdu nejlepší zbroj."
+ },
+ {
+  "id": "combat_runaway_04",
+  "category": "combat_runaway",
+  "text": "They fled. The mobs are confused. So am I.",
+  "cs": "[mocking] Utekli. Moby jsou zmatené. Já taky."
+ },
+ {
+  "id": "combat_runaway_05",
+  "category": "combat_runaway",
+  "text": "Exit stage left, at speed. Very brave. Very fast.",
+  "cs": "[laughs] Odchod ze scény vlevo, ve vysoké rychlosti. Velmi statečné. Velmi rychlé."
+ },
+ {
+  "id": "combat_runaway_06",
+  "category": "combat_runaway",
+  "text": "A tactical withdrawal. The tactic was panic.",
+  "cs": "[mocking] Taktický ústup. Taktikou byla panika."
+ },
+ {
+  "id": "combat_runaway_07",
+  "category": "combat_runaway",
+  "text": "Running away: technically undefeated since forever.",
+  "cs": "[laughs] Útěk: technicky neporažen od nepaměti."
+ },
+ {
+  "id": "combat_runaway_08",
+  "category": "combat_runaway",
+  "text": "The monsters would like to report a missing opponent.",
+  "cs": "[mocking] Monstra by ráda nahlásila pohřešovaného soupeře."
+ },
+ {
+  "id": "combat_runaway_09",
+  "category": "combat_runaway",
+  "text": "Fight or flight. They chose flight. With enthusiasm.",
+  "cs": "[laughs] Bojuj, nebo uteč. Zvolili útěk. S nadšením."
+ },
+ {
+  "id": "combat_runaway_10",
+  "category": "combat_runaway",
+  "text": "Live to crawl another day. Mostly the crawl part.",
+  "cs": "[mocking] Přežít a crawlovat další den. Hlavně ta část s crawlováním."
+ },
+ {
+  "id": "combat_runaway_11",
+  "category": "combat_runaway",
+  "text": "And they're gone. Somebody check the door hinges.",
+  "cs": "[laughs] A jsou pryč. Zkontrolujte někdo panty u dveří."
+ },
+ {
+  "id": "combat_truce_01",
+  "category": "combat_truce",
+  "text": "A truce. How unusual. How touching. How bad for ratings.",
+  "cs": "[surprised] Příměří. Jak neobvyklé. Jak dojemné. [sighs] Jak špatné pro sledovanost."
+ },
+ {
+  "id": "combat_truce_02",
+  "category": "combat_truce",
+  "text": "Peace has broken out. Medics are confused.",
+  "cs": "[softly] Vypukl mír. Zdravotníci jsou zmatení."
+ },
+ {
+  "id": "combat_truce_03",
+  "category": "combat_truce",
+  "text": "Everyone's putting the weapons down. I feel strange. Is this a feeling?",
+  "cs": "[softly] Všichni pokládají zbraně. [confused] Je mi divně. Je tohle pocit?"
+ },
+ {
+  "id": "combat_truce_04",
+  "category": "combat_truce",
+  "text": "A genuine truce. Somebody frame this moment before it ends.",
+  "cs": "[surprised] Opravdové příměří. Zarámujte někdo tuhle chvíli, než skončí."
+ },
+ {
+  "id": "combat_truce_05",
+  "category": "combat_truce",
+  "text": "They talked it out. The audience is sobbing. The sponsors are furious.",
+  "cs": "[softly] Vyříkali si to. Diváci vzlykají. [sighs] Sponzoři zuří."
+ },
+ {
+  "id": "combat_truce_06",
+  "category": "combat_truce",
+  "text": "Diplomacy succeeded. Please do not get used to it.",
+  "cs": "[disgusted] Diplomacie uspěla. Nezvykejte si na to, prosím."
+ },
+ {
+  "id": "combat_truce_07",
+  "category": "combat_truce",
+  "text": "No blood today. The dungeon will be sending a strongly worded memo.",
+  "cs": "[surprised] Dnes žádná krev. [sighs] Dungeon pošle důrazně formulované memo."
+ },
+ {
+  "id": "combat_truce_08",
+  "category": "combat_truce",
+  "text": "Friendship wins. Disgusting. Beautiful. Disgusting.",
+  "cs": "[softly] Přátelství vítězí. Nechutné. Krásné. Nechutné."
+ },
+ {
+  "id": "combat_truce_09",
+  "category": "combat_truce",
+  "text": "Aww. Okay. That was actually nice. Moving on.",
+  "cs": "[softly] Ách. Dobře. To bylo vlastně hezký. [clears throat] Jedeme dál."
+ },
+ {
+  "id": "combat_truce_10",
+  "category": "combat_truce",
+  "text": "A handshake in the dungeon. I'll allow it. Once.",
+  "cs": "[surprised] Podání ruky v dungeonu. Povolím to. Jednou."
+ },
+ {
+  "id": "combat_special_01",
+  "category": "combat_special",
+  "text": "Well. Nobody saw that coming. Including me, and I see everything.",
+  "cs": "[amazed] No. To nikdo nečekal. [laughs] Včetně mě, a já vidím všechno."
+ },
+ {
+  "id": "combat_special_02",
+  "category": "combat_special",
+  "text": "An unprecedented ending. The rulebook is on fire.",
+  "cs": "[gasps] Nevídaný konec. Pravidla hoří."
+ },
+ {
+  "id": "combat_special_03",
+  "category": "combat_special",
+  "text": "That's a new one for the archives.",
+  "cs": "[curious] Tohle je novinka do archivu."
+ },
+ {
+  "id": "combat_special_04",
+  "category": "combat_special",
+  "text": "History has been made. Possibly a crime as well.",
+  "cs": "[amazed] Psala se historie. Možná i trestný čin."
+ },
+ {
+  "id": "combat_special_05",
+  "category": "combat_special",
+  "text": "I've been told to call that a win. I'm not sure for whom.",
+  "cs": "[gasps] Prý tomu mám říkat výhra. [laughs] Nejsem si jistý, čí."
+ },
+ {
+  "id": "combat_special_06",
+  "category": "combat_special",
+  "text": "Fascinating. Truly. I'm adding it to my notes.",
+  "cs": "[curious] Fascinující. Opravdu. Přidávám si to do poznámek."
+ },
+ {
+  "id": "combat_special_07",
+  "category": "combat_special",
+  "text": "The writers' room is gasping for air.",
+  "cs": "[amazed] Scenáristé lapají po dechu."
+ },
+ {
+  "id": "combat_special_08",
+  "category": "combat_special",
+  "text": "Unorthodox. Unexpected. Undeniably good television.",
+  "cs": "[gasps] Neortodoxní. Nečekané. Nepopiratelně dobrá televize."
+ },
+ {
+  "id": "combat_special_09",
+  "category": "combat_special",
+  "text": "Let's never speak of this. Let's speak of it constantly.",
+  "cs": "[curious] Už o tom nikdy nemluvme. [laughs] Mluvme o tom pořád."
+ },
+ {
+  "id": "combat_special_10",
+  "category": "combat_special",
+  "text": "Ending accepted. Audience reaction: pure chaos.",
+  "cs": "[amazed] Konec přijat. Reakce diváků: čistý chaos."
+ },
+ {
+  "id": "combat_sponsor_01",
+  "category": "combat_sponsor",
+  "text": "This fight has been ended by a sponsor. Please thank your benefactor.",
+  "cs": "[smoothly] Tenhle boj ukončil sponzor. Poděkujte prosím svému dobrodinci."
+ },
+ {
+  "id": "combat_sponsor_02",
+  "category": "combat_sponsor",
+  "text": "A sponsor stepped in. Money: the strongest spell of all.",
+  "cs": "[cheerfully] Zasáhl sponzor. Peníze: nejsilnější kouzlo ze všech."
+ },
+ {
+  "id": "combat_sponsor_03",
+  "category": "combat_sponsor",
+  "text": "Brought to you by someone with deep pockets and a soft spot.",
+  "cs": "[smoothly] Přináší vám někdo s hlubokými kapsami a měkkým srdcem."
+ },
+ {
+  "id": "combat_sponsor_04",
+  "category": "combat_sponsor",
+  "text": "Corporate intervention. Smile, you're on a brand deal now.",
+  "cs": "[cheerfully] Korporátní zásah. Usmívej se, teď máš reklamní smlouvu."
+ },
+ {
+  "id": "combat_sponsor_05",
+  "category": "combat_sponsor",
+  "text": "The sponsor has spoken. Everyone stop hitting each other.",
+  "cs": "[smoothly] Sponzor promluvil. Všichni se přestaňte mlátit."
+ },
+ {
+  "id": "combat_sponsor_06",
+  "category": "combat_sponsor",
+  "text": "Saved by advertising. A tale as old as television.",
+  "cs": "[cheerfully] Zachráněni reklamou. Příběh starý jako televize sama."
+ },
+ {
+  "id": "combat_sponsor_07",
+  "category": "combat_sponsor",
+  "text": "Your sponsor has paid for this ceasefire. Terms and conditions apply.",
+  "cs": "[smoothly] Tvůj sponzor zaplatil toto příměří. Platí obchodní podmínky."
+ },
+ {
+  "id": "combat_sponsor_08",
+  "category": "combat_sponsor",
+  "text": "Fight cancelled due to financial reasons. Glorious.",
+  "cs": "[cheerfully] Boj zrušen z finančních důvodů. Nádhera."
+ },
+ {
+  "id": "combat_sponsor_09",
+  "category": "combat_sponsor",
+  "text": "Someone up there likes you. Someone up there wants something.",
+  "cs": "[smoothly] Někdo tam nahoře tě má rád. Někdo tam nahoře něco chce."
+ },
+ {
+  "id": "combat_sponsor_10",
+  "category": "combat_sponsor",
+  "text": "Sponsor intervention complete. Kindly display their logo.",
+  "cs": "[cheerfully] Zásah sponzora dokončen. Laskavě vystavte jejich logo."
+ },
+ {
+  "id": "combat_timeout_01",
+  "category": "combat_timeout",
+  "text": "Time's up. The floor waits for no one.",
+  "cs": "[urgently] Čas vypršel. Patro na nikoho nečeká."
+ },
+ {
+  "id": "combat_timeout_02",
+  "category": "combat_timeout",
+  "text": "Out of time. Out of luck. Out of here.",
+  "cs": "[shouting] Došel čas. Došlo štěstí. Ven odsud."
+ },
+ {
+  "id": "combat_timeout_03",
+  "category": "combat_timeout",
+  "text": "The clock has ended this fight. The clock is undefeated.",
+  "cs": "[urgently] Tenhle boj ukončily hodiny. Hodiny jsou neporažené."
+ },
+ {
+  "id": "combat_timeout_04",
+  "category": "combat_timeout",
+  "text": "Buzzer. Everyone freeze. Except the collapsing floor.",
+  "cs": "[shouting] Siréna. Všichni ztuhněte. Kromě podlahy, ta se hroutí."
+ },
+ {
+  "id": "combat_timeout_05",
+  "category": "combat_timeout",
+  "text": "That's time, crawlers. Production would like the set back.",
+  "cs": "[urgently] Čas, crawleři. Produkce chce scénu zpátky."
+ },
+ {
+  "id": "combat_timeout_06",
+  "category": "combat_timeout",
+  "text": "Countdown complete. Please evacuate. Quickly. Like, now.",
+  "cs": "[shouting] Odpočet dokončen. Evakuujte se. Rychle. Jako fakt teď."
+ },
+ {
+  "id": "combat_timeout_07",
+  "category": "combat_timeout",
+  "text": "No more time. No more fight. Possibly no more floor.",
+  "cs": "[urgently] Už žádný čas. Už žádný boj. Možná už žádné patro."
+ },
+ {
+  "id": "combat_timeout_08",
+  "category": "combat_timeout",
+  "text": "The dungeon has called time. Argue with the ceiling.",
+  "cs": "[shouting] Dungeon odpískal konec. Hádejte se se stropem."
+ },
+ {
+  "id": "combat_timeout_09",
+  "category": "combat_timeout",
+  "text": "Saved by the bell. Or doomed by it. Depends where you're standing.",
+  "cs": "[urgently] Zachráněni zvoněním. Nebo jím odsouzeni. Záleží, kde stojíte."
+ },
+ {
+  "id": "combat_timeout_10",
+  "category": "combat_timeout",
+  "text": "Time's up. Somewhere a timer is very proud of itself.",
+  "cs": "[shouting] Čas vypršel. Někde je jeden časovač na sebe hodně hrdý."
+ },
+ {
+  "id": "combat_stalemate_01",
+  "category": "combat_stalemate",
+  "text": "A stalemate. Nobody wins. Everybody loses a little.",
+  "cs": "[bored] Pat. Nikdo nevyhrál. [deadpan] Všichni trochu prohráli."
+ },
+ {
+  "id": "combat_stalemate_02",
+  "category": "combat_stalemate",
+  "text": "Neither side could finish it. Impressive. Impressively boring.",
+  "cs": "[sighs] Ani jedna strana to nedokázala dorazit. Působivé. Působivě nudné."
+ },
+ {
+  "id": "combat_stalemate_03",
+  "category": "combat_stalemate",
+  "text": "It's a draw. The audience demands a rematch.",
+  "cs": "[bored] Remíza. [deadpan] Diváci žádají odvetu."
+ },
+ {
+  "id": "combat_stalemate_04",
+  "category": "combat_stalemate",
+  "text": "Everyone's too tired to continue. Relatable.",
+  "cs": "[sighs] Všichni jsou moc unavení na to, aby pokračovali. To znám."
+ },
+ {
+  "id": "combat_stalemate_05",
+  "category": "combat_stalemate",
+  "text": "Standoff complete. Both sides staring. Nobody blinking.",
+  "cs": "[bored] Patová situace. Obě strany zírají. [deadpan] Nikdo nemrkne."
+ },
+ {
+  "id": "combat_stalemate_06",
+  "category": "combat_stalemate",
+  "text": "No winner today. The sponsors are drafting angry emails.",
+  "cs": "[sighs] Dnes bez vítěze. Sponzoři píšou naštvané e-maily."
+ },
+ {
+  "id": "combat_stalemate_07",
+  "category": "combat_stalemate",
+  "text": "A tie. Like kissing your sibling, but with more blood.",
+  "cs": "[bored] Remíza. [deadpan] Jako líbat sourozence, jen s víc krví."
+ },
+ {
+  "id": "combat_stalemate_08",
+  "category": "combat_stalemate",
+  "text": "Stalemate. Let's call it character development.",
+  "cs": "[sighs] Pat. Řekněme tomu vývoj postav."
+ },
+ {
+  "id": "combat_stalemate_09",
+  "category": "combat_stalemate",
+  "text": "Both sides retreat. The dungeon shrugs.",
+  "cs": "[bored] Obě strany ustupují. [deadpan] Dungeon krčí rameny."
+ },
+ {
+  "id": "combat_stalemate_10",
+  "category": "combat_stalemate",
+  "text": "Unresolved. Just like your personal lives.",
+  "cs": "[sighs] Nevyřešeno. Stejně jako vaše osobní životy."
+ },
+ {
+  "id": "porter_grim_defeat",
+  "category": "boss_defeat",
+  "text": "Porter Grim has checked out. Please leave a review. Please do not mention the screaming.",
+  "audio": "porter_grim_defeat.mp3",
+  "cs": "[dramatically] Porter Grim se odhlásil. Zanechte prosím recenzi. [laughs] Prosím, nezmiňujte ten křik."
+ },
+ {
+  "id": "porter_grim_intro",
+  "category": "boss_intro",
+  "text": "Crawlers, please welcome the only member of staff who never clocked out. Porter Grim has carried eleven thousand bags and has dropped exactly zero of them gently. He would like to see your reservation. You do not have one.",
+  "audio": "porter_grim_intro.mp3",
+  "cs": "[dramatically] Crawleři, přivítejte jediného zaměstnance, který si nikdy nepíchl odchod. Porter Grim odnesl jedenáct tisíc zavazadel a ani jedno z nich nepoložil jemně. Rád by viděl vaši rezervaci. [whispers] Žádnou nemáte."
+ },
+ {
+  "id": "quizmaster_q9_intro",
+  "category": "boss_intro",
+  "text": "Please give it up for the most decorated host on this level of the dungeon! QUIZMASTER Q-9 has run nine thousand episodes, and every single contestant has gone home. In pieces, but home. Tonight's category: things you should have studied.",
+  "audio": "quizmaster_q9_intro.mp3",
+  "cs": "[ominous] Potlesk pro nejoceňovanějšího moderátora na tomhle patře dungeonu! QUIZMASTER Q-9 odmoderoval devět tisíc dílů a každý soutěžící odešel domů. Po kouskách, ale domů. [laughs] Dnešní kategorie: věci, které jste se měli naučit."
+ },
+ {
+  "id": "regent_burbleton_defeat",
+  "category": "boss_defeat",
+  "text": "The Regent is dead. Long live nobody. The throne is now available, and it is a toilet.",
+  "audio": "regent_burbleton_defeat.mp3",
+  "cs": "[satisfied] Regent je mrtev. Ať žije nikdo. Trůn je teď volný a je to záchod."
+ },
+ {
+  "id": "babette_ninefold_defeat",
+  "category": "boss_defeat",
+  "text": "And scene. Babette Ninefold takes her final bow. Nine faces, zero standing ovations.",
+  "audio": "babette_ninefold_defeat.mp3",
+  "cs": "[dramatically] A konec scény. Babette Ninefold se naposledy klaní. [laughs] Devět tváří, nula potlesků vestoje."
+ },
+ {
+  "id": "big_tuesday_intro",
+  "category": "boss_intro",
+  "text": "Who's ready to meet the biggest star of the Midnight Midway? Big Tuesday has given over forty thousand hugs and has only been sued for thirty-nine thousand of them. Remember, crawlers: it's not the mascot that's dangerous. It's what the mascot is for.",
+  "audio": "big_tuesday_intro.mp3",
+  "cs": "[dramatically] Kdo se chce seznámit s největší hvězdou Půlnoční pouti? Big Tuesday rozdal přes čtyřicet tisíc obětí a žalovali ho jen kvůli třiceti devíti tisícům z nich. Pamatujte, crawleři: nebezpečný není maskot. [whispers] Nebezpečné je, k čemu ten maskot je."
+ },
+ {
+  "id": "mournwick_choir_defeat",
+  "category": "boss_defeat",
+  "text": "The choir falls silent. Somewhere, seventy very small souls finally get to sit down.",
+  "audio": "mournwick_choir_defeat.mp3",
+  "cs": "[satisfied] Sbor utichl. Někde si sedmdesát velmi malých duší konečně může sednout."
+ },
+ {
+  "id": "mournwick_choir_intro",
+  "category": "boss_intro",
+  "text": "Viewers at home, please lower the volume. Crawlers, please do not. Mournwick has been singing in this chapel since before the dungeon had a name, and every single person it ever met is still here. You can see them. They are the candles.",
+  "audio": "mournwick_choir_intro.mp3",
+  "cs": "[ominous] Diváci doma, ztlumte si prosím zvuk. Crawleři, vy prosím ne. Mournwick zpívá v téhle kapli od doby, kdy dungeon ještě neměl jméno, a každý, koho kdy potkal, je tu pořád. Vidíte je. [laughs] Jsou to ty svíčky."
+ },
+ {
+  "id": "quizmaster_q9_defeat",
+  "category": "boss_defeat",
+  "text": "Q-9 has been cancelled after one season. The ratings were great. The host was not. You! You've been the host!",
+  "audio": "quizmaster_q9_defeat.mp3",
+  "cs": "[dramatically] Q-9 byl po jedné sérii zrušen. Sledovanost byla skvělá. Moderátor ne. [laughs] Moderátorem jste teď vy!"
+ },
+ {
+  "id": "regent_burbleton_intro",
+  "category": "boss_intro",
+  "text": "All rise for His Damp Majesty, Regent Burbleton the Ninth! The first eight were flushed. He took that personally. Please address him as 'Your Moistness' and keep your hands where his tongue can see them.",
+  "audio": "regent_burbleton_intro.mp3",
+  "cs": "[dramatically] Povstaňte pro Jeho Vlhké Veličenstvo, regenta Burbletona Devátého! Prvních osm spláchli. Vzal si to osobně. [whispers] Oslovujte ho prosím „Vaše Vlhkosti“ a držte ruce tam, kde na ně jeho jazyk vidí."
+ },
+ {
+  "id": "babette_ninefold_intro",
+  "category": "boss_intro",
+  "text": "Ladies, gentlemen and things that were once ladies and gentlemen: the curtain rises. Babette Ninefold has waited three hundred years for the lead to fall ill. Tonight, she has decided to help. Please silence your phones. And your screaming.",
+  "audio": "babette_ninefold_intro.mp3",
+  "cs": "[ominous] Dámy, pánové a věci, které kdysi bývaly dámami a pány: opona se zvedá. Babette Ninefold čekala tři sta let, až hlavní herečka onemocní. Dnes večer se rozhodla jí pomoct. Ztlumte si prosím telefony. [laughs] A svůj křik."
+ },
+ {
+  "id": "big_tuesday_defeat",
+  "category": "boss_defeat",
+  "text": "Big Tuesday has been retired. The costume is available for purchase. Please do not purchase the costume.",
+  "audio": "big_tuesday_defeat.mp3",
+  "cs": "[satisfied] Big Tuesday odešel do důchodu. Kostým je na prodej. Prosím, nekupujte ten kostým."
+ },
+ {
+  "id": "nerd_this_is_fine",
+  "category": "nerd",
+  "also": [
+   "nat1",
+   "fail"
+  ],
+  "text": "This is fine. Everything is on fire, but this is fine.",
+  "audio": "nerd_this_is_fine.mp3",
+  "cs": "[calmly] To je v pohodě. [cheerfully] Všechno hoří, ale to je v pohodě."
+ },
+ {
+  "id": "nerd_over_9000",
+  "category": "nerd",
+  "also": [
+   "nat20",
+   "crit"
+  ],
+  "text": "It's over nine thousand! Okay, it's twenty. But it feels like nine thousand.",
+  "audio": "nerd_over_9000.mp3",
+  "cs": "[sarcastic] Je to přes devět tisíc! Dobře, je to dvacet. Ale působí to jako devět tisíc."
+ },
+ {
+  "id": "nerd_one_does_not",
+  "category": "nerd",
+  "also": [
+   "boss"
+  ],
+  "text": "One does not simply walk into this boss room. You are, though. Bold.",
+  "audio": "nerd_one_does_not.mp3",
+  "cs": "[excited] Do místnosti s bossem se jen tak nevchází. Ty ale vcházíš. [laughs] Odvážné."
+ },
+ {
+  "id": "nerd_press_f",
+  "category": "nerd",
+  "also": [
+   "death",
+   "crawler_down"
+  ],
+  "text": "Press F to pay respects. Chat is spamming F. Touching.",
+  "audio": "nerd_press_f.mp3",
+  "cs": "[mischievously] Zmáčkněte F pro vzdání úcty. Chat spamuje F. Dojemné."
+ },
+ {
+  "id": "nerd_one_job",
+  "category": "nerd",
+  "also": [
+   "fail"
+  ],
+  "text": "You had one job. One. And somehow you found a second way to fail it.",
+  "audio": "nerd_one_job.mp3",
+  "cs": "[sarcastic] Měl jsi jeden úkol. Jeden. [laughs] A nějak jsi našel druhý způsob, jak ho pokazit."
+ },
+ {
+  "id": "nerd_task_failed",
+  "category": "nerd",
+  "also": [
+   "success"
+  ],
+  "text": "Task failed successfully. Our analysts are still arguing about it.",
+  "audio": "nerd_task_failed.mp3",
+  "cs": "[excited] Úkol úspěšně selhal. Naši analytici se o tom pořád hádají."
+ },
+ {
+  "id": "nerd_its_a_trap",
+  "category": "nerd",
+  "also": [
+   "trap"
+  ],
+  "text": "It's a trap! Sorry. I've always wanted to say that. It was also a trap.",
+  "audio": "nerd_its_a_trap.mp3",
+  "cs": "[shouting] To je past! [laughs] Promiň. Vždycky jsem to chtěl říct. [deadpan] A taky to byla past."
+ },
+ {
+  "id": "nerd_you_died",
+  "category": "nerd",
+  "also": [
+   "crawler_down"
+  ],
+  "text": "You died. Git gud. Respawn is not included in your package.",
+  "audio": "nerd_you_died.mp3",
+  "cs": "[sarcastic] Zemřel jsi. Git gud. Respawn není součástí tvého balíčku."
+ },
+ {
+  "id": "nerd_dangerous_alone",
+  "category": "nerd",
+  "also": [
+   "loot"
+  ],
+  "text": "It's dangerous to go alone. Take this. It's a sock.",
+  "audio": "nerd_dangerous_alone.mp3",
+  "cs": "[excited] Je nebezpečné jít sám. Vezmi si tohle. [laughs] Je to ponožka."
+ },
+ {
+  "id": "nerd_leeroy",
+  "category": "nerd",
+  "also": [
+   "nat20",
+   "success"
+  ],
+  "text": "Leeroy Jenkins energy. No plan, no brain, and it worked? I hate this.",
+  "audio": "nerd_leeroy.mp3",
+  "cs": "[mischievously] Energie Leeroye Jenkinse. Žádný plán, žádný mozek, a vyšlo to? Nesnáším to."
+ },
+ {
+  "id": "nerd_victory_royale",
+  "category": "nerd",
+  "also": [
+   "combat_victory"
+  ],
+  "text": "Victory royale! Wrong game. Same energy.",
+  "audio": "nerd_victory_royale.mp3",
+  "cs": "[sarcastic] Victory royale! Špatná hra. [laughs] Stejná energie."
+ },
+ {
+  "id": "nerd_cake_lie",
+  "category": "nerd",
+  "also": [
+   "floor_clear"
+  ],
+  "text": "The cake was a lie. The stairs, however, are very real. Go.",
+  "audio": "nerd_cake_lie.mp3",
+  "cs": "[excited] Dort byl lež. Schody jsou ale velmi skutečné. Jděte."
+ },
+ {
+  "id": "nerd_run_fools",
+  "category": "nerd",
+  "also": [
+   "combat_runaway",
+   "cowardice"
+  ],
+  "text": "Run, you fools! And look, they listened. First time for everything.",
+  "audio": "nerd_run_fools.mp3",
+  "cs": "[mischievously] Utíkejte, blázni! A koukejte, poslechli. [laughs] Všechno je jednou poprvé."
+ },
+ {
+  "id": "nerd_fatality",
+  "category": "nerd",
+  "also": [
+   "mob_killed",
+   "crit"
+  ],
+  "text": "Fatality! Not flawless. Not even close. But fatality.",
+  "audio": "nerd_fatality.mp3",
+  "cs": "[sarcastic] Fatality! Ne bez škrábnutí. Ani zdaleka. Ale fatality."
+ },
+ {
+  "id": "nerd_menacingly",
+  "category": "nerd",
+  "also": [
+   "idle"
+  ],
+  "text": "Viewers, they're just standing there. Menacingly. Somebody roll something.",
+  "audio": "nerd_menacingly.mp3",
+  "cs": "[excited] Diváci, oni tam jen tak stojí. Výhružně. [laughs] Hoďte někdo něčím."
+ },
+ {
+  "id": "nerd_shut_up_money",
+  "category": "nerd",
+  "also": [
+   "shopping"
+  ],
+  "text": "Shut up and take my money, said no crawler ever. You're all broke.",
+  "audio": "nerd_shut_up_money.mp3",
+  "cs": "[mischievously] Drž hubu a ber moje prachy, neřekl žádný crawler nikdy. Všichni jste švorc."
+ },
+ {
+  "id": "nerd_winter",
+  "category": "nerd",
+  "also": [
+   "rest"
+  ],
+  "text": "Sleep well, crawlers. Winter is coming. Probably. Something is.",
+  "audio": "nerd_winter.mp3",
+  "cs": "[sarcastic] Dobře se vyspěte, crawleři. Zima se blíží. Asi. [laughs] Něco se blíží."
+ },
+ {
+  "id": "nerd_hide_box",
+  "category": "nerd",
+  "also": [
+   "sneak"
+  ],
+  "text": "Sneaky. Very sneaky. Next time, try hiding in a cardboard box. It works in the classics.",
+  "audio": "nerd_hide_box.mp3",
+  "cs": "[excited] Mazané. Velmi mazané. Příště se zkus schovat do kartonové krabice. V klasikách to funguje."
+ },
+ {
+  "id": "nerd_et_tu",
+  "category": "nerd",
+  "also": [
+   "betrayal"
+  ],
+  "text": "Et tu, crawler? Oh, this is going straight into the season finale.",
+  "audio": "nerd_et_tu.mp3",
+  "cs": "[mischievously] I ty, crawlere? [laughs] Ách, tohle jde rovnou do finále série."
+ },
+ {
+  "id": "nerd_like_subscribe",
+  "category": "nerd",
+  "also": [
+   "welcome"
+  ],
+  "text": "Welcome back, galaxy! Smash that like button, subscribe, and pick a crawler to die first.",
+  "audio": "nerd_like_subscribe.mp3",
+  "cs": "[sarcastic] Vítej zpátky, galaxie! Dejte like, odebírejte a vyberte crawlera, který umře první."
+ },
+ {
+  "id": "nerd_thats_all",
+  "category": "nerd",
+  "also": [
+   "goodbye"
+  ],
+  "text": "That's all, folks. Same dungeon next week. Fewer of you, statistically.",
+  "audio": "nerd_thats_all.mp3",
+  "cs": "[excited] To je vše, přátelé. Příští týden stejný dungeon. [laughs] Statisticky méně vás."
+ },
+ {
+  "id": "nerd_wasted",
+  "category": "nerd",
+  "also": [
+   "death"
+  ],
+  "text": "Wasted. That's the whole report. Wasted.",
+  "audio": "nerd_wasted.mp3",
+  "cs": "[mischievously] Wasted. To je celé hlášení. Wasted."
+ },
+ {
+  "id": "nerd_power_level",
+  "category": "nerd",
+  "also": [
+   "levelup"
+  ],
+  "text": "Level up! Your power level is rising. Still not over twenty. Not even close.",
+  "audio": "nerd_power_level.mp3",
+  "cs": "[sarcastic] Level up! Tvoje úroveň síly roste. Pořád ne přes dvacet. [laughs] Ani zdaleka."
+ },
+ {
+  "id": "nerd_hold_door",
+  "category": "nerd",
+  "also": [
+   "combat_runaway"
+  ],
+  "text": "Somebody hold the door! No. Wait. That never ends well. Just run.",
+  "audio": "nerd_hold_door.mp3",
+  "cs": "[excited] Držte někdo dveře! Ne. Počkat. To nikdy nedopadne dobře. Prostě utíkejte."
+ },
+ {
+  "id": "applause_moth_intro",
+  "category": "monster_intro",
+  "text": "Hear that? That's a standing ovation. No, it isn't. It's the Applause Moth, cat-sized and flapping like a sold-out arena. Enjoy the applause, crawlers. It's the last you'll get.",
+  "audio": "applause_moth_intro.mp3",
+  "cs": "[dramatically] Slyšíte to? To je potlesk vestoje. Kdepak. To je Tleskající můra, velká jako kočka a mává křídly jako vyprodaná aréna. Užijte si potlesk, crawleři. [whispers] Je to poslední, který dostanete."
+ },
+ {
+  "id": "balloon_hound_intro",
+  "category": "monster_intro",
+  "text": "Who's a good boy? The Balloon Hound is a good boy! It bounds, it squeaks, it wants to play. It is also pressurised. Do not pet the good boy.",
+  "audio": "balloon_hound_intro.mp3",
+  "cs": "[excited] Kdo je hodnej pejsek? Balónkový pes je hodnej pejsek! Skáče, piští, chce si hrát. A taky je pod tlakem. [laughs] Nehlaďte hodného pejska."
+ },
+ {
+  "id": "brother_ambrose_intro",
+  "category": "npc_intro",
+  "text": "Ladies and gentlemen, a cult leader! Brother Ambrose of the Unwatched preaches escape from the cameras, wears a robe made of black-out curtains, and is half right about everything. We are legally required to keep filming him.",
+  "audio": "brother_ambrose_intro.mp3",
+  "cs": "[cheerfully] Dámy a pánové, vůdce sekty! Bratr Ambrose z Nesledovaných káže útěk před kamerami, nosí roucho ze zatemňovacích závěsů a ve všem má napůl pravdu. [whispers] Ze zákona ho musíme dál natáčet."
+ },
+ {
+  "id": "candyfloss_swarm_intro",
+  "category": "monster_intro",
+  "text": "Mmm, smell that? Fresh candyfloss! Sweet, sticky, and home to several thousand very small wasps. The Candyfloss Swarm smells delicious. It hurts a lot more.",
+  "audio": "candyfloss_swarm_intro.mp3",
+  "cs": "[mischievously] Mmm, cítíte to? Čerstvá cukrová vata! Sladká, lepkavá a domov několika tisíc velmi malých vos. Cukrový roj voní lahodně. [ominous] Bolí mnohem víc."
+ },
+ {
+  "id": "carousel_steed_intro",
+  "category": "monster_intro",
+  "text": "Round and round it goes, and where it stops, you're the one who gets trampled. Please welcome the Carousel Steed: painted wood, a brass pole, and fangs nobody installed.",
+  "audio": "carousel_steed_intro.mp3",
+  "cs": "[dramatically] Točí se dokola a kde se zastaví, tam ušlapou zrovna tebe. [whispers] Přivítejte Kolotočového oře: malované dřevo, mosazná tyč a tesáky, které nikdo nenamontoval."
+ },
+ {
+  "id": "chef_barnaby_loam_intro",
+  "category": "npc_intro",
+  "text": "Something smells amazing, and for once it isn't a corpse. Well, it's partly a corpse. Chef Barnaby Loam is a mushroom with a dream, a hat that is actually his head, and very strong opinions about seasoning. He cooks monsters. Bring him one.",
+  "audio": "chef_barnaby_loam_intro.mp3",
+  "cs": "[dramatically] Něco úžasně voní a pro jednou to není mrtvola. No, z části je to mrtvola. Šéfkuchař Barnaby Loam je houba se snem, kloboukem, který je ve skutečnosti jeho hlava, a velmi vyhraněným názorem na koření. Vaří monstra. [laughs] Přineste mu nějaké."
+ },
+ {
+  "id": "dez_marlow_intro",
+  "category": "npc_intro",
+  "text": "Oh. That's Dez. Dez is an intern. Dez has three eyes, nine tablets, and no idea who let a crawler into the production office. Dez, go back to work. Dez, stop telling them things.",
+  "audio": "dez_marlow_intro.mp3",
+  "cs": "[curious] Aha. To je Dez. Dez je stážista. Dez má tři oči, devět tabletů a netuší, kdo pustil crawlera do produkční kanceláře. Dezi, vrať se do práce. Dezi, přestaň jim věci prozrazovat."
+ },
+ {
+  "id": "doorman_brute_intro",
+  "category": "monster_intro",
+  "text": "Three metres of muscle, one very small suit, and a clipboard. The Doorman Brute has checked the list twice. You're not on it. You were never going to be on it.",
+  "audio": "doorman_brute_intro.mp3",
+  "cs": "[excited] Tři metry svalů, jeden velmi malý oblek a podložka s papíry. Vrátný ranař si seznam zkontroloval dvakrát. Nejste na něm. [laughs] Nikdy jste na něm být neměli."
+ },
+ {
+  "id": "drain_gremlin_intro",
+  "category": "monster_intro",
+  "text": "From the pipes beneath your feet: the Drain Gremlin! Knee-high, bottle-cap helmet, sticky fingers. If something shiny goes missing tonight, this is why. If something wet grabs your ankle, this is also why.",
+  "audio": "drain_gremlin_intro.mp3",
+  "cs": "[mischievously] Z trubek pod vašima nohama: Odpadní gremlin! Do kolen, helma z víčka od lahve, lepkavé prsty. Jestli se dnes večer ztratí něco lesklého, tak proto. [ominous] Jestli vás něco mokrého chytí za kotník, tak taky proto."
+ },
+ {
+  "id": "fennimore_quill_intro",
+  "category": "npc_intro",
+  "text": "Please welcome your Guest Relations Liaison, Fennimore Quill! He is a floating clipboard with a bow tie, he loves forms, and he truly believes this is a hospitality experience. Do not tell him otherwise. He will make you fill in a complaint.",
+  "audio": "fennimore_quill_intro.mp3",
+  "cs": "[cheerfully] Přivítejte svého styčného úředníka pro hosty, Fennimora Quilla! Je to létající podložka s motýlkem, miluje formuláře a upřímně věří, že tohle je zážitek v oblasti pohostinství. Nevyvádějte ho z omylu. [whispers] Donutí vás vyplnit stížnost."
+ },
+ {
+  "id": "follow_spot_wisp_intro",
+  "category": "monster_intro",
+  "text": "Everyone gets their moment in the spotlight. Now it's yours. The Follow-Spot Wisp will find you, keep you perfectly in focus, and make sure everything else in this room can see you too.",
+  "audio": "follow_spot_wisp_intro.mp3",
+  "cs": "[dramatically] Každý má svou chvíli ve světle reflektorů. Teď je ta vaše. [whispers] Bludička s reflektorem vás najde, udrží vás dokonale zaostřené a postará se, aby vás viděl i všechno ostatní v téhle místnosti."
+ },
+ {
+  "id": "gnashrat_intro",
+  "category": "monster_intro",
+  "text": "Say cheese to the Gnashrat! Dog-sized, deeply unwashed, and wearing a full set of human dentures. Nobody knows whose. Nobody wants to know whose.",
+  "audio": "gnashrat_intro.mp3",
+  "cs": "[excited] Řekněte sýr pro Skřípokrysu! Velká jako pes, hluboce neumytá a s kompletní sadou lidských zubních protéz. Nikdo neví čích. [laughs] Nikdo to vědět nechce."
+ },
+ {
+  "id": "grease_trap_ooze_intro",
+  "category": "monster_intro",
+  "text": "Ninety years of fryer oil, and tonight it finally woke up. The Grease Trap Ooze is golden, bubbling, and full of fries and bones. Do not bring fire. Or do. We have insurance. You don't.",
+  "audio": "grease_trap_ooze_intro.mp3",
+  "cs": "[mischievously] Devadesát let oleje z fritézy a dnes večer se konečně probudil. Lapolový sliz je zlatý, bublá a je plný hranolek a kostí. Nenoste oheň. Nebo noste. My máme pojištění. [ominous] Vy ne."
+ },
+ {
+  "id": "gus_haverly_intro",
+  "category": "npc_intro",
+  "text": "A fellow crawler approaches! Gus Two-Coupons Haverly: former accountant, current conspiracy theorist, owner of more pockets than any man should have. He thinks he found a loophole in the show. Our lawyers would like to know where.",
+  "audio": "gus_haverly_intro.mp3",
+  "cs": "[dramatically] Blíží se kolega crawler! Gus „Dva kupóny“ Haverly: bývalý účetní, současný konspirátor, majitel víc kapes, než by měl mít jakýkoli muž. Myslí si, že našel v show kličku. [laughs] Naši právníci by rádi věděli kde."
+ },
+ {
+  "id": "kessa_vohl_intro",
+  "category": "npc_intro",
+  "text": "Look who it is! Kessa Vohl, rival crawler and one of the most watched streamers on the show. She is glamorous, she is ruthless, and she is narrating this meeting live to millions. Smile. You're content now.",
+  "audio": "kessa_vohl_intro.mp3",
+  "cs": "[curious] Podívejme, kdo to je! Kessa Vohl, rivalská crawlerka a jedna z nejsledovanějších streamerek show. Je okouzlující, je nemilosrdná a tohle setkání právě živě komentuje milionům lidí. Úsměv. Teď jste obsah."
+ },
+ {
+  "id": "knock_knock_door_intro",
+  "category": "monster_intro",
+  "text": "Knock knock. Who's there? Teeth. Teeth who? Teeth is the Knock-Knock Door, and it was a perfectly normal hotel door until somebody taught it how to shut people down.",
+  "audio": "knock_knock_door_intro.mp3",
+  "cs": "[dramatically] Ťuk ťuk. Kdo je tam? Zuby. Jaké zuby? [whispers] Zuby jsou Ťukací dveře a byly to úplně obyčejné hotelové dveře, dokud je někdo nenaučil zavírat lidi navždy."
+ },
+ {
+  "id": "laugh_track_hyena_intro",
+  "category": "monster_intro",
+  "text": "Our studio audience couldn't make it tonight. It ate them. Please welcome the Laugh-Track Hyena, who laughs exactly on cue. The cue is your pain.",
+  "audio": "laugh_track_hyena_intro.mp3",
+  "cs": "[excited] Naše publikum ve studiu dnes nemohlo přijít. Snědla ho. Přivítejte Hyenu smíchu ze záznamu, která se směje přesně na povel. [laughs] Ten povel je vaše bolest."
+ },
+ {
+  "id": "lobby_slime_intro",
+  "category": "monster_intro",
+  "text": "Compliments of the management: the Lobby Slime! A wobbling cube of pink welcome jelly containing keycards, room service menus, and one shoe. We are still looking for the rest of that guest.",
+  "audio": "lobby_slime_intro.mp3",
+  "cs": "[mischievously] S pozdravem od vedení: Hotelový sliz! Kývající se kostka růžového uvítacího želé s klíčovými kartami, menu pokojové služby a jednou botou. [ominous] Zbytek toho hosta pořád hledáme."
+ },
+ {
+  "id": "luggage_snapper_intro",
+  "category": "monster_intro",
+  "text": "Attention, crawlers: we have an unclaimed bag in the area. It is the Luggage Snapper. It bites, it hops, and it is extremely over the weight limit. Please do not attempt to claim it. It will claim you.",
+  "audio": "luggage_snapper_intro.mp3",
+  "cs": "[dramatically] Pozor, crawleři: v prostoru se nachází nevyzvednuté zavazadlo. Je to Kufrožrout. Kouše, skáče a výrazně překračuje váhový limit. Nepokoušejte se ho vyzvednout. [whispers] Vyzvedne si on vás."
+ },
+ {
+  "id": "mop_wraith_intro",
+  "category": "monster_intro",
+  "text": "The night shift never ended for this one. Please welcome the Mop Wraith, the ghost of a janitor bound to his mop forever. He cleans with passion. Tonight, crawlers, you are the mess.",
+  "audio": "mop_wraith_intro.mp3",
+  "cs": "[excited] Noční směna mu nikdy neskončila. Přivítejte Mopového přízraka, ducha uklízeče navždy spoutaného se svým mopem. Uklízí s vášní. [laughs] Dnes večer, crawleři, jste ten nepořádek vy."
+ },
+ {
+  "id": "nurse_tilda_vane_intro",
+  "category": "npc_intro",
+  "text": "Feeling poorly? Nurse Tilda Vane is here to help! She is cheerful, she is wrapped in fresh bandages, and she has seen every injury in this dungeon. She has also caused a few. Say ah.",
+  "audio": "nurse_tilda_vane_intro.mp3",
+  "cs": "[cheerfully] Není vám dobře? Sestřička Tilda Vane je tu, aby pomohla! Je veselá, zabalená do čerstvých obvazů a viděla každé zranění v tomhle dungeonu. Pár jich i způsobila. [whispers] Řekněte á."
+ },
+ {
+  "id": "ottoline_brask_intro",
+  "category": "npc_intro",
+  "text": "Shopping time! Madame Ottoline Brask has four arms, two jeweller's loupes, and all the time in the world. Haggle with her. She loves it. Pay full price, and she will never respect you again.",
+  "audio": "ottoline_brask_intro.mp3",
+  "cs": "[dramatically] Čas nakupovat! Madame Ottoline Brask má čtyři ruce, dvě klenotnické lupy a všechen čas světa. Smlouvejte s ní. Zbožňuje to. [laughs] Zaplaťte plnou cenu a už vás nikdy nebude respektovat."
+ },
+ {
+  "id": "prop_knight_intro",
+  "category": "monster_intro",
+  "text": "Nobody told the Prop Knight the play was cancelled. Painted cardboard armour, a wooden sword, and absolute conviction. The armour is fake. The malice is real.",
+  "audio": "prop_knight_intro.mp3",
+  "cs": "[mischievously] Rekvizitnímu rytíři nikdo neřekl, že představení bylo zrušeno. Malovaná kartonová zbroj, dřevěný meč a naprosté přesvědčení. Zbroj je falešná. [ominous] Zlomyslnost je skutečná."
+ },
+ {
+  "id": "stagehand_shade_intro",
+  "category": "monster_intro",
+  "text": "You will not see this one coming, because that is literally its job. The Stagehand Shade works the rigging, wears all black, and drops things on people. On purpose. With love.",
+  "audio": "stagehand_shade_intro.mp3",
+  "cs": "[dramatically] Tenhle vás překvapí, protože to je doslova jeho práce. Stín kulisáka obsluhuje provaziště, chodí celý v černém a shazuje lidem věci na hlavu. Schválně. [whispers] S láskou."
+ },
+ {
+  "id": "the_cartographer_intro",
+  "category": "npc_intro",
+  "text": "Somewhere inside the walls lives the Cartographer. She started the crawl a very long time ago, and she never finished it, and she never left. She knows every corridor in this place. Be nice. She doesn't get many visitors.",
+  "audio": "the_cartographer_intro.mp3",
+  "cs": "[curious] Někde uvnitř zdí žije Kartografka. Začala crawl strašně dávno, nikdy ho nedokončila a nikdy neodešla. Zná tu každou chodbu. Buďte milí. Moc návštěv nemívá."
+ },
+ {
+  "id": "ticket_taker_ghoul_intro",
+  "category": "monster_intro",
+  "text": "Tickets, please! The Ticket-Taker Ghoul has worked this gate for three hundred years. No ticket, no ride, no exit. It will accept other forms of payment. You will not like the other forms of payment.",
+  "audio": "ticket_taker_ghoul_intro.mp3",
+  "cs": "[excited] Lístky, prosím! Ghúl u turniketu hlídá tuhle bránu tři sta let. Bez lístku žádná jízda, žádný východ. Přijme i jiné formy platby. [laughs] Ty jiné formy platby se vám nebudou líbit."
+ },
+ {
+  "id": "understudy_mannequin_intro",
+  "category": "monster_intro",
+  "text": "Every star needs an understudy. This one learns your lines, then your moves, then your face. The Understudy Mannequin has been watching you since you walked in. It's very nearly ready to go on.",
+  "audio": "understudy_mannequin_intro.mp3",
+  "cs": "[mischievously] Každá hvězda potřebuje alternaci. Tahle se naučí vaše repliky, pak vaše pohyby, pak váš obličej. Alternující figurína vás sleduje od chvíle, kdy jste vešli. [ominous] Už je skoro připravená jít na jeviště."
+ },
+ {
+  "id": "velvet_rope_serpent_intro",
+  "category": "monster_intro",
+  "text": "Queue management has reached its final form. The Velvet Rope Serpent decides who gets in, who waits, and who gets strangled with premium velvet. Spoiler: it is not letting you in.",
+  "audio": "velvet_rope_serpent_intro.mp3",
+  "cs": "[dramatically] Řízení fronty dosáhlo své konečné podoby. Sametový provazový had rozhoduje, kdo vejde, kdo počká a koho uškrtí prémiovým sametem. [whispers] Spoiler: vás dovnitř nepustí."
+ },
+ {
+  "id": "waxling_intro",
+  "category": "monster_intro",
+  "text": "Aww. Look at the little Waxling. It's small, it's sad, and it really, really wants a hug. It is also two hundred degrees. Hug responsibly.",
+  "audio": "waxling_intro.mp3",
+  "cs": "[excited] Ách. Podívejte na malého Voskáčka. Je malý, smutný a moc, moc by chtěl, abyste ho objali. Taky má dvě stě stupňů. [laughs] Objímejte zodpovědně."
+ },
+ {
+  "id": "pip_the_lost_mascot_intro",
+  "category": "npc_intro",
+  "text": "Oh no. Somebody lost their mascot. This is Pip, a brave little sock puppet with no hand inside. He thinks you are the heroes of a children's show. Please do not ruin this for him.",
+  "audio": "pip_the_lost_mascot_intro.mp3",
+  "cs": "[cheerfully] Ale ne. Někdo ztratil maskota. Tohle je Pip, statečný maňásek z ponožky bez ruky uvnitř. Myslí si, že jste hrdinové dětského pořadu. [whispers] Prosím, nekazte mu to."
+ },
+ {
+  "id": "crawlers_remaining_01",
+  "category": "crawlers_remaining",
+  "text": "Attention, crawlers. A count has been taken.",
+  "audio": "crawlers_remaining_01.mp3",
+  "cs": "[cheerfully] Pozor, crawleři. Proběhlo sčítání."
+ },
+ {
+  "id": "crawlers_remaining_02",
+  "category": "crawlers_remaining",
+  "text": "Good news, crawlers. Some of you are still alive. Here is how many.",
+  "audio": "crawlers_remaining_02.mp3",
+  "cs": "[deadpan] Dobrá zpráva, crawleři. Někteří z vás jsou pořád naživu. Tolik vás je."
+ },
+ {
+  "id": "crawlers_remaining_03",
+  "category": "crawlers_remaining",
+  "text": "This is your regular reminder that you are statistically doomed.",
+  "audio": "crawlers_remaining_03.mp3",
+  "cs": "[dramatically] Toto je vaše pravidelná připomínka, že jste statisticky odsouzeni k záhubě."
+ },
+ {
+  "id": "crawlers_remaining_04",
+  "category": "crawlers_remaining",
+  "text": "The audience has requested a body count. The audience gets what it wants.",
+  "audio": "crawlers_remaining_04.mp3",
+  "cs": "[cheerfully] Diváci si vyžádali počet těl. Diváci dostanou, co chtějí."
+ },
+ {
+  "id": "crawlers_remaining_05",
+  "category": "crawlers_remaining",
+  "text": "Roll call. If you cannot hear this, please remove yourself from the total.",
+  "audio": "crawlers_remaining_05.mp3",
+  "cs": "[deadpan] Nástup. Pokud tohle neslyšíte, odečtěte se prosím z celkového počtu."
+ },
+ {
+  "id": "crawlers_remaining_06",
+  "category": "crawlers_remaining",
+  "text": "Population update, brought to you by our sponsors. Our sponsors are thrilled.",
+  "audio": "crawlers_remaining_06.mp3",
+  "cs": "[dramatically] Aktualizace populace, přináší ji naši sponzoři. Naši sponzoři jsou nadšení."
+ },
+ {
+  "id": "crawlers_drop_01",
+  "category": "crawlers_drop",
+  "text": "Whoa. Somebody check the stairwell. That was a lot of you.",
+  "audio": "crawlers_drop_01.mp3",
+  "cs": "[gasps] Páni. Zkontrolujte někdo schodiště. To vás bylo hodně."
+ },
+ {
+  "id": "crawlers_drop_02",
+  "category": "crawlers_drop",
+  "text": "Attention, crawlers. A significant number of you just stopped being crawlers.",
+  "audio": "crawlers_drop_02.mp3",
+  "cs": "[deadpan] Pozor, crawleři. Značná část z vás právě přestala být crawlery."
+ },
+ {
+  "id": "crawlers_drop_03",
+  "category": "crawlers_drop",
+  "text": "Ratings are up. Coincidentally, the population is down.",
+  "audio": "crawlers_drop_03.mp3",
+  "cs": "[cheerfully] Sledovanost roste. Shodou okolností populace klesá."
+ },
+ {
+  "id": "crawlers_drop_04",
+  "category": "crawlers_drop",
+  "text": "A moment of silence for the recently deceased. That was the moment. Updated count follows.",
+  "audio": "crawlers_drop_04.mp3",
+  "cs": "[gasps] Chvilka ticha za nedávno zesnulé. To byla ta chvilka. Následuje aktualizovaný počet."
+ },
+ {
+  "id": "crawlers_drop_05",
+  "category": "crawlers_drop",
+  "text": "Our analysts describe what just happened as a lot. Here is the new number.",
+  "audio": "crawlers_drop_05.mp3",
+  "cs": "[deadpan] Naši analytici popisují, co se právě stalo, jako hodně. Tady je nové číslo."
+ },
+ {
+  "id": "crawlers_drop_06",
+  "category": "crawlers_drop",
+  "text": "Somewhere in this dungeon, something very large is now very full. Recounting.",
+  "audio": "crawlers_drop_06.mp3",
+  "cs": "[cheerfully] Někde v tomhle dungeonu je teď něco velmi velkého velmi plné. Přepočítávám."
+ },
+ {
+  "id": "crawlers_collapse_01",
+  "category": "crawlers_collapse",
+  "text": "The floor has collapsed. If you were still on it, you are no longer a crawler. You are a statistic.",
+  "audio": "crawlers_collapse_01.mp3",
+  "cs": "[dramatically] Patro se zhroutilo. Jestli jste na něm ještě byli, už nejste crawleři. Jste statistika."
+ },
+ {
+  "id": "crawlers_collapse_02",
+  "category": "crawlers_collapse",
+  "text": "Congratulations on surviving the stairwell. Many of your friends did not. Here is the math.",
+  "audio": "crawlers_collapse_02.mp3",
+  "cs": "[deadpan] Gratulujeme k přežití schodiště. Spousta vašich přátel to nezvládla. Tady je výpočet."
+ },
+ {
+  "id": "crawlers_collapse_03",
+  "category": "crawlers_collapse",
+  "text": "Floor closed. Thank you for playing. Those of you still playing, please continue.",
+  "audio": "crawlers_collapse_03.mp3",
+  "cs": "[dramatically] Patro uzavřeno. Děkujeme za hru. Kdo ještě hraje, pokračujte prosím."
+ },
+ {
+  "id": "crawlers_collapse_04",
+  "category": "crawlers_collapse",
+  "text": "That rumbling was the floor collapsing. That silence was everyone who did not make it.",
+  "audio": "crawlers_collapse_04.mp3",
+  "cs": "[deadpan] To dunění bylo hroutící se patro. To ticho byli všichni, kdo to nestihli."
+ },
+ {
+  "id": "crawlers_collapse_05",
+  "category": "crawlers_collapse",
+  "text": "New floor, new you. Fewer of you, specifically.",
+  "audio": "crawlers_collapse_05.mp3",
+  "cs": "[dramatically] Nové patro, noví vy. Konkrétně méně vás."
+ },
+ {
+  "id": "near_success_01",
+  "category": "near_success",
+  "text": "Exactly enough. Not one hair more. Our analysts are furious.",
+  "audio": "near_success_01.mp3",
+  "cs": "[surprised] Přesně tak akorát. Ani o chlup víc. [sarcastic] Naši analytici zuří."
+ },
+ {
+  "id": "near_success_02",
+  "category": "near_success",
+  "text": "By the skin of your teeth. Which, statistically, is all you'll have left soon.",
+  "audio": "near_success_02.mp3",
+  "cs": "[sighs] O vlásek. Což je statisticky všechno, co vám brzy zbyde."
+ },
+ {
+  "id": "near_success_03",
+  "category": "near_success",
+  "text": "Success! Barely. I'm counting it. Reluctantly.",
+  "audio": "near_success_03.mp3",
+  "cs": "[grudgingly] Úspěch! Sotva. Počítám to. [sarcastic] Nerad."
+ },
+ {
+  "id": "near_success_04",
+  "category": "near_success",
+  "text": "That was so close the dice had to check twice.",
+  "audio": "near_success_04.mp3",
+  "cs": "[surprised] Bylo to tak těsné, že se kostky musely podívat dvakrát."
+ },
+ {
+  "id": "near_success_05",
+  "category": "near_success",
+  "text": "You made it. The bookies did not. Somewhere, a sponsor just lost a bet.",
+  "audio": "near_success_05.mp3",
+  "cs": "[sighs] Zvládl jsi to. Bookmakeři ne. [sarcastic] Někde jeden sponzor právě prohrál sázku."
+ },
+ {
+  "id": "near_success_06",
+  "category": "near_success",
+  "text": "Photo finish! And the winner is... you. Somehow.",
+  "audio": "near_success_06.mp3",
+  "cs": "[grudgingly] Rozhodla cílová fotografie! A vítězem je... ty. Nějak."
+ },
+ {
+  "id": "near_success_07",
+  "category": "near_success",
+  "text": "The minimum. The absolute legal minimum. Congratulations.",
+  "audio": "near_success_07.mp3",
+  "cs": "[surprised] Minimum. Absolutní zákonné minimum. [sarcastic] Gratuluju."
+ },
+ {
+  "id": "near_success_08",
+  "category": "near_success",
+  "text": "Close call! The audience exhaled so hard it fogged the cameras.",
+  "audio": "near_success_08.mp3",
+  "cs": "[sighs] To bylo o fous! Diváci vydechli tak silně, že se zamlžily kamery."
+ },
+ {
+  "id": "near_fail_01",
+  "category": "near_fail",
+  "text": "So close. So very close. So, failed.",
+  "audio": "near_fail_01.mp3",
+  "cs": "[gasps] Tak blízko. Tak strašně blízko. [laughs] Takže neúspěch."
+ },
+ {
+  "id": "near_fail_02",
+  "category": "near_fail",
+  "text": "Missed by one. One! The universe is a petty little accountant.",
+  "audio": "near_fail_02.mp3",
+  "cs": "[laughs] Vedle o jedna. O JEDNA! Vesmír je malicherný účetní."
+ },
+ {
+  "id": "near_fail_03",
+  "category": "near_fail",
+  "text": "Almost! And as we say on this show, almost is a beautiful word for 'no'.",
+  "audio": "near_fail_03.mp3",
+  "cs": "[sarcastic] Skoro! [laughs] A jak se v naší show říká, skoro je krásné slovo pro „ne“."
+ },
+ {
+  "id": "near_fail_04",
+  "category": "near_fail",
+  "text": "That close? I can taste your disappointment. It's delicious.",
+  "audio": "near_fail_04.mp3",
+  "cs": "[gasps] Takhle blízko? Cítím tvoje zklamání. Je lahodné."
+ },
+ {
+  "id": "near_fail_05",
+  "category": "near_fail",
+  "text": "One more point and you'd be a hero. Instead you're content.",
+  "audio": "near_fail_05.mp3",
+  "cs": "[laughs] Ještě jeden bod a byl bys hrdina. Místo toho jsi jen obsah."
+ },
+ {
+  "id": "near_fail_06",
+  "category": "near_fail",
+  "text": "Ooh! Just short. Like your life expectancy.",
+  "audio": "near_fail_06.mp3",
+  "cs": "[sarcastic] Úúú! Těsně, ale krátké. Jako tvoje očekávaná délka života."
+ },
+ {
+  "id": "near_fail_07",
+  "category": "near_fail",
+  "text": "The dice were rooting for you. They just didn't try very hard.",
+  "audio": "near_fail_07.mp3",
+  "cs": "[gasps] Kostky ti fandily. [laughs] Jen se moc nesnažily."
+ },
+ {
+  "id": "near_fail_08",
+  "category": "near_fail",
+  "text": "So close the replay crew is already editing it into the blooper reel.",
+  "audio": "near_fail_08.mp3",
+  "cs": "[laughs] Tak blízko, že střihači to už dávají do sestřihu trapasů."
+ },
+ {
+  "id": "emo_troll_intro",
+  "category": "monster_intro",
+  "text": "Ladies and gentlemen, the Emo Troll! Three metres tall, black eyeliner, a band hoodie from a band you've never heard of. He regenerates when he's sad. He is always sad. Please do not ask about his feelings. He will tell you.",
+  "audio": "emo_troll_intro.mp3",
+  "cs": "[mischievously] Dámy a pánové, Emo troll! Tři metry vysoký, černé linky na očích, mikina kapely, o které jste nikdy neslyšeli. Regeneruje, když je smutný. Je smutný pořád. Neptejte se ho prosím na pocity. [ominous] Řekne vám je."
+ },
+ {
+  "id": "karen_lich_intro",
+  "category": "monster_intro",
+  "text": "Excuse me. EXCUSE me. This lich has been waiting nine hundred years to speak to the manager. She has a bob haircut, a phylactery full of receipts, and a one-star review with your names on it.",
+  "audio": "karen_lich_intro.mp3",
+  "cs": "[dramatically] Promiňte. PROMIŇTE. Tahle lichka čeká devět set let, až bude moct mluvit s vedoucím. [whispers] Má mikádo, fylakterium plné účtenek a recenzi na jednu hvězdičku s vašimi jmény."
+ },
+ {
+  "id": "speed_gnomes_intro",
+  "category": "monster_intro",
+  "text": "What's that blue blur? The Blue Blur Gnomes: a hundred tiny, cheerful, blue little fellows in white caps, running at the speed of sound and singing a song you will never get out of your head. La la la la la. Sing, you motherfucker.",
+  "audio": "speed_gnomes_intro.mp3",
+  "cs": "[excited] Co je ta modrá šmouha? Modrošmoulí trpaslíci: stovka malých, veselých, modrých človíčků v bílých čepičkách, kteří běhají rychlostí zvuku a zpívají písničku, kterou už nikdy nedostanete z hlavy. [sings] La la la la la. [shouting] Zpívej, ty zmetku."
+ },
+ {
+  "id": "welcome_david_kill",
+  "category": "welcome",
+  "text": "Now get out there and kill, kill, kill.",
+  "audio": "welcome_david_kill.mp3",
+  "cs": "[shouting] A teď jděte ven a zabíjejte, zabíjejte, zabíjejte!"
+ },
+ {
+  "id": "welcome_david_hello",
+  "category": "welcome",
+  "text": "Hello, crawlers!",
+  "audio": "welcome_david_hello.mp3",
+  "cs": "[excited] Ahoj, crawleři!"
+ },
+ {
+  "id": "countdown_300_01",
+  "category": "countdown_300",
+  "text": "Five minutes remaining! It's time to pack your stuff.",
+  "audio": "countdown_300_01.mp3",
+  "cs": "[urgently] Zbývá pět minut! Je čas sbalit si věci."
+ },
+ {
+  "id": "countdown_60_01",
+  "category": "countdown_60",
+  "text": "One minute remaining! You should probably freak out right now.",
+  "audio": "countdown_60_01.mp3",
+  "cs": "[urgently] Zbývá jedna minuta! Teď je asi správná chvíle začít panikařit."
+ },
+ {
+  "id": "countdown_10_01",
+  "category": "countdown_10",
+  "text": "Ten seconds remaining! Like, don't bother anymore.",
+  "audio": "countdown_10_01.mp3",
+  "cs": "[urgently] Zbývá deset sekund! [deadpan] Jako, už se ani neobtěžujte."
+ },
+ {
+  "id": "cave_spider_intro",
+  "category": "monster_intro",
+  "text": "Look up. No, further. The Lobby Spider lives in the chandeliers, it is the size of a golden retriever, and it has been watching you since you came in. It would like a hug. With eight arms.",
+  "audio": "cave_spider_intro.mp3",
+  "cs": "[mischievously] Podívejte se nahoru. Ne, výš. Hotelový pavouk žije v lustrech, je velký jako zlatý retrívr a sleduje vás od chvíle, kdy jste vešli. Chtěl by vás obejmout. [ominous] Osmi rukama."
+ },
+ {
+  "id": "disco_skeleton_crew_intro",
+  "category": "monster_intro",
+  "text": "Is it hot in here, or is it just the four skeletons in flares and platform shoes? The Disco Skeletons dance in perfect sync and attack on the beat. Five, six, seven, eight.",
+  "audio": "disco_skeleton_crew_intro.mp3",
+  "cs": "[dramatically] Je tu horko, nebo jsou to jen čtyři kostlivci ve zvonových kalhotách a botách na platformě? Disco kostlivci tančí v dokonalé synchronizaci a útočí do rytmu. [whispers] Pět, šest, sedm, osm."
+ },
+ {
+  "id": "dungeon_goblin_intro",
+  "category": "monster_intro",
+  "text": "Every dungeon needs goblins. This one has a rusty knife, a bad attitude, and a very strong opinion about your shoes. It wants them. It is not asking.",
+  "audio": "dungeon_goblin_intro.mp3",
+  "cs": "[excited] Každý dungeon potřebuje gobliny. Tenhle má rezavý nůž, špatnou náladu a velmi vyhraněný názor na tvoje boty. Chce je. [laughs] Neptá se."
+ },
+ {
+  "id": "influencer_banshee_intro",
+  "category": "monster_intro",
+  "text": "Hey besties! Welcome back to my channel! The Influencer Banshee is filming her own haunting live, and today's content is you. Her scream has twelve million views. Your death will have more. Don't forget to subscribe.",
+  "audio": "influencer_banshee_intro.mp3",
+  "cs": "[mischievously] Ahoj kámoši! Vítejte zpátky na mém kanálu! Influencerka banshee natáčí své vlastní strašení živě a dnešním obsahem jste vy. Její výkřik má dvanáct milionů zhlédnutí. Vaše smrt jich bude mít víc. [ominous] Nezapomeňte odebírat."
+ },
+ {
+  "id": "loot_mimic_intro",
+  "category": "monster_intro",
+  "text": "Congratulations! You found a loot box! It glows, it shines, it whispers your name. It also has teeth. The Loot Box Mimic would love for you to open it. Go on. Reach right in.",
+  "audio": "loot_mimic_intro.mp3",
+  "cs": "[dramatically] Gratulujeme! Našli jste loot box! Září, třpytí se, šeptá vaše jméno. Taky má zuby. Lootboxový mimik by byl moc rád, kdybyste ho otevřeli. No tak. [whispers] Sáhněte dovnitř."
+ },
+ {
+  "id": "mime_assassin_intro",
+  "category": "monster_intro",
+  "text": "Shh. Please welcome the Mime Assassin, who will now be stabbing you with an invisible sword. The sword is imaginary. The bleeding is not. Applause must be silent.",
+  "audio": "mime_assassin_intro.mp3",
+  "cs": "[excited] Pšt. Přivítejte Mima zabijáka, který vás teď bude bodat neviditelným mečem. Meč je imaginární. Krvácení ne. [laughs] Potlesk musí být tichý."
+ },
+ {
+  "id": "orc_bruiser_intro",
+  "category": "monster_intro",
+  "text": "Two metres of green muscle and exactly one brain cell. The Orc Bruiser dropped out of anger management. Twice. The second time, he ate the counsellor.",
+  "audio": "orc_bruiser_intro.mp3",
+  "cs": "[mischievously] Dva metry zelených svalů a přesně jedna mozková buňka. Orčí rváč odešel z kurzu zvládání vzteku. Dvakrát. [ominous] Podruhé snědl terapeuta."
+ },
+ {
+  "id": "shambling_zombie_intro",
+  "category": "monster_intro",
+  "text": "He's slow. He's rotting. He's wearing a souvenir T-shirt from a vacation he will never finish. The Shambling Zombie has all the time in the world. You do not.",
+  "audio": "shambling_zombie_intro.mp3",
+  "cs": "[dramatically] Je pomalý. Hnije. Má na sobě suvenýrové tričko z dovolené, kterou nikdy nedokončí. Šouravý zombík má všechen čas světa. [whispers] Vy ne."
+ },
+ {
+  "id": "skeleton_bellhop_intro",
+  "category": "monster_intro",
+  "text": "Your luggage, crawlers? The Skeleton Bellhop has been pushing this cart for two hundred years and has not received a single tip. Not one. He is very, very bitter about it.",
+  "audio": "skeleton_bellhop_intro.mp3",
+  "cs": "[excited] Vaše zavazadla, crawleři? Kostlivý poslíček tlačí tenhle vozík dvě stě let a nedostal jediné spropitné. Ani jedno. [laughs] Je z toho velmi, velmi zahořklý."
+ },
+ {
+  "id": "velvet_vampire_intro",
+  "category": "monster_intro",
+  "text": "Good evening. The night manager will see you now. Count Velvetine is immaculately dressed, perfectly polite, and has not had a drink in hours. Please do not offer your neck. He will accept.",
+  "audio": "velvet_vampire_intro.mp3",
+  "cs": "[mischievously] Dobrý večer. Noční vedoucí vás nyní přijme. Hrabě Velvetine je dokonale oblečený, dokonale zdvořilý a už hodiny nic nepil. Nenabízejte mu prosím krk. [ominous] Přijme."
+ },
+ {
+  "id": "werewolf_guest_intro",
+  "category": "monster_intro",
+  "text": "The sign said Do Not Disturb. You disturbed. Meet the guest from the corner suite: half man, half wolf, all bathrobe. He tears through rooms. And pillows. And crawlers.",
+  "audio": "werewolf_guest_intro.mp3",
+  "cs": "[dramatically] Na cedulce stálo Nerušit. Rušili jste. Seznamte se s hostem z rohového apartmá: napůl muž, napůl vlk, celý v županu. Trhá pokoje. A polštáře. [whispers] A crawlery."
+ },
+ {
+  "id": "wyrmling_dragon_intro",
+  "category": "monster_intro",
+  "text": "Aww, it's a baby! The Wyrmling is only the size of a pony, still has its milk teeth, and sleeps on a hoard of loose change and bottle caps. It is also a dragon. Babies are allergic to crawlers. They sneeze. On fire.",
+  "audio": "wyrmling_dragon_intro.mp3",
+  "cs": "[excited] Ách, to je mimino! Dráček je velký jen jako poník, má ještě mléčné zuby a spí na pokladu z drobných a víček od lahví. A taky je to drak. Mimina jsou alergická na crawlery. Kýchají. [laughs] Ohněm."
+ },
+ {
+  "id": "countdown_600_01",
+  "category": "countdown_600",
+  "text": "Ten minutes remaining! Chill, bro, just saying.",
+  "audio": "countdown_600_01.mp3",
+  "cs": "[urgently] Zbývá deset minut! V klidu, kámo, jen říkám."
+ },
+ {
+  "id": "countdown_900_01",
+  "category": "countdown_900",
+  "text": "Fifteen minutes remaining! Hope you are not lost somewhere.",
+  "audio": "countdown_900_01.mp3",
+  "cs": "[urgently] Zbývá patnáct minut! Doufám, že jste se někde neztratili."
+ },
+ {
+  "id": "countdown_1800_01",
+  "category": "countdown_1800",
+  "text": "Thirty minutes remaining! Do I have to say that? It's, like, so much time.",
+  "audio": "countdown_1800_01.mp3",
+  "cs": "[bored] Zbývá třicet minut! [sighs] Musím to vůbec říkat? To je přece hromada času."
+ },
+ {
+  "id": "goodbye_david_end",
+  "category": "goodbye",
+  "text": "And this is the end of our session, crawlers. Hope that you had a lovely time, and thank you that you die on camera. It means a lot to us. Let's see you die next time!",
+  "audio": "goodbye_david_end.mp3",
+  "cs": "[warmly] A tohle je konec naší session, crawleři. Doufám, že jste si to užili, a děkujeme, že umíráte na kameru. Hodně to pro nás znamená. [mischievously] Těšíme se, jak příště umřete!"
+ },
+ {
+  "id": "countdown_30_01",
+  "category": "countdown_30",
+  "text": "Thirty seconds remaining! Hope you are close to... whatever you are doing.",
+  "audio": "countdown_30_01.mp3",
+  "cs": "[urgently] Zbývá třicet sekund! Doufám, že jste blízko... čehokoli, co děláte."
+ },
+ {
+  "id": "aristocrat_elephant_intro",
+  "category": "monster_intro",
+  "text": "Make way! Make way! Lord Fitzwilliam is taking the air with his beloved Mr. Trunkles, a four-tonne war elephant in a bow tie. They do not step aside for commoners. You are commoners.",
+  "audio": "aristocrat_elephant_intro.mp3",
+  "cs": "[mischievously] Uhněte! Uhněte! Lord Fitzwilliam se jde provětrat se svým milovaným panem Chobotníkem, čtyřtunovým válečným slonem s motýlkem. Prostému lidu neuhýbají. [ominous] Vy jste prostý lid."
+ },
+ {
+  "id": "player_killer_01",
+  "category": "player_killer",
+  "text": "That skull is yours. The previous owner had other plans.",
+  "cs": "[mischievously] Ta lebka je tvoje. Předchozí majitel měl jiné plány."
+ },
+ {
+  "id": "player_killer_02",
+  "category": "player_killer",
+  "text": "We updated your public profile. The skull is permanent. The friendships are negotiable.",
+  "cs": "[sarcastic] Aktualizovali jsme tvůj veřejný profil. Lebka je trvalá. Přátelství se dá vyjednat."
+ },
+ {
+  "id": "player_killer_03",
+  "category": "player_killer",
+  "text": "One less contestant. Two minutes more advertising space.",
+  "cs": "[mischievously] O jednoho soutěžícího méně. O dvě minuty reklamního prostoru víc."
+ },
+ {
+  "id": "player_killer_04",
+  "category": "player_killer",
+  "text": "The little skull means your next team interview just got harder.",
+  "cs": "[sarcastic] Ta malá lebka znamená, že tvůj další pohovor do týmu bude těžší."
+ },
+ {
+  "id": "player_killer_05",
+  "category": "player_killer",
+  "text": "Your sponsor has requested a less incriminating photograph.",
+  "cs": "[mischievously] Tvůj sponzor žádá méně usvědčující fotografii."
+ },
+ {
+  "id": "player_killer_06",
+  "category": "player_killer",
+  "text": "A skull for your HUD. Customer support cannot switch it to a smiley face.",
+  "cs": "[sarcastic] Lebka do tvého HUDu. Zákaznická podpora ji nemůže přepnout na smajlíka."
+ }
+]

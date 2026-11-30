@@ -1,0 +1,742 @@
+[
+ {
+  "id": "porter_grim",
+  "sounds": {
+   "intro": [
+    "boom_cinematic"
+   ],
+   "music": [
+    "music_battle_drums",
+    "music_battle"
+   ],
+   "attack": [
+    "hits_impacts",
+    "whoosh_deep"
+   ],
+   "phase": [
+    "roar_warrior",
+    "impact_heavy"
+   ]
+  },
+  "moments": [
+   {
+    "label": "Luggage avalanche",
+    "sounds": [
+     "chest_slide",
+     "crunch"
+    ],
+    "chance": 0
+   },
+   {
+    "label": "Bell hop",
+    "sounds": [
+     "school_bell"
+    ],
+    "chance": 0
+   }
+  ],
+  "name": "Porter Grim",
+  "title": "Employee of the Month, Every Month, Forever",
+  "floor": 1,
+  "image": "porter_grim.webp",
+  "imageKo": "porter_grim_ko.webp",
+  "imageSquare": "porter_grim_sq.webp",
+  "desc": "A three-metre bellhop fused to his own luggage trolley. Throws suitcases. Charges guests for everything, including being hit.",
+  "tags": [
+   "boss",
+   "construct",
+   "floor1",
+   "homebrew"
+  ],
+  "source": "pack",
+  "hpSlots": 10,
+  "evade": 2,
+  "dr": 2,
+  "attacks": [
+   {
+    "name": "Luggage Hurl",
+    "toHit": 4,
+    "damage": "1d6",
+    "effects": "Ranged, up to 6 squares. Target rolls DEX (difficulty 12) or is knocked Prone.",
+    "buffs": [
+     "prone"
+    ],
+    "dtype": "bludgeoning"
+   },
+   {
+    "name": "Trolley Charge",
+    "toHit": 5,
+    "damage": "1d6+1",
+    "effects": "Moves up to 6 squares in a straight line; everyone in the line is attacked separately. Only once every other round.",
+    "buffs": [
+     "prone"
+    ],
+    "dtype": "bludgeoning"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Check-In",
+    "atHp": 10,
+    "text": "Porter Grim greets each crawler by the wrong name and throws their 'luggage' at them. Uses Luggage Hurl and Trolley Charge.",
+    "image": "porter_grim_p1.webp"
+   },
+   {
+    "name": "Overbooked",
+    "atHp": 6,
+    "text": "The trolley's suitcases spring open: two Luggage Snappers jump off and fight on their own. Grim gets faster but sloppier: +1 to hit, -1 Evade.",
+    "spawns": [
+     "luggage_snapper",
+     "luggage_snapper"
+    ],
+    "image": "porter_grim_p2.webp"
+   },
+   {
+    "name": "Final Checkout",
+    "atHp": 3,
+    "text": "He rips the service bell off the trolley and starts ringing it. Service Bell every round in addition to one attack. The trolley wheels are smoking - a crawler who spends an action jamming them (Forced Entry or Jury-Rigging, difficulty 13) stops Trolley Charge for good.",
+    "image": "porter_grim_p3.webp"
+   }
+  ],
+  "intro": "Crawlers, please welcome the only member of staff who never clocked out. Porter Grim has carried eleven thousand bags and has dropped exactly zero of them gently. He would like to see your reservation. You do not have one.",
+  "defeatLine": "Porter Grim has checked out. Please leave a review. Please do not mention the screaming.",
+  "lootHint": "Silver crate. Guaranteed one bag or key item - the trolley was carrying lost property.",
+  "lootItems": [
+   "mimic_backpack",
+   "skeleton_key",
+   "ten_coins"
+  ],
+  "flavor": "Nobody remembers hiring him. The building's records list him as a fixture, between the chandelier and the fire exit that was bricked up for aesthetic reasons.",
+  "tactics": "Good first boss: loud, readable, fair. He always targets whoever is carrying the most stuff (ask the table and point at the hoarder). Trolley Charge needs a straight line - clever crawlers break lines with furniture. The Snappers in phase 2 are the real danger for weak crawlers; let the party split attention. If the fight drags, have the trolley wheel catch fire early to hint at the phase 3 jam.\n\nService Bell — phase 3 only. Crawlers within 15ft make CON against 12. On failure, Stunned through their next turn.",
+  "art": "a towering gaunt bellhop in a faded crimson-and-gold hotel uniform and pillbox cap, his lower body fused into a brass luggage trolley piled high with snarling suitcases that have teeth, one long arm raising a suitcase overhead to throw, wide polite grin with too many teeth, lit by warm chandelier light and cyan rim light in a grand ruined hotel lobby",
+  "cues": {
+   "music": "swing-jazz lounge track that slowly detunes",
+   "sting": "sfx_bell_ding",
+   "tv": "boss"
+  },
+  "verify": true,
+  "note": "Balance unverified: numbers assume 10-slot crawlers, d20 + to-hit vs d20 + Evade, damage minus DR (minimum 1). Tune after the first playtest.",
+  "slotValue": 3,
+  "lootTier": "silver",
+  "origin": "homebrew_ai"
+ },
+ {
+  "id": "regent_burbleton",
+  "sounds": {
+   "intro": [
+    "squelch"
+   ],
+   "music": [
+    "music_battle"
+   ],
+   "attack": [
+    "slime_attack",
+    "squish_water"
+   ],
+   "phase": [
+    "splash"
+   ]
+  },
+  "moments": [
+   {
+    "label": "Flush",
+    "sounds": [
+     "toilet_flush"
+    ],
+    "chance": 1,
+    "on": "defeat"
+   },
+   {
+    "label": "Royal fart",
+    "sounds": [
+     "fart"
+    ],
+    "chance": 0.3,
+    "on": "phase"
+   }
+  ],
+  "name": "Regent Burbleton the Ninth",
+  "title": "Sovereign of Drain Nine, Long May He Leak",
+  "floor": 1,
+  "image": "regent_burbleton.webp",
+  "imageKo": "regent_burbleton_ko.webp",
+  "imageSquare": "regent_burbleton_sq.webp",
+  "desc": "An enormous self-crowned toad on a throne of plumbing. Issues decrees. Enforces them with his tongue.",
+  "tags": [
+   "boss",
+   "beast",
+   "floor1",
+   "homebrew"
+  ],
+  "source": "pack",
+  "hpSlots": 11,
+  "evade": 1,
+  "dr": 3,
+  "attacks": [
+   {
+    "name": "Tongue of Office",
+    "toHit": 5,
+    "damage": "1d4",
+    "effects": "Reach 5 squares. Target is pulled adjacent to the throne and held until it wins a STR or DEX check (difficulty 13) on its phase.",
+    "dtype": "bludgeoning"
+   },
+   {
+    "name": "Royal Belly Flop",
+    "toHit": 4,
+    "damage": "2d4",
+    "effects": "Leaps up to 4 squares and lands; everyone within 1 square of the landing spot is attacked and knocked Prone.",
+    "buffs": [
+     "prone"
+    ],
+    "dtype": "bludgeoning"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Court in Session",
+    "atHp": 11,
+    "text": "He stays on the throne, uses Tongue of Office and a Royal Decree every other round. His slimy hide is why the DR is high; fire or acid ignores 1 point of it.",
+    "image": "regent_burbleton_p1.webp"
+   },
+   {
+    "name": "Flood the Throne Room",
+    "atHp": 6,
+    "text": "He yanks a chain and the cistern floods knee-deep: -2 Move for everyone except him. Two Drain Gremlins, his 'royal guard', climb out of the pipes. He starts using Royal Belly Flop.",
+    "spawns": [
+     "drain_gremlin",
+     "drain_gremlin"
+    ],
+    "image": "regent_burbleton_p2.webp"
+   },
+   {
+    "name": "Abdication Tantrum",
+    "atHp": 3,
+    "text": "The crown slips over one eye. He throws a tantrum: two attacks per round, but his DR drops to 1 and the crown can be knocked off (called shot, -3 to hit) - without it he loses a whole round sulking.",
+    "image": "regent_burbleton_p3.webp"
+   }
+  ],
+  "intro": "All rise for His Damp Majesty, Regent Burbleton the Ninth! The first eight were flushed. He took that personally. Please address him as 'Your Moistness' and keep your hands where his tongue can see them.",
+  "defeatLine": "The Regent is dead. Long live nobody. The throne is now available, and it is a toilet.",
+  "lootHint": "Gold crate (the crown counts as treasure). Something wet, something royal.",
+  "lootItems": [
+   "crown_of_reruns",
+   "wet_wipes",
+   "bribe_envelope"
+  ],
+  "flavor": "He has issued four thousand decrees. Three thousand nine hundred concern the correct way to bow. The rest concern flies.",
+  "tactics": "Play him as a pompous monarch who honestly believes the crawlers are his subjects. Reward roleplay: a crawler who bows convincingly can get a turn of immunity, or even a royal pardon (skip a decree). Phase 2 is about terrain: deep water, pipes to climb, valves to turn (Jury-Rigging 12 drains the room and cancels the Move penalty). Don't let the Gremlins steal the show for long.\n\nRoyal Decree — pick a crawler. They lose their next Action if they kneel. Otherwise they may make CHA against 13 to refuse. Success grants the party +1 to hit the Regent until his next decree.",
+  "art": "a gigantic bloated warty toad with a too-small jewelled crown and a soggy purple royal cape, sitting on a throne made of rusty pipes and a porcelain toilet, long pink tongue curled like a sceptre, green sewer water glowing below, toxic green and magenta rim light, pompous half-lidded expression",
+  "cues": {
+   "music": "pompous royal fanfare played on kazoos and tubas",
+   "sting": "sfx_fanfare_wet",
+   "tv": "boss"
+  },
+  "verify": true,
+  "note": "Balance unverified: numbers assume 10-slot crawlers, d20 + to-hit vs d20 + Evade, damage minus DR (minimum 1). Tune after the first playtest.",
+  "slotValue": 4,
+  "lootTier": "gold",
+  "origin": "homebrew_ai"
+ },
+ {
+  "id": "quizmaster_q9",
+  "sounds": {
+   "intro": [
+    "school_bell",
+    "typing"
+   ],
+   "music": [
+    "drums_cinematic",
+    "music_battle"
+   ],
+   "attack": [
+    "buzzer_wrong"
+   ]
+  },
+  "moments": [
+   {
+    "label": "Correct!",
+    "sounds": [
+     "correct"
+    ],
+    "chance": 0
+   },
+   {
+    "label": "Wrong!",
+    "sounds": [
+     "buzzer_wrong"
+    ],
+    "chance": 0
+   },
+   {
+    "label": "Applause sign",
+    "sounds": [
+     "crowd_applause"
+    ],
+    "chance": 0
+   }
+  ],
+  "name": "QUIZMASTER Q-9",
+  "title": "Your Host for the Final Round of Your Life",
+  "floor": 2,
+  "image": "quizmaster_q9.webp",
+  "imageKo": "quizmaster_q9_ko.webp",
+  "imageSquare": "quizmaster_q9_sq.webp",
+  "desc": "A rogue game-show robot with a lectern for a body and a flamethrower for a smile. Every question is multiple choice. So is your death.",
+  "tags": [
+   "boss",
+   "construct",
+   "floor2",
+   "homebrew"
+  ],
+  "source": "pack",
+  "hpSlots": 12,
+  "evade": 3,
+  "dr": 2,
+  "attacks": [
+   {
+    "name": "Wrong-Answer Buzzer",
+    "toHit": 6,
+    "damage": "1d6",
+    "effects": "Lightning. Only targets a crawler who answered the round's question wrong (or refused). If nobody did, Q-9 uses Spotlight Flamethrower instead.",
+    "dtype": "electric"
+   },
+   {
+    "name": "Spotlight Flamethrower",
+    "toHit": 5,
+    "damage": "2d4",
+    "effects": "Cone 3 squares. Everyone hit catches fire.",
+    "buffs": [
+     "burning"
+    ],
+    "dtype": "fire"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Opening Round",
+    "atHp": 12,
+    "text": "At the start of each round Q-9 asks ONE question to the whole table (real trivia, or a question about something that happened this session). Each crawler answers secretly on their phone or out loud. Correct: +2 to hit Q-9 this round. Wrong: valid target for the Buzzer.",
+    "image": "quizmaster_q9_p1.webp"
+   },
+   {
+    "name": "Lightning Round",
+    "atHp": 6,
+    "text": "Two questions per round, answered in 10 seconds (count down out loud). Q-9 gets two attacks per round. The audience mannequins start throwing tomatoes: -1 to all CHA checks.",
+    "image": "quizmaster_q9_p2.webp"
+   },
+   {
+    "name": "Sudden Death",
+    "atHp": 2,
+    "text": "The lectern panel blows open and the glowing answer core is exposed: DR 0. But Q-9 now redirects feedback - every crawler attack that MISSES costs the attacker 1 health slot. Last question is always 'Do you want to keep playing?'",
+    "image": "quizmaster_q9_p3.webp"
+   }
+  ],
+  "intro": "Please give it up for the most decorated host on this level of the dungeon! QUIZMASTER Q-9 has run nine thousand episodes, and every single contestant has gone home. In pieces, but home. Tonight's category: things you should have studied.",
+  "defeatLine": "Q-9 has been cancelled after one season. The ratings were great. The host was not. You! You've been the host!",
+  "lootHint": "Gold crate plus one 'consolation prize' for whoever answered the most questions right.",
+  "lootItems": [
+   "hosts_spare_mic",
+   "participation_trophy",
+   "loud_whistle"
+  ],
+  "flavor": "Q-9 was built to host a children's quiz show on a world that later turned itself off. Nobody turned Q-9 off. It kept asking questions into the dark for a very long time.",
+  "tactics": "This is a table-participation boss: prepare 10-15 questions in advance (half silly trivia, half about the campaign so far - names of NPCs, what someone ate, what killed whom). Keep it fast and loud. Let phones show the question on the TV via an announcement. A crawler who cheats openly (looks it up, whispers) gets +1000 viewers and the Buzzer anyway. Sudden Death punishes spam attacks - let them think.\n\nTrapdoor Round — select the marked space. A crawler standing there makes DEX against 13. On failure, they fall, take 1d4 raw HP and can climb out next round with Climbing against 11.",
+  "art": "a tall chrome game-show host robot whose torso is a glittering quiz lectern with blinking bulbs, a smiling television screen for a face showing a cartoon grin, long jointed arms holding a microphone and a flamethrower nozzle, on a ruined quiz stage with spotlights and trapdoors, hot magenta and electric cyan stage light, sparks raining from above",
+  "cues": {
+   "music": "frantic quiz-show theme with a ticking clock",
+   "sting": "sfx_buzzer_wrong",
+   "tv": "boss"
+  },
+  "verify": true,
+  "note": "Balance unverified: numbers assume 10-slot crawlers, d20 + to-hit vs d20 + Evade, damage minus DR (minimum 1). Tune after the first playtest.",
+  "slotValue": 4,
+  "lootTier": "gold",
+  "origin": "homebrew_ai"
+ },
+ {
+  "id": "babette_ninefold",
+  "sounds": {
+   "intro": [
+    "music_scary_sting",
+    "sting_violin"
+   ],
+   "music": [
+    "drums_cinematic",
+    "music_battle"
+   ],
+   "attack": [
+    "blade_kill",
+    "whoosh_fast"
+   ]
+  },
+  "moments": [
+   {
+    "label": "Standing ovation",
+    "sounds": [
+     "crowd_applause"
+    ],
+    "chance": 0
+   },
+   {
+    "label": "Boo the actor",
+    "sounds": [
+     "crowd_boo"
+    ],
+    "chance": 0
+   },
+   {
+    "label": "New face",
+    "sounds": [
+     "record_scratch"
+    ],
+    "chance": 0.5,
+    "on": "phase"
+   }
+  ],
+  "name": "Babette Ninefold",
+  "title": "The Understudy Who Waited Too Long",
+  "floor": 2,
+  "image": "babette_ninefold.webp",
+  "imageKo": "babette_ninefold_ko.webp",
+  "imageSquare": "babette_ninefold_sq.webp",
+  "desc": "A tall figure made of stacked porcelain masks, still waiting for her big night. Every act she changes faces. In the last act she wants yours.",
+  "tags": [
+   "boss",
+   "undead",
+   "floor2",
+   "homebrew"
+  ],
+  "source": "pack",
+  "hpSlots": 12,
+  "evade": 4,
+  "dr": 1,
+  "attacks": [
+   {
+    "name": "Pratfall Curse",
+    "toHit": 5,
+    "damage": "1",
+    "effects": "Act I only. Target slips on nothing and falls Prone; their next roll is Jinxed. The audience laughs.",
+    "buffs": [
+     "prone",
+     "jinxed"
+    ],
+    "dtype": "psychic"
+   },
+   {
+    "name": "Weeping Blades",
+    "toHit": 6,
+    "damage": "1d6+1",
+    "effects": "Act II only. The tears of the tragedy mask are knives. Target starts Bleeding.",
+    "buffs": [
+     "bleeding"
+    ],
+    "dtype": "slashing"
+   },
+   {
+    "name": "Stolen Face",
+    "toHit": 6,
+    "damage": "1d4",
+    "effects": "Act III. On a hit she peels the crawler's face into a new porcelain mask: until she is defeated she can use that crawler's best attack (their numbers), and the crawler has -2 to Charisma checks. The face comes back when she dies.",
+    "dtype": "psychic"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Act I: Comedy",
+    "atHp": 12,
+    "text": "Smiling mask on top. She is playful, almost charming - Pratfall Curse every round, and she dodges a lot (high Evade). A crawler who applauds or joins the performance (Performance 13) makes her skip her next attack to bow.",
+    "image": "babette_ninefold_p1.webp"
+   },
+   {
+    "name": "Act II: Tragedy",
+    "atHp": 8,
+    "text": "The masks rotate with a sound like breaking plates. Weeping Blades every round. Two Understudy Mannequins step out of the wings and copy the crawlers.",
+    "spawns": [
+     "understudy_mannequin",
+     "understudy_mannequin"
+    ],
+    "image": "babette_ninefold_p2.webp"
+   },
+   {
+    "name": "Act III: The Villain",
+    "atHp": 4,
+    "text": "Every mask turns to face the party. Monologue plus either Weeping Blades or Stolen Face each round. The house lights go down: only the stage is lit. The stage curtain rope can be cut (any blade, one action) to drop the curtain on her - she loses a round and 2 health slots.",
+    "image": "babette_ninefold_p3.webp"
+   }
+  ],
+  "intro": "Ladies, gentlemen and things that were once ladies and gentlemen: the curtain rises. Babette Ninefold has waited three hundred years for the lead to fall ill. Tonight, she has decided to help. Please silence your phones. And your screaming.",
+  "defeatLine": "And scene. Babette Ninefold takes her final bow. Nine faces, zero standing ovations.",
+  "lootHint": "Gold crate. Anything with a mirror or a mask is themed loot; the stolen face (if any) returns as a free +1 CHA buff for one session.",
+  "lootItems": [
+   "cracked_hand_mirror",
+   "invisibility_poncho",
+   "spite_candle"
+  ],
+  "flavor": "The theatre's records list one understudy for every role since the building opened. Every name is hers. Some of the handwriting is not.",
+  "tactics": "Run her as a genuinely unsettling fight wrapped in theatre jokes. Act I should feel like a gag; the shift to Act II should land as a cold surprise - drop the music. Stolen Face is the signature move: describe it slowly. If the party is struggling, let the curtain rope be visible early. Never let her kill someone in Act I.\n\nThe Monologue — act III, once per round. Anyone who can hear her makes CON against 14 or is Stunned through their next turn. Industrial Earplugs block the effect.",
+  "art": "a tall slender spectral woman in a tattered theatre gown of deep crimson velvet, her head a towering stack of nine cracked white porcelain theatre masks pointing in different directions, the top mask smiling and the lower ones weeping knife-shaped tears, long gloved hands mid-gesture as if delivering a monologue, on an abandoned stage under a single hard spotlight with magenta rim light and drifting dust",
+  "cues": {
+   "music": "music-box waltz that drops into low strings in Act II",
+   "sting": "sfx_curtain_rise",
+   "tv": "boss"
+  },
+  "verify": true,
+  "note": "Balance unverified: numbers assume 10-slot crawlers, d20 + to-hit vs d20 + Evade, damage minus DR (minimum 1). Tune after the first playtest.",
+  "slotValue": 3,
+  "lootTier": "gold",
+  "origin": "homebrew_ai"
+ },
+ {
+  "id": "mournwick_choir",
+  "sounds": {
+   "intro": [
+    "music_dark_mystery",
+    "bells_scary"
+   ],
+   "music": [
+    "music_horror_theme",
+    "music_battle"
+   ],
+   "attack": [
+    "spell_cast",
+    "warzone"
+   ],
+   "phase": [
+    "choir_heavenly"
+   ]
+  },
+  "moments": [
+   {
+    "label": "Candles flare",
+    "sounds": [
+     "warzone"
+    ],
+    "chance": 0.5,
+    "on": "phase"
+   },
+   {
+    "label": "Heartbeat",
+    "sounds": [
+     "heartbeat"
+    ],
+    "chance": 0
+   }
+  ],
+  "name": "Mournwick, the Candle Choir",
+  "title": "Seventy Voices, One Wick, No Mercy",
+  "floor": 3,
+  "image": "mournwick_choir.webp",
+  "imageKo": "mournwick_choir_ko.webp",
+  "imageSquare": "mournwick_choir_sq.webp",
+  "desc": "A towering cathedral-shaped mass of fused, melting candles, every one with a singing face. It sings hymns. The hymns are hot.",
+  "tags": [
+   "boss",
+   "construct",
+   "floor3",
+   "homebrew"
+  ],
+  "source": "pack",
+  "hpSlots": 14,
+  "evade": 2,
+  "dr": 3,
+  "attacks": [
+   {
+    "name": "Hymn of Hot Wax",
+    "toHit": 6,
+    "damage": "1d6",
+    "effects": "Area: everyone within 3 squares of the choir is attacked; each crawler hit starts Burning.",
+    "buffs": [
+     "burning"
+    ],
+    "dtype": "fire"
+   },
+   {
+    "name": "Wick Lash",
+    "toHit": 7,
+    "damage": "1d8",
+    "effects": "Reach 4 squares, one target. A burning wick whip.",
+    "dtype": "slashing"
+   },
+   {
+    "name": "Last Rites",
+    "toHit": 8,
+    "damage": "2d6",
+    "effects": "Phase 3 only. Targets the crawler with the fewest health slots. TELEGRAPHED: the whole choir inhales for one full round first (announce it). Breaking line of sight or a shield/cover cancels it.",
+    "dtype": "necrotic"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Vespers",
+    "atHp": 14,
+    "text": "Slow and grand. Hymn of Hot Wax every round, Wick Lash on anyone who gets close. Water, sand or a fire extinguisher deals 1 extra damage and ignores DR.",
+    "image": "mournwick_choir_p1.webp"
+   },
+   {
+    "name": "Melting Point",
+    "atHp": 8,
+    "text": "The choir starts melting: DR drops to 1, but the floor becomes slick wax (Acrobatics 12 to move more than half Move without falling Prone). Three Waxlings drip off and crawl toward the party.",
+    "spawns": [
+     "waxling",
+     "waxling",
+     "waxling"
+    ],
+    "image": "mournwick_choir_p2.webp"
+   },
+   {
+    "name": "Extinguish",
+    "atHp": 3,
+    "text": "Every flame in the room goes out except the choir's own. Crawlers without a light source are Blinded (glowsticks, flares and lanterns fix it). Last Rites becomes available. The choir sings one final, beautiful, unbearable note.",
+    "buffs": [
+     "blinded"
+    ],
+    "image": "mournwick_choir_p3.webp"
+   }
+  ],
+  "intro": "Viewers at home, please lower the volume. Crawlers, please do not. Mournwick has been singing in this chapel since before the dungeon had a name, and every single person it ever met is still here. You can see them. They are the candles.",
+  "defeatLine": "The choir falls silent. Somewhere, seventy very small souls finally get to sit down.",
+  "lootHint": "Platinum crate. Fire and light themed loot; one guaranteed light source.",
+  "lootItems": [
+   "ghost_lantern",
+   "dragon_pepper",
+   "spite_armor"
+  ],
+  "flavor": "Every candle has a face, and every face is mid-word. If you listen for long enough you can tell which word. Don't.",
+  "tactics": "This one is supposed to be scary. Lower the lights in the room, play the choir music. Telegraph Last Rites clearly - the counterplay (cover, line of sight) is the fun. Reward crawlers who brought light sources or water. If someone is about to die in phase 3, give the room a puzzle answer: ringing the chapel bell (Athletics 13) interrupts the song for a round.",
+  "art": "a towering gothic mass of hundreds of fused melting white and ivory candles shaped like a cathedral organ, each candle bearing a small singing face with an open mouth, molten wax flowing like robes, dozens of bright orange flames crowning it, inside a dark chapel with stained-glass light in teal and magenta, hot orange underlight and cool cyan rim light, drifting embers",
+  "cues": {
+   "music": "slow choral hymn, low organ drone",
+   "sting": "sfx_choir_hit",
+   "tv": "boss"
+  },
+  "verify": true,
+  "note": "Balance unverified: numbers assume 10-slot crawlers, d20 + to-hit vs d20 + Evade, damage minus DR (minimum 1). Tune after the first playtest.",
+  "slotValue": 5,
+  "lootTier": "platinum",
+  "origin": "homebrew_ai"
+ },
+ {
+  "id": "big_tuesday",
+  "sounds": {
+   "intro": [
+    "squeaky_toy",
+    "music_upbeat"
+   ],
+   "music": [
+    "music_circus"
+   ],
+   "attack": [
+    "hits_impacts",
+    "roar_warrior"
+   ]
+  },
+  "moments": [
+   {
+    "label": "Squeak",
+    "sounds": [
+     "squeaky_toy"
+    ],
+    "chance": 0
+   },
+   {
+    "label": "Hug of death",
+    "sounds": [
+     "crunch",
+     "crowd_gasp"
+    ],
+    "chance": 0
+   }
+  ],
+  "name": "Big Tuesday",
+  "title": "Mascot of the Month, Hugger of Thousands",
+  "floor": 3,
+  "image": "big_tuesday.webp",
+  "imageKo": "big_tuesday_ko.webp",
+  "imageSquare": "big_tuesday_sq.webp",
+  "desc": "A giant smiling plush mascot from a fairground that closed for 'unrelated reasons'. Something is wearing it. It loves you. It really, really loves you.",
+  "tags": [
+   "boss",
+   "brute",
+   "floor3",
+   "homebrew"
+  ],
+  "source": "pack",
+  "hpSlots": 16,
+  "evade": 2,
+  "dr": 2,
+  "attacks": [
+   {
+    "name": "Big Hug",
+    "toHit": 6,
+    "damage": "1d6+2",
+    "effects": "Target is grabbed: loses 1 health slot at the end of each of its phases until it escapes (STR or DEX, difficulty 14). Only one hug at a time.",
+    "dtype": "bludgeoning"
+   },
+   {
+    "name": "Happy Stomp",
+    "toHit": 5,
+    "damage": "2d4",
+    "effects": "Everyone adjacent is attacked and knocked Prone.",
+    "buffs": [
+     "prone"
+    ],
+    "dtype": "bludgeoning"
+   },
+   {
+    "name": "Merch Cannon",
+    "toHit": 5,
+    "damage": "1d6",
+    "effects": "Ranged 8 squares. Fires a rolled-up souvenir shirt at terrible speed. Target is Stunned on a natural 18+.",
+    "buffs": [
+     "stunned"
+    ],
+    "dtype": "bludgeoning"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Meet and Greet",
+    "atHp": 16,
+    "text": "Big Tuesday waves, poses, and hugs. Any crawler who poses for a selfie with it gains +500 viewers and loses their action. Uses Big Hug and Merch Cannon.",
+    "image": "big_tuesday_p1.webp"
+   },
+   {
+    "name": "Costume Malfunction",
+    "atHp": 9,
+    "text": "The mascot head falls off. Under it is nothing - just a dark neck hole that exhales party balloons. Two Balloon Hounds bound out. Big Tuesday stops being cute: Happy Stomp unlocked.",
+    "spawns": [
+     "balloon_hound",
+     "balloon_hound"
+    ],
+    "image": "big_tuesday_p2.webp"
+   },
+   {
+    "name": "Unmasked",
+    "atHp": 4,
+    "text": "The plush splits along a seam and the thing inside steps half-out: long, wet, too many elbows. It attacks twice per round and has +2 Evade, but its DR drops to 0. The audience chat goes completely silent for one round (do it on the TV).",
+    "image": "big_tuesday_p3.webp"
+   }
+  ],
+  "intro": "Who's ready to meet the biggest star of the Midnight Midway? Big Tuesday has given over forty thousand hugs and has only been sued for thirty-nine thousand of them. Remember, crawlers: it's not the mascot that's dangerous. It's what the mascot is for.",
+  "defeatLine": "Big Tuesday has been retired. The costume is available for purchase. Please do not purchase the costume.",
+  "lootHint": "Platinum crate plus a sponsor parcel - the merch sponsor is thrilled with the ratings.",
+  "lootItems": [
+   "confetti_cannon",
+   "sponsor_contract",
+   "snack_crate"
+  ],
+  "flavor": "The fairground had a different mascot every day of the week. Only Tuesday was still standing when the lights went out. Nobody has seen Monday through Sunday. Tuesday seems happy about it.",
+  "tactics": "A tone-switch boss: play phase 1 as pure comedy (squeaky shoes, waves at the camera, gives thumbs-up after hitting someone), then make phase 3 unnerving. Big Hug is the main killer - remind the table that allies can help someone escape (assist gives +2). Funny exit: a crawler who 'clocks it out' with a convincing staff announcement (Deception 15) makes it freeze for a round.",
+  "art": "a huge fluffy fairground mascot costume of a grinning sun-yellow bear with a sunflower collar and enormous button eyes, arms spread wide for a hug, one seam on its belly slightly split with darkness and a long thin wet grey finger poking out, standing in a rainy abandoned midway with neon ride lights in magenta, teal and orange, wet ground reflections, dramatic low angle",
+  "cues": {
+   "music": "cheerful calliope tune that slows and warps",
+   "sting": "sfx_squeak_honk",
+   "tv": "boss"
+  },
+  "verify": true,
+  "note": "Balance unverified: numbers assume 10-slot crawlers, d20 + to-hit vs d20 + Evade, damage minus DR (minimum 1). Tune after the first playtest.",
+  "slotValue": 5,
+  "lootTier": "platinum",
+  "origin": "homebrew_ai"
+ }
+]

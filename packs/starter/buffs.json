@@ -1,0 +1,611 @@
+[
+ {
+  "id": "minor_injury",
+  "name": "Minor Injury",
+  "desc": "Something hurts in a way you notice. -1 to checks that use the hurt part.",
+  "tags": [
+   "starter",
+   "debuff"
+  ],
+  "source": "pack",
+  "external": false,
+  "effects": [
+   {
+    "target": "check",
+    "op": "add",
+    "value": -1,
+    "when": "active",
+    "label": "Minor Injury"
+   }
+  ],
+  "duration": "until a short rest"
+ },
+ {
+  "id": "major_injury",
+  "name": "Major Injury",
+  "desc": "Something is properly broken. -2 to checks that use the hurt part and half Move.",
+  "tags": [
+   "starter",
+   "debuff"
+  ],
+  "source": "pack",
+  "external": false,
+  "effects": [
+   {
+    "target": "check",
+    "op": "add",
+    "value": -2,
+    "when": "active",
+    "label": "Major Injury"
+   }
+  ],
+  "duration": "until a long rest"
+ },
+ {
+  "id": "long_minor_injury",
+  "name": "Lingering Injury",
+  "desc": "An old knock that will not settle. -1 to checks that use the hurt part.",
+  "tags": [
+   "starter",
+   "debuff"
+  ],
+  "source": "pack",
+  "external": false,
+  "effects": [
+   {
+    "target": "check",
+    "op": "add",
+    "value": -1,
+    "when": "active",
+    "label": "Lingering Injury"
+   }
+  ],
+  "duration": "until a long rest"
+ },
+ {
+  "id": "long_major_injury",
+  "name": "Lasting Injury",
+  "desc": "It healed wrong. -2 to checks that use the hurt part until real treatment.",
+  "tags": [
+   "starter",
+   "debuff"
+  ],
+  "source": "pack",
+  "external": false,
+  "effects": [
+   {
+    "target": "check",
+    "op": "add",
+    "value": -2,
+    "when": "active",
+    "label": "Lasting Injury"
+   }
+  ],
+  "duration": "until treated"
+ },
+ {
+  "id": "fatigued",
+  "name": "Fatigued",
+  "desc": "Tired to the bone. -1 to every check per stack. Stacks.",
+  "tags": [
+   "starter",
+   "debuff"
+  ],
+  "source": "pack",
+  "external": false,
+  "effects": [
+   {
+    "target": "check",
+    "op": "add",
+    "value": -1,
+    "when": "active",
+    "label": "Fatigued"
+   }
+  ],
+  "duration": "until a long rest",
+  "stackable": true
+ },
+ {
+  "id": "potion_sickness",
+  "name": "Potion Sickness",
+  "desc": "Too many potions too fast. The next potion this fight does nothing but make you burp.",
+  "tags": [
+   "starter",
+   "debuff"
+  ],
+  "source": "pack",
+  "external": false,
+  "effects": [],
+  "duration": "until the fight ends"
+ },
+ {
+  "id": "take_down",
+  "name": "Prone",
+  "desc": "On the floor. Standing up costs your Step. Attacks against you get +2.",
+  "tags": [
+   "starter",
+   "debuff"
+  ],
+  "source": "pack",
+  "external": false,
+  "effects": [
+   {
+    "target": "evade",
+    "op": "add",
+    "value": -2,
+    "when": "active",
+    "label": "Prone"
+   }
+  ],
+  "duration": "until you stand up"
+ },
+ {
+  "id": "bleeding",
+  "name": "Bleeding",
+  "desc": "Lose one health slot at the end of each phase until treated (First Aid or a bandage). Woozy: -1 Evade.",
+  "tags": [
+   "debuff",
+   "homebrew"
+  ],
+  "source": "pack",
+  "duration": "until treated",
+  "external": false,
+  "effects": [
+   {
+    "target": "evade",
+    "op": "add",
+    "value": -1,
+    "when": "active",
+    "label": "Bleeding"
+   }
+  ]
+ },
+ {
+  "id": "hasted",
+  "name": "Hasted",
+  "desc": "Everything is slower except you. +2 Move, +1 Step, +1 Evade.",
+  "tags": [
+   "buff",
+   "homebrew"
+  ],
+  "source": "pack",
+  "duration": "1 fight",
+  "endCombat": true,
+  "external": true,
+  "effects": [
+   {
+    "target": "move",
+    "op": "add",
+    "value": 2,
+    "when": "active",
+    "label": "Hasted"
+   },
+   {
+    "target": "step",
+    "op": "add",
+    "value": 1,
+    "when": "active",
+    "label": "Hasted"
+   },
+   {
+    "target": "evade",
+    "op": "add",
+    "value": 1,
+    "when": "active",
+    "label": "Hasted"
+   }
+  ]
+ },
+ {
+  "id": "sponsors_blessing",
+  "name": "Sponsor's Blessing",
+  "desc": "A sponsor likes your content. +1 to hit, +1 Evade, +1 DR. Do not disappoint them.",
+  "tags": [
+   "buff",
+   "homebrew"
+  ],
+  "source": "pack",
+  "duration": "1 floor segment",
+  "external": true,
+  "effects": [
+   {
+    "target": "toHit",
+    "op": "add",
+    "value": 1,
+    "when": "active",
+    "label": "Sponsor's Blessing"
+   },
+   {
+    "target": "evade",
+    "op": "add",
+    "value": 1,
+    "when": "active",
+    "label": "Sponsor's Blessing"
+   },
+   {
+    "target": "dr",
+    "op": "add",
+    "value": 1,
+    "when": "active",
+    "label": "Sponsor's Blessing"
+   }
+  ]
+ },
+ {
+  "id": "hungover",
+  "name": "Hungover",
+  "desc": "Last night happened. -1 INT Mod, -2 Perception. Oddly, +1 Carousing.",
+  "tags": [
+   "debuff",
+   "homebrew"
+  ],
+  "source": "pack",
+  "duration": "until next rest",
+  "external": false,
+  "effects": [
+   {
+    "target": "mod.int",
+    "op": "add",
+    "value": -1,
+    "when": "active",
+    "label": "Hungover"
+   },
+   {
+    "target": "skill.perception",
+    "op": "add",
+    "value": -2,
+    "when": "active",
+    "label": "Hungover"
+   },
+   {
+    "target": "skill.carousing",
+    "op": "add",
+    "value": 1,
+    "when": "active",
+    "label": "Hungover"
+   }
+  ]
+ },
+ {
+  "id": "stunned",
+  "name": "Stunned",
+  "desc": "You see stars and a sponsor logo. Move 0, -5 Evade. Lasts one round.",
+  "tags": [
+   "debuff",
+   "homebrew"
+  ],
+  "source": "pack",
+  "duration": "1 round",
+  "external": false,
+  "effects": [
+   {
+    "target": "move",
+    "op": "set",
+    "value": 0,
+    "when": "active",
+    "label": "Stunned"
+   },
+   {
+    "target": "evade",
+    "op": "add",
+    "value": -5,
+    "when": "active",
+    "label": "Stunned"
+   }
+  ]
+ },
+ {
+  "id": "blinded",
+  "name": "Blinded",
+  "desc": "You can't see. -4 to hit, -5 Perception.",
+  "tags": [
+   "debuff",
+   "homebrew"
+  ],
+  "source": "pack",
+  "duration": "1 round",
+  "external": false,
+  "effects": [
+   {
+    "target": "toHit",
+    "op": "add",
+    "value": -4,
+    "when": "active",
+    "label": "Blinded"
+   },
+   {
+    "target": "skill.perception",
+    "op": "add",
+    "value": -5,
+    "when": "active",
+    "label": "Blinded"
+   }
+  ]
+ },
+ {
+  "id": "prone",
+  "name": "Prone",
+  "desc": "You are on the floor. The floor is disgusting. -2 Evade, -2 Move until you stand up.",
+  "tags": [
+   "debuff",
+   "homebrew"
+  ],
+  "source": "pack",
+  "duration": "until you stand",
+  "external": false,
+  "effects": [
+   {
+    "target": "evade",
+    "op": "add",
+    "value": -2,
+    "when": "active",
+    "label": "Prone"
+   },
+   {
+    "target": "move",
+    "op": "add",
+    "value": -2,
+    "when": "active",
+    "label": "Prone"
+   }
+  ]
+ },
+ {
+  "id": "nauseated",
+  "name": "Nauseated",
+  "desc": "Your stomach is negotiating its exit. -2 to hit, -1 CON Mod.",
+  "tags": [
+   "debuff",
+   "homebrew"
+  ],
+  "source": "pack",
+  "duration": "1 hour",
+  "external": false,
+  "effects": [
+   {
+    "target": "toHit",
+    "op": "add",
+    "value": -2,
+    "when": "active",
+    "label": "Nauseated"
+   },
+   {
+    "target": "mod.con",
+    "op": "add",
+    "value": -1,
+    "when": "active",
+    "label": "Nauseated"
+   }
+  ]
+ },
+ {
+  "id": "burning",
+  "name": "Burning",
+  "desc": "You are on fire. Lose one health slot each phase until you spend a phase putting it out. -1 DR.",
+  "tags": [
+   "debuff",
+   "homebrew"
+  ],
+  "source": "pack",
+  "duration": "until extinguished",
+  "external": false,
+  "effects": [
+   {
+    "target": "dr",
+    "op": "add",
+    "value": -1,
+    "when": "active",
+    "label": "Burning"
+   }
+  ]
+ },
+ {
+  "id": "chilled",
+  "name": "Chilled",
+  "desc": "Frost in your joints. -2 Move, -1 Evade.",
+  "tags": [
+   "debuff",
+   "homebrew"
+  ],
+  "source": "pack",
+  "duration": "1 fight",
+  "endCombat": true,
+  "external": false,
+  "effects": [
+   {
+    "target": "move",
+    "op": "add",
+    "value": -2,
+    "when": "active",
+    "label": "Chilled"
+   },
+   {
+    "target": "evade",
+    "op": "add",
+    "value": -1,
+    "when": "active",
+    "label": "Chilled"
+   }
+  ]
+ },
+ {
+  "id": "jinxed",
+  "name": "Jinxed",
+  "desc": "Mildly inconvenienced by magic. -2 to hit, -2 Evade.",
+  "tags": [
+   "debuff",
+   "homebrew"
+  ],
+  "source": "pack",
+  "duration": "1 fight",
+  "endCombat": true,
+  "external": false,
+  "effects": [
+   {
+    "target": "toHit",
+    "op": "add",
+    "value": -2,
+    "when": "active",
+    "label": "Jinxed"
+   },
+   {
+    "target": "evade",
+    "op": "add",
+    "value": -2,
+    "when": "active",
+    "label": "Jinxed"
+   }
+  ]
+ },
+ {
+  "id": "liquid_panic",
+  "name": "Liquid Panic",
+  "desc": "Caffeine and regret. +2 Move for one fight. You can't sleep at the next rest.",
+  "tags": [
+   "buff",
+   "homebrew"
+  ],
+  "source": "pack",
+  "duration": "1 fight",
+  "endCombat": true,
+  "external": false,
+  "effects": [
+   {
+    "target": "move",
+    "op": "add",
+    "value": 2,
+    "when": "active",
+    "label": "Liquid Panic"
+   }
+  ]
+ },
+ {
+  "id": "berserk",
+  "name": "Berserk",
+  "desc": "+3 STR for one fight. -2 Evade. You can't retreat or speak.",
+  "tags": [
+   "buff",
+   "homebrew"
+  ],
+  "source": "pack",
+  "duration": "1 fight",
+  "endCombat": true,
+  "external": false,
+  "effects": [
+   {
+    "target": "stat.str",
+    "op": "add",
+    "value": 3,
+    "when": "active",
+    "label": "Berserk"
+   },
+   {
+    "target": "evade",
+    "op": "add",
+    "value": -2,
+    "when": "active",
+    "label": "Berserk"
+   }
+  ]
+ },
+ {
+  "id": "crowd_favorite",
+  "name": "Crowd Favorite",
+  "desc": "The audience is chanting your name. +2 CHA Mod, +2 Performance.",
+  "tags": [
+   "buff",
+   "homebrew"
+  ],
+  "source": "pack",
+  "duration": "1 floor segment",
+  "external": true,
+  "effects": [
+   {
+    "target": "mod.cha",
+    "op": "add",
+    "value": 2,
+    "when": "active",
+    "label": "Crowd Favorite"
+   },
+   {
+    "target": "skill.performance",
+    "op": "add",
+    "value": 2,
+    "when": "active",
+    "label": "Crowd Favorite"
+   }
+  ]
+ },
+ {
+  "id": "inspired",
+  "name": "Inspired",
+  "desc": "An ally did something brave or stupid nearby. +1 to hit.",
+  "tags": [
+   "buff",
+   "homebrew"
+  ],
+  "source": "pack",
+  "duration": "1 fight",
+  "endCombat": true,
+  "external": true,
+  "effects": [
+   {
+    "target": "toHit",
+    "op": "add",
+    "value": 1,
+    "when": "active",
+    "label": "Inspired"
+   }
+  ]
+ },
+ {
+  "id": "unseen",
+  "name": "Unseen",
+  "desc": "Invisible while you don't move. +5 Sneak, +3 Evade. Moving, attacking or sneezing ends it.",
+  "tags": [
+   "buff",
+   "homebrew"
+  ],
+  "source": "pack",
+  "duration": "until you move",
+  "external": false,
+  "effects": [
+   {
+    "target": "skill.stealth",
+    "op": "add",
+    "value": 5,
+    "when": "active",
+    "label": "Unseen"
+   },
+   {
+    "target": "evade",
+    "op": "add",
+    "value": 3,
+    "when": "active",
+    "label": "Unseen"
+   }
+  ]
+ },
+ {
+  "id": "warded",
+  "name": "Warded",
+  "desc": "A wobbly magic bubble. +2 DR.",
+  "tags": [
+   "buff",
+   "homebrew"
+  ],
+  "source": "pack",
+  "duration": "1 fight",
+  "endCombat": true,
+  "external": false,
+  "effects": [
+   {
+    "target": "dr",
+    "op": "add",
+    "value": 2,
+    "when": "active",
+    "label": "Warded"
+   }
+  ]
+ }
+]

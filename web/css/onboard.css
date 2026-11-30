@@ -267,3 +267,8 @@
   .rollcards { bottom: calc(var(--bnav-h) + 12px) !important; }
   .toasts { bottom: calc(var(--bnav-h) + 8px) !important; }
 }
+/* Ready adventure (pack campaigns/index.json) on the empty desk */
+.ob-ready { border: 1px solid var(--c-accent, #2ef2ff); border-radius: 12px; padding: 12px 14px; margin: 0 0 14px; background: color-mix(in srgb, var(--c-accent, #2ef2ff) 8%, transparent); }
+.ob-ready p { margin: 0 0 8px; }
+.ob-ready .row-start { margin-bottom: 6px; }
+.ob-backup { margin: 12px 0 0; font-size: 13px; display: flex; gap: 6px; align-items: baseline; }

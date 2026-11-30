@@ -16,6 +16,7 @@ const $ = (s, r = document) => r.querySelector(s);
 const send = (a) => ext.client.send(a);
 const NEONS = ['#e3a33b', '#70a9e4', '#5db67f', '#c77dd8', '#e0594f', '#4fc1b5', '#d6c14a', '#9aa7ff'];
 let view = null;
+let readyCache = null; // ready adventures from the pack (campaigns.js)
 
 async function act(a, okMsg) {
   buzz(10);
@@ -361,7 +362,8 @@ function drawSetup() {
   const empty = ps.length === 0;
   const show = !!access() && (empty || (!allDone && !hidden));
   const t = tvState();
-  const sig = JSON.stringify([show, empty, st, ps.map((p) => [p.id, p.name, p.color, p.connected]), t.waiting, t.on, window.systemTvCode || null]);
+  if (empty && readyCache === null && ext.readyAdventures) { readyCache = []; ext.readyAdventures().then((l) => { readyCache = l; setupSig = ''; drawSetup(); }); }
+  const sig = JSON.stringify([show, empty, readyCache?.length, st, ps.map((p) => [p.id, p.name, p.color, p.connected]), t.waiting, t.on, window.systemTvCode || null]);
   if (sig === setupSig) return;
   if (box.contains(document.activeElement) && document.activeElement.tagName === 'INPUT') return;
   setupSig = sig;
@@ -380,11 +382,16 @@ function drawSetup() {
       h('h2', empty ? 'Get the show on air' : 'Setup'),
       empty ? h('p.dim', 'Three steps. They tick themselves off.') : h('button.btn.btn-quiet.btn-sm', { type: 'button', onclick: () => { try { localStorage.setItem(HIDE_KEY, '1'); } catch {} setupSig = ''; drawSetup(); } }, 'Hide'),
     ),
+    ...(empty && readyCache?.length ? [h('div.ob-ready',
+      h('p', h('b', 'First time? '), 'Load a ready adventure: the crawlers, the scenes and the System\'s lines are all there. Then pair the TV and hand out the phones.'),
+      h('div.row-start', readyCache.map((r) => h('button.btn.btn-primary', { type: 'button', onclick: () => ext.loadReady?.(r) }, `Load ${r.title}`))),
+      h('p.dim', 'Or start from scratch below.'))] : []),
     h('ol.ob-steps',
       step(sAdd, 1, 'Add crawlers', sAdd.done ? `${ps.length} in the game.` : 'Use Invite a new player to let them join and build their own crawler.'),
       step(sScan, 2, 'Players scan their QR', !ps.length ? 'Each crawler gets a personal QR code.' : `${sScan.on} of ${sScan.total} phones connected. Tap a name to show its code.`, inviteChips),
       step(sTv, 3, 'Pair the TV', sTv.done ? 'On air.' : `On the TV, open ${tvAddress()} and type the code it shows.`, sTv.done ? null : pairForm()),
     ),
+    h('p.dim.ob-backup', icon('info', { size: 14 }), ' Keep a copy of your campaign: Settings (gear icon) → Campaign & backup → Choose backup folder. Pick a Google Drive, OneDrive or Dropbox folder and it backs up by itself.'),
   );
 }
 

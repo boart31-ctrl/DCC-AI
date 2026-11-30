@@ -1,0 +1,982 @@
+{
+ "id": "crawl-starter",
+ "name": "Crawl Night starter rules",
+ "system": {
+  "family": "crawler",
+  "label": "Crawler (starter rules)",
+  "short": "Crawl"
+ },
+ "dice": "d20",
+ "identity": [
+  "name",
+  "race",
+  "pronouns",
+  "level",
+  "class",
+  "floor",
+  "portrait"
+ ],
+ "slots": [
+  {
+   "id": "head",
+   "label": "Head",
+   "max": 1
+  },
+  {
+   "id": "torso",
+   "label": "Torso",
+   "max": 1
+  },
+  {
+   "id": "arms",
+   "label": "Arms",
+   "max": 1
+  },
+  {
+   "id": "hands",
+   "label": "Hands / Holding",
+   "max": 2,
+   "verify": true,
+   "note": "Sheet has one Hands/Holding box; assumed two hands."
+  },
+  {
+   "id": "legs",
+   "label": "Legs",
+   "max": 1
+  },
+  {
+   "id": "feet",
+   "label": "Feet",
+   "max": 1
+  },
+  {
+   "id": "accessories",
+   "label": "Accessories / Tattoos / Patches",
+   "max": 10
+  }
+ ],
+ "buffSlots": {
+  "external": {
+   "label": "External Buffs",
+   "max": 3
+  }
+ },
+ "hotlist": {
+  "size": 10,
+  "label": "Hotlist",
+  "combat": true,
+  "potionSickness": "potion_sickness"
+ },
+ "attack": {
+  "roll": "d20",
+  "toHit": "skill.rank + mod.{stat} + buff.toHit + buff.check",
+  "damage": "{dice} + mod.{stat} + buff.damage",
+  "columns": [
+   "name",
+   "toHit",
+   "damage",
+   "effects"
+  ],
+  "note": "Sheet: To hit = Rank + Stat Mod; Damage = Dice + Stat Mod. buff.toHit / buff.damage are extra hooks for buffs (0 by default)."
+ },
+ "spells": {
+  "costTrack": "mana",
+  "attackChecks": true,
+  "starting": [
+   "heal"
+  ]
+ },
+ "advancement": {
+  "intervalMinutes": 120
+ },
+ "storyFields": [
+  "popularity",
+  "pastTrauma",
+  "looseEnds",
+  "regrets",
+  "notes"
+ ],
+ "inventory": {
+  "columns": [
+   "item",
+   "qty",
+   "notes"
+  ]
+ },
+ "gmOnly": [
+  "level",
+  "floor",
+  "crawlerNumber",
+  "aiFavor"
+ ],
+ "debuffs": {
+  "label": "Debuffs",
+  "note": "Listed automatically from active effects with negative values."
+ },
+ "stats": [
+  {
+   "id": "str",
+   "label": "Strength",
+   "abbr": "STR",
+   "parts": [
+    "enhanced",
+    "unenhanced"
+   ],
+   "default": {
+    "enhanced": 3,
+    "unenhanced": 3
+   },
+   "note": "Starting scores: put 3, 3, 4, 5 and 6 where you like, or roll a d6 for each and reroll 1s and 2s."
+  },
+  {
+   "id": "int",
+   "label": "Intelligence",
+   "abbr": "INT",
+   "parts": [
+    "enhanced",
+    "unenhanced"
+   ],
+   "default": {
+    "enhanced": 3,
+    "unenhanced": 3
+   },
+   "note": "Starting scores: put 3, 3, 4, 5 and 6 where you like, or roll a d6 for each and reroll 1s and 2s."
+  },
+  {
+   "id": "con",
+   "label": "Constitution",
+   "abbr": "CON",
+   "parts": [
+    "enhanced",
+    "unenhanced"
+   ],
+   "default": {
+    "enhanced": 3,
+    "unenhanced": 3
+   },
+   "note": "Starting scores: put 3, 3, 4, 5 and 6 where you like, or roll a d6 for each and reroll 1s and 2s."
+  },
+  {
+   "id": "dex",
+   "label": "Dexterity",
+   "abbr": "DEX",
+   "parts": [
+    "enhanced",
+    "unenhanced"
+   ],
+   "default": {
+    "enhanced": 3,
+    "unenhanced": 3
+   },
+   "note": "Starting scores: put 3, 3, 4, 5 and 6 where you like, or roll a d6 for each and reroll 1s and 2s."
+  },
+  {
+   "id": "cha",
+   "label": "Charisma",
+   "abbr": "CHA",
+   "parts": [
+    "enhanced",
+    "unenhanced"
+   ],
+   "default": {
+    "enhanced": 3,
+    "unenhanced": 3
+   },
+   "note": "Starting scores: put 3, 3, 4, 5 and 6 where you like, or roll a d6 for each and reroll 1s and 2s."
+  }
+ ],
+ "statMod": {
+  "from": "enhanced",
+  "formula": "step(x, 1, 4, 7, 10, 15, 25, 50, 100, 200)",
+  "note": "Stat modifier: 1–3 +1, 4–6 +2, 7–9 +3, 10–14 +4, 15–24 +5, 25–49 +6, 50–99 +7, 100–199 +8, 200+ +9."
+ },
+ "derived": [
+  {
+   "id": "evade",
+   "label": "Evade",
+   "formula": "mod.dex + buff.evade + buff.check",
+   "display": "d20 + {value}",
+   "roll": "d20",
+   "note": "Roll it when something attacks you: d20 + Dex mod. Beat the attack and it misses."
+  },
+  {
+   "id": "dr",
+   "label": "Damage Resistance",
+   "formula": "field.armor + buff.armor + buff.dr",
+   "note": "Armor plus worn gear. Subtracted from every hit."
+  },
+  {
+   "id": "move",
+   "label": "Move",
+   "formula": "field.move + buff.move",
+   "display": "{value} ft",
+   "note": "How far one Move action takes you."
+  },
+  {
+   "id": "step",
+   "label": "Step",
+   "formula": "field.step + buff.step",
+   "display": "{value} ft",
+   "note": "Free movement that comes with any action."
+  },
+  {
+   "id": "lift",
+   "label": "Lift",
+   "formula": "stat.str * 12",
+   "display": "{value} lb",
+   "note": "What you can pick up and carry: Strength × 12 lb."
+  }
+ ],
+ "fields": [
+  {
+   "id": "pronouns",
+   "label": "Gender / Pronouns",
+   "type": "text",
+   "default": "",
+   "group": "identity",
+   "note": ""
+  },
+  {
+   "id": "armor",
+   "label": "Armor",
+   "type": "number",
+   "default": 0,
+   "group": "defense",
+   "note": "Natural armor. Worn gear adds to it."
+  },
+  {
+   "id": "aiFavor",
+   "label": "System Favor",
+   "type": "number",
+   "default": 1,
+   "group": "defense",
+   "note": "Start with 1. Spend it to reroll a d20 (not a natural 1) or take one extra non-attack action. The GM can hand out more."
+  },
+  {
+   "id": "size",
+   "label": "Size",
+   "type": "text",
+   "default": "Medium",
+   "group": "defense",
+   "note": "Tiny, Small, Medium, Large or Huge."
+  },
+  {
+   "id": "move",
+   "label": "Move (ft)",
+   "type": "number",
+   "default": 20,
+   "group": "movement",
+   "note": "Feet per Move action."
+  },
+  {
+   "id": "step",
+   "label": "Step (ft)",
+   "type": "number",
+   "default": 10,
+   "group": "movement",
+   "note": "Free feet of movement with every action."
+  },
+  {
+   "id": "maxMana",
+   "label": "Max Mana",
+   "type": "number",
+   "default": 0,
+   "group": "magic",
+   "note": "Extra mana on top of your Int score."
+  }
+ ],
+ "tracks": [
+  {
+   "id": "hp",
+   "label": "Health",
+   "kind": "slots",
+   "slots": 10,
+   "labels": [
+    "10%",
+    "20%",
+    "30%",
+    "40%",
+    "50%",
+    "60%",
+    "70%",
+    "80%",
+    "90%",
+    "100%"
+   ],
+   "default": 10,
+   "color": "#ff3355",
+   "slotValue": "mod.con",
+   "note": "10 slots, each worth your Con mod. Damage after DR removes whole slots; anything less than a slot is shrugged off."
+  },
+  {
+   "id": "mana",
+   "label": "Mana",
+   "kind": "pool",
+   "maxFormula": "stat.int + field.maxMana",
+   "default": 5,
+   "color": "#33aaff",
+   "note": "Mana = Int score (+ Max Mana). Spells cost mana."
+  }
+ ],
+ "skills": {
+  "columns": [
+   "rank",
+   "stat",
+   "checkType",
+   "notes",
+   "used"
+  ],
+  "columnLabels": {
+   "rank": "Rank",
+   "stat": "Stat & Mod",
+   "checkType": "Check Type",
+   "notes": "Notes & Upgrades",
+   "used": "Used"
+  },
+  "rankMin": 1,
+  "rankMax": 12,
+  "checkTypes": [
+   "Standard",
+   "Opposed",
+   "Passive",
+   "Evade"
+  ],
+  "check": {
+   "roll": "d20",
+   "formula": "skill.rank + mod.{stat} + buff.check",
+   "note": "d20 + Rank + Stat mod."
+  },
+  "usedTracking": true,
+  "rankUp": {
+   "roll": "d20",
+   "rule": "gt",
+   "target": "rank",
+   "amount": 1,
+   "sessionMaxRank": 4,
+   "note": "At the end of an evening roll a d20 for every skill you marked as used. Beat its rank and it goes up by 1."
+  },
+  "untrained": {
+   "adv": "dis",
+   "formula": "mod.{stat} + buff.check",
+   "noCheckTypes": [
+    "Passive"
+   ],
+   "learn": true,
+   "learnMaxFloor": 2,
+   "note": "No rank? Roll with Disadvantage and your Stat mod only. On the first two levels you may learn one skill you tried untrained at the end of the evening (Rank 1)."
+  },
+  "note": "Skills go from Rank 1 to 12.",
+  "hideTags": [
+   "legacy"
+  ]
+ },
+ "combat": {
+  "initiative": false,
+  "phases": [],
+  "flow": "reaction",
+  "roundSeconds": 10,
+  "mobBase": 10,
+  "floorScaled": true,
+  "mobSlotValue": 2,
+  "degreeScale": "seven",
+  "crit": "dice",
+  "dyingRounds": "mod.con",
+  "injuries": {
+   "minor": "minor_injury",
+   "major": "major_injury",
+   "minorLong": "long_minor_injury",
+   "majorLong": "long_major_injury",
+   "minorDescriptions": [
+    "A badly bruised thumb makes gripping awkward.",
+    "A wrenched shoulder protests every reach.",
+    "A twisted ankle turns every step into a limp.",
+    "A split lip makes talking and smiling sting.",
+    "Bruised ribs make deep breaths uncomfortable.",
+    "A smarting cut across the knuckles keeps reopening."
+   ],
+   "majorDescriptions": [
+    "A broken lower leg makes putting weight on it painful.",
+    "A fractured forearm needs support against the chest.",
+    "A dislocated shoulder leaves the arm hanging uselessly.",
+    "A cracked rib makes each breath a sharp reminder.",
+    "A knee injury makes the leg buckle unexpectedly.",
+    "A heavy blow to the head leaves vision swimming."
+   ]
+  },
+  "healSpell": {
+   "mana": 2,
+   "slots": 2,
+   "track": "mana"
+  },
+  "advantage": true,
+  "sizeGap": 4,
+  "crawlerSize": 4,
+  "drMin": 0,
+  "starterAttack": {
+   "name": "Brawling",
+   "skill": "brawling",
+   "rank": 3,
+   "stat": "str",
+   "dice": "1d4"
+  },
+  "note": "Reaction rounds, no initiative: mobs choose, crawlers react, hits land, crawlers strike, clean up. Every crawler has two actions per round. Mob numbers = 10 + modifier + level unless the stat block says otherwise."
+ },
+ "races": [],
+ "classes": [],
+ "backgrounds": [],
+ "content": {
+  "skills": "skills.json",
+  "spells": "spells.json",
+  "buffs": "buffs.json"
+ },
+ "levels": {
+  "boss": {
+   "Mini Boss": 1,
+   "Area Boss": 2,
+   "Level Boss": 3
+  },
+  "crawlerKill": {
+   "die": 6,
+   "min": 1,
+   "max": 12
+  },
+  "note": "Suggested to the GM at the end of a fight, never automatic."
+ },
+ "checks": {
+  "visionSkills": [
+   "perception",
+   "investigation",
+   "tracking",
+   "trap_handling",
+   "lockpicking",
+   "scavenging",
+   "navigation"
+  ],
+  "note": "Dim light: Disadvantage on checks that need your eyes."
+ },
+ "hazards": {
+  "fall": {
+   "perFeet": 10,
+   "die": 6,
+   "maxDice": 15,
+   "dtype": "bludgeoning",
+   "prone": "take_down"
+  },
+  "starve": {
+   "slots": 2,
+   "fatigue": "fatigued",
+   "skill": "survival"
+  },
+  "note": "Falling: 1d6 per 10 ft (max 15d6) and you land prone. A day without water or food: -2 Health slots and a stack of Fatigued."
+ },
+ "rests": {
+  "calm": {
+   "hours": 1,
+   "restore": {
+    "hp": 1,
+    "mana": 3
+   }
+  },
+  "short": {
+   "hours": 2,
+   "restore": {
+    "hp": 4,
+    "mana": {
+     "maxFraction": 0.5
+    }
+   },
+   "removeBuffs": [
+    "minor_injury"
+   ]
+  },
+  "long": {
+   "hours": 8,
+   "restore": {
+    "hp": "full",
+    "mana": "full"
+   },
+   "removeBuffs": [
+    "fatigued",
+    "minor_injury",
+    "major_injury",
+    "long_minor_injury"
+   ]
+  }
+ },
+ "loot": {
+  "corpseGold": {
+   "2": 6
+  }
+ },
+ "chaseMoveHalvingBuff": "fatigued",
+ "glossary": [
+  {
+   "term": "Rank",
+   "en": "How good you are at a skill, 1 to 12. Added to the d20."
+  },
+  {
+   "term": "Mod",
+   "en": "The bonus a stat gives: 1–3 is +1, 4–6 is +2 and so on."
+  },
+  {
+   "term": "Evade",
+   "en": "Your dodge: d20 + Dex mod against the attack roll.",
+   "stat": "dex"
+  },
+  {
+   "term": "DR",
+   "en": "Damage Resistance. Taken off every hit before you lose slots."
+  },
+  {
+   "term": "Health slot",
+   "en": "Your health is 10 slots. Each is worth your Con mod in damage.",
+   "stat": "con"
+  },
+  {
+   "term": "Mana",
+   "en": "Fuel for spells. Equal to your Int score.",
+   "stat": "int"
+  },
+  {
+   "term": "Advantage",
+   "en": "Roll two d20 and keep the higher. Disadvantage: keep the lower."
+  },
+  {
+   "term": "Near miss",
+   "en": "Missed by 1 or 2. A friend can still step in and help."
+  },
+  {
+   "term": "Crit",
+   "en": "A natural 20: the best possible outcome, and the dice of damage double."
+  },
+  {
+   "term": "Natural 1",
+   "en": "The die shows 1. Something goes wrong, whatever your bonus."
+  },
+  {
+   "term": "Step",
+   "en": "Free movement that comes with any action."
+  },
+  {
+   "term": "System Favor",
+   "en": "Spend it to reroll a d20 (not a natural 1) or take an extra non-attack action."
+  },
+  {
+   "term": "STR",
+   "en": "Strength: hitting, lifting, climbing.",
+   "stat": "str"
+  },
+  {
+   "term": "DEX",
+   "en": "Dexterity: dodging, sneaking, aiming.",
+   "stat": "dex"
+  },
+  {
+   "term": "CHA",
+   "en": "Charisma: talking, lying, performing.",
+   "stat": "cha"
+  }
+ ],
+ "creation": {
+  "note": "Starter rules: three life stages, one weapon, a few things from your pockets.",
+  "statMethods": {
+   "array": [
+    3,
+    3,
+    4,
+    5,
+    6
+   ],
+   "roll": {
+    "dice": "d6",
+    "reroll": [
+     1,
+     2
+    ]
+   },
+   "min": 1,
+   "max": 6
+  },
+  "statPart": "unenhanced",
+  "mirrorParts": [
+   "enhanced"
+  ],
+  "noDouble": true,
+  "customBackground": true,
+  "backgrounds": [
+   {
+    "id": "growing_up",
+    "label": "Growing up",
+    "pick": 2,
+    "rank": 1,
+    "options": [
+     {
+      "name": "Feral Child",
+      "skills": [
+       "climbing",
+       "stealth",
+       "survival"
+      ]
+     },
+     {
+      "name": "Drama Kid",
+      "skills": [
+       "performance",
+       "deception",
+       "charm"
+      ]
+     },
+     {
+      "name": "Fixer Kid",
+      "skills": [
+       "repair",
+       "jury_rigging",
+       "crafting"
+      ]
+     },
+     {
+      "name": "Sporty Kid",
+      "skills": [
+       "running",
+       "jumping",
+       "athletics"
+      ]
+     },
+     {
+      "name": "Nosy Kid",
+      "skills": [
+       "investigation",
+       "perception",
+       "read_people"
+      ]
+     },
+     {
+      "name": "Scrapper",
+      "skills": [
+       "brawling",
+       "endurance",
+       "intimidation"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "work",
+    "label": "What you did for money",
+    "pick": 2,
+    "rank": 1,
+    "options": [
+     {
+      "name": "Delivery Rider",
+      "skills": [
+       "running",
+       "navigation",
+       "endurance"
+      ]
+     },
+     {
+      "name": "Bartender",
+      "skills": [
+       "read_people",
+       "carousing",
+       "charm"
+      ]
+     },
+     {
+      "name": "Nurse",
+      "skills": [
+       "first_aid",
+       "endurance",
+       "persuasion"
+      ]
+     },
+     {
+      "name": "Mechanic",
+      "skills": [
+       "repair",
+       "jury_rigging",
+       "forced_entry"
+      ]
+     },
+     {
+      "name": "Salesperson",
+      "skills": [
+       "persuasion",
+       "bartering",
+       "deception"
+      ]
+     },
+     {
+      "name": "Security Guard",
+      "skills": [
+       "intimidation",
+       "perception",
+       "brawling"
+      ]
+     },
+     {
+      "name": "Line Cook",
+      "skills": [
+       "cooking",
+       "blades",
+       "endurance"
+      ]
+     },
+     {
+      "name": "Locksmith",
+      "skills": [
+       "lockpicking",
+       "sleight_of_hand",
+       "trap_handling"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "free_time",
+    "label": "What you did for fun",
+    "pick": 2,
+    "rank": 1,
+    "options": [
+     {
+      "name": "Escape Rooms",
+      "skills": [
+       "investigation",
+       "lockpicking",
+       "trap_handling"
+      ]
+     },
+     {
+      "name": "Parkour",
+      "skills": [
+       "acrobatics",
+       "jumping",
+       "climbing"
+      ]
+     },
+     {
+      "name": "Karaoke",
+      "skills": [
+       "performance",
+       "carousing",
+       "charm"
+      ]
+     },
+     {
+      "name": "Camping",
+      "skills": [
+       "survival",
+       "tracking",
+       "navigation"
+      ]
+     },
+     {
+      "name": "Darts League",
+      "skills": [
+       "thrown_weapons",
+       "carousing",
+       "read_people"
+      ]
+     },
+     {
+      "name": "Online Games",
+      "skills": [
+       "concentration",
+       "investigation",
+       "scavenging"
+      ]
+     }
+    ]
+   }
+  ],
+  "combat": {
+   "fixed": {
+    "name": "Brawling",
+    "skill": "brawling",
+    "rank": 3,
+    "stat": "str",
+    "dice": "1d4",
+    "damageStat": "str"
+   },
+   "rank": 3,
+   "weapons": [
+    {
+     "name": "Baseball Bat",
+     "group": "Bashing",
+     "skill": "bludgeons",
+     "stat": "str",
+     "dice": "1d6",
+     "damageStat": "str",
+     "damageType": "Bludgeoning",
+     "note": ""
+    },
+    {
+     "name": "Frying Pan",
+     "group": "Bashing",
+     "skill": "bludgeons",
+     "stat": "str",
+     "dice": "1d4",
+     "damageStat": "str",
+     "damageType": "Bludgeoning",
+     "note": ""
+    },
+    {
+     "name": "Kitchen Knife",
+     "group": "Edged",
+     "skill": "blades",
+     "stat": "dex",
+     "dice": "1d4",
+     "damageStat": "str",
+     "damageType": "Piercing",
+     "note": ""
+    },
+    {
+     "name": "Machete",
+     "group": "Edged",
+     "skill": "blades",
+     "stat": "str",
+     "dice": "1d6",
+     "damageStat": "str",
+     "damageType": "Slashing",
+     "note": ""
+    },
+    {
+     "name": "Fire Axe",
+     "group": "Heavy",
+     "skill": "heavy_weapons",
+     "stat": "str",
+     "dice": "1d10",
+     "damageStat": "str",
+     "damageType": "Slashing",
+     "note": "two hands"
+    },
+    {
+     "name": "Sledgehammer",
+     "group": "Heavy",
+     "skill": "heavy_weapons",
+     "stat": "str",
+     "dice": "1d10",
+     "damageStat": "str",
+     "damageType": "Bludgeoning",
+     "note": "two hands"
+    },
+    {
+     "name": "Slingshot",
+     "group": "Ranged",
+     "skill": "ranged_weapons",
+     "stat": "dex",
+     "dice": "1d4",
+     "damageStat": "str",
+     "damageType": "Bludgeoning",
+     "note": ""
+    },
+    {
+     "name": "Hunting Bow",
+     "group": "Ranged",
+     "skill": "ranged_weapons",
+     "stat": "dex",
+     "dice": "1d6",
+     "damageStat": "str",
+     "damageType": "Piercing",
+     "note": "two hands"
+    },
+    {
+     "name": "Throwing Knives",
+     "group": "Thrown",
+     "skill": "thrown_weapons",
+     "stat": "dex",
+     "dice": "1d4",
+     "damageStat": "str",
+     "damageType": "Piercing",
+     "note": ""
+    },
+    {
+     "name": "Bricks",
+     "group": "Thrown",
+     "skill": "thrown_weapons",
+     "stat": "str",
+     "dice": "1d6",
+     "damageStat": "str",
+     "damageType": "Bludgeoning",
+     "note": ""
+    }
+   ]
+  },
+  "stuff": [
+   {
+    "id": "weapon",
+    "label": "Weapon",
+    "hint": "The weapon of your combat skill (nothing if you fight with your fists).",
+    "auto": "weapon"
+   },
+   {
+    "id": "item",
+    "label": "One useful thing",
+    "hint": "A flashlight, a lighter, a crowbar, a phone at 3 %…",
+    "catalog": true
+   },
+   {
+    "id": "weird",
+    "label": "Something weird",
+    "hint": "Something odd you happened to have in your pockets. Get creative.",
+    "custom": true
+   }
+  ],
+  "derived": [
+   {
+    "label": "Evade",
+    "text": "d20 + your Dex mod. Roll it when something attacks you."
+   },
+   {
+    "label": "Health",
+    "text": "10 slots, each worth your Con mod. Hits take whole slots off."
+   },
+   {
+    "label": "Mana",
+    "text": "Equal to your Int."
+   },
+   {
+    "label": "Move and Step",
+    "text": "Move 20 ft per Move action, plus a free 10 ft Step with any action."
+   },
+   {
+    "label": "System Favor",
+    "text": "You start with 1. Spend it for a reroll or an extra action."
+   }
+  ],
+  "basicActions": [
+   {
+    "name": "Attack",
+    "text": "d20 + attack skill Rank + Stat mod against the target's Evade."
+   },
+   {
+    "name": "Move",
+    "text": "20 ft, plus the free 10 ft Step."
+   },
+   {
+    "name": "Evade (interrupt)",
+    "text": "When attacked: d20 + Dex mod. Beat the attack and it misses."
+   },
+   {
+    "name": "Step in (interrupt)",
+    "text": "Take the hit for a friend next to you, or knock it aside."
+   },
+   {
+    "name": "Use an item",
+    "text": "Anything in your Hotlist is in your hand with one action."
+   },
+   {
+    "name": "Try a skill you do not have",
+    "text": "Roll with Disadvantage and your Stat mod only."
+   }
+  ],
+  "help": {
+   "background": "Who you were before. Each stage of life gives you two skills: pick a description, then two of its three skills. You can also write your own.",
+   "weapon": "Everyone has Brawling. Your weapon adds another Rank 3 attack.",
+   "stats": "Five stats. Put 3, 3, 4, 5 and 6 where you like, or roll a d6 for each and reroll 1s and 2s. The modifier is worked out for you.",
+   "stuff": "You arrived with what was on you. Your GM approves it before it lands in your inventory.",
+   "story": "Optional: a fear, a loose end, a regret. Saved as you type.",
+   "inventory": "Keep whatever you can lift (Str × 12 lb)."
+  }
+ }
+}

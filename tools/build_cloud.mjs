@@ -110,6 +110,8 @@ export function build(packDir, outDir, { name = 'the-system', rooms = false, log
   for (const sub of ['images', 'audio']) {
     packCount += copyTree(path.join(pack.dir, sub), path.join(assets, 'pack', sub), (f) => MEDIA.test(f) && !f.includes(`${path.sep}raw${path.sep}`));
   }
+  // Ready adventures (campaigns/index.json + campaign files) for one-click "Load" on the GM desk.
+  if (fs.existsSync(path.join(pack.dir, 'campaigns'))) packCount += copyTree(path.join(pack.dir, 'campaigns'), path.join(assets, 'pack', 'campaigns'), (f) => /\.json$/i.test(f));
   // Cheat sheets (pack.json "cheats"): printable pages + their pictures / styles.
   if (fs.existsSync(path.join(pack.dir, 'docs'))) packCount += copyTree(path.join(pack.dir, 'docs'), path.join(assets, 'pack', 'docs'), (f) => /\.(html|pdf|css|webp|png|svg)$/i.test(f));
 

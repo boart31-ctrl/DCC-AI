@@ -1,0 +1,851 @@
+[
+ {
+  "id": "first_contact",
+  "title": "First Contact",
+  "desc": "You hit something. With your whole body, technically, since you tripped first, but the System counts it. On the planet Ghoral, first contact is followed by a ceremony where both parties swap a toe. Be grateful we're not on Ghoral.",
+  "reward": "Reward: A Dented Tin Crate. Please do not swap toes with it.",
+  "group": "combat",
+  "box": "bronze",
+  "trigger": {
+   "on": "roll",
+   "what": "attack",
+   "hit": true,
+   "auto": true
+  }
+ },
+ {
+  "id": "overkill",
+  "title": "Was That Necessary?",
+  "desc": "You kept hitting that thing for a full minute after it died. It has now filed for a second death. Our compliance officer had to lie down. Honestly? Disturbing, unhinged, beautiful work.",
+  "reward": "Reward: +200 viewers and a mandatory wellness check you will not be attending.",
+  "group": "combat"
+ },
+ {
+  "id": "one_punch",
+  "title": "One and Done",
+  "desc": "You killed an enemy in a single blow. It didn't even have time to regret its life choices. You'll have plenty of time to regret yours. Statistically, about four more floors.",
+  "reward": "Reward: A Dented Tin Crate. It's mostly packing peanuts.",
+  "group": "combat",
+  "box": "bronze"
+ },
+ {
+  "id": "combo_breaker",
+  "title": "Rude Interruption",
+  "desc": "You stopped an enemy mid-swing. It had been winding up that attack since breakfast. It was going to be its big moment. You took that from it. You monster. We love it.",
+  "reward": "Reward: The enemy's eternal resentment. Non-transferable.",
+  "group": "combat"
+ },
+ {
+  "id": "multikill",
+  "title": "Bulk Discount",
+  "desc": "Three kills in one round. Some species call that a massacre. Others call it a Tuesday. You call it a personal best, which is adorable, because the last crawler who held this record was eaten by a door.",
+  "reward": "Reward: A Slightly Less Dented Crate. Congratulations, you've moved up exactly one dent.",
+  "group": "combat",
+  "box": "silver",
+  "trigger": {
+   "on": "kill",
+   "inRound": 3
+  }
+ },
+ {
+  "id": "improvised",
+  "title": "Arts and Crafts",
+  "desc": "You killed something with an object that is not, by any legal definition, a weapon. Per subsection 9 of the Crawler Conduct Addendum, any object used to kill becomes a registered weapon. Your spoon now has a file. Your spoon has a lawyer.",
+  "reward": "Reward: Your improvised weapon gets an official name. You don't get to choose it.",
+  "group": "combat"
+ },
+ {
+  "id": "flank_master",
+  "title": "Flank You Very Much",
+  "desc": "You attacked an enemy from behind. Cowardly? Yes. Effective? Also yes. Where I come from, we call that \"strategy\" and give it a medal. Here, you get this notification. Same thing, really.",
+  "reward": "Reward: None. The satisfaction of a stab in the back is its own reward. Ask any middle manager.",
+  "group": "combat"
+ },
+ {
+  "id": "boss_down",
+  "title": "Big Game Hunter",
+  "desc": "You killed a floor boss. A real one, with a health bar and a backstory and a mother. Somewhere on this floor, a very large mother just felt a disturbance. Anyway, the sponsors are calling. Smile, you magnificent idiot.",
+  "reward": "Reward: A Gilded Crate (Gold-Adjacent). The gold is paint. The paint has lead in it. Don't lick it.",
+  "group": "combat",
+  "voice": "achievement_boss_down",
+  "box": "gold",
+  "trigger": {
+   "on": "mark",
+   "mark": "star"
+  }
+ },
+ {
+  "id": "last_hit",
+  "title": "Kill Thief",
+  "desc": "Your teammate did ninety percent of the work. You did the last ten percent and took a hundred percent of the credit. That isn't teamwork, crawler. That's management. And frankly, it's the most relatable thing I've seen all season.",
+  "reward": "Reward: Your teammate's glory, and their quiet, lifelong hatred.",
+  "group": "combat"
+ },
+ {
+  "id": "strategic_sprint",
+  "title": "Strategic Sprint",
+  "desc": "You ran away so fast our motion-tracking cameras lost you for nine seconds. Nine seconds of an empty hallway and one distant, fading scream. It tested better with audiences than the rest of the episode.",
+  "reward": "Reward: +1 to running away. You didn't need it, but here it is.",
+  "group": "cowardice"
+ },
+ {
+  "id": "behind_you",
+  "title": "Human Shield Enthusiast",
+  "desc": "You hid behind an ally during combat. They took the hit. They know it was you. They have a long memory, a short temper, and they sleep three feet away from you. Sweet dreams.",
+  "reward": "Reward: Survival. For now. Check your bedroll before you lie down.",
+  "group": "cowardice"
+ },
+ {
+  "id": "played_dead",
+  "title": "Method Actor",
+  "desc": "You played dead, and the monster bought it. That's honestly incredible. I've seen crawlers act worse while actually dead. The judges were moved. The monster was moved. Everyone was moved except you, which was the whole point.",
+  "reward": "Reward: A nomination for Best Corpse. Winners are announced posthumously.",
+  "group": "cowardice"
+ },
+ {
+  "id": "door_closer",
+  "title": "Door Policy",
+  "desc": "You shut a door on your teammate to save yourself. They were screaming your name. You held the handle. The audience gasped, then cheered, then started a petition to make you a villain. You're trending. Congratulations, you absolute piece of shit.",
+  "reward": "Reward: +400 viewers. Your teammate's opinion of you has been deleted.",
+  "group": "cowardice"
+ },
+ {
+  "id": "zero_fights",
+  "title": "Conscientious Objector",
+  "desc": "You went an entire fight without attacking once. Not a swing, not a kick, not one harsh word. On the planet Mellow, they'd make you supreme ruler for this. Down here you're dead weight with a nice personality. I assume. I haven't checked.",
+  "reward": "Reward: A Dented Tin Crate. It doesn't fight either. You'll get along.",
+  "group": "cowardice",
+  "box": "bronze"
+ },
+ {
+  "id": "scream_first",
+  "title": "Early Warning System",
+  "desc": "You screamed before anything happened. Nothing had attacked. Nothing was even there. And then, because you screamed, something was. That's cause and effect, crawler. You invented a monster with your lungs.",
+  "reward": "Reward: The monster you summoned. It's already behind you.",
+  "group": "cowardice"
+ },
+ {
+  "id": "scouted_from_back",
+  "title": "Rear Admiral",
+  "desc": "You volunteered to guard the back. Every time. In every hallway. Your party thinks you're a brilliant tactician. The audience knows you're scared. I know you're scared. Your mother, watching from the waiting room, knows you're scared.",
+  "reward": "Reward: The position is now permanent. Congratulations on the promotion.",
+  "group": "cowardice"
+ },
+ {
+  "id": "ran_from_rat",
+  "title": "Rat Race",
+  "desc": "You fled from the smallest, weakest creature on this floor. It was roughly the size of a shoe. It had no teeth. It had ambition. You saw that ambition in its little eyes, and you blinked first.",
+  "reward": "Reward: The rat has been promoted to miniboss. Thanks a lot.",
+  "group": "cowardice"
+ },
+ {
+  "id": "hid_in_crate",
+  "title": "Thinking Inside the Box",
+  "desc": "You hid in a crate during combat. The fight lasted four minutes. You stayed in there for twenty. When you finally climbed out, a shopkeeper was trying to sell the crate. To you. With you still inside it.",
+  "reward": "Reward: The crate. You've been living in it anyway.",
+  "group": "cowardice"
+ },
+ {
+  "id": "smooth_talker",
+  "title": "Smooth Talker",
+  "desc": "You talked an enemy out of fighting. With words, in a row. The audience booed for six straight minutes. They paid for blood tonight. Somebody's getting a refund, and it's coming out of your viewer count.",
+  "reward": "Reward: -100 viewers. Peace is terrible for ratings.",
+  "group": "social"
+ },
+ {
+  "id": "made_a_friend",
+  "title": "Unlikely Friendship",
+  "desc": "You befriended something that was actively trying to eat you twenty minutes ago. It's still trying, just more gently, and with eye contact. That's how most friendships work, honestly. Cherish this.",
+  "reward": "Reward: A friend. Keep your fingers where it can see them.",
+  "group": "social"
+ },
+ {
+  "id": "bad_deal",
+  "title": "Terrible Trader",
+  "desc": "You traded a perfectly good item for a much worse one, then shook hands on it, and smiled. The shopkeeper has already told forty people. He plans to tell the story at your funeral. Statistically, he'll be attending soon.",
+  "reward": "Reward: None. You already gave it away.",
+  "group": "social"
+ },
+ {
+  "id": "insulted_boss",
+  "title": "Mouthy",
+  "desc": "You insulted a boss directly to its face. It had eight faces. You picked the one with the most teeth. That takes real courage or real stupidity, and from up here those look exactly the same.",
+  "reward": "Reward: The boss remembers you now. Personally.",
+  "group": "social"
+ },
+ {
+  "id": "crowd_favorite",
+  "title": "Crowd Favorite",
+  "desc": "The audience has voted you their favorite crawler this week. This is a great honor, a heavy burden and, historically, a death sentence. The last six favorites all died within one episode. Viewers love a tragic arc. Act surprised.",
+  "reward": "Reward: A sponsor will contact you shortly. Do not read the contract. You wouldn't understand it anyway.",
+  "group": "social"
+ },
+ {
+  "id": "fan_mail",
+  "title": "Fan Mail",
+  "desc": "A viewer sent you a gift. They watch you every night. They know what you mumble in your sleep. They've written you nine songs. They're fine. Everything is fine.",
+  "reward": "Reward: One item from a viewer. Do NOT open the second package.",
+  "group": "social"
+ },
+ {
+  "id": "diplomatic_incident",
+  "title": "Diplomatic Incident",
+  "desc": "You tried to stop a fight and somehow started three new ones. Two are between creatures who weren't even in the room. One of them is technically a war. Our Department of Interspecies Relations has been on the phone for an hour. They hate you.",
+  "reward": "Reward: None. You've caused enough.",
+  "group": "social"
+ },
+ {
+  "id": "group_hug",
+  "title": "Disgusting Teamwork",
+  "desc": "Every member of your party healed each other in the same round. Selflessly. Lovingly. Ratings dropped eighteen percent. Nobody tunes in to watch people be nice. Do it again and I'm releasing the geese.",
+  "reward": "Reward: Everyone heals 1 HP. Out of spite.",
+  "group": "social"
+ },
+ {
+  "id": "touched_it",
+  "title": "You Touched It",
+  "desc": "It glowed, it hummed, it had a skull on it. There was a SIGN. And you walked right up and touched it with your bare hand, like a raccoon. The curse is the least of your problems, crawler. The problem is you.",
+  "reward": "Reward: A curse. Your GM will tell you which one. Your GM is smiling.",
+  "group": "stupidity"
+ },
+ {
+  "id": "licked_it",
+  "title": "Taste Tester",
+  "desc": "You licked something in the dungeon. I'm not going to tell you what it was. Some things are better left unknown, and frankly, I want to watch your face when the GM tells you.",
+  "reward": "Reward: +1 CON. It was a vitamin. Probably.",
+  "group": "stupidity",
+  "voice": "achievement_licked_it"
+ },
+ {
+  "id": "pressed_button",
+  "title": "Big Red Button",
+  "desc": "There was a big red button. It wasn't labeled. It wasn't connected to anything. It did nothing. You pressed it anyway, and somehow that's why the ceiling is lower now. It's always lower.",
+  "reward": "Reward: A Dented Tin Crate. It has a button on it. Don't.",
+  "group": "stupidity",
+  "box": "bronze"
+ },
+ {
+  "id": "self_hit",
+  "title": "Self-Own",
+  "desc": "You attacked yourself. Not on purpose, which somehow makes it worse. On the planet Dross, hitting yourself in combat is an advanced martial art, and you'd be a grandmaster. Here, you're a blooper.",
+  "reward": "Reward: Your own blood. Already applied.",
+  "group": "stupidity"
+ },
+ {
+  "id": "trap_twice",
+  "title": "Same Trap Twice",
+  "desc": "You triggered the same trap twice. Same room. Same tile. Same scream, even, in the same key. The trap is emotionally invested in you now. It thinks you two have something special. Don't break its heart.",
+  "reward": "Reward: The trap has been renamed in your honor. It's a very insulting name.",
+  "group": "stupidity"
+ },
+ {
+  "id": "read_aloud",
+  "title": "Reading Is Fundamental",
+  "desc": "You read the inscription out loud. The ancient inscription. In the dead language. In the sealed tomb. Slowly, with feeling, and you pronounced it perfectly. That's the problem. Nobody had pronounced it right in nine thousand years.",
+  "reward": "Reward: Something is awake now. It says thanks.",
+  "group": "stupidity"
+ },
+ {
+  "id": "ate_mystery",
+  "title": "Adventurous Palate",
+  "desc": "You ate something off the floor. It was not food. At one point it was food, and at another point it was a monster, and next week it was going to be a mushroom colony. You skipped a step.",
+  "reward": "Reward: +2 HP and a new friend living in your stomach.",
+  "group": "stupidity"
+ },
+ {
+  "id": "opened_mimic",
+  "title": "Hungry Box",
+  "desc": "You opened a chest. The chest opened you. Specifically your arm, up to the elbow. Teeth were involved. Nobody in the audience was surprised. Everybody in the audience bet against you. Thank you for your contribution to the economy.",
+  "reward": "Reward: Whatever was in the chest. Including some of the chest.",
+  "group": "stupidity"
+ },
+ {
+  "id": "nat1_streak",
+  "title": "Rock Bottom",
+  "desc": "Two natural ones in a row. The odds are one in four hundred. Our statisticians have called it \"beautiful.\" Our gambling division made more tonight than in the entire last quarter. On behalf of the house: thank you, you unlucky fuck.",
+  "reward": "Reward: Your next roll counts as a 10, no matter what. We pity you.",
+  "group": "stupidity",
+  "trigger": {
+   "on": "roll",
+   "nat": 1,
+   "streak": 2
+  }
+ },
+ {
+  "id": "first_box",
+  "title": "Unboxing Video",
+  "desc": "You opened your first loot crate. Your face did a little thing. The audience loved the little thing. We replayed the little thing nine times. You'll never see the little thing, but it's ours now. Forever.",
+  "reward": "Reward: Exactly what was in the crate. Nothing more. Don't push it.",
+  "group": "loot",
+  "trigger": {
+   "on": "loot",
+   "auto": true
+  }
+ },
+ {
+  "id": "hoarder",
+  "title": "Hoarder",
+  "desc": "You are carrying fifteen items. Seven are broken. Four are food, and two of those are now alive. One is a rock. You know which rock. You won't let it go. Neither will we.",
+  "reward": "Reward: +2 carrying capacity. Enabling is a form of love.",
+  "group": "loot"
+ },
+ {
+  "id": "junk_only",
+  "title": "Collector of Garbage",
+  "desc": "A whole crate run, and nothing but commons. Spoons, bread, a sock. The loot system is truly random, I am legally required to say. I am also legally required not to say that I was bored. So I won't.",
+  "reward": "Reward: A Slightly Less Dented Crate. Guaranteed not to contain a sock. Probably.",
+  "group": "loot",
+  "box": "silver"
+ },
+ {
+  "id": "legendary_pull",
+  "title": "Jackpot",
+  "desc": "You pulled a legendary item. The odds were roughly the same as getting hit by a meteor while getting hit by another meteor. Our accounting department is sobbing in a stairwell. I'm happy for you. I'm not. But I'm required to be.",
+  "reward": "Reward: A legendary item, and a target on your back from every viewer who bet against you.",
+  "group": "loot",
+  "voice": "achievement_legendary_pull",
+  "trigger": {
+   "on": "loot",
+   "rarity": "legendary"
+  }
+ },
+ {
+  "id": "sold_good_stuff",
+  "title": "Buyer's Remorse",
+  "desc": "You sold an item for nine coins. It was worth nine thousand. The shopkeeper waited until you left, then did a little dance. We have it on camera. It will be shown at the season finale. Twice.",
+  "reward": "Reward: Nine coins. Spend them wisely. You won't.",
+  "group": "loot"
+ },
+ {
+  "id": "looted_ally",
+  "title": "Looting the Living",
+  "desc": "Your teammate was down, bleeding, gasping for air, and you went through their pockets. They were still conscious. They watched you do it. They'll remember. You know what I'll remember? The ratings. The ratings were great.",
+  "reward": "Reward: Whatever was in their pockets, plus their trust issues, permanently.",
+  "group": "loot"
+ },
+ {
+  "id": "sponsor_box",
+  "title": "Sponsored Content",
+  "desc": "A sponsor has sent you a gift. By accepting it, you agree to mention the sponsor once per episode, smile while being stabbed, and never die in an unflattering position. Failure to comply voids your warranty. You have a warranty. Surprise.",
+  "reward": "Reward: An Unsolicited Sponsor Parcel. Read the fine print. All of it.",
+  "group": "loot",
+  "box": "sponsor",
+  "trigger": {
+   "on": "sponsor",
+   "auto": true
+  }
+ },
+ {
+  "id": "broke",
+  "title": "Flat Broke",
+  "desc": "You spent every coin you owned in one shop. On what? A hat, two potions and a painting of a horse. It isn't even a good horse. It has three legs. But you love it, and that's what matters. No, it isn't.",
+  "reward": "Reward: The horse painting gains +1 sentimental value.",
+  "group": "loot"
+ },
+ {
+  "id": "one_hp",
+  "title": "Hanging by a Thread",
+  "desc": "You have one hit point left. One. Viewers are on the edges of their seats, or whatever they have instead of seats. Your heart rate just set an all-time record. Our medical team is on alert, and they've placed bets.",
+  "reward": "Reward: +1 HP. That doubles your life. Literally.",
+  "group": "death-adjacent"
+ },
+ {
+  "id": "near_death_twice",
+  "title": "Frequent Flyer",
+  "desc": "You nearly died twice in one fight. Death has you on speed dial. Death is getting annoyed. Death has started leaving voicemails. You should call back before it comes over in person.",
+  "reward": "Reward: Death's business card. It's blank, except for your name.",
+  "group": "death-adjacent",
+  "trigger": {
+   "on": "down",
+   "count": 2
+  }
+ },
+ {
+  "id": "saved_by_ally",
+  "title": "Pulled Back In",
+  "desc": "Your ally dragged you back from the brink. You owe them your life. Literally. Legal drew up the paperwork. They now hold a forty percent stake in your soul. The left half. Don't ask how that works.",
+  "reward": "Reward: Your ally gets one favor from you. You cannot refuse it.",
+  "group": "death-adjacent",
+  "trigger": {
+   "on": "saved"
+  }
+ },
+ {
+  "id": "died_first",
+  "title": "First One Out",
+  "desc": "You are the first crawler down this episode. A pioneer. A trailblazer. A cautionary tale. You'll be in the opening credits for the rest of the season. Mostly the falling part.",
+  "reward": "Reward: Your name on the memorial wall, in very small font, next to a vending machine.",
+  "group": "death-adjacent",
+  "voice": "achievement_died_first",
+  "trigger": {
+   "on": "down",
+   "partyFirst": true
+  }
+ },
+ {
+  "id": "revived",
+  "title": "Return Policy",
+  "desc": "You came back from the dead. Everyone was crying. There was a little speech. Then you sat up. Do you know how awkward that is for the speech guy? He meant those things. He can't take them back.",
+  "reward": "Reward: Your life. Gently used.",
+  "group": "death-adjacent"
+ },
+ {
+  "id": "killed_by_trap",
+  "title": "Death by Architecture",
+  "desc": "The building killed you. Not a monster. Not a boss. The floor. Some guy designed that trap ten thousand years ago, then went home and told his wife he'd done something good today. He was right.",
+  "reward": "Reward: The trap's designer receives a royalty. You receive nothing.",
+  "group": "death-adjacent"
+ },
+ {
+  "id": "tpk_dodge",
+  "title": "Last One Standing",
+  "desc": "Everyone else in your party is down. You're the only one left. Every camera is on you. Every viewer is holding their breath. I'm holding my breath, and I don't even breathe. Do. Not. Fuck. This. Up.",
+  "reward": "Reward: The undivided attention of the galaxy. Use it or lose it. Probably lose it.",
+  "group": "death-adjacent"
+ },
+ {
+  "id": "self_kill",
+  "title": "Self-Made Corpse",
+  "desc": "Your own action finished you off. Not an enemy. Not a trap. You. On the planet Vharn, that's the most honorable death possible. We are not on Vharn. Here, it's a blooper, and the blooper reel is the most-watched show in the galaxy.",
+  "reward": "Reward: A permanent starring role in the blooper reel.",
+  "group": "death-adjacent"
+ },
+ {
+  "id": "in_character",
+  "title": "Method Crawler",
+  "desc": "You stayed in character while doing something incredibly stupid, and you never broke. Not even when it started hurting. Especially not then. The committee was impressed, then concerned. The committee is now one guy, and he is crying.",
+  "reward": "Reward: +1 to your next roleplay roll. And therapy. No, just the roll.",
+  "group": "roleplay"
+ },
+ {
+  "id": "dramatic_speech",
+  "title": "Monologue",
+  "desc": "You gave a long, dramatic speech in the middle of a fight. The enemies waited politely. One of them took notes. Another clapped at the end. A third one killed your friend while you were talking. But what a speech.",
+  "reward": "Reward: Your speech is archived between \"Last Words\" and \"Famous Last Words.\"",
+  "group": "roleplay"
+ },
+ {
+  "id": "accent_commit",
+  "title": "Commitment to the Bit",
+  "desc": "You kept a silly accent for an entire session. It was not good. It drifted across four continents and two planets. But you committed, and commitment is the only virtue this show rewards. Besides cruelty. And loot.",
+  "reward": "Reward: Your accent is now canon. Forever. Sorry, everyone.",
+  "group": "roleplay"
+ },
+ {
+  "id": "named_weapon",
+  "title": "Her Name Is Destiny",
+  "desc": "You named your weapon. It does not care. It's a piece of metal. It has had nine owners before you, all of them named it, and all of them are dead. Its last name was Kevin.",
+  "reward": "Reward: Your weapon remembers its name. That's worse.",
+  "group": "roleplay"
+ },
+ {
+  "id": "backstory_drop",
+  "title": "Tragic Backstory",
+  "desc": "You revealed your tragic past at the worst possible moment: mid-combat, while someone was bleeding. Everyone stopped. Everyone listened. It was moving. It was also sixteen percent longer than broadcast rules allow.",
+  "reward": "Reward: +200 viewers. -1 friend, the bleeding one.",
+  "group": "roleplay"
+ },
+ {
+  "id": "fourth_wall",
+  "title": "Talking to the Camera",
+  "desc": "You looked straight into the camera and spoke to the audience. That's illegal on four planets and adorable on the rest. Viewers love it when crawlers acknowledge them. Viewers also love feeding crawlers to things. Keep both in mind.",
+  "reward": "Reward: +300 viewers. Someone out there now loves you, in a scary way.",
+  "group": "roleplay"
+ },
+ {
+  "id": "catchphrase",
+  "title": "Catchphrase Pending",
+  "desc": "You said the same line three times in one session. It's a catchphrase now. Marketing has already printed the shirts. You will not receive royalties. See clause twelve. See also clauses thirteen through ninety.",
+  "reward": "Reward: Merchandise of yourself. You can't afford it.",
+  "group": "roleplay"
+ },
+ {
+  "id": "monster_tears",
+  "title": "Too Soon",
+  "desc": "You mourned a dead enemy. Out loud. On camera. You said it \"probably had a family.\" It did have a family. They're watching. They're coming. Thanks for the reminder, crawler.",
+  "reward": "Reward: The enemy's family now knows your name.",
+  "group": "roleplay"
+ },
+ {
+  "id": "gm_laughed",
+  "title": "Broke the GM",
+  "desc": "You made the GM laugh out of character. This is the rarest achievement in the game. The GM is a god down here, and you made a god snort. The god will now try twice as hard to kill you, out of embarrassment.",
+  "reward": "Reward: The GM owes you one. The GM will not honor it.",
+  "group": "roleplay",
+  "voice": "achievement_gm_laughed"
+ },
+ {
+  "id": "matrix_mode",
+  "title": "Matrix Mode",
+  "desc": "You dodged so well the attack filed a complaint. Slow-motion replay is already trending.",
+  "reward": "Viewers +",
+  "group": "Combat",
+  "trigger": {
+   "on": "evade",
+   "deg": "crit"
+  }
+ },
+ {
+  "id": "hairs_breadth",
+  "title": "Hair's Breadth",
+  "desc": "Missed it by a hair. Your hair, specifically. Some of it is still on the floor.",
+  "reward": "Viewers +",
+  "group": "Combat",
+  "trigger": {
+   "on": "evade",
+   "deg": "near"
+  }
+ },
+ {
+  "id": "clutch_hit",
+  "title": "Showboat",
+  "desc": "You beat that roll by ten or more. Nobody asked you to. Everybody loved it.",
+  "reward": "Viewers +",
+  "group": "Combat",
+  "trigger": {
+   "on": "roll",
+   "what": "attack",
+   "deg": "amazing"
+  }
+ },
+ {
+  "id": "fumble_royale",
+  "title": "Fumble Royale",
+  "desc": "A natural one on an attack. Your weapon is now considering other career options.",
+  "reward": "Viewers +",
+  "group": "Combat",
+  "trigger": {
+   "on": "roll",
+   "what": "attack",
+   "nat": 1
+  }
+ },
+ {
+  "id": "untrained_genius",
+  "title": "Self-Taught",
+  "desc": "You had no idea how to do that, and you did it brilliantly. Experts are furious.",
+  "reward": "Viewers +",
+  "group": "Weird",
+  "trigger": {
+   "on": "roll",
+   "what": "untrained",
+   "deg": "amazing"
+  }
+ },
+ {
+  "id": "skull_collector",
+  "title": "Player Killer",
+  "desc": "You killed another crawler. The skull over your head is permanent. So is the judgement.",
+  "reward": "Viewers ++",
+  "group": "Combat",
+  "trigger": {
+   "on": "mark",
+   "mark": "skull"
+  }
+ },
+ {
+  "id": "gold_digger",
+  "title": "Top of the Food Chain",
+  "desc": "You killed someone from the top-ten leaderboard. The ratings department just stood up.",
+  "reward": "Silver box",
+  "group": "Combat",
+  "box": "silver",
+  "trigger": {
+   "on": "mark",
+   "mark": "goldSkull"
+  }
+ },
+ {
+  "id": "serial_survivor",
+  "title": "Not Today",
+  "desc": "Pulled back from Dying three times. Death has started sending you passive-aggressive emails.",
+  "reward": "Viewers ++",
+  "group": "Survival",
+  "trigger": {
+   "on": "saved",
+   "count": 3
+  }
+ },
+ {
+  "id": "ten_hits",
+  "title": "Getting the Hang of It",
+  "desc": "Ten hits landed. Statistically you are now a professional. Legally, still a crawler.",
+  "reward": "Bronze box",
+  "group": "Combat",
+  "box": "bronze",
+  "trigger": {
+   "on": "roll",
+   "what": "attack",
+   "hit": true,
+   "count": 10,
+   "auto": true
+  }
+ },
+ {
+  "id": "rt_training",
+  "title": "Prošel výcvikem",
+  "desc": "Zasáhl jsi velitelku z knihy dřív, než tě odepsala. Teď tě zná jménem. To není dobrá zpráva.",
+  "reward": "Viewers +",
+  "group": "Combat"
+ },
+ {
+  "id": "rt_dragon_caught",
+  "title": "Chytil draka za ocas",
+  "desc": "Dohnal jsi dračí mládě mezi regály. Kýchlo ti do obličeje a teď tě miluje. Obočí doroste.",
+  "reward": "Bronze box",
+  "group": "Weird",
+  "box": "bronze"
+ },
+ {
+  "id": "rt_riddle",
+  "title": "Pod Schody jsem uhodl",
+  "desc": "Odpověď byla „kniha“. Byla to vždycky kniha. Tisíc tváří je zklamaných, že to bylo tak snadné.",
+  "reward": "Bronze box",
+  "group": "Weird",
+  "box": "bronze"
+ },
+ {
+  "id": "sit_repeat_customer",
+  "title": "Repeat Customer",
+  "desc": "Opened a third box. The warranty department has learned to recognise your footsteps.",
+  "reward": "Audience recognition.",
+  "group": "situational",
+  "trigger": {
+   "on": "loot",
+   "count": 3
+  }
+ },
+ {
+  "id": "sit_second_opinion",
+  "title": "Second Opinion",
+  "desc": "Survived a second rescue. Your obituary has been moved back into drafts.",
+  "reward": "Audience recognition.",
+  "group": "situational",
+  "trigger": {
+   "on": "saved",
+   "count": 2
+  }
+ },
+ {
+  "id": "sit_two_for_the_till",
+  "title": "Two For The Till",
+  "desc": "Dropped two enemies in one round. Accounting would like separate receipts.",
+  "reward": "Audience recognition.",
+  "group": "situational",
+  "trigger": {
+   "on": "kill",
+   "inRound": 2
+  }
+ },
+ {
+  "id": "sit_first_to_the_floor",
+  "title": "First To The Floor",
+  "desc": "Went down before anyone else in the fight. The floor appreciates punctuality.",
+  "reward": "Audience recognition.",
+  "group": "situational",
+  "trigger": {
+   "on": "down",
+   "partyFirst": true
+  }
+ },
+ {
+  "id": "sit_corporate_pen_pal",
+  "title": "Corporate Pen Pal",
+  "desc": "A second sponsor sent a gift. Somebody out there really needs a tax deduction.",
+  "reward": "Audience recognition.",
+  "group": "situational",
+  "trigger": {
+   "on": "sponsor",
+   "count": 2
+  }
+ },
+ {
+  "id": "sit_frequent_flyer",
+  "title": "Frequent Flyer",
+  "desc": "Dodged three incoming attacks with a successful Evade. Please collect your complimentary bruise.",
+  "reward": "Audience recognition.",
+  "group": "situational",
+  "trigger": {
+   "on": "evade",
+   "deg": "success",
+   "count": 3
+  }
+ },
+ {
+  "id": "sit_close_enough_twice",
+  "title": "Close Enough Twice",
+  "desc": "Rolled a second near miss. Your collection of almosts now qualifies for shelving.",
+  "reward": "Audience recognition.",
+  "group": "situational",
+  "trigger": {
+   "on": "roll",
+   "deg": "near",
+   "count": 2
+  }
+ },
+ {
+  "id": "sit_read_the_fine_print",
+  "title": "Read The Fine Print",
+  "desc": "Opened a box with a rare item. The return label evaporated first.",
+  "reward": "Audience recognition.",
+  "group": "situational",
+  "trigger": {
+   "on": "loot",
+   "rarity": "rare"
+  }
+ },
+ {
+  "id": "sit_second_star_review",
+  "title": "Second Star Review",
+  "desc": "Earned a second boss star. Management remains concerned about staff turnover.",
+  "reward": "Audience recognition.",
+  "group": "situational",
+  "trigger": {
+   "on": "mark",
+   "mark": "star",
+   "count": 2
+  }
+ },
+ {
+  "id": "sit_paid_in_teeth",
+  "title": "Paid In Teeth",
+  "desc": "Landed a fifth hit. The dental department has requested hazard pay.",
+  "reward": "Audience recognition.",
+  "group": "situational",
+  "trigger": {
+   "on": "roll",
+   "what": "attack",
+   "hit": true,
+   "count": 5
+  }
+ },
+ {
+  "id": "sit_lucky_apprentice",
+  "title": "Lucky Apprentice",
+  "desc": "Rolled a natural twenty without training. Your instructor billed you anyway.",
+  "reward": "Audience recognition.",
+  "group": "situational",
+  "trigger": {
+   "on": "roll",
+   "what": "untrained",
+   "nat": 20
+  }
+ },
+ {
+  "id": "sit_safety_demonstration",
+  "title": "Safety Demonstration",
+  "desc": "Rolled a natural one on a check. The footage will be shown at orientation.",
+  "reward": "Audience recognition.",
+  "group": "situational",
+  "trigger": {
+   "on": "roll",
+   "what": "check",
+   "nat": 1
+  }
+ },
+ {
+  "id": "sit_door_to_door",
+  "title": "Door To Door",
+  "desc": "Carried a door into another room as cover. The hinges have filed a travel claim.",
+  "reward": "Audience recognition.",
+  "group": "situational"
+ },
+ {
+  "id": "sit_unpaid_interpreter",
+  "title": "Unpaid Interpreter",
+  "desc": "Translated two hostile grunts into a working truce. The dictionary still lists both as threats.",
+  "reward": "Audience recognition.",
+  "group": "situational"
+ },
+ {
+  "id": "sit_borrowed_thunder",
+  "title": "Borrowed Thunder",
+  "desc": "Used an enemy’s speech to distract a second enemy. Both demand writing credits.",
+  "reward": "Audience recognition.",
+  "group": "situational"
+ },
+ {
+  "id": "sit_receipt_for_the_rope",
+  "title": "Receipt For The Rope",
+  "desc": "Returned the rescue rope to its owner after the escape. Nobody expected an inventory audit today.",
+  "reward": "Audience recognition.",
+  "group": "situational"
+ },
+ {
+  "id": "sit_quiet_catering",
+  "title": "Quiet Catering",
+  "desc": "Got the party past a guard by feeding it. The guard has requested tomorrow’s menu.",
+  "reward": "Audience recognition.",
+  "group": "situational"
+ },
+ {
+  "id": "sit_chair_of_negotiations",
+  "title": "Chair Of Negotiations",
+  "desc": "Used the same chair for a meeting and a fight. Facilities would like it back in one piece.",
+  "reward": "Audience recognition.",
+  "group": "situational"
+ },
+ {
+  "id": "sit_emergency_understudy",
+  "title": "Emergency Understudy",
+  "desc": "Impersonated a missing official long enough to help the party. Your first shift starts Monday.",
+  "reward": "Audience recognition.",
+  "group": "situational"
+ },
+ {
+  "id": "sit_last_one_out",
+  "title": "Last One Out",
+  "desc": "Held the exit until the last ally made it through. The automatic door has given notice.",
+  "reward": "Audience recognition.",
+  "group": "situational"
+ },
+ {
+  "id": "ha_walk_in",
+  "title": "Walk-In Guest",
+  "desc": "You checked in without a reservation. The front desk has noted your face. The front desk has teeth.",
+  "reward": "Viewers +",
+  "group": "Social"
+ },
+ {
+  "id": "ha_on_the_list",
+  "title": "You Are Now on the List",
+  "desc": "You got past the Velvet Rope without a single punch. The rope is reconsidering its life.",
+  "reward": "Bronze box",
+  "group": "Social"
+ },
+ {
+  "id": "ha_lost_and_found",
+  "title": "Lost and Found",
+  "desc": "You caught a Drain Gremlin and took back what it stole. It stole something else on the way out.",
+  "reward": "Viewers +",
+  "group": "Exploration"
+ },
+ {
+  "id": "ha_your_moistness",
+  "title": "Your Moistness",
+  "desc": "You bowed to a frog king and meant it. Or you did not mean it, and he could not tell.",
+  "reward": "Viewers +",
+  "group": "Social"
+ },
+ {
+  "id": "ha_big_tipper",
+  "title": "Big Tipper",
+  "desc": "You tipped the bellhop. First time in two hundred years. He is crying. Skeletons cannot cry. He is doing it anyway.",
+  "reward": "Bronze box",
+  "group": "Social"
+ },
+ {
+  "id": "ha_jammed",
+  "title": "Wheel Clamp",
+  "desc": "You jammed a three-metre bellhop's trolley with whatever was in your pockets. Parking enforcement wants your number.",
+  "reward": "Silver box",
+  "group": "Combat"
+ },
+ {
+  "id": "ha_checked_out",
+  "title": "Late Checkout",
+  "desc": "You defeated Porter Grim. The minibar charges have been forwarded to your next of kin.",
+  "reward": "Gold box",
+  "group": "Combat"
+ }
+]
