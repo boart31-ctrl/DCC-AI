@@ -7,6 +7,9 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 REPO = 'https://github.com/boart31-ctrl/DCC-AI'
+# Public tables host (docs/PUBLIC_HOSTING.md). Empty until it is deployed: the Start buttons then lead to start.html.
+APP = ''
+START = APP or 'start.html'
 NAV = [('how.html', 'How it works'), ('adventure.html', 'Adventure'), ('monsters.html', 'Monsters'), ('guides.html', 'Guides'),
        ('voice.html', 'Voice'), ('book.html', 'Play your book'), ('share.html', 'Share'), ('faq.html', 'FAQ'), ('about.html', 'About')]
 
@@ -25,7 +28,7 @@ HEAD = '''<!DOCTYPE html>
 <nav><div class="wrap">
 <a class="logo" href="index.html">The System<span>beta</span></a>
 <div class="links">{links}</div>
-<a class="btn demo" href="demo.html">Demo</a>
+<a class="btn ghost demo" href="demo.html">Demo</a><a class="btn demo" href="{start}">Start a table</a>
 </div></nav>
 '''
 
@@ -46,7 +49,7 @@ FOOT = '''<section class="band sponsor"><div class="wrap coffee">
 
 def page(file, title, desc, body, script=''):
     links = ''.join(f'<a href="{h}"{" aria-current=page" if h == file else ""}>{t}</a>' for h, t in NAV)
-    html = HEAD.format(title=title, desc=escape(desc), links=links) + body + FOOT.format(repo=REPO, script=script)
+    html = HEAD.format(title=title, desc=escape(desc), links=links, start=START) + body + FOOT.format(repo=REPO, script=script)
     (HERE / file).write_text(html, encoding='utf-8')
 
 
@@ -91,7 +94,8 @@ page('index.html', 'The System beta', 'Free, open-source game-show layer for in-
 <div>
 <h1>Your TV is the dungeon. Your phones are the crawlers.</h1>
 <p class="lede">A free, open-source game-show layer for in-person tabletop RPG nights. The System announces bosses, hands out loot boxes and achievements, and the audience chat roasts your every move. You keep the friends at the table.</p>
-<div class="row"><a class="btn" href="demo.html#trailer">Watch the trailer</a><a class="btn ghost" href="how.html">How it works</a></div>
+<div class="row"><a class="btn" href="{START}">Start a table</a><a class="btn ghost" href="demo.html#trailer">Watch the trailer</a></div>
+<p style="margin-top:12px;font-size:15px;color:var(--mute)">No account, no password: your table link is your key. <a href="start.html">How it works</a></p>
 <p style="margin-top:16px;font-size:15px;color:var(--mute)">Roll real dice or tap digital ones on the phone. Runs in any browser. Unofficial companion for Dungeon Crawler Carl RPG and 5e tables, or your own LitRPG world.</p>
 </div>
 {HERO_TV}
@@ -185,6 +189,35 @@ page('demo.html', 'Demo', 'Watch The System run a real adventure.', head('Demo',
 </div></section>
 ''')
 
+# ---------------------------------------------------------------- start
+page('start.html', 'Start a table', 'Start a table in one click: no account, no password.', head('Start a table', 'One click, no account, no password. Your table link is your key.') + f'''
+<section class="band" style="padding-top:20px"><div class="wrap two">
+<ol class="steps">
+<li><i>1</i><b>Start a table.</b> On the laptop you will run the game from, press Start a table. Your GM desk opens. Save the GM link it shows you (e-mail it to yourself): it is the only key to your table.</li>
+<li><i>2</i><b>Put the TV on.</b> In the TV's browser open the site's <b>/tv</b> and type the 4-digit code from the desk. The TV goes on air.</li>
+<li><i>3</i><b>Players join.</b> They scan the QR on the TV with their phones. No app, no account.</li>
+<li><i>4</i><b>Load an adventure.</b> Prep → pick Check-In at the Hotel Abyss, or build your own. Play as director turns the pages for you.</li>
+<li><i>5</i><b>Keep a copy.</b> Settings → Backups → Auto-save to a folder. Pick your Google Drive or Dropbox folder once; backups go to your cloud every 10 minutes.</li>
+</ol>
+<div>
+{'<a class="btn" href="' + APP + '">Start a table now</a>' if APP else '<div class="note"><h3>Opening soon</h3><p>The public tables open with the beta release. Until then you can run your own copy: it is free and open source.</p><p style="margin:0"><a href="' + REPO + '/blob/main/docs/PUBLIC_HOSTING.md">Host it yourself</a></p></div>'}
+<h3 style="margin-top:26px">What you need</h3>
+<ul class="ticks">
+<li>A laptop for the GM (Chrome or Edge for folder backups)</li>
+<li>A TV or projector with a browser</li>
+<li>A phone per player, all on the same Wi-Fi or mobile data</li>
+<li>Dice if you like real ones; digital dice are on the phones</li>
+</ul>
+<h3 style="margin-top:26px">Good to know</h3>
+<ul class="ticks">
+<li>Free, no ads, no paywall. Up to 5 new tables per network per day.</li>
+<li>A table nobody opens for 30 days is deleted. Your folder backups stay yours.</li>
+<li>Lost the link? This browser lists your tables on the start page.</li>
+</ul>
+</div>
+</div></section>
+''')
+
 # ---------------------------------------------------------------- adventure
 MOBS = [('lobby_slime', 'Lobby Slime', 'Pink welcome jelly with keycards, menus and one shoe.'), ('luggage_snapper', 'Luggage Snapper', 'Unclaimed bag. Bites, hops, over the weight limit.'),
         ('velvet_rope_serpent', 'Velvet Rope Serpent', 'Decides who gets in. Spoiler: not you.'), ('doorman_brute', 'Doorman Brute', 'Three metres of muscle, one small suit, a clipboard.'),
@@ -252,10 +285,12 @@ const g=b.dataset.f;for(const c of cards)c.hidden=!!g&&c.dataset.g!==g;});
 G = [
     ('setup', 'Set up the table', f'''
 <ol>
-<li>Open the GM desk on your laptop and pick or create a campaign. Choose its ruleset now: it stays locked to the campaign.</li>
-<li><b>Pair the TV:</b> open the TV address in the TV's browser, it shows a code; type it into <i>Pair TV</i> on the desk.</li>
-<li><b>Add crawlers</b> (<i>Add crawler</i> or <i>Invite a new player</i>). Players scan the QR on the TV or use the room code and their PIN. Each phone lands on its own crawler.</li>
+<li><b>Start a table</b> on the site. No account: you get your GM desk and a GM link. Copy the link somewhere safe (e-mail it to yourself): it is the only key to your table. This browser also remembers it.</li>
+<li>Pick or create a campaign and choose its ruleset: it stays locked to the campaign.</li>
+<li><b>TV:</b> open the site's <b>/tv</b> in the TV's browser and type the 4-digit code shown on your desk. The TV joins and goes on air by itself.</li>
+<li><b>Add crawlers</b> (<i>Add crawler</i> or <i>Invite a new player</i>). Players scan the QR on the TV; each phone lands on its own crawler.</li>
 <li>Connect the laptop to the soundbar (HDMI or cable). All sound and the System voice play from the laptop.</li>
+<li><b>Backups:</b> Settings → Backups → <i>Auto-save to a folder</i> (see Backups below).</li>
 </ol>
 {shot('gm_lobby.webp', 'GM desk party screen with setup steps', 'Party: setup steps, crawlers, invite links and PINs.')}
 <div class="tip">Everything scales with the number of crawlers in the campaign. Three or seven players: same desk.</div>'''),
@@ -333,6 +368,8 @@ G = [
 {shot('gm_crawlers.webp', 'Crawlers desk with the remaining count', 'Crawlers: the count, events elsewhere, the floor timer.')}'''),
     ('safety', 'Backups and safety', '''
 <ul>
+<li><b>Auto-save to a folder:</b> Settings → Backups → <i>Choose a folder</i>. Every 10 minutes while the desk is open, the whole campaign is written as a file into that folder (the newest 20 are kept). Pick your Google Drive, OneDrive or Dropbox folder and the backups reach your cloud by themselves. Works in Chrome and Edge on a computer; after a browser restart one click on <i>Resume auto-save</i> allows it again.</li>
+<li>A table nobody opens for 30 days is deleted with everything in it. Your folder backups stay yours: <i>Restore from a file</i> brings a campaign into any table.</li>
 <li>A snapshot is taken before every fight and at session end; <i>restore last fight</i> is one click.</li>
 <li>Settings → Backups: export the whole campaign as one file, or restore from a file.</li>
 <li><b>Hold</b> freezes the TV if something goes wrong; <b>Stop</b> <kbd>Esc</kbd> cuts sound and voice.</li>
@@ -412,7 +449,9 @@ FAQ = [
     ('What do I need at the table?', 'A TV or projector with a browser, a laptop for the GM, a phone per player and the same Wi-Fi. A soundbar helps a lot.'),
     ('Can we play online?', 'Not yet. The System is built for in-person tables first. Online play is on the list.'),
     ('Does it work for D&amp;D 5e?', 'Yes, with 5e rules per campaign and SRD monsters. 5e support is newer and less tested than the crawler ruleset.'),
-    ('Where is my data?', 'Campaign data is kept on the hosting server so phones and the TV stay in sync, with snapshots and a one-file export. You can delete a campaign at any time, or host your own copy.'),
+    ('Do I need an account?', 'No. Start a table and you get a GM link: that link is your key. No e-mail, no password. Players and the TV need no account either.'),
+    ('Where is my data?', 'Your table lives on the hosting server so phones and the TV stay in sync. A table nobody opens for 30 days is deleted. Keep your own copy with Auto-save to a folder (pick your Google Drive or Dropbox folder) or Export campaign. Or host your own copy.'),
+    ('I lost my GM link.', 'If this browser opened the table before, the start page lists it under Your tables. Otherwise start a new table and use Restore from a file with your latest folder backup.'),
     ('Is the AI running the game?', 'Only if you want it to. Director mode reads prepared pages aloud. Rolls, rewards and rulings stay with the GM. AI is used for preparing content, with your own AI account.'),
     ('It is a beta. What could break?', 'Plenty. Export before a big session and report bugs on GitHub with what you clicked.'),
 ]

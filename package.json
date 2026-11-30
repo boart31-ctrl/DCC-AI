@@ -12,7 +12,9 @@
     "test": "node --test server/test/*.test.js",
     "test:cloud": "node tools/e2e_cloud.mjs",
     "build:cloud": "node tools/build_cloud.mjs packs/demo dist-cloud",
-    "dev:cloud": "npm run build:cloud && wrangler dev --config dist-cloud/wrangler.jsonc"
+    "dev:cloud": "npm run build:cloud && wrangler dev --config dist-cloud/wrangler.jsonc",
+    "build:public": "node tools/build_cloud.mjs packs/demo dist-public --name the-system-public --rooms",
+    "deploy:public": "npm run build:public && wrangler deploy --config dist-public/wrangler.jsonc"
   },
   "license": "MIT",
   "dependencies": {

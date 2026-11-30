@@ -11,3 +11,4 @@ dist-cloud/
 .wrangler/
 .dev.vars
 __pycache__/
+dist-public/
