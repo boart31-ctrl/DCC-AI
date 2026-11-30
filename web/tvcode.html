@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0614">
+  <title>Join a table · The System</title>
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/start.css">
+</head>
+<body>
+<main class="tvc">
+  <form id="tvc-form" autocomplete="off">
+    <h1 id="tvc-title">TV code</h1>
+    <p id="tvc-desc">Type the 4 digits your GM sees on the GM desk (Pair TV).</p>
+    <input id="tvc-code" class="field" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" aria-label="TV code" required>
+    <div style="margin-top:18px"><button class="btn btn-acid big" type="submit">Connect</button></div>
+    <p class="err" id="tvc-err" role="alert"></p>
+  </form>
+</main>
+<script type="module" src="/js/tvcode.js"></script>
+</body>
+</html>

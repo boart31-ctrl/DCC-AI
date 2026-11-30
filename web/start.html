@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0614">
+  <title>Start a table · The System</title>
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/start.css">
+</head>
+<body>
+<main class="st">
+  <div class="sys" data-head="THE SYSTEM · BETA"><p class="sys-title">No account. No password. Your link is your key.</p></div>
+  <h1>Start a table</h1>
+  <p class="lede">One click makes your own table: a GM desk on this laptop, the show on your TV, a crawler on every phone. Free, no registration.</p>
+  <div class="row">
+    <button type="button" class="btn btn-acid big" id="start-new">Start a new table</button>
+    <a class="btn btn-ghost" href="https://github.com/boart31-ctrl/DCC-AI">What is this?</a>
+  </div>
+  <p class="err" id="start-err" role="alert"></p>
+
+  <section id="start-yours" hidden>
+    <h2>Your tables</h2>
+    <p class="dim">Remembered in this browser only.</p>
+    <div class="tables" id="start-list"></div>
+  </section>
+
+  <ol class="steps">
+    <li><b>Start a table.</b> You get your GM link. Save it (copy it, email it to yourself): it is the only key to your table.</li>
+    <li><b>TV:</b> open this site's <b>/tv</b> in the TV's browser and type the 4-digit code from your GM desk.</li>
+    <li><b>Players</b> scan the QR on the TV. No app, no account.</li>
+    <li><b>Backups:</b> on the GM desk, Settings → Backups → <i>Auto-save to a folder</i>. Pick your Google Drive or Dropbox folder and every backup lands in your cloud.</li>
+  </ol>
+  <p class="dim">A table nobody opens for <b id="start-days">30</b> days is deleted with everything in it. Your folder backups stay yours: <i>Restore from a file</i> brings a campaign back into any new table.</p>
+</main>
+<script type="module" src="/js/start.js"></script>
+</body>
+</html>

@@ -203,6 +203,7 @@ export function createHost(opts) {
       connected: waiting.filter((m) => m.role === 'stage' && m.tvId === tv.id).length,
     }));
     g.tvWaiting = waiting.filter((m) => m.role === 'pairing').length;
+    g.tvPairing = waiting.filter((m) => m.role === 'pairing' && m.via).map((m) => ({ code: m.code, via: m.via }));
     g.stagesOn = waiting.filter((m) => m.role === 'stage').length; // any TV / stage page on air (paired or GM key)
     g.access = { edition, legacy, keyLogin: !!gmKey, backups: !!snapshots, maxTvs: L.maxTvs, campaigns: !!campaigns };
     g.rulesetChoices = rulesetChoices(pack);
@@ -672,7 +673,7 @@ export function createHost(opts) {
       return authed(conn, meta, 'gm');
     }
     if (role === 'stage') {
-      if (msg.pair === true) return startPairing(conn, meta);
+      if (msg.pair === true) return startPairing(conn, meta, msg.via);
       let r = 'bad_auth';
       let tvId = null;
       if (typeof msg.tvToken === 'string') r = check(`tok:${ip}`, () => !!(tvId = findTvByToken(msg.tvToken)));
@@ -699,13 +700,15 @@ export function createHost(opts) {
     return refuse(conn, 'bad_request', 'role must be gm, stage or player');
   }
 
-  function startPairing(conn, meta) {
+  /** `via`: the 4-digit TV code a public-table TV typed (the GM desk that issued it pairs that screen by itself). */
+  function startPairing(conn, meta, via) {
     if (waitingCount('pairing') >= L.maxWaiting) {
       send(conn, { t: 'error', code: 'busy', msg: 'too many screens waiting to pair' });
       return dropConn(conn, CLOSE.expired, 'busy');
     }
     const taken = new Set([...conns.values()].filter((m) => m.role === 'pairing').map((m) => m.code));
     Object.assign(meta, { role: 'pairing', code: makePairCode(taken), codeExpires: now() + L.pairTtlMs, at: now() });
+    if (typeof via === 'string' && /^\d{4}$/.test(via)) meta.via = via;
     delete meta.helloBy;
     armTimer(conn, meta, meta.codeExpires, CLOSE.expired, 'pair_expired');
     saveMeta(conn, meta);

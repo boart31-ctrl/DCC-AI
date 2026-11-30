@@ -105,9 +105,38 @@ function draw(force = false) {
   const tvs = g.tvs || [];
   $('#dev-tvs').replaceChildren(...tvs.map(tvRow));
   const tvUrl = g.access.edition === 'cloud' ? g.stageUrl : `${location.origin}/tv`;
+  const roomTable = /\/r\/[a-z0-9]{16}\/tv$/.test(tvUrl || '');
+  // A TV that came in with this desk's 4-digit code is paired without typing its letters.
+  const mine = tvCode && (g.tvPairing || []).find((t) => t.via === tvCode.code && !autoPaired.has(t.code));
+  if (mine) { autoPaired.add(mine.code); act({ t: 'tv.pair', code: mine.code }, 'TV paired. It is on air now.'); }
+  if (roomTable && !g.tvWaiting && tvs.length < g.access.maxTvs) roomTvCode();
   $('#dev-tv-hint').textContent = g.tvWaiting
     ? `${g.tvWaiting} screen${g.tvWaiting > 1 ? 's are' : ' is'} showing a code.`
-    : tvs.length >= g.access.maxTvs ? `All ${g.access.maxTvs} TV slots used.` : `Open ${tvUrl.replace(/^https?:\/\//, '')} on the TV.`;
+    : tvs.length >= g.access.maxTvs ? `All ${g.access.maxTvs} TV slots used.`
+      : roomTable && tvCode ? `On the TV open ${location.host}/tv and type ${tvCode.code}. Then type the TV's letters below.`
+        : `Open ${tvUrl.replace(/^https?:\/\//, '')} on the TV.`;
+}
+
+// Public rooms: the table's TV address is long, so the TV types a 4-digit code instead (valid 15 min).
+let tvCode = null;
+const autoPaired = new Set();
+let tvCodeBusy = false;
+async function roomTvCode() {
+  if (tvCodeBusy || (tvCode && tvCode.until - Date.now() > 60_000)) return;
+  tvCodeBusy = true;
+  try {
+    const key = ext.credential?.key;
+    const res = await fetch('/api/tvcode', { method: 'POST', headers: key ? { 'X-GM-Key': key } : {}, cache: 'no-store' });
+    if (res.ok) tvCode = await res.json();
+  } catch {} finally {
+    tvCodeBusy = false;
+  }
+  window.systemTvCode = tvCode?.code || null;
+  if (tvCode && view) for (const f of ext.afterRender) { try { f(view); } catch {} } // onboarding card shows the code
+  if (tvCode) {
+    $('#dev-tv-hint').textContent = `On the TV open ${location.host}/tv and type ${tvCode.code}. Then type the TV's letters below.`;
+    setTimeout(() => { tvCode = null; }, Math.max(60_000, tvCode.until - Date.now() - 60_000));
+  }
 }
 
 $('#dev-pair-form').addEventListener('submit', async (e) => {

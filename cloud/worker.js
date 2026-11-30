@@ -16,6 +16,7 @@ import { sqlTtsStore, HASH_RE } from '../server/tts.js';
 import { pageFor, isSecretPath, securityHeaders } from '../server/routes.js';
 import { contentArtResponse, importContentResponse, importMapImageResponse } from '../server/content-http.js';
 import { qrSvg } from '../web/js/qr.js';
+import { newRoomId, validRoomId, gmKeyFor, roomFromCookie, roomCookie, parseEntry, roomlessPage, lobby } from '../server/rooms.js';
 import packData from './pack.json';
 
 const KEEP_SNAPSHOTS = 50;
@@ -40,17 +41,89 @@ function campaignStub(env) {
   return env.CAMPAIGNS.get(env.CAMPAIGNS.idFromName(name));
 }
 
+// ---- Public rooms (env ROOMS = "1" + secret ROOM_SECRET): no registration, the GM link is the account -------------
+// See server/rooms.js. Without ROOMS the worker is the single-GM edition it always was (env GM_KEY, env CAMPAIGN).
+const roomsOn = (env) => env.ROOMS === '1' && !!env.ROOM_SECRET;
+const IDLE_DAYS = (env) => Math.max(1, Number(env.ROOM_IDLE_DAYS) || 30);
+async function roomOf(request, env) {
+  if (!roomsOn(env)) return null;
+  const id = roomFromCookie(request.headers.get('Cookie'));
+  return id && (await validRoomId(env.ROOM_SECRET, id)) ? id : null;
+}
+const lobbyStub = (env) => env.CAMPAIGNS.get(env.CAMPAIGNS.idFromName('__lobby__'));
+async function lobbyCall(env, op, body) {
+  const res = await lobbyStub(env).fetch(new Request(`https://lobby/__lobby/${op}`, { method: 'POST', body: JSON.stringify(body) }));
+  return res.json();
+}
+/** Forward to the campaign object. Client-sent X-Room-* headers are always dropped; only the worker sets them. */
+async function forward(request, env, room) {
+  const h = new Headers(request.headers);
+  h.delete('X-Room-Id');
+  h.delete('X-Room-Key');
+  h.delete('X-Room-Idle-Days');
+  if (!room) return campaignStub(env).fetch(new Request(request, { headers: h }));
+  h.set('X-Room-Id', room);
+  h.set('X-Room-Key', await gmKeyFor(env.ROOM_SECRET, room));
+  h.set('X-Room-Idle-Days', String(IDLE_DAYS(env)));
+  return env.CAMPAIGNS.get(env.CAMPAIGNS.idFromName(`room:${room}`)).fetch(new Request(request, { headers: h }));
+}
+
+async function roomsApi(request, env, url, room) {
+  const p = url.pathname;
+  const ip = ipOf(request);
+  if (p === '/api/rooms' && request.method === 'POST') {
+    const origin = request.headers.get('Origin');
+    if (origin && origin !== url.origin) return json(403, { error: 'forbidden origin' }, url);
+    const ok = await lobbyCall(env, 'room', { ip });
+    if (!ok.allowed) return json(429, { error: 'rate_limited', msg: 'Too many new tables from this network today. Try again tomorrow.' }, url);
+    const id = await newRoomId(env.ROOM_SECRET);
+    const key = await gmKeyFor(env.ROOM_SECRET, id);
+    return json(200, { room: id, gmUrl: `${url.origin}/r/${id}/gm#k=${key}`, idleDays: IDLE_DAYS(env) }, url,
+      { 'set-cookie': roomCookie(id, { secure: url.protocol === 'https:' }) });
+  }
+  if (p === '/api/tvcode' && request.method === 'POST') {
+    if (!room) return json(401, { error: 'no_room' }, url);
+    if (request.headers.get('X-GM-Key') !== (await gmKeyFor(env.ROOM_SECRET, room))) return json(401, { error: 'bad_key' }, url);
+    const r = await lobbyCall(env, 'code', { room, ip });
+    return r?.code ? json(200, { ...r, tvUrl: `${url.origin}/tv` }, url) : json(429, { error: 'rate_limited' }, url);
+  }
+  const m = /^\/api\/tvcode\/(\d{4})$/.exec(p);
+  if (m && request.method === 'GET') {
+    const r = await lobbyCall(env, 'lookup', { code: m[1], ip });
+    if (r.room) return json(200, { url: `/r/${r.room}/tv` }, url);
+    return json(r.error === 'rate_limited' ? 429 : 404, { error: r.error }, url);
+  }
+  return null;
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     const p = url.pathname;
+    const room = await roomOf(request, env);
+
+    if (roomsOn(env)) {
+      const entry = parseEntry(p);
+      if (entry) {
+        if (!(await validRoomId(env.ROOM_SECRET, entry.id))) return text(404, 'This table link is not valid. Ask your GM for a new one.', url);
+        return withHeaders(new Response(null, { status: 302, headers: { location: entry.rest + url.search, 'set-cookie': roomCookie(entry.id, { secure: url.protocol === 'https:' }), 'cache-control': 'no-store' } }), url);
+      }
+      if (p.startsWith('/api/rooms') || p.startsWith('/api/tvcode')) {
+        const r = await roomsApi(request, env, url, room);
+        if (r) return r;
+      }
+      if (!room && (p === '/ws' || p === '/api/export' || p === '/api/import' || p.startsWith('/api/tts/') || p.startsWith('/api/content/') || p.startsWith('/api/maps/') || p.startsWith('/pack/content/'))) {
+        return json(401, { error: 'no_room' }, url);
+      }
+      if (!room && p === '/api/info') return json(200, { edition: 'cloud', legacy: false, keyLogin: true, rooms: true, room: null }, url);
+    }
 
     if (p === '/ws') {
       if ((request.headers.get('Upgrade') || '').toLowerCase() !== 'websocket') return text(426, 'expected a WebSocket upgrade', url);
       if (request.method !== 'GET') return text(405, 'method not allowed', url);
       // Same origin only: a browser on another site cannot open a socket to this game.
       if (request.headers.get('Origin') !== url.origin) return text(403, 'forbidden origin', url);
-      return campaignStub(env).fetch(request);
+      return forward(request, env, room);
     }
 
     if (p.startsWith('/api/')) {
@@ -58,13 +131,13 @@ export default {
       if (['/api/import', '/api/content/import', '/api/maps/image'].includes(p) && request.method === 'POST') {
         const origin = request.headers.get('Origin');
         if (origin && origin !== url.origin) return json(403, { error: 'forbidden origin' }, url);
-        return withHeaders(await campaignStub(env).fetch(request), url, { 'cache-control': 'no-store' });
+        return withHeaders(await forward(request, env, room), url, { 'cache-control': 'no-store' });
       }
       if (request.method !== 'GET') return json(405, { error: 'method not allowed' }, url);
       if (p === '/api/health') return json(200, { ok: true }, url);
-      if (p === '/api/info') return campaignStub(env).fetch(request);
-      if (p.startsWith('/api/tts/')) return withHeaders(await campaignStub(env).fetch(request), url, { 'cache-control': 'no-store' });
-      if (p === '/api/export') return withHeaders(await campaignStub(env).fetch(request), url, { 'cache-control': 'no-store' });
+      if (p === '/api/info') return forward(request, env, room);
+      if (p.startsWith('/api/tts/')) return withHeaders(await forward(request, env, room), url, { 'cache-control': 'no-store' });
+      if (p === '/api/export') return withHeaders(await forward(request, env, room), url, { 'cache-control': 'no-store' });
       return json(404, { error: 'not found' }, url);
     }
 
@@ -77,14 +150,14 @@ export default {
     }
 
     if (p.startsWith('/pack/content/')) {
-      const response = await campaignStub(env).fetch(request);
+      const response = await forward(request, env, room);
       return withHeaders(response, url, { 'content-security-policy': "default-src 'none'; sandbox" });
     }
 
     // Raw pack data is compiled into the worker, never served as a file.
     if (p.startsWith('/pack/') && /\.json$/i.test(p)) return text(404, 'not found', url);
 
-    const page = pageFor(p);
+    const page = (roomsOn(env) && !room && roomlessPage(p)) || pageFor(p);
     const assetUrl = new URL(page ? `/${page}` : p, url);
     const res = await env.ASSETS.fetch(new Request(assetUrl, { method: request.method, headers: request.headers }));
     if (res.status === 404) return text(404, 'not found', url);
@@ -133,6 +206,7 @@ export class Campaign extends DurableObject {
       persist: (st, entry) => {
         wrote = true;
         this.persist(st, entry);
+        this.touch(entry.at ?? Date.now());
       },
       campaigns: {
         list: () => this.sql.exec('SELECT meta FROM campaigns WHERE part = 0 ORDER BY at DESC').toArray().map((r) => JSON.parse(r.meta)),
@@ -160,7 +234,68 @@ export class Campaign extends DurableObject {
     ctx.setWebSocketAutoResponse(new WebSocketRequestResponsePair('{"t":"ping"}', '{"t":"pong"}'));
   }
 
+  // ---- rooms: this object is one public table -------------------------------------------------------------------
+  roomEnter(id, key, idleDays) {
+    if (key) this.host.setGmKey(key);
+    this.idleDays = idleDays;
+    if (this.kvGet('room') !== id) this.kvSet('room', id);
+    this.touch(Date.now(), true);
+  }
+
+  /** Re-arms the idle alarm at most every 6 hours (rooms only). */
+  touch(now, force = false) {
+    if (!this.kvGet('room')) return;
+    const last = Number(this.kvGet('touched') || 0);
+    if (!force && now - last < 6 * 3_600_000) return;
+    if (now - last < 60_000) return;
+    this.kvSet('touched', String(now));
+    this.ctx.storage.setAlarm(now + (this.idleDays || Number(this.kvGet('idleDays')) || 30) * 86_400_000);
+    if (this.idleDays) this.kvSet('idleDays', String(this.idleDays));
+  }
+
+  /** Idle room: everything is deleted (the GM was told on the start page and keeps backups in a folder). */
+  async alarm() {
+    if (!this.kvGet('room')) return;
+    const days = Number(this.kvGet('idleDays')) || 30;
+    const last = Number(this.kvGet('touched') || 0);
+    if (Date.now() - last >= days * 86_400_000 - 60_000) {
+      for (const ws of this.ctx.getWebSockets()) try { ws.close(1001, 'table deleted after inactivity'); } catch {}
+      await this.ctx.storage.deleteAll();
+    } else {
+      await this.ctx.storage.setAlarm(last + days * 86_400_000);
+    }
+  }
+
+  kvGet(k) {
+    const row = this.sql.exec('SELECT v FROM meta WHERE k = ?', k).toArray()[0];
+    return row ? row.v : null;
+  }
+
+  kvSet(k, v) {
+    this.sql.exec('INSERT OR REPLACE INTO meta (k, v) VALUES (?, ?)', k, String(v));
+  }
+
+  /** The shared lobby object (name "__lobby__"): rate limits and TV codes. Internal only (the worker calls it). */
+  async lobbyResponse(request, url) {
+    const body = await request.json().catch(() => ({}));
+    const sql = this.sql;
+    const kv = {
+      get: (k) => sql.exec('SELECT v FROM lobby_kv WHERE k = ? AND until > ?', k, Date.now()).toArray()[0]?.v ?? null,
+      set: (k, v, until) => sql.exec('INSERT OR REPLACE INTO lobby_kv (k, v, until) VALUES (?, ?, ?)', k, String(v), until),
+      sweep: (now) => sql.exec('DELETE FROM lobby_kv WHERE until <= ?', now),
+    };
+    const L = lobby(kv);
+    const op = url.pathname.slice('/__lobby/'.length);
+    let out = { error: 'unknown' };
+    if (op === 'room') out = { allowed: L.allowRoom(String(body.ip ?? '?')) };
+    else if (op === 'code') out = L.tvCode(String(body.room ?? ''), String(body.ip ?? '?')) ?? { error: 'rate_limited' };
+    else if (op === 'lookup') out = L.lookup(String(body.code ?? ''), String(body.ip ?? '?'));
+    return new Response(JSON.stringify(out), { headers: { 'content-type': 'application/json' } });
+  }
+
   migrate() {
+    this.sql.exec(`CREATE TABLE IF NOT EXISTS meta (k TEXT PRIMARY KEY, v TEXT NOT NULL)`);
+    this.sql.exec(`CREATE TABLE IF NOT EXISTS lobby_kv (k TEXT PRIMARY KEY, v TEXT NOT NULL, until INTEGER NOT NULL)`);
     this.sql.exec(`CREATE TABLE IF NOT EXISTS state (part INTEGER PRIMARY KEY, json TEXT NOT NULL, at INTEGER NOT NULL)`);
     this.sql.exec(`CREATE TABLE IF NOT EXISTS log (seq INTEGER PRIMARY KEY AUTOINCREMENT, at INTEGER NOT NULL, by TEXT NOT NULL, action TEXT NOT NULL)`);
     this.sql.exec(`CREATE INDEX IF NOT EXISTS log_at ON log (at)`);
@@ -208,16 +343,19 @@ export class Campaign extends DurableObject {
 
   async fetch(request) {
     const url = new URL(request.url);
-    this.host.setBase(url.origin);
+    if (url.pathname.startsWith('/__lobby/')) return this.lobbyResponse(request, url);
+    const roomId = request.headers.get('X-Room-Id');
+    if (roomId) this.roomEnter(roomId, request.headers.get('X-Room-Key'), Number(request.headers.get('X-Room-Idle-Days')) || 30);
+    this.host.setBase(roomId ? `${url.origin}/r/${roomId}` : url.origin);
     if (url.pathname === '/ws') {
       if (!this.host.canAccept()) return new Response('too many connections', { status: 503 });
       const pair = new WebSocketPair();
       const [client, server] = Object.values(pair);
       this.ctx.acceptWebSocket(server);
-      this.host.connect(server, { ip: ipOf(request), base: url.origin });
+      this.host.connect(server, { ip: ipOf(request), base: roomId ? `${url.origin}/r/${roomId}` : url.origin });
       return new Response(null, { status: 101, webSocket: client });
     }
-    if (url.pathname === '/api/info') return json(200, { edition: 'cloud', legacy: false, keyLogin: true, campaign: this.host.joinCampaign() }, url);
+    if (url.pathname === '/api/info') return json(200, { edition: 'cloud', legacy: false, keyLogin: true, campaign: this.host.joinCampaign(), ...(roomId ? { rooms: true, room: roomId, idleDays: this.idleDays } : {}) }, url);
     if (url.pathname === '/api/export') return this.exportResponse(request, url);
     if (url.pathname === '/api/import' && request.method === 'POST') return this.importResponse(request);
     if (['/api/content/import', '/api/maps/image'].includes(url.pathname) && request.method === 'POST') {

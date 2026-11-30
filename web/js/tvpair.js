@@ -58,7 +58,8 @@ export function bootStage({ mountStage, SystemClient, takeHashToken }) {
       usedKey = true;
       return { role: 'stage', key: gmKey };
     }
-    return { role: 'stage', pair: true };
+    const via = new URLSearchParams(location.search).get('via');
+    return { role: 'stage', pair: true, ...(via && /^\d{4}$/.test(via) ? { via } : {}) };
   };
   const transport = new SystemClient({ hello });
   transport.on('message', (m) => {

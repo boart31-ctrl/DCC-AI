@@ -45,6 +45,7 @@ function tvState() {
 }
 function tvAddress() {
   const g = gmv();
+  if (/\/r\/[a-z0-9]{16}\/tv$/.test(g.stageUrl || '')) return window.systemTvCode ? `${location.host}/tv and type ${window.systemTvCode}` : `${location.host}/tv (the TV code is in Settings → Players & devices)`;
   const url = cloud() && g.stageUrl ? g.stageUrl : `${location.origin}/tv`;
   return url.replace(/^https?:\/\//, '');
 }
@@ -360,7 +361,7 @@ function drawSetup() {
   const empty = ps.length === 0;
   const show = !!access() && (empty || (!allDone && !hidden));
   const t = tvState();
-  const sig = JSON.stringify([show, empty, st, ps.map((p) => [p.id, p.name, p.color, p.connected]), t.waiting, t.on]);
+  const sig = JSON.stringify([show, empty, st, ps.map((p) => [p.id, p.name, p.color, p.connected]), t.waiting, t.on, window.systemTvCode || null]);
   if (sig === setupSig) return;
   if (box.contains(document.activeElement) && document.activeElement.tagName === 'INPUT') return;
   setupSig = sig;

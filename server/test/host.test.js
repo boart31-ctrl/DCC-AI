@@ -602,3 +602,19 @@ test('campaigns: switch / new refused mid-fight and on Hold unless forced', asyn
   assert.equal(r.ok, true, r.msg);
   assert.equal(host.state.campaign.id, first);
 });
+
+test('public tables: a TV that typed the desk TV code (via) is listed in GM view tvPairing and pairs like any TV', async () => {
+  const { sock, gm, gmView } = setup();
+  const g = gm();
+  const tv = sock();
+  tv.send({ t: 'hello', role: 'stage', pair: true, via: '4821' });
+  const other = sock();
+  other.send({ t: 'hello', role: 'stage', pair: true, via: 'nope' });
+  const v = gmView(g).gm;
+  assert.equal(v.tvWaiting, 2);
+  assert.deepEqual(v.tvPairing, [{ code: tv.last('pairing').code, via: '4821' }]);
+  const r = await act(g, { t: 'tv.pair', code: v.tvPairing[0].code });
+  assert.equal(r.ok, true);
+  assert.equal(tv.last('welcome').role, 'stage');
+  assert.deepEqual(gmView(g).gm.tvPairing, []);
+});

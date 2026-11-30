@@ -1400,7 +1400,8 @@ export function mountGm(transport, opts = {}) {
 }
 
 if (!isHosted()) {
-  const token = takeHashToken('system.gmToken');
+  // "#k=<key>" is a public-table GM link (key login, gmlogin.js), not a Node host token.
+  const token = /^#k=/.test(location.hash) ? '' : takeHashToken('system.gmToken');
   if (token) {
     ext.credential = { token };
     mountGm(new SystemClient({ hello: () => ({ role: 'gm', token }) }));

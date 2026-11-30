@@ -45,7 +45,7 @@ After `bad_auth` / `rate_limited` the server closes the socket (code 4001). `bad
 | GM | Secret `GM_KEY` (Cloudflare secret; Node: `.env`). The GM page asks once, keeps it in `localStorage` (`system.gmKey`), sends `hello {role:'gm', key}`. Constant-time compare. 5 failures per minute per IP → `rate_limited` (even for the right key). No key configured → nobody gets in (`bad_auth`, msg mentions `GM_KEY`). |
 | Player | Every player gets a random link token (32 url-safe chars) when created. The GM sees `gm.playersFull[].joinUrl` = `<origin>/p/<token>` (QR on the desk). The page at `/p/<token>` stores the token (`localStorage` `system.playerToken`) so "Add to Home Screen" (manifest `start_url` `/play`) reopens the character. `player.relink` makes a new token: the old one stops working and its sockets are closed (4001 `relinked`). Removing the player drops the token (4004). |
 | Player without a link | `hello {role:'player', claim:true, name, campaignId?}` → `{t:'claim', requestId, campaign:{id,name}, characters:[{id,name,color,connected}]}`. The phone may send `claim.pick {playerId}` (ack). The GM gets `joinRequest` and `gm.requests[]`, then approves a new character with `player.approve {requestId, create:true}` or assigns an existing one with `player.approve {requestId, playerId?}`. The phone receives `{t:'token', token, playerId}` followed by `welcome`. A stale campaign ID or a switch while waiting closes with `campaign_changed` (4001). `player.deny {requestId}` closes with `denied` (4001). Requests expire after 10 min (4002), max 6 waiting. |
-| TV | `/tv` sends `hello {role:'stage', pair:true}` → `{ "t": "pairing", "code": "KJAM", "expiresAt": 0 }` (4 letters, no I/L/O, per socket, valid 10 min, then close 4002 and the page reconnects for a new one). GM `tv.pair {code, label?}` → that socket gets `{ "t": "paired", "tvToken": "…", "tvId": "tv_…" }` and `welcome` as `stage`. Later: `hello {role:'stage', tvToken}`. `tv.unpair {tvId}` revokes (sockets closed 4001 `revoked`). Max 3 TVs, max 6 screens waiting with a code. The GM's own browser may open the stage with the GM key instead. |
+| TV | `/tv` sends `hello {role:'stage', pair:true}` → `{ "t": "pairing", "code": "KJAM", "expiresAt": 0 }` (4 letters, no I/L/O, per socket, valid 10 min, then close 4002 and the page reconnects for a new one). GM `tv.pair {code, label?}` → that socket gets `{ "t": "paired", "tvToken": "…", "tvId": "tv_…" }` and `welcome` as `stage`. Later: `hello {role:'stage', tvToken}`. `tv.unpair {tvId}` revokes (sockets closed 4001 `revoked`). Max 3 TVs, max 6 screens waiting with a code. The GM's own browser may open the stage with the GM key instead. A public-table TV that typed the desk's 4-digit TV code sends `hello {role:'stage', pair:true, via:'1234'}`; GM view `tvPairing [{code, via}]` lets that desk pair it without typing the letters (see §7 Public tables). |
 
 Secrets are never sent to non-GM roles: player views carry no tokens; a TV token is sent once, to that TV;
 the GM view shows player links but never TV tokens or the GM key.
@@ -891,6 +891,18 @@ inline styles allowed, images also from `https:` and `data:`, `connect-src 'self
 `frame-ancestors 'self'`). `/ws` and `/api/*` are never cached. Cloudflare: a non-WebSocket request to `/ws`
 gets 426, unknown routes 404, raw pack JSON (`/pack/*.json`) is never served (the pack is compiled into the
 worker).
+
+### Public tables (cloud edition, env `ROOMS=1` + secret `ROOM_SECRET`; server/rooms.js)
+No accounts: the GM link is the key. Without `ROOMS` the worker is the single-GM edition (`GM_KEY`, `CAMPAIGN`).
+| Route | What |
+|---|---|
+| `POST /api/rooms` | New table (one Durable Object `room:<id>`). Max 5 per IP per day (429). Ack `{room, gmUrl, idleDays}` + `Set-Cookie room=<id>`. `gmUrl` = `/r/<id>/gm#k=<gm key>` |
+| `GET /r/<id>/<page>` | Signed id → sets the `room` cookie and redirects to `/<page>` (fragment kept); a made-up id → 404 before any storage |
+| `POST /api/tvcode` | GM (`X-GM-Key`, room cookie) → `{code, until, tvUrl}`: 4 digits, 15 min, the same table keeps its live code |
+| `GET /api/tvcode/<4 digits>` | `{url: "/r/<id>/tv"}`; 30 lookups per IP per 10 min |
+| no room cookie | `/`, `/gm` → start page (`start.html`); `/tv`, `/join`, `/p/…` → code page (`tvcode.html`); `/ws` and GM APIs → 401 `no_room`; `/api/info` → `{rooms:true, room:null}` |
+Room ids are 10 random + 6 HMAC chars; the GM key is HMAC(`gm:`+id), never stored. Client `X-Room-*` headers are dropped by the worker.
+A table untouched for `ROOM_IDLE_DAYS` (default 30) is deleted (Durable Object alarm). The desk's Backups panel can auto-save the campaign export into a local folder every 10 min (File System Access API; a Google Drive / OneDrive / Dropbox folder syncs it to the cloud).
 
 ### GM content ZIP import
 

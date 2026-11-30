@@ -292,6 +292,17 @@
               <button type="button" class="btn btn-sm" id="bk-export-campaign">Export campaign</button>
             </div>
             <ul class="dev-list dev-sec" id="bk-list"></ul>
+            <div class="dev-sec" id="bk-folder">
+              <h3>Auto-save to a folder</h3>
+              <p class="dim" id="bk-folder-desc">Every 10 minutes while this desk is open (and when you press Save now), the whole campaign is written as a file into a folder on this computer. Pick your Google Drive, OneDrive or Dropbox folder and the backups go to your cloud by themselves. Chrome or Edge on a computer.</p>
+              <div class="row-start">
+                <button type="button" class="btn btn-sm btn-acid" id="bk-folder-pick">Choose a folder</button>
+                <button type="button" class="btn btn-sm" id="bk-folder-resume" hidden>Resume auto-save</button>
+                <button type="button" class="btn btn-sm" id="bk-folder-now" hidden>Save now</button>
+                <button type="button" class="btn btn-sm btn-ghost" id="bk-folder-stop" hidden>Stop</button>
+              </div>
+              <p class="dim" id="bk-folder-status" role="status"></p>
+            </div>
           </section>
         </div>
       </section>
@@ -338,6 +349,7 @@
   <script type="module" src="/js/gm.js"></script>
   <script type="module" src="/js/devices.js"></script>
   <script type="module" src="/js/campaigns.js"></script>
+  <script type="module" src="/js/folder-backup.js"></script>
   <script type="module" src="/js/onboard.js"></script>
 </body>
 </html>
