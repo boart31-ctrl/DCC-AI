@@ -1,5 +1,9 @@
-# The System trailer
+# The System trailer (v2, 30 Nov 2026)
 
-The game footage shows the GM desk, TV stage and player interface in The System. Hotel Abyss appears as a starter adventure. The table scenes and cast portraits were generated for this trailer.
+Every shot is real footage of the app running the homebrew starter adventure *Check-In at the Hotel Abyss*
+(TV stage, player phone, GM desk), recorded by `tools/e2e/trailer-capture.mjs` and cut by `tools/trailer_v2.py`
+in the private repo. Cast portraits were generated for this project.
 
-The original 120 BPM electronic score was composed and synthesized for this edit. The impacts, whooshes, loot reveal, coin and audience reactions come from the project sound pack. Both cuts use the same score arrangement and cues, timed to their respective edits.
+- Music: `music_trance_1` from the project sound pack (free-to-use library, see the pack's SOUNDS_CATALOG).
+- Voice: the System voice (David's ElevenLabs voice) — welcome, Regent Burbleton intro, loot, achievement, Porter Grim checkout.
+- Sound effects and the tavern ambience on the sound-desk shot: project sound pack.
