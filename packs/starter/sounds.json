@@ -1,0 +1,2232 @@
+[
+ {
+  "id": "crowd_cheer",
+  "label": "Crowd cheer",
+  "kind": "pad",
+  "group": "Crowd",
+  "route": "rear",
+  "sub": 0,
+  "tags": [
+   "cheer",
+   "crowd"
+  ],
+  "files": [
+   "crowd_cheer_1.mp3"
+  ]
+ },
+ {
+  "id": "crowd_applause",
+  "label": "Applause",
+  "kind": "pad",
+  "group": "Crowd",
+  "route": "rear",
+  "sub": 0,
+  "tags": [
+   "applause",
+   "crowd"
+  ],
+  "files": [
+   "crowd_applause_1.mp3",
+   "crowd_applause_3.mp3",
+   "crowd_applause_4.mp3",
+   "crowd_applause_5.mp3"
+  ]
+ },
+ {
+  "id": "crowd_applause_bored",
+  "label": "Bored applause",
+  "kind": "pad",
+  "group": "Crowd",
+  "route": "rear",
+  "sub": 0,
+  "tags": [
+   "applause",
+   "crowd",
+   "sarcastic"
+  ],
+  "files": [
+   "crowd_applause_2.mp3"
+  ]
+ },
+ {
+  "id": "crowd_laugh",
+  "label": "Crowd laugh",
+  "kind": "pad",
+  "group": "Crowd",
+  "route": "rear",
+  "sub": 0,
+  "tags": [
+   "crowd",
+   "laugh"
+  ],
+  "files": [
+   "crowd_laugh_1.mp3",
+   "crowd_laugh_2.mp3"
+  ]
+ },
+ {
+  "id": "crowd_aww",
+  "label": "Crowd aww",
+  "kind": "pad",
+  "group": "Crowd",
+  "route": "rear",
+  "sub": 0,
+  "tags": [
+   "aww",
+   "crowd"
+  ],
+  "files": [
+   "crowd_aww_1.mp3"
+  ]
+ },
+ {
+  "id": "crowd_gasp",
+  "label": "Crowd gasp",
+  "kind": "pad",
+  "group": "Crowd",
+  "route": "rear",
+  "sub": 0,
+  "tags": [
+   "crowd",
+   "gasp"
+  ],
+  "files": [
+   "crowd_gasp_1.mp3"
+  ]
+ },
+ {
+  "id": "crowd_boo",
+  "label": "Crowd boo",
+  "kind": "pad",
+  "group": "Crowd",
+  "route": "rear",
+  "sub": 0,
+  "tags": [
+   "boo",
+   "crowd"
+  ],
+  "files": [
+   "crowd_boo_1.mp3"
+  ]
+ },
+ {
+  "id": "crowd_disappoint",
+  "label": "Disappointed ohh",
+  "kind": "pad",
+  "group": "Crowd",
+  "route": "rear",
+  "sub": 0,
+  "tags": [
+   "crowd",
+   "disappoint"
+  ],
+  "files": [
+   "crowd_disappoint_1.mp3"
+  ]
+ },
+ {
+  "id": "crowd_react",
+  "label": "Crowd murmur (random)",
+  "kind": "random",
+  "group": "Crowd",
+  "route": "rear",
+  "sub": 0,
+  "tags": [
+   "crowd",
+   "murmur"
+  ],
+  "files": [
+   "crowd_react_1.mp3",
+   "crowd_react_2.mp3",
+   "crowd_react_3.mp3",
+   "crowd_react_4.mp3",
+   "crowd_react_5.mp3",
+   "crowd_react_6.mp3"
+  ]
+ },
+ {
+  "id": "crowd_end_concert",
+  "label": "Huge crowd (end of concert)",
+  "kind": "music",
+  "group": "Crowd",
+  "route": "rear",
+  "sub": 0.2,
+  "tags": [
+   "big",
+   "cheer",
+   "crowd"
+  ],
+  "files": [
+   "crowd_end_concert.mp3"
+  ]
+ },
+ {
+  "id": "door_creak",
+  "label": "Door creak",
+  "kind": "pad",
+  "group": "Dungeon",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "door",
+   "dungeon"
+  ],
+  "files": [
+   "door_creak_1.mp3",
+   "door_old_1.mp3"
+  ]
+ },
+ {
+  "id": "door_open",
+  "label": "Door opening",
+  "kind": "pad",
+  "group": "Dungeon",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "door",
+   "dungeon"
+  ],
+  "files": [
+   "door_open_1.mp3"
+  ]
+ },
+ {
+  "id": "explosion",
+  "label": "Explosion",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "all",
+  "sub": 1,
+  "tags": [
+   "big",
+   "combat",
+   "explosion"
+  ],
+  "files": [
+   "explosion_1.mp3",
+   "explosion_2.mp3"
+  ]
+ },
+ {
+  "id": "explosion_impact",
+  "label": "Detonation impact",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "all",
+  "sub": 1,
+  "tags": [
+   "big",
+   "combat",
+   "explosion",
+   "impact"
+  ],
+  "files": [
+   "explosion_impact_1.mp3",
+   "explosion_impact_2.mp3",
+   "explosion_impact_3.mp3",
+   "explosion_impact_4.mp3"
+  ]
+ },
+ {
+  "id": "bite",
+  "label": "Bite / crunch",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "front",
+  "sub": 0.2,
+  "tags": [
+   "bite",
+   "combat",
+   "gross"
+  ],
+  "files": [
+   "bite_1.mp3",
+   "bite_2.mp3",
+   "bite_3.mp3",
+   "bite_4.mp3",
+   "bite_5.mp3"
+  ]
+ },
+ {
+  "id": "monster_roar",
+  "label": "Monster roar",
+  "kind": "pad",
+  "group": "Dungeon",
+  "route": "all",
+  "sub": 0.8,
+  "tags": [
+   "beast",
+   "dungeon",
+   "roar"
+  ],
+  "files": [
+   "monster_roar_1.mp3",
+   "monster_roar_2.mp3",
+   "monster_roar_3.mp3",
+   "monster_roar_4.mp3",
+   "monster_roar_5.mp3"
+  ]
+ },
+ {
+  "id": "blade_kill",
+  "label": "Blade kill",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "blade",
+   "combat",
+   "gore",
+   "kill"
+  ],
+  "files": [
+   "throat_slit_1.mp3",
+   "throat_slit_2.mp3",
+   "throat_slit_3.mp3",
+   "throat_slit_4.mp3"
+  ]
+ },
+ {
+  "id": "enemy_attack",
+  "label": "Enemy attack",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "front",
+  "sub": 0.3,
+  "tags": [
+   "attack",
+   "combat"
+  ],
+  "files": [
+   "enemy_attack_1.mp3",
+   "enemy_attack_2.mp3"
+  ]
+ },
+ {
+  "id": "sword_swing",
+  "label": "Sword swing",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "blade",
+   "combat",
+   "swing"
+  ],
+  "files": [
+   "sword_swing_1.mp3",
+   "sword_swing_3.mp3"
+  ]
+ },
+ {
+  "id": "meat_hit",
+  "label": "Meat / slime hit",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "combat",
+   "gross",
+   "hit",
+   "slime"
+  ],
+  "files": [
+   "meat_hit_1.mp3",
+   "meat_hit_2.mp3",
+   "meat_hit_3.mp3"
+  ]
+ },
+ {
+  "id": "potion",
+  "label": "Potion drink",
+  "kind": "pad",
+  "group": "Items",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "drink",
+   "items",
+   "potion"
+  ],
+  "files": [
+   "potion_1.mp3",
+   "potion_2.mp3",
+   "gulp.mp3"
+  ]
+ },
+ {
+  "id": "spell_cast",
+  "label": "Spell cast",
+  "kind": "pad",
+  "group": "Magic",
+  "route": "all",
+  "sub": 0.3,
+  "tags": [
+   "magic",
+   "spell"
+  ],
+  "files": [
+   "spell_cast_1.mp3",
+   "spell_cast_2.mp3",
+   "spell_cast_3.mp3",
+   "spell_whoosh.mp3"
+  ]
+ },
+ {
+  "id": "gunshot",
+  "label": "Gunshot",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "front",
+  "sub": 0.3,
+  "tags": [
+   "combat",
+   "gun"
+  ],
+  "files": [
+   "gunshot.mp3",
+   "sniper_1.mp3",
+   "sniper_2.mp3"
+  ]
+ },
+ {
+  "id": "chest_open",
+  "label": "Chest open",
+  "kind": "pad",
+  "group": "Loot",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "chest",
+   "loot"
+  ],
+  "files": [
+   "chest_open_1.mp3",
+   "chest_latch.mp3"
+  ]
+ },
+ {
+  "id": "item_pickup",
+  "label": "Item pickup",
+  "kind": "pad",
+  "group": "Items",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "item",
+   "items"
+  ],
+  "files": [
+   "item_pickup.mp3",
+   "item_drop.mp3"
+  ]
+ },
+ {
+  "id": "buzzer_wrong",
+  "label": "Wrong buzzer",
+  "kind": "pad",
+  "group": "System",
+  "route": "center",
+  "sub": 0,
+  "tags": [
+   "buzzer",
+   "quiz",
+   "system",
+   "wrong"
+  ],
+  "files": [
+   "buzzer_wrong.mp3",
+   "buzzer_1.mp3"
+  ]
+ },
+ {
+  "id": "rimshot",
+  "label": "Rimshot",
+  "kind": "pad",
+  "group": "Comedy",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "comedy",
+   "joke"
+  ],
+  "files": [
+   "rimshot_1.mp3"
+  ]
+ },
+ {
+  "id": "record_scratch",
+  "label": "Record scratch",
+  "kind": "pad",
+  "group": "Comedy",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "comedy",
+   "twist"
+  ],
+  "files": [
+   "record_scratch_1.mp3"
+  ]
+ },
+ {
+  "id": "squeaky_toy",
+  "label": "Squeaky toy",
+  "kind": "pad",
+  "group": "Comedy",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "comedy",
+   "squeak",
+   "toy"
+  ],
+  "files": [
+   "squeaky_toy_1.mp3"
+  ]
+ },
+ {
+  "id": "fart",
+  "label": "Fart",
+  "kind": "pad",
+  "group": "Comedy",
+  "route": "front",
+  "sub": 0.3,
+  "tags": [
+   "comedy",
+   "fart",
+   "gross"
+  ],
+  "files": [
+   "fart_1.mp3"
+  ]
+ },
+ {
+  "id": "toilet_flush",
+  "label": "Toilet flush",
+  "kind": "pad",
+  "group": "Comedy",
+  "route": "front",
+  "sub": 0.3,
+  "tags": [
+   "comedy",
+   "flush",
+   "toilet",
+   "water"
+  ],
+  "files": [
+   "toilet_flush_1.mp3"
+  ]
+ },
+ {
+  "id": "crickets",
+  "label": "Crickets (awkward)",
+  "kind": "pad",
+  "group": "Comedy",
+  "route": "rear",
+  "sub": 0,
+  "tags": [
+   "awkward",
+   "comedy"
+  ],
+  "files": [
+   "crickets_1.mp3"
+  ]
+ },
+ {
+  "id": "chains",
+  "label": "Heavy chains dragging",
+  "kind": "random",
+  "group": "Dungeon",
+  "route": "rear",
+  "sub": 0.2,
+  "tags": [
+   "chains",
+   "dungeon",
+   "metal"
+  ],
+  "files": [
+   "chains_1.mp3"
+  ]
+ },
+ {
+  "id": "scream",
+  "label": "Distant scream",
+  "kind": "random",
+  "group": "Dungeon",
+  "route": "rear",
+  "sub": 0,
+  "tags": [
+   "dungeon",
+   "scream"
+  ],
+  "files": [
+   "scream_1.mp3"
+  ]
+ },
+ {
+  "id": "tires",
+  "label": "Tires screech",
+  "kind": "pad",
+  "group": "Comedy",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "comedy",
+   "screech"
+  ],
+  "files": [
+   "tires_1.mp3"
+  ]
+ },
+ {
+  "id": "thunder_rain",
+  "label": "Rain and thunder",
+  "kind": "ambience",
+  "group": "Weather",
+  "route": "all",
+  "sub": 0.4,
+  "tags": [
+   "rain",
+   "storm",
+   "weather"
+  ],
+  "files": [
+   "thunder_rain_1.mp3"
+  ]
+ },
+ {
+  "id": "wind",
+  "label": "Wind",
+  "kind": "ambience",
+  "group": "Weather",
+  "route": "all",
+  "sub": 0,
+  "tags": [
+   "weather",
+   "wind"
+  ],
+  "files": [
+   "wind_1.mp3"
+  ]
+ },
+ {
+  "id": "cash_register",
+  "label": "Cash register",
+  "kind": "pad",
+  "group": "Show",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "money",
+   "show",
+   "sponsor"
+  ],
+  "files": [
+   "cash_register_1.mp3"
+  ]
+ },
+ {
+  "id": "music_horror_theme",
+  "label": "Mysterious horror theme",
+  "kind": "music",
+  "group": "Music",
+  "route": "all",
+  "sub": 0.3,
+  "tags": [
+   "horror",
+   "music"
+  ],
+  "files": [
+   "music_horror_theme.mp3"
+  ]
+ },
+ {
+  "id": "music_suspense_piano",
+  "label": "Suspense piano",
+  "kind": "music",
+  "group": "Music",
+  "route": "all",
+  "sub": 0,
+  "tags": [
+   "music",
+   "tension"
+  ],
+  "files": [
+   "music_suspense_piano.mp3"
+  ]
+ },
+ {
+  "id": "music_scary_sting",
+  "label": "Scary horror sting",
+  "kind": "music",
+  "group": "Music",
+  "route": "all",
+  "sub": 0.5,
+  "tags": [
+   "horror",
+   "music",
+   "reveal",
+   "sting"
+  ],
+  "files": [
+   "music_scary_sting.mp3"
+  ]
+ },
+ {
+  "id": "music_dark_opener",
+  "label": "Dark opener",
+  "kind": "music",
+  "group": "Music",
+  "route": "all",
+  "sub": 0.4,
+  "tags": [
+   "dark",
+   "music",
+   "opener"
+  ],
+  "files": [
+   "music_dark_opener.mp3"
+  ]
+ },
+ {
+  "id": "music_dark_mystery",
+  "label": "Dark mystery intro",
+  "kind": "music",
+  "group": "Music",
+  "route": "all",
+  "sub": 0.2,
+  "tags": [
+   "music",
+   "mystery"
+  ],
+  "files": [
+   "music_dark_mystery.mp3"
+  ]
+ },
+ {
+  "id": "music_the_end",
+  "label": "'This is the end' (sad)",
+  "kind": "music",
+  "group": "Music",
+  "route": "all",
+  "sub": 0.2,
+  "tags": [
+   "death",
+   "music",
+   "sad"
+  ],
+  "files": [
+   "music_the_end.mp3"
+  ]
+ },
+ {
+  "id": "music_upbeat",
+  "label": "Upbeat happy fun",
+  "kind": "music",
+  "group": "Music",
+  "route": "all",
+  "sub": 0.2,
+  "tags": [
+   "happy",
+   "music",
+   "victory"
+  ],
+  "files": [
+   "music_upbeat.mp3"
+  ]
+ },
+ {
+  "id": "amb_underwater",
+  "label": "Deep sea / underwater",
+  "kind": "ambience",
+  "group": "Ambience",
+  "route": "all",
+  "sub": 0.3,
+  "tags": [
+   "ambience",
+   "water"
+  ],
+  "files": [
+   "amb_underwater.mp3"
+  ]
+ },
+ {
+  "id": "amb_industrial",
+  "label": "Creepy industrial",
+  "kind": "ambience",
+  "group": "Ambience",
+  "route": "all",
+  "sub": 0.3,
+  "tags": [
+   "ambience",
+   "industrial"
+  ],
+  "files": [
+   "amb_industrial.mp3"
+  ]
+ },
+ {
+  "id": "amb_night",
+  "label": "Night (crickets, outdoors)",
+  "kind": "ambience",
+  "group": "Ambience",
+  "route": "all",
+  "sub": 0,
+  "tags": [
+   "ambience",
+   "night"
+  ],
+  "files": [
+   "amb_night.mp3"
+  ]
+ },
+ {
+  "id": "breathing",
+  "label": "Heavy breathing",
+  "kind": "random",
+  "group": "Dungeon",
+  "route": "rear",
+  "sub": 0,
+  "tags": [
+   "breath",
+   "creepy",
+   "dungeon"
+  ],
+  "files": [
+   "breathing.mp3"
+  ]
+ },
+ {
+  "id": "footsteps",
+  "label": "Footsteps on concrete",
+  "kind": "random",
+  "group": "Dungeon",
+  "route": "rear",
+  "sub": 0,
+  "tags": [
+   "creepy",
+   "dungeon",
+   "steps"
+  ],
+  "files": [
+   "footsteps.mp3"
+  ]
+ },
+ {
+  "id": "boom_cinematic",
+  "label": "Cinematic boom",
+  "kind": "pad",
+  "group": "Show",
+  "route": "all",
+  "sub": 1,
+  "tags": [
+   "big",
+   "boom",
+   "reveal",
+   "show"
+  ],
+  "files": [
+   "boom_cinematic.mp3"
+  ]
+ },
+ {
+  "id": "drumroll_snare",
+  "label": "Snare drum roll",
+  "kind": "pad",
+  "group": "Show",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "drumroll",
+   "show"
+  ],
+  "files": [
+   "drumroll_snare.mp3"
+  ]
+ },
+ {
+  "id": "car_crash",
+  "label": "Car crash",
+  "kind": "pad",
+  "group": "Comedy",
+  "route": "front",
+  "sub": 0.5,
+  "tags": [
+   "comedy",
+   "crash"
+  ],
+  "files": [
+   "car_crash.mp3"
+  ]
+ },
+ {
+  "id": "heartbeat",
+  "label": "Heartbeat 97 bpm",
+  "kind": "ambience",
+  "group": "Dungeon",
+  "route": "all",
+  "sub": 0.8,
+  "tags": [
+   "dungeon",
+   "heart",
+   "tension"
+  ],
+  "files": [
+   "heartbeat.mp3"
+  ]
+ },
+ {
+  "id": "school_bell",
+  "label": "School bell",
+  "kind": "pad",
+  "group": "Show",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "bell",
+   "quiz",
+   "show"
+  ],
+  "files": [
+   "school_bell.mp3"
+  ]
+ },
+ {
+  "id": "whoosh_deep",
+  "label": "Deep heavy whoosh",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "all",
+  "sub": 0.6,
+  "tags": [
+   "big",
+   "combat",
+   "whoosh"
+  ],
+  "files": [
+   "whoosh_deep.mp3"
+  ]
+ },
+ {
+  "id": "ui_pop",
+  "label": "UI bubble pop",
+  "kind": "pad",
+  "group": "System",
+  "route": "center",
+  "sub": 0,
+  "tags": [
+   "system",
+   "ui"
+  ],
+  "files": [
+   "ui_pop.mp3"
+  ]
+ },
+ {
+  "id": "whoosh_fast",
+  "label": "Fast whoosh pass-by",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "all",
+  "sub": 0,
+  "tags": [
+   "combat",
+   "whoosh"
+  ],
+  "files": [
+   "whoosh_fast.mp3"
+  ]
+ },
+ {
+  "id": "explosion_air",
+  "label": "Air explosion (distance)",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "all",
+  "sub": 1,
+  "tags": [
+   "combat",
+   "distant",
+   "explosion"
+  ],
+  "files": [
+   "explosion_air.mp3"
+  ]
+ },
+ {
+  "id": "drums_cinematic",
+  "label": "Cinematic drum loop 140",
+  "kind": "music",
+  "group": "Music",
+  "route": "all",
+  "sub": 0.6,
+  "tags": [
+   "boss",
+   "drums",
+   "fight",
+   "music"
+  ],
+  "files": [
+   "drums_cinematic.mp3"
+  ]
+ },
+ {
+  "id": "angry_cat",
+  "label": "Angry cat",
+  "kind": "pad",
+  "group": "Comedy",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "cat",
+   "comedy"
+  ],
+  "files": [
+   "angry_cat.mp3"
+  ]
+ },
+ {
+  "id": "knife_slash",
+  "label": "Knife slash",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "blade",
+   "combat",
+   "slash"
+  ],
+  "files": [
+   "knife_slash.mp3"
+  ]
+ },
+ {
+  "id": "squish_water",
+  "label": "Water squish",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "combat",
+   "slime",
+   "squish",
+   "water"
+  ],
+  "files": [
+   "squish_water.mp3"
+  ]
+ },
+ {
+  "id": "splash",
+  "label": "Water splash",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "combat",
+   "splash",
+   "water"
+  ],
+  "files": [
+   "splash.mp3"
+  ]
+ },
+ {
+  "id": "squirt",
+  "label": "Water squirt",
+  "kind": "pad",
+  "group": "Comedy",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "comedy",
+   "gross",
+   "water"
+  ],
+  "files": [
+   "squirt.mp3"
+  ]
+ },
+ {
+  "id": "squelch",
+  "label": "Squelch",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "combat",
+   "gore",
+   "slime",
+   "squelch"
+  ],
+  "files": [
+   "squelch.mp3"
+  ]
+ },
+ {
+  "id": "warzone",
+  "label": "War zone crackling",
+  "kind": "random",
+  "group": "Ambience",
+  "route": "all",
+  "sub": 0.3,
+  "tags": [
+   "aftermath",
+   "ambience",
+   "fire"
+  ],
+  "files": [
+   "warzone.mp3"
+  ]
+ },
+ {
+  "id": "growl",
+  "label": "Monster growl",
+  "kind": "random",
+  "group": "Dungeon",
+  "route": "rear",
+  "sub": 0.6,
+  "tags": [
+   "beast",
+   "dungeon",
+   "growl"
+  ],
+  "files": [
+   "growl.mp3"
+  ]
+ },
+ {
+  "id": "hits_impacts",
+  "label": "Hits and impacts",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "front",
+  "sub": 0.3,
+  "tags": [
+   "combat",
+   "hit",
+   "punch"
+  ],
+  "files": [
+   "hits_impacts.mp3"
+  ]
+ },
+ {
+  "id": "monster_hit",
+  "label": "Monster gets hit",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "combat",
+   "hit",
+   "monster"
+  ],
+  "files": [
+   "monster_hit.mp3"
+  ]
+ },
+ {
+  "id": "minion_scream",
+  "label": "Minion scream",
+  "kind": "pad",
+  "group": "Comedy",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "comedy",
+   "scream",
+   "small"
+  ],
+  "files": [
+   "minion_scream.mp3"
+  ]
+ },
+ {
+  "id": "slime_attack",
+  "label": "Slime attack",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "attack",
+   "combat",
+   "slime"
+  ],
+  "files": [
+   "slime_attack.mp3"
+  ]
+ },
+ {
+  "id": "ice_crack",
+  "label": "Ice cracking",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "combat",
+   "ice",
+   "magic"
+  ],
+  "files": [
+   "ice_crack.mp3"
+  ]
+ },
+ {
+  "id": "crunch",
+  "label": "Crunch",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "bone",
+   "combat",
+   "crunch"
+  ],
+  "files": [
+   "crunch.mp3"
+  ]
+ },
+ {
+  "id": "watermelon_squelch",
+  "label": "Watermelon squelch",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "front",
+  "sub": 0.2,
+  "tags": [
+   "combat",
+   "crit",
+   "gore",
+   "squelch"
+  ],
+  "files": [
+   "watermelon_squelch.mp3"
+  ]
+ },
+ {
+  "id": "amb_crowd_talk",
+  "label": "People talking (event)",
+  "kind": "ambience",
+  "group": "Ambience",
+  "route": "rear",
+  "sub": 0,
+  "tags": [
+   "ambience",
+   "crowd",
+   "talk"
+  ],
+  "files": [
+   "amb_crowd_talk.mp3"
+  ]
+ },
+ {
+  "id": "roar_tiger",
+  "label": "Tiger roar",
+  "kind": "pad",
+  "group": "Dungeon",
+  "route": "all",
+  "sub": 0.5,
+  "tags": [
+   "beast",
+   "dungeon",
+   "roar"
+  ],
+  "files": [
+   "roar_tiger.mp3"
+  ]
+ },
+ {
+  "id": "roar_dragon_colossal",
+  "label": "Colossal dragon roar",
+  "kind": "pad",
+  "group": "Dungeon",
+  "route": "all",
+  "sub": 1,
+  "tags": [
+   "big",
+   "boss",
+   "dungeon",
+   "roar"
+  ],
+  "files": [
+   "roar_dragon_colossal.mp3"
+  ]
+ },
+ {
+  "id": "roar_dragon_epic",
+  "label": "Epic dragon roar",
+  "kind": "pad",
+  "group": "Dungeon",
+  "route": "all",
+  "sub": 1,
+  "tags": [
+   "big",
+   "boss",
+   "dungeon",
+   "roar"
+  ],
+  "files": [
+   "roar_dragon_epic.mp3"
+  ]
+ },
+ {
+  "id": "roar_distant",
+  "label": "Monster roar in distance",
+  "kind": "random",
+  "group": "Dungeon",
+  "route": "rear",
+  "sub": 0.6,
+  "tags": [
+   "distant",
+   "dungeon",
+   "roar"
+  ],
+  "files": [
+   "roar_distant.mp3"
+  ]
+ },
+ {
+  "id": "earthquake",
+  "label": "Earthquake rumble",
+  "kind": "pad",
+  "group": "Dungeon",
+  "route": "all",
+  "sub": 1,
+  "tags": [
+   "big",
+   "dungeon",
+   "quake",
+   "rumble"
+  ],
+  "files": [
+   "earthquake.mp3"
+  ]
+ },
+ {
+  "id": "rats",
+  "label": "Rats scurrying",
+  "kind": "random",
+  "group": "Dungeon",
+  "route": "rear",
+  "sub": 0,
+  "tags": [
+   "dungeon",
+   "rats",
+   "vermin"
+  ],
+  "files": [
+   "rats.mp3"
+  ]
+ },
+ {
+  "id": "drip_echo",
+  "label": "Water drip with echo",
+  "kind": "ambience",
+  "group": "Ambience",
+  "route": "all",
+  "sub": 0,
+  "tags": [
+   "ambience",
+   "cave",
+   "water"
+  ],
+  "files": [
+   "drip_echo.mp3"
+  ]
+ },
+ {
+  "id": "roar_warrior",
+  "label": "Monster warrior roar",
+  "kind": "pad",
+  "group": "Dungeon",
+  "route": "all",
+  "sub": 0.6,
+  "tags": [
+   "brute",
+   "dungeon",
+   "roar"
+  ],
+  "files": [
+   "roar_warrior.mp3"
+  ]
+ },
+ {
+  "id": "chest_pickup",
+  "label": "Chest picked up",
+  "kind": "pad",
+  "group": "Loot",
+  "route": "front",
+  "sub": 0.2,
+  "tags": [
+   "chest",
+   "loot"
+  ],
+  "files": [
+   "chest_pickup.mp3"
+  ]
+ },
+ {
+  "id": "chest_slide",
+  "label": "Chest slid",
+  "kind": "pad",
+  "group": "Loot",
+  "route": "front",
+  "sub": 0.2,
+  "tags": [
+   "chest",
+   "loot"
+  ],
+  "files": [
+   "chest_slide.mp3"
+  ]
+ },
+ {
+  "id": "chest_reveal",
+  "label": "Treasure reveal (shine)",
+  "kind": "pad",
+  "group": "Loot",
+  "route": "all",
+  "sub": 0.3,
+  "tags": [
+   "loot",
+   "reveal",
+   "shine"
+  ],
+  "files": [
+   "chest_reveal.mp3"
+  ]
+ },
+ {
+  "id": "sting_suspense",
+  "label": "Suspense sting",
+  "kind": "music",
+  "group": "Music",
+  "route": "all",
+  "sub": 0.4,
+  "tags": [
+   "music",
+   "sting",
+   "twist"
+  ],
+  "files": [
+   "sting_suspense.mp3"
+  ]
+ },
+ {
+  "id": "spell_holy",
+  "label": "Holy spell",
+  "kind": "pad",
+  "group": "Magic",
+  "route": "all",
+  "sub": 0.2,
+  "tags": [
+   "heal",
+   "holy",
+   "magic"
+  ],
+  "files": [
+   "spell_holy.mp3"
+  ]
+ },
+ {
+  "id": "coin",
+  "label": "Coin collect",
+  "kind": "pad",
+  "group": "Items",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "coin",
+   "items",
+   "money"
+  ],
+  "files": [
+   "coin.mp3"
+  ]
+ },
+ {
+  "id": "correct",
+  "label": "Correct answer ding",
+  "kind": "pad",
+  "group": "System",
+  "route": "center",
+  "sub": 0,
+  "tags": [
+   "correct",
+   "quiz",
+   "system"
+  ],
+  "files": [
+   "correct.mp3"
+  ]
+ },
+ {
+  "id": "sting_violin",
+  "label": "Scary violin sting",
+  "kind": "pad",
+  "group": "Show",
+  "route": "all",
+  "sub": 0,
+  "tags": [
+   "horror",
+   "sting",
+   "tension",
+   "violin",
+   "reveal"
+  ],
+  "files": [
+   "sting_violin.mp3"
+  ]
+ },
+ {
+  "id": "spell_lightning",
+  "label": "Lightning spell",
+  "kind": "pad",
+  "group": "Magic",
+  "route": "front",
+  "sub": 0.3,
+  "tags": [
+   "magic",
+   "spell",
+   "lightning",
+   "attack",
+   "combat"
+  ],
+  "files": [
+   "spell_lightning.mp3"
+  ]
+ },
+ {
+  "id": "bells_scary",
+  "label": "Scary church bells",
+  "kind": "pad",
+  "group": "Dungeon",
+  "route": "all",
+  "sub": 0.2,
+  "tags": [
+   "bells",
+   "horror",
+   "creepy",
+   "church",
+   "undead"
+  ],
+  "files": [
+   "bells_scary.mp3"
+  ]
+ },
+ {
+  "id": "choir_heavenly",
+  "label": "Heavenly choir",
+  "kind": "pad",
+  "group": "Magic",
+  "route": "all",
+  "sub": 0,
+  "tags": [
+   "choir",
+   "holy",
+   "heal",
+   "blessing",
+   "reveal",
+   "loot"
+  ],
+  "files": [
+   "choir_heavenly_1.mp3",
+   "choir_heavenly_2.mp3"
+  ]
+ },
+ {
+  "id": "music_choir",
+  "label": "Angelic choir (long)",
+  "kind": "music",
+  "group": "Music",
+  "route": "all",
+  "sub": 0,
+  "tags": [
+   "music",
+   "choir",
+   "holy",
+   "church",
+   "calm"
+  ],
+  "files": [
+   "music_choir.mp3"
+  ]
+ },
+ {
+  "id": "wolf_howl",
+  "label": "Lone wolf howl",
+  "kind": "random",
+  "group": "Dungeon",
+  "route": "rear",
+  "sub": 0,
+  "tags": [
+   "wolf",
+   "howl",
+   "beast",
+   "night",
+   "werewolf",
+   "outdoor"
+  ],
+  "files": [
+   "wolf_howl.mp3"
+  ]
+ },
+ {
+  "id": "dragon_fire",
+  "label": "Dragon breathing fire",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "all",
+  "sub": 0.6,
+  "tags": [
+   "dragon",
+   "fire",
+   "breath",
+   "attack",
+   "combat",
+   "big"
+  ],
+  "files": [
+   "dragon_fire.mp3"
+  ]
+ },
+ {
+  "id": "amb_tavern_busy",
+  "label": "Tavern, busy with laughter",
+  "kind": "ambience",
+  "group": "Ambience",
+  "route": "all",
+  "sub": 0,
+  "tags": [
+   "tavern",
+   "safe_room",
+   "inn",
+   "social",
+   "crowd"
+  ],
+  "files": [
+   "amb_tavern_busy.mp3"
+  ]
+ },
+ {
+  "id": "amb_tavern_quiet",
+  "label": "Tavern, quiet with open fire",
+  "kind": "ambience",
+  "group": "Ambience",
+  "route": "all",
+  "sub": 0,
+  "tags": [
+   "tavern",
+   "safe_room",
+   "inn",
+   "fire",
+   "calm",
+   "rest"
+  ],
+  "files": [
+   "amb_tavern_quiet.mp3"
+  ]
+ },
+ {
+  "id": "amb_village",
+  "label": "Medieval village",
+  "kind": "ambience",
+  "group": "Ambience",
+  "route": "all",
+  "sub": 0,
+  "tags": [
+   "village",
+   "town",
+   "outdoor",
+   "medieval"
+  ],
+  "files": [
+   "amb_village.mp3"
+  ]
+ },
+ {
+  "id": "music_battle_drums",
+  "label": "Battle war drums",
+  "kind": "music",
+  "group": "Music",
+  "route": "all",
+  "sub": 0.5,
+  "tags": [
+   "music",
+   "battle",
+   "drums",
+   "combat",
+   "orc",
+   "boss"
+  ],
+  "files": [
+   "music_battle_drums.mp3"
+  ]
+ },
+ {
+  "id": "music_circus",
+  "label": "Black circus music",
+  "kind": "music",
+  "group": "Music",
+  "route": "all",
+  "sub": 0,
+  "tags": [
+   "music",
+   "circus",
+   "creepy",
+   "carnival",
+   "show",
+   "clown"
+  ],
+  "files": [
+   "music_circus.mp3"
+  ]
+ },
+ {
+  "id": "amb_frogs",
+  "label": "Frogs croaking",
+  "kind": "ambience",
+  "group": "Ambience",
+  "route": "all",
+  "sub": 0,
+  "tags": [
+   "frog",
+   "toad",
+   "swamp",
+   "water",
+   "night",
+   "sewer"
+  ],
+  "files": [
+   "amb_frogs.mp3"
+  ]
+ },
+ {
+  "id": "music_music_box",
+  "label": "Scary music box (untuned)",
+  "kind": "music",
+  "group": "Music",
+  "route": "all",
+  "sub": 0,
+  "tags": [
+   "music",
+   "creepy",
+   "music_box",
+   "doll",
+   "horror",
+   "mannequin"
+  ],
+  "files": [
+   "music_music_box.mp3"
+  ]
+ },
+ {
+  "id": "amb_stream",
+  "label": "Quiet stream",
+  "kind": "ambience",
+  "group": "Ambience",
+  "route": "all",
+  "sub": 0,
+  "tags": [
+   "water",
+   "stream",
+   "outdoor",
+   "calm",
+   "forest",
+   "rest"
+  ],
+  "files": [
+   "amb_stream.mp3"
+  ]
+ },
+ {
+  "id": "amb_blizzard",
+  "label": "Blizzard",
+  "kind": "ambience",
+  "group": "Weather",
+  "route": "all",
+  "sub": 0.3,
+  "tags": [
+   "weather",
+   "snow",
+   "wind",
+   "ice",
+   "cold",
+   "outdoor"
+  ],
+  "files": [
+   "amb_blizzard.mp3"
+  ]
+ },
+ {
+  "id": "music_trance",
+  "label": "Trance beat",
+  "kind": "music",
+  "group": "Music",
+  "route": "all",
+  "sub": 0.6,
+  "tags": [
+   "music",
+   "trance",
+   "party",
+   "dance",
+   "club",
+   "show"
+  ],
+  "files": [
+   "music_trance_1.mp3",
+   "music_trance_2.mp3"
+  ]
+ },
+ {
+  "id": "music_battle",
+  "label": "Battle music",
+  "kind": "music",
+  "group": "Music",
+  "route": "all",
+  "sub": 0.3,
+  "tags": [
+   "music",
+   "battle",
+   "combat",
+   "epic",
+   "boss"
+  ],
+  "files": [
+   "music_battle.mp3"
+  ]
+ },
+ {
+  "id": "music_sad",
+  "label": "Sad violin & piano",
+  "kind": "music",
+  "group": "Music",
+  "route": "all",
+  "sub": 0,
+  "tags": [
+   "music",
+   "sad",
+   "death",
+   "memorial",
+   "emotional",
+   "ending"
+  ],
+  "files": [
+   "music_sad.mp3"
+  ]
+ },
+ {
+  "id": "scream_scary",
+  "label": "Scary scream (jumpscare)",
+  "kind": "pad",
+  "group": "Dungeon",
+  "route": "all",
+  "sub": 0,
+  "tags": [
+   "scream",
+   "horror",
+   "jumpscare",
+   "creepy"
+  ],
+  "files": [
+   "scream_scary.mp3"
+  ]
+ },
+ {
+  "id": "whoosh_epic",
+  "label": "Epic whoosh",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "all",
+  "sub": 0.3,
+  "tags": [
+   "whoosh",
+   "transition",
+   "reveal",
+   "attack"
+  ],
+  "files": [
+   "whoosh_epic.mp3"
+  ]
+ },
+ {
+  "id": "amb_rain",
+  "label": "Rain",
+  "kind": "ambience",
+  "group": "Weather",
+  "route": "all",
+  "sub": 0,
+  "tags": [
+   "weather",
+   "rain",
+   "outdoor",
+   "calm"
+  ],
+  "files": [
+   "amb_rain.mp3"
+  ]
+ },
+ {
+  "id": "amb_ocean",
+  "label": "Ocean waves",
+  "kind": "ambience",
+  "group": "Ambience",
+  "route": "all",
+  "sub": 0.2,
+  "tags": [
+   "water",
+   "ocean",
+   "beach",
+   "coast",
+   "calm"
+  ],
+  "files": [
+   "amb_ocean.mp3"
+  ]
+ },
+ {
+  "id": "typing",
+  "label": "Keyboard typing",
+  "kind": "pad",
+  "group": "System",
+  "route": "center",
+  "sub": 0,
+  "tags": [
+   "system",
+   "typing",
+   "computer",
+   "admin",
+   "message",
+   "ai"
+  ],
+  "files": [
+   "typing.mp3"
+  ]
+ },
+ {
+  "id": "footsteps_snow",
+  "label": "Footsteps in snow",
+  "kind": "random",
+  "group": "Dungeon",
+  "route": "rear",
+  "sub": 0,
+  "tags": [
+   "footsteps",
+   "snow",
+   "cold",
+   "sneak",
+   "outdoor"
+  ],
+  "files": [
+   "footsteps_snow.mp3"
+  ]
+ },
+ {
+  "id": "impact_heavy",
+  "label": "Hard heavy impact",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "front",
+  "sub": 0.8,
+  "tags": [
+   "impact",
+   "hit",
+   "crit",
+   "heavy",
+   "brute",
+   "combat"
+  ],
+  "files": [
+   "impact_heavy.mp3"
+  ]
+ },
+ {
+  "id": "cat_purr",
+  "label": "Cat purring",
+  "kind": "pad",
+  "group": "Comedy",
+  "route": "center",
+  "sub": 0,
+  "tags": [
+   "cat",
+   "donut",
+   "purr",
+   "cute",
+   "rest"
+  ],
+  "files": [
+   "cat_purr.mp3"
+  ]
+ },
+ {
+  "id": "groan_pain",
+  "label": "Male groan of pain",
+  "kind": "pad",
+  "group": "Combat",
+  "route": "front",
+  "sub": 0,
+  "tags": [
+   "pain",
+   "hurt",
+   "groan",
+   "crawler_down",
+   "hit"
+  ],
+  "files": [
+   "groan_pain.mp3"
+  ]
+ },
+ {
+  "id": "monster_growl",
+  "label": "Monster growl",
+  "kind": "pad",
+  "group": "Dungeon",
+  "route": "all",
+  "sub": 0.4,
+  "tags": [
+   "growl",
+   "beast",
+   "monster",
+   "intro",
+   "attack"
+  ],
+  "files": [
+   "monster_growl_1.mp3",
+   "monster_growl_2.mp3"
+  ]
+ },
+ {
+  "id": "sand_transition",
+  "label": "Sand rush / burrow",
+  "kind": "pad",
+  "group": "Dungeon",
+  "route": "all",
+  "sub": 0.3,
+  "tags": [
+   "transition",
+   "sand",
+   "desert",
+   "burrow",
+   "earth"
+  ],
+  "files": [
+   "sand_transition.mp3"
+  ]
+ },
+ {
+  "id": "sobbing",
+  "label": "Woman sobbing",
+  "kind": "random",
+  "group": "Dungeon",
+  "route": "rear",
+  "sub": 0,
+  "tags": [
+   "crying",
+   "sad",
+   "ghost",
+   "spirit",
+   "banshee",
+   "npc"
+  ],
+  "files": [
+   "sobbing.mp3"
+  ]
+ },
+ {
+  "id": "roar_dragon",
+  "label": "Dragon roar",
+  "kind": "pad",
+  "group": "Dungeon",
+  "route": "all",
+  "sub": 0.7,
+  "tags": [
+   "roar",
+   "dragon",
+   "beast",
+   "big",
+   "boss"
+  ],
+  "files": [
+   "roar_dragon.mp3"
+  ]
+ },
+ {
+  "id": "ghost_whisper",
+  "label": "Ghost whisper \"I see you\"",
+  "kind": "pad",
+  "group": "Dungeon",
+  "route": "rear",
+  "sub": 0,
+  "tags": [
+   "ghost",
+   "whisper",
+   "spirit",
+   "creepy",
+   "undead",
+   "sneak"
+  ],
+  "files": [
+   "ghost_whisper.mp3"
+  ]
+ },
+ {
+  "id": "roar_dinosaur",
+  "label": "Dinosaur roar",
+  "kind": "pad",
+  "group": "Dungeon",
+  "route": "all",
+  "sub": 0.7,
+  "tags": [
+   "roar",
+   "dinosaur",
+   "lizard",
+   "beast",
+   "big"
+  ],
+  "files": [
+   "roar_dinosaur.mp3"
+  ]
+ },
+ {
+  "id": "zombie_scream",
+  "label": "Zombie scream",
+  "kind": "pad",
+  "group": "Dungeon",
+  "route": "all",
+  "sub": 0.2,
+  "tags": [
+   "zombie",
+   "undead",
+   "scream",
+   "horror",
+   "attack"
+  ],
+  "files": [
+   "zombie_scream_1.mp3",
+   "zombie_scream_2.mp3",
+   "zombie_scream_3.mp3",
+   "zombie_scream_4.mp3"
+  ]
+ },
+ {
+  "id": "evil_laugh",
+  "label": "Evil laugh with reverb",
+  "kind": "pad",
+  "group": "Show",
+  "route": "all",
+  "sub": 0.2,
+  "tags": [
+   "laugh",
+   "evil",
+   "boss",
+   "villain",
+   "intro"
+  ],
+  "files": [
+   "evil_laugh.mp3"
+  ]
+ },
+ {
+  "id": "cat_meow",
+  "label": "Cat meow",
+  "kind": "pad",
+  "group": "Comedy",
+  "route": "center",
+  "sub": 0,
+  "tags": [
+   "cat",
+   "donut",
+   "meow",
+   "cute"
+  ],
+  "files": [
+   "cat_meow.mp3"
+  ]
+ },
+ {
+  "id": "scream_pathetic",
+  "label": "Pathetic screaming",
+  "kind": "pad",
+  "group": "Comedy",
+  "route": "all",
+  "sub": 0,
+  "tags": [
+   "scream",
+   "comedy",
+   "coward",
+   "flee",
+   "goblin"
+  ],
+  "files": [
+   "scream_pathetic.mp3"
+  ]
+ },
+ {
+  "id": "music_boss_intro",
+  "label": "Boss intro",
+  "kind": "music",
+  "group": "Music",
+  "route": "all",
+  "sub": 0.5,
+  "tags": [
+   "music",
+   "boss",
+   "intro",
+   "epic",
+   "reveal"
+  ],
+  "files": [
+   "music_boss_intro.mp3"
+  ]
+ },
+ {
+  "id": "amb_scary",
+  "label": "Scary dungeon drone",
+  "kind": "ambience",
+  "group": "Ambience",
+  "route": "all",
+  "sub": 0.3,
+  "tags": [
+   "horror",
+   "dungeon",
+   "creepy",
+   "dark"
+  ],
+  "files": [
+   "amb_scary.mp3"
+  ]
+ },
+ {
+  "id": "amb_storm_house",
+  "label": "Old house in a storm",
+  "kind": "ambience",
+  "group": "Weather",
+  "route": "all",
+  "sub": 0.4,
+  "tags": [
+   "weather",
+   "storm",
+   "rain",
+   "thunder",
+   "haunted",
+   "house"
+  ],
+  "files": [
+   "amb_storm_house.mp3"
+  ]
+ }
+]

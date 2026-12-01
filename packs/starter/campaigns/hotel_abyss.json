@@ -4,16 +4,16 @@
  "state": {
   "v": 1,
   "campaign": {
-   "id": "c_7m52yenJ2J1m",
+   "id": "c_IXfVMIh3up_W",
    "name": "Hotel Abyss",
    "ruleset": "crawl-starter",
    "createdAt": 1796065200000
   },
-  "room": "HRSR",
-  "gmToken": "iK9rSvZZiZooW_celtJL4mWMz6GRbzrH",
-  "stageToken": "MC3ThkoM4Nd7Of4-UJ9XvUH8XWtJkGFk",
+  "room": "UEGP",
+  "gmToken": "mhqA87xmboIZVtafGy5WtSnrRWoCXZLu",
+  "stageToken": "CivcD_G4Ew7kfP6DlQzOygz8NTk8Vcmw",
   "session": {
-   "id": "s_k2k63xx4",
+   "id": "s_7xt2ip11",
    "startedAt": 1796065200000,
    "mode": "roleplay",
    "auto": false,

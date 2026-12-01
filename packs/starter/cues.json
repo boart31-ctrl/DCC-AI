@@ -1,0 +1,370 @@
+{
+ "events": {
+  "nat20": {
+   "sounds": [
+    "crowd_cheer"
+   ],
+   "chance": 1,
+   "delayMs": 300
+  },
+  "nat1": {
+   "sounds": [
+    "crowd_laugh",
+    "crowd_disappoint"
+   ],
+   "chance": 1,
+   "delayMs": 300
+  },
+  "crit": {
+   "sounds": [
+    "crowd_gasp",
+    "watermelon_squelch",
+    "impact_heavy"
+   ],
+   "chance": 1
+  },
+  "success": {
+   "sounds": [
+    "correct",
+    "crowd_applause_bored"
+   ],
+   "chance": 0.25
+  },
+  "fail": {
+   "sounds": [
+    "crowd_disappoint",
+    "buzzer_wrong"
+   ],
+   "chance": 0.25
+  },
+  "near_success": {
+   "sounds": [
+    "crowd_cheer"
+   ],
+   "chance": 1
+  },
+  "near_fail": {
+   "sounds": [
+    "crowd_disappoint"
+   ],
+   "chance": 1
+  },
+  "achievement": {
+   "sounds": [
+    "crowd_applause"
+   ],
+   "chance": 1,
+   "delayMs": 900
+  },
+  "levelup": {
+   "sounds": [
+    "crowd_applause"
+   ],
+   "chance": 1
+  },
+  "loot": {
+   "sounds": [
+    "chest_slide",
+    "chest_pickup"
+   ],
+   "chance": 1
+  },
+  "loot_drop": {
+   "sounds": [
+    "chest_reveal"
+   ],
+   "chance": 1
+  },
+  "sponsor": {
+   "sounds": [
+    "cash_register",
+    "coin"
+   ],
+   "chance": 1
+  },
+  "crawler_down": {
+   "sounds": [
+    "crowd_gasp",
+    "groan_pain"
+   ],
+   "chance": 1
+  },
+  "death": {
+   "sounds": [
+    "music_the_end"
+   ],
+   "chance": 1
+  },
+  "mob_killed": {
+   "sounds": [
+    "crowd_react",
+    "impact_heavy"
+   ],
+   "chance": 0.5,
+   "delayMs": 400
+  },
+  "monster_intro": {
+   "sounds": [
+    "monster_roar"
+   ],
+   "chance": 1
+  },
+  "npc_intro": {
+   "sounds": [
+    "music_dark_mystery"
+   ],
+   "chance": 0.4
+  },
+  "boss_intro": {
+   "sounds": [
+    "boom_cinematic",
+    "evil_laugh",
+    "music_boss_intro"
+   ],
+   "chance": 1
+  },
+  "boss_phase": {
+   "sounds": [
+    "roar_dragon_epic",
+    "explosion_impact"
+   ],
+   "chance": 1
+  },
+  "boss_defeat": {
+   "sounds": [
+    "crowd_end_concert"
+   ],
+   "chance": 1,
+   "delayMs": 600
+  },
+  "combat_victory": {
+   "sounds": [
+    "crowd_cheer"
+   ],
+   "chance": 1
+  },
+  "combat_defeat": {
+   "sounds": [
+    "music_the_end"
+   ],
+   "chance": 1
+  },
+  "combat_runaway": {
+   "sounds": [
+    "crowd_boo"
+   ],
+   "chance": 1
+  },
+  "crawlers_remaining": {
+   "sounds": [
+    "ui_pop"
+   ],
+   "chance": 1
+  },
+  "crawlers_drop": {
+   "sounds": [
+    "scream",
+    "explosion_air"
+   ],
+   "chance": 1
+  },
+  "crawlers_collapse": {
+   "sounds": [
+    "earthquake"
+   ],
+   "chance": 1
+  },
+  "welcome": {
+   "sounds": [
+    "crowd_applause"
+   ],
+   "chance": 1
+  },
+  "goodbye": {
+   "sounds": [
+    "crowd_end_concert"
+   ],
+   "chance": 1
+  },
+  "idle": {
+   "sounds": [
+    "crickets"
+   ],
+   "chance": 1
+  },
+  "nerd": {
+   "sounds": [
+    "rimshot"
+   ],
+   "chance": 0.5,
+   "delayMs": 200
+  }
+ },
+ "groups": {
+  "beast": {
+   "intro": [
+    "roar_tiger",
+    "monster_roar",
+    "monster_growl"
+   ],
+   "attack": [
+    "bite",
+    "growl",
+    "monster_growl"
+   ],
+   "death": [
+    "crowd_react"
+   ]
+  },
+  "brute": {
+   "intro": [
+    "roar_warrior"
+   ],
+   "attack": [
+    "hits_impacts",
+    "whoosh_deep",
+    "impact_heavy"
+   ],
+   "death": [
+    "crowd_cheer"
+   ],
+   "hit": [
+    "impact_heavy"
+   ]
+  },
+  "construct": {
+   "intro": [
+    "door_creak"
+   ],
+   "attack": [
+    "sword_swing",
+    "hits_impacts"
+   ],
+   "hit": [
+    "crunch"
+   ],
+   "death": [
+    "crunch"
+   ]
+  },
+  "ooze": {
+   "intro": [
+    "squelch"
+   ],
+   "attack": [
+    "slime_attack",
+    "squish_water"
+   ],
+   "hit": [
+    "meat_hit"
+   ],
+   "death": [
+    "watermelon_squelch"
+   ]
+  },
+  "spirit": {
+   "intro": [
+    "breathing",
+    "ghost_whisper"
+   ],
+   "attack": [
+    "whoosh_deep",
+    "spell_cast",
+    "whoosh_epic"
+   ],
+   "death": [
+    "minion_scream"
+   ]
+  },
+  "undead": {
+   "intro": [
+    "growl",
+    "bells_scary"
+   ],
+   "attack": [
+    "bite",
+    "enemy_attack"
+   ],
+   "hit": [
+    "crunch"
+   ],
+   "death": [
+    "crunch"
+   ]
+  },
+  "vermin": {
+   "intro": [
+    "rats"
+   ],
+   "attack": [
+    "bite"
+   ],
+   "death": [
+    "minion_scream"
+   ]
+  },
+  "humanoid": {
+   "intro": [
+    "roar_warrior"
+   ],
+   "attack": [
+    "sword_swing",
+    "knife_slash"
+   ],
+   "hit": [
+    "hits_impacts"
+   ],
+   "death": [
+    "minion_scream",
+    "groan_pain"
+   ]
+  },
+  "dragon": {
+   "intro": [
+    "roar_dragon_colossal",
+    "roar_dragon_epic",
+    "roar_dragon"
+   ],
+   "attack": [
+    "dragon_fire",
+    "warzone",
+    "explosion_impact",
+    "bite"
+   ],
+   "hit": [
+    "monster_hit"
+   ],
+   "death": [
+    "roar_dragon_epic",
+    "crowd_cheer",
+    "roar_dragon"
+   ],
+   "phase": [
+    "roar_dragon_epic"
+   ]
+  },
+  "lizard": {
+   "intro": [
+    "roar_dinosaur"
+   ],
+   "attack": [
+    "bite",
+    "monster_growl"
+   ],
+   "death": [
+    "crowd_react"
+   ]
+  },
+  "cat": {
+   "intro": [
+    "cat_meow"
+   ],
+   "attack": [
+    "angry_cat"
+   ],
+   "death": [
+    "cat_purr"
+   ]
+  }
+ }
+}
