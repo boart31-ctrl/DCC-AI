@@ -158,8 +158,9 @@ export default {
       return withHeaders(response, url, { 'content-security-policy': "default-src 'none'; sandbox" });
     }
 
-    // Raw pack data is compiled into the worker, never served as a file.
-    if (p.startsWith('/pack/') && /\.json$/i.test(p)) return text(404, 'not found', url);
+    // Raw pack data is compiled into the worker, never served as a file. Exception: ready adventures
+    // (`<pack>/campaigns/*.json`, copied by build_cloud) that the empty GM desk offers to load.
+    if (p.startsWith('/pack/') && /\.json$/i.test(p) && !/^\/pack\/campaigns\/[a-z0-9_-]+\.json$/.test(p)) return text(404, 'not found', url);
 
     // /start is always the start page (a GM with a table can start or switch to another one).
     const page = (roomsOn(env) && (!room || p.replace(/\/+$/, '') === '/start') && roomlessPage(p)) || pageFor(p);
