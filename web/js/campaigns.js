@@ -60,6 +60,10 @@ async function fetchExport() {
   if (!res.ok) throw new Error(res.status === 401 ? 'Not allowed (GM key?)' : `Export failed (${res.status})`);
   return res.text();
 }
+// After a campaign import the desk reloads: on the cloud host the open socket does not always get the new
+// campaign's view (seen on play.crawlontv.com 1 Dec: Hotel Abyss appeared only after a refresh).
+function reloadSoon() { setTimeout(() => location.reload(), 900); }
+
 async function sendImport(text) {
   const res = await fetch('/api/import', { method: 'POST', headers: { ...headers(), 'content-type': 'application/json' }, body: text });
   const body = await res.json().catch(() => ({}));
@@ -88,7 +92,7 @@ async function loadReady(item) {
     if (!res.ok) throw new Error(`Could not load ${item.title} (${res.status})`);
     const r = await sendImport(await res.text());
     toast(`${r.campaign?.name || item.title} is ready. Prep → Play as director when you start.`, { ms: 6000 });
-    await refresh();
+    reloadSoon();
     return true;
   } catch (err) { toast(err.message, { error: true, ms: 5000 }); return false; }
 }
@@ -178,7 +182,7 @@ async function restoreText(text, label) {
   try {
     const r = await sendImport(text);
     toast(`Restored: ${r.campaign?.name || 'campaign'}.`);
-    await refresh();
+    reloadSoon();
   } catch (err) { toast(err.message, { error: true, ms: 5000 }); }
 }
 
