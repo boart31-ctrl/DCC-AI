@@ -250,5 +250,313 @@
    "label": "5e SRD · crawler",
    "note": "Crawler-style version of a creature from the System Reference Document 5.1 by Wizards of the Coast LLC, CC-BY-4.0."
   }
- }
+ },
+ "credits": [
+  {
+   "title": "Sounds · Pixabay",
+   "note": "Pixabay Content License. Thank you to every creator below (number of sounds in brackets).",
+   "url": "https://pixabay.com/sound-effects/",
+   "people": [
+    {
+     "name": "Dragon Studio",
+     "count": 25
+    },
+    {
+     "name": "freesound_community",
+     "count": 16
+    },
+    {
+     "name": "yodguard",
+     "count": 4
+    },
+    {
+     "name": "universfield",
+     "count": 3
+    },
+    {
+     "name": "dffdv",
+     "count": 2
+    },
+    {
+     "name": "pwlpl",
+     "count": 2
+    },
+    {
+     "name": "adhimahadi",
+     "count": 1
+    },
+    {
+     "name": "apebble",
+     "count": 1
+    },
+    {
+     "name": "arctsound",
+     "count": 1
+    },
+    {
+     "name": "blender_abstract",
+     "count": 1
+    },
+    {
+     "name": "daviddumaisaudio",
+     "count": 1
+    },
+    {
+     "name": "eritnhut1992",
+     "count": 1
+    },
+    {
+     "name": "floraphonic",
+     "count": 1
+    },
+    {
+     "name": "hitslab",
+     "count": 1
+    },
+    {
+     "name": "luminewave",
+     "count": 1
+    },
+    {
+     "name": "ribhavagrawal",
+     "count": 1
+    },
+    {
+     "name": "soundeffectgallery99",
+     "count": 1
+    },
+    {
+     "name": "sspsurvival",
+     "count": 1
+    },
+    {
+     "name": "tanweraman",
+     "count": 1
+    },
+    {
+     "name": "theojt",
+     "count": 1
+    },
+    {
+     "name": "u_1s41v2luip",
+     "count": 1
+    },
+    {
+     "name": "u_hyed0v3ux9",
+     "count": 1
+    },
+    {
+     "name": "vvqne",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "title": "Sounds · Freesound",
+   "note": "CC0 or CC-BY, licence per sound. Full list with original file names in the pack: audio/sounds/CREDITS.md.",
+   "url": "https://freesound.org/",
+   "people": [
+    {
+     "name": "qubodup",
+     "count": 6,
+     "url": "https://freesound.org/people/qubodup/"
+    },
+    {
+     "name": "qvantor",
+     "count": 4,
+     "url": "https://freesound.org/people/qvantor/"
+    },
+    {
+     "name": "artninja",
+     "count": 2,
+     "url": "https://freesound.org/people/artninja/"
+    },
+    {
+     "name": "inspectorj",
+     "count": 2,
+     "url": "https://freesound.org/people/inspectorj/"
+    },
+    {
+     "name": "nightdrawr",
+     "count": 2,
+     "url": "https://freesound.org/people/nightdrawr/"
+    },
+    {
+     "name": "alexyquest42",
+     "count": 1,
+     "url": "https://freesound.org/people/alexyquest42/"
+    },
+    {
+     "name": "bekind2allbeings",
+     "count": 1,
+     "url": "https://freesound.org/people/bekind2allbeings/"
+    },
+    {
+     "name": "cat-fox_alex",
+     "count": 1,
+     "url": "https://freesound.org/people/cat-fox_alex/"
+    },
+    {
+     "name": "cloud-10",
+     "count": 1,
+     "url": "https://freesound.org/people/cloud-10/"
+    },
+    {
+     "name": "crimsonblaze",
+     "count": 1,
+     "url": "https://freesound.org/people/crimsonblaze/"
+    },
+    {
+     "name": "d4nhardt",
+     "count": 1,
+     "url": "https://freesound.org/people/d4nhardt/"
+    },
+    {
+     "name": "deleted_user_7020630",
+     "count": 1,
+     "url": "https://freesound.org/people/deleted_user_7020630/"
+    },
+    {
+     "name": "dobroide",
+     "count": 1,
+     "url": "https://freesound.org/people/dobroide/"
+    },
+    {
+     "name": "firespectrum",
+     "count": 1,
+     "url": "https://freesound.org/people/firespectrum/"
+    },
+    {
+     "name": "flathill",
+     "count": 1,
+     "url": "https://freesound.org/people/flathill/"
+    },
+    {
+     "name": "harrisonlace",
+     "count": 1,
+     "url": "https://freesound.org/people/harrisonlace/"
+    },
+    {
+     "name": "herbertboland",
+     "count": 1,
+     "url": "https://freesound.org/people/herbertboland/"
+    },
+    {
+     "name": "iwiploppenisse",
+     "count": 1,
+     "url": "https://freesound.org/people/iwiploppenisse/"
+    },
+    {
+     "name": "jamius",
+     "count": 1,
+     "url": "https://freesound.org/people/jamius/"
+    },
+    {
+     "name": "jcdeegs123",
+     "count": 1,
+     "url": "https://freesound.org/people/jcdeegs123/"
+    },
+    {
+     "name": "jormac326",
+     "count": 1,
+     "url": "https://freesound.org/people/jormac326/"
+    },
+    {
+     "name": "kiddpark",
+     "count": 1,
+     "url": "https://freesound.org/people/kiddpark/"
+    },
+    {
+     "name": "kvv_audio",
+     "count": 1,
+     "url": "https://freesound.org/people/kvv_audio/"
+    },
+    {
+     "name": "link-boy",
+     "count": 1,
+     "url": "https://freesound.org/people/link-boy/"
+    },
+    {
+     "name": "lolamadeus",
+     "count": 1,
+     "url": "https://freesound.org/people/lolamadeus/"
+    },
+    {
+     "name": "magnuswaker",
+     "count": 1,
+     "url": "https://freesound.org/people/magnuswaker/"
+    },
+    {
+     "name": "neilraouf",
+     "count": 1,
+     "url": "https://freesound.org/people/neilraouf/"
+    },
+    {
+     "name": "nomagician",
+     "count": 1,
+     "url": "https://freesound.org/people/nomagician/"
+    },
+    {
+     "name": "ondrosik",
+     "count": 1,
+     "url": "https://freesound.org/people/ondrosik/"
+    },
+    {
+     "name": "roscoetoon",
+     "count": 1,
+     "url": "https://freesound.org/people/roscoetoon/"
+    },
+    {
+     "name": "rutgermuller",
+     "count": 1,
+     "url": "https://freesound.org/people/rutgermuller/"
+    },
+    {
+     "name": "sironboy",
+     "count": 1,
+     "url": "https://freesound.org/people/sironboy/"
+    },
+    {
+     "name": "smkoski02",
+     "count": 1,
+     "url": "https://freesound.org/people/smkoski02/"
+    },
+    {
+     "name": "squareal",
+     "count": 1,
+     "url": "https://freesound.org/people/squareal/"
+    },
+    {
+     "name": "thespiderwriter",
+     "count": 1,
+     "url": "https://freesound.org/people/thespiderwriter/"
+    },
+    {
+     "name": "tommccann",
+     "count": 1,
+     "url": "https://freesound.org/people/tommccann/"
+    },
+    {
+     "name": "wwstudioswastaken",
+     "count": 1,
+     "url": "https://freesound.org/people/wwstudioswastaken/"
+    }
+   ]
+  },
+  {
+   "title": "Sounds · source not recorded",
+   "note": "31 more sound files from Pixabay or Freesound whose creator was not written down yet. Tell us if you recognise yours.",
+   "people": []
+  },
+  {
+   "title": "Pictures and texts",
+   "note": "Monsters, places, items and portraits: made with AI for The System (CC-BY-4.0). 5e creatures: SRD 5.1 by Wizards of the Coast LLC, CC-BY-4.0.",
+   "people": []
+  },
+  {
+   "title": "The System's voice",
+   "note": "Recorded lines: the maintainer's own voice (ElevenLabs voice clone).",
+   "people": []
+  }
+ ]
 }

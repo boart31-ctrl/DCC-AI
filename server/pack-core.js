@@ -6,7 +6,7 @@ import { normalizeRuleset, normalizeLibEntry, LIB_KINDS } from './ruleset.js';
 import { normalizeCrawlersConfig } from './crawlers.js';
 import { normalizePrepConfig } from './prep.js';
 import { normalizeRulesIndex } from './rules-search.js';
-import { normalizeOrigins } from './origins.js';
+import { normalizeOrigins, normalizeCredits } from './origins.js';
 import { normalizeTables } from './tables.js';
 import { normalizeLootPolicy } from './loot-advisor.js';
 import { normalizeTrigger } from './ach-triggers.js';
@@ -190,6 +190,7 @@ function loadMeta(raw, warnings) {
     crawlers: normalizeCrawlersConfig(raw.crawlers, warnings), // crawlers.js: worldwide head count
     prep: normalizePrepConfig(raw.prep, warnings), // prep.js: session-prep templates
     origins: normalizeOrigins(raw.origins, warnings), // origins.js: content source labels
+    credits: normalizeCredits(raw.credits, warnings), // origins.js: GM desk Credits (sound creators, voice, art)
     lootPolicy: normalizeLootPolicy(raw.lootPolicy, warnings), // loot-advisor.js: box rarities, power budget per floor
     cheats: loadCheats(raw.cheats, warnings), // printable cheat sheets (pack docs/), linked on phones and the GM desk
     lootTiers,
@@ -747,7 +748,7 @@ const DATA_KEYS = [
   'stats', 'resources', 'voices', 'achievements', 'items', 'loot', 'quips', 'chat',
 ];
 // v2 keys: optional on deserialize (packs serialized before v2 still load).
-const OPTIONAL_KEYS = ['ruleset', 'library', 'theme', 'sfx', 'sounds', 'cues', 'ui', 'crawlers', 'iconLib', 'prep', 'rulesIndex', 'origins', 'lootPolicy', 'tables'];
+const OPTIONAL_KEYS = ['ruleset', 'library', 'theme', 'sfx', 'sounds', 'cues', 'ui', 'crawlers', 'iconLib', 'prep', 'rulesIndex', 'origins', 'credits', 'lootPolicy', 'tables'];
 
 function emptyLibrary() {
   return Object.fromEntries(LIB_KINDS.filter((k) => k !== 'item').map((k) => [k, []]));
@@ -784,6 +785,7 @@ export function deserializePack(data) {
   pack.prep = normalizePrepConfig(d.prep ?? null);
   pack.rulesIndex = normalizeRulesIndex(d.rulesIndex ?? null);
   pack.origins = normalizeOrigins(d.origins ?? null);
+  pack.credits = normalizeCredits(d.credits ?? null);
   pack.lootPolicy = normalizeLootPolicy(d.lootPolicy ?? null);
   pack.tables = normalizeTables(d.tables ?? null);
   pack.sfx = Array.isArray(d.sfx) ? d.sfx.filter((x) => isObj(x) && isStr(x.id) && isStr(x.url)) : [];
@@ -811,6 +813,7 @@ export function fallbackPack() {
     prep: normalizePrepConfig(null),
     rulesIndex: [],
     origins: {},
+    credits: [],
     lootPolicy: normalizeLootPolicy(null),
     tables: normalizeTables(null),
     cheats: [],

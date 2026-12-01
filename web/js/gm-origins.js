@@ -21,8 +21,16 @@ export function originBadge(entry, origins) {
   return h('button.btn.btn-sm.origin-badge', { type: 'button', onclick: () => show('Content origin', details(origin)) }, origin.label);
 }
 
-export function showCredits(origins) {
+function creditSection(c) {
+  const link = (url, text) => (url ? h('a', { href: url, target: '_blank', rel: 'noopener' }, text) : text);
+  return h('section.credit-sec', h('h3', link(c.url, c.title)), c.note ? h('p.dim', c.note) : null,
+    c.people?.length ? h('p.credit-people', ...c.people.flatMap((p, i) => [i ? ' · ' : '', link(p.url, p.name), p.count > 1 ? h('span.dim', ` (${p.count})`) : ''])) : null);
+}
+
+export function showCredits(origins, credits = []) {
   show('Credits', [h('p', 'An unofficial fan tool. It is not affiliated with Wizards of the Coast, Renegade Game Studios or Matt Dinniman.'),
+    ...credits.map(creditSection),
+    h('h3.credit-h', 'Where the content comes from'),
     ...Object.values(origins || {}).map(details)]);
 }
 

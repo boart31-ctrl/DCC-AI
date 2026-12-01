@@ -210,8 +210,14 @@
 
       <!-- Settings -->
       <section class="gm-view view-settings" id="view-settings" aria-label="Settings" hidden>
-        <div class="view-head"><h1>Settings</h1><button class="btn" type="button" id="gm-credits">Credits</button></div>
+        <div class="view-head"><h1>Settings</h1><button class="btn" type="button" id="tour-head">Tour</button><button class="btn" type="button" id="gm-credits">Credits</button></div>
         <div class="settings-grid">
+          <section class="panel" id="tour-settings" aria-labelledby="h-tour">
+            <h2 id="h-tour">Tour</h2>
+            <p class="dim">What the desk can do and where it is: TV, phones, every section, backups and how to get back to your table.</p>
+            <div class="row-start"><button class="btn btn-primary btn-sm" type="button" id="tour-start">Start the tour</button></div>
+            <label class="chk"><input type="checkbox" id="tour-auto"><span>Show the tour when a new desk opens in this browser</span></label>
+          </section>
           <section class="panel camp-panel" id="campaigns" aria-label="Campaign and backup"></section>
           <section class="panel" id="level-clock-settings" hidden>
             <h2>Level-up clock</h2>
@@ -353,5 +359,6 @@
   <script type="module" src="/js/campaigns.js"></script>
   <script type="module" src="/js/folder-backup.js"></script>
   <script type="module" src="/js/onboard.js"></script>
+  <script type="module" src="/js/tour.js"></script>
 </body>
 </html>

@@ -61,20 +61,21 @@ body.log-closed .gm-log { display: none; }
 .swatch { width: 40px; height: 32px; padding: 2px; border: 1px solid var(--c-line); border-radius: var(--r-1); background: var(--c-sunk); }
 
 @media (max-width: 1100px) {
-  .gm-shell, body.log-closed .gm-shell { grid-template-columns: minmax(0, 1fr); }
   .gm-log { position: fixed; z-index: 40; top: 48px; right: 0; bottom: 0; width: 320px; box-shadow: var(--c-shadow); }
   .gm-main { padding: 14px; }
 }
 
+/* Desk sections: always visible on a computer, as a narrow column (David 1 Dec: the hover-only menu was too hidden). */
 @media (min-width: 761px) {
-  #map-nav-toggle:not([hidden]) { display: inline-flex; padding-inline: 7px; white-space: nowrap; }
-  #desk-nav-edge { position: absolute; z-index: 25; inset: 0 auto 0 0; width: 6px; }
-  .gm-nav { display: none; }
-  body.map-nav-open .gm-nav {
-    position: absolute; z-index: 26; inset: 0 auto 0 0; display: flex;
-    width: 168px; padding: 6px;
-    border: 1px solid var(--c-line-2); border-radius: 0 0 var(--r-2) 0; box-shadow: var(--c-shadow);
-  }
+  .gm-shell { grid-template-columns: 124px minmax(0, 1fr) 320px; }
+  body.log-closed .gm-shell { grid-template-columns: 124px minmax(0, 1fr); }
+  #map-nav-toggle, #desk-nav-edge { display: none !important; }
+  .gm-nav { padding: 8px 6px; }
+  .gm-nav button { height: 34px; padding: 0 8px; font-size: 14px; }
+  .gm-nav button kbd { display: none; }
+}
+@media (761px <= width <= 1100px) {
+  .gm-shell, body.log-closed .gm-shell { grid-template-columns: 112px minmax(0, 1fr); }
 }
 @media (761px <= width <= 980px) {
   #map-nav-toggle span { display: none; }
@@ -641,3 +642,9 @@ dialog.dir::backdrop { background: rgba(5, 4, 10, .72); }
 .dir-foot { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding-top: 8px; border-top: 1px solid var(--line); }
 .dir-turn { min-height: 48px; font-size: 1.05rem; }
 .ev-director { width: 100%; justify-content: center; margin: 4px 0 8px; }
+
+/* ---------- credits (Settings → Credits, pack.json "credits") ---------- */
+.credit-sec { margin: 0 0 14px; }
+.credit-sec h3, .credit-h { margin: 0 0 4px; font-size: 15px; }
+.credit-sec a { color: var(--c-accent); }
+.credit-people { margin: 4px 0 0; line-height: 1.7; }

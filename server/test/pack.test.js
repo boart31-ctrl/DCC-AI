@@ -255,3 +255,20 @@ test('sounds.json (variants, kinds, tags), cues.json and library sounds / moment
   assert.equal(again.sounds[0].urls.length, 2);
   assert.deepEqual(again.cues.events.nat20.sounds, ['bite', 'tag:cheer']);
 });
+
+test('pack.json "credits": sections with people (https links only), bad entries dropped, survives the cloud build', async () => {
+  const dir = tmpDir();
+  writePack(dir);
+  const pj = path.join(dir, 'pack.json');
+  const raw = JSON.parse(fs.readFileSync(pj, 'utf8'));
+  raw.credits = [
+    { title: 'Sounds · Pixabay', note: 'Thanks', url: 'https://pixabay.com/', people: [{ name: 'Dragon Studio', count: 25 }, { name: 'x', url: 'javascript:alert(1)' }, { nope: 1 }] },
+    { note: 'no title' },
+  ];
+  fs.writeFileSync(pj, JSON.stringify(raw));
+  const { pack, warnings } = loadPack(dir);
+  assert.deepEqual(pack.credits, [{ title: 'Sounds · Pixabay', note: 'Thanks', url: 'https://pixabay.com/', people: [{ name: 'Dragon Studio', count: 25 }, { name: 'x' }] }]);
+  assert.ok(warnings.some((w) => /credits/.test(w)));
+  assert.deepEqual(deserializePack(serializePack(pack)).credits, pack.credits);
+  assert.deepEqual(fallbackPack().credits, []);
+});

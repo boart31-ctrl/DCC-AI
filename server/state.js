@@ -1569,6 +1569,7 @@ export function viewFor(state, basePack, role, opts = {}) {
     v.gm = {
       loot: lootOverview(state, pack), // C1b: Loot tab (ratings, modes, pending boxes, policy, campaign settings)
       origins: originsFor(pack), // content source badges (Library, Prep picker, mob cards)
+      credits: pack.credits ?? [], // Settings → Credits (pack.json "credits")
       // Level-up reminder (gm.js): minutes of play, since the last party level-up, snoozed until.
       playClock: { playMin: Math.floor((state.session.playMs ?? 0) / 60_000), sinceLevelMin: Math.floor(((state.session.playMs ?? 0) - (state.session.levelAtMs ?? 0)) / 60_000), snoozeMin: state.session.levelSnoozeMs != null ? Math.ceil(state.session.levelSnoozeMs / 60_000) : null },
       advancementClock: advancementClockView(state.session, pack.ruleset, now),

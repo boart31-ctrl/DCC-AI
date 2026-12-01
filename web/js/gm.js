@@ -43,7 +43,7 @@ const client = new TransportHub();
 export const ext = { afterRender: [], customAchievementWriter: null, libraryDraft: null, hosted: false };
 // Players & devices panel (devices.js) + GM key login (gmlogin.js) hook in here.
 ext.client = client;
-document.getElementById('gm-credits').onclick = () => showCredits(view?.gm?.origins);
+document.getElementById('gm-credits').onclick = () => showCredits(view?.gm?.origins, view?.gm?.credits);
 createRulesSearch({ send: (a) => client.send(a), button: document.getElementById('rules-btn') });
 const batchAchievements = createBatchAchievements({ getView: () => view, act });
 createAchPicker({ openBatch: () => batchAchievements.open(), getView: () => view, act, button: document.getElementById('ach-btn') });

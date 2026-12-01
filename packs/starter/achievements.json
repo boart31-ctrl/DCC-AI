@@ -582,29 +582,6 @@
   }
  },
  {
-  "id": "rt_training",
-  "title": "Prošel výcvikem",
-  "desc": "Zasáhl jsi velitelku z knihy dřív, než tě odepsala. Teď tě zná jménem. To není dobrá zpráva.",
-  "reward": "Viewers +",
-  "group": "Combat"
- },
- {
-  "id": "rt_dragon_caught",
-  "title": "Chytil draka za ocas",
-  "desc": "Dohnal jsi dračí mládě mezi regály. Kýchlo ti do obličeje a teď tě miluje. Obočí doroste.",
-  "reward": "Bronze box",
-  "group": "Weird",
-  "box": "bronze"
- },
- {
-  "id": "rt_riddle",
-  "title": "Pod Schody jsem uhodl",
-  "desc": "Odpověď byla „kniha“. Byla to vždycky kniha. Tisíc tváří je zklamaných, že to bylo tak snadné.",
-  "reward": "Bronze box",
-  "group": "Weird",
-  "box": "bronze"
- },
- {
   "id": "sit_repeat_customer",
   "title": "Repeat Customer",
   "desc": "Opened a third box. The warranty department has learned to recognise your footsteps.",

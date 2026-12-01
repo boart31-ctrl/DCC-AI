@@ -29,3 +29,24 @@ export function normalizeOrigins(raw, warnings = []) {
 export function originsFor(pack) {
   return { ...ORIGINS, ...(pack?.origins ?? {}) };
 }
+
+/**
+ * pack.json "credits": [{ title, note?, url?, people: [{ name, url?, count? }] }] → shown by the GM desk's Credits
+ * button (sound creators, voice, art). Never throws; caps keep the GM view small.
+ */
+export function normalizeCredits(raw, warnings = []) {
+  if (raw == null) return [];
+  if (!Array.isArray(raw)) { warnings.push('pack.json "credits": expected a list, ignored'); return []; }
+  const url = (v) => (typeof v === 'string' && /^https:\/\/[^\s"'<>]{1,300}$/.test(v.trim()) ? v.trim() : '');
+  const out = [];
+  for (const c of raw.slice(0, 12)) {
+    if (!c || typeof c !== 'object' || !str(c.title, 80)) { warnings.push('pack.json "credits": a section needs a title'); continue; }
+    const people = (Array.isArray(c.people) ? c.people : []).slice(0, 300).map((p) => {
+      if (!p || typeof p !== 'object' || !str(p.name, 80)) return null;
+      const n = Number.isInteger(p.count) && p.count > 0 ? Math.min(p.count, 9999) : 0;
+      return { name: str(p.name, 80), ...(url(p.url) ? { url: url(p.url) } : {}), ...(n ? { count: n } : {}) };
+    }).filter(Boolean);
+    out.push({ title: str(c.title, 80), note: str(c.note, 400), ...(url(c.url) ? { url: url(c.url) } : {}), people });
+  }
+  return out;
+}
