@@ -46,7 +46,7 @@ function tvState() {
 }
 function tvAddress() {
   const g = gmv();
-  if (/\/r\/[a-z0-9]{16}\/tv$/.test(g.stageUrl || '')) return window.systemTvCode ? `${location.host}/tv and type ${window.systemTvCode}` : `${location.host}/tv (the TV code is in Settings → Players & devices)`;
+  if (/\/r\/[a-z0-9]{16}\/tv$/.test(g.stageUrl || '')) return window.systemTvCode ? `${location.host}/pair and type ${window.systemTvCode}` : `${location.host}/pair (the TV code is in Settings → Players & devices)`;
   const url = cloud() && g.stageUrl ? g.stageUrl : `${location.origin}/tv`;
   return url.replace(/^https?:\/\//, '');
 }

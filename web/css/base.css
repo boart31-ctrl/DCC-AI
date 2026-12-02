@@ -378,3 +378,4 @@ textarea.field { resize: vertical; min-height: 88px; }
 @media (prefers-reduced-motion: reduce) { .tour-hole { transition: none; } }
 .tour-warn li { margin-bottom: 4px; }
 .tour-card.tour-notice { border-color: var(--c-danger, #e5484d); }
+.tour-bm { display: inline-block; padding: 1px 8px; border: 1px dashed var(--c-accent); border-radius: 999px; color: var(--c-ink); text-decoration: none; cursor: grab; white-space: nowrap; }

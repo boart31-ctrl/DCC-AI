@@ -126,7 +126,39 @@ export function createEvening({ act, redraw, onPlan, onSelect, onRun, onShow, op
       h('footer.ev-first-actions', h('button.btn.btn-primary', { type: 'button', disabled: !can, onclick: create }, planning ? 'Creating…' : 'Create evening')));
   }
 
+  let storyTimer = 0;
+  /** The adventure this evening came from: its "How to run it" / story sections (pack adventures.json). */
+  function storyOf(view, doc) {
+    const adv = doc.adventureId ? (view.gm?.prep?.docs || []).find((d) => d.id === doc.adventureId) : null;
+    const secs = (adv?.sections || []).filter((x) => !x.hidden && String(x.text || '').trim());
+    return secs.length ? { adv, secs } : null;
+  }
+  function openStory(view, doc) {
+    const st = storyOf(view, doc);
+    if (!st) return;
+    try { localStorage.setItem(`system.story.${doc.id}`, '1'); } catch {}
+    openDrawer({ wide: true, title: st.adv.title || 'The story', body: h('div.ev-story',
+      h('p.dim', 'Read this once before the evening: what the crawlers want, who is against them and how the scenes connect.'),
+      ...st.secs.map((x) => h('section', h('h3', x.label), h('p.ev-story-text', x.text)))) });
+  }
+
   function agenda(view, doc, scene) {
+    // First time an evening from a ready adventure opens: show its story (David 2 Dec: "I don't know what happens").
+    let seen = true;
+    try { seen = localStorage.getItem(`system.story.${doc.id}`) === '1'; } catch {}
+    if (!seen && storyOf(view, doc) && !storyTimer) {
+      // wait until the GM is on Prep with nothing else open (the plan renders in the background too)
+      let tries = 0;
+      const attempt = () => {
+        let again = true;
+        try { again = localStorage.getItem(`system.story.${doc.id}`) !== '1'; } catch {}
+        if (!again) { storyTimer = 0; return; }
+        const prepOn = !document.getElementById('view-prep')?.hidden;
+        if (prepOn && !document.querySelector('dialog[open]')) { storyTimer = 0; openStory(view, doc); return; }
+        storyTimer = ++tries < 900 ? setTimeout(attempt, 1000) : 0;
+      };
+      storyTimer = setTimeout(attempt, 500);
+    }
     const ordered = doc.evening.scenes;
     const total = ordered.reduce((n, row) => n + row.minutes, 0);
     const current = ordered.findIndex((row) => row.id === scene?.id);
@@ -140,6 +172,8 @@ export function createEvening({ act, redraw, onPlan, onSelect, onRun, onShow, op
       h('h2', 'Evening'),
       onDirector && hasSteps(doc.evening) ? h('button.btn.btn-primary.ev-director', { type: 'button', title: 'Play the evening page by page: the System reads, you click',
         onclick: () => onDirector(doc) }, icon('play', { size: 16 }), doc.evening.director ? 'Continue as director' : 'Play as director') : null,
+      onDirector && hasSteps(doc.evening) ? h('p.ev-hint', 'Director: the evening page by page. The System reads it aloud; you click the buttons (TV, checks, fight, loot) and turn the page. Or run the scenes below one by one.') : null,
+      storyOf(view, doc) ? h('button.btn.btn-sm.ev-story-btn', { type: 'button', onclick: () => openStory(view, doc) }, icon('book', { size: 14 }), 'The story & how to run it') : null,
       field(doc.title, { cls: 'ev-title', attrs: { 'aria-label': 'Evening title', maxlength: 100 }, onCommit: (title) => title.trim() && update({ title: title.trim() }) }),
       h('label.ev-budget', h('span', 'Planned length'), field(doc.evening.minutes, { type: 'number', cls: 'inp-sm',
         attrs: { min: 1, max: 1440, 'aria-label': 'Planned minutes' }, onCommit: (minutes) => Number.isInteger(minutes) && minutes > 0 && minutes <= 1440 && update({ minutes }) }), h('span.dim', 'min')),

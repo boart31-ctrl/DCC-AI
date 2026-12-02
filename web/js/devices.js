@@ -113,7 +113,7 @@ function draw(force = false) {
   $('#dev-tv-hint').textContent = g.tvWaiting
     ? `${g.tvWaiting} screen${g.tvWaiting > 1 ? 's are' : ' is'} showing a code.`
     : tvs.length >= g.access.maxTvs ? `All ${g.access.maxTvs} TV slots used.`
-      : roomTable && tvCode ? `On the TV open ${location.host}/tv and type ${tvCode.code}. Then type the TV's letters below.`
+      : roomTable && tvCode ? `On the TV open ${location.host}/pair and type ${tvCode.code}. Then type the TV's letters below.`
         : `Open ${tvUrl.replace(/^https?:\/\//, '')} on the TV.`;
 }
 
@@ -134,7 +134,7 @@ async function roomTvCode() {
   window.systemTvCode = tvCode?.code || null;
   if (tvCode && view) for (const f of ext.afterRender) { try { f(view); } catch {} } // onboarding card shows the code
   if (tvCode) {
-    $('#dev-tv-hint').textContent = `On the TV open ${location.host}/tv and type ${tvCode.code}. Then type the TV's letters below.`;
+    $('#dev-tv-hint').textContent = `On the TV open ${location.host}/pair and type ${tvCode.code}. Then type the TV's letters below.`;
     setTimeout(() => { tvCode = null; }, Math.max(60_000, tvCode.until - Date.now() - 60_000));
   }
 }

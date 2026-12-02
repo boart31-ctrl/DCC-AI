@@ -13,9 +13,13 @@ export function createWhatNow({ mount, send, showView, unread }) {
   let view = null;
 
   async function run(step) {
+    let ack = null;
     if (step.act) {
-      try { await send(step.act); } catch (e) { mount.dataset.err = e?.message ?? 'failed'; draw(true); return; }
+      try { ack = await send(step.act); } catch (e) { mount.dataset.err = e?.message ?? 'failed'; draw(true); return; }
     }
+    // Run scene from the bar = straight to the table: the fight it started, else the Show tab (David 2 Dec: a fight
+    // scene started from here left the GM on Prep).
+    if (step.act?.t === 'prep.scene.run') { showView(ack?.result?.combatId ? 'combat' : 'show'); return; }
     if (step.go) showView(step.go);
   }
 

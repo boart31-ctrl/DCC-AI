@@ -1,7 +1,7 @@
 // The System — service worker. Caches the app shell only.
 // Never touches /ws, /pack/* (images, audio), /qr or anything else dynamic.
 
-const CACHE = 'system-shell-v110';
+const CACHE = 'system-shell-v112';
 const SHELL = [
   '/',
   '/gm',
@@ -19,6 +19,7 @@ const SHELL = [
   '/js/tvcode.js',
   '/js/folder-backup.js',
   '/js/tour.js',
+  '/js/gm-link.js',
   '/js/spotlight.js',
   '/js/play-tour.js',
   '/css/sheet.css',

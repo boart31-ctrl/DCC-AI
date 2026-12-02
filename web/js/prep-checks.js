@@ -94,3 +94,28 @@ export function privateChecks({ view, act, doc, scene, patch }) {
   return h('section.prep-checks', { 'aria-label': 'Scene checks' }, checks.map(row),
     h('button.btn.btn-sm.btn-quiet', { type: 'button', disabled: checks.length >= 12, onclick: add }, icon('plus', { size: 14 }), 'Add check'));
 }
+
+/**
+ * A crawler answered a check sent from Prep (or a Director page): tell the GM on any tab what came out and what
+ * the crawler gets (David 2 Dec: "success, but nothing happened" while he was on the Show tab).
+ * The first call only remembers what is already there.
+ */
+const announced = new Set();
+let primed = false;
+export function announceCheckResults(view) {
+  const players = new Map((view.players ?? []).map((p) => [p.id, p.name]));
+  for (const q of view.gm?.prepChecks ?? []) {
+    for (const rc of q.recipients ?? []) {
+      const r = rc.result;
+      if (!r) continue;
+      const key = `${q.id}:${rc.playerId}:${r.total}:${r.degree}`;
+      if (announced.has(key)) continue;
+      announced.add(key);
+      if (!primed) continue;
+      const note = r.degree === 'near' ? q.check?.near : ['crit', 'amazing', 'success'].includes(r.degree) ? q.check?.success : q.check?.fail;
+      const ok = ['crit', 'amazing', 'success'].includes(r.degree);
+      toast(`${players.get(rc.playerId) ?? 'Crawler'} · ${q.label ?? q.check?.label ?? 'Check'}: ${DEGREES[r.degree] ?? r.degree} (${r.total} vs DC ${q.dc}).${note ? ` → ${note}` : ''}`, { error: !ok && r.degree !== 'near', ms: note ? 12000 : 5000 });
+    }
+  }
+  primed = true;
+}

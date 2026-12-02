@@ -89,7 +89,7 @@ async function roomsApi(request, env, url, room) {
     if (!room) return json(401, { error: 'no_room' }, url);
     if (request.headers.get('X-GM-Key') !== (await gmKeyFor(env.ROOM_SECRET, room))) return json(401, { error: 'bad_key' }, url);
     const r = await lobbyCall(env, 'code', { room, ip });
-    return r?.code ? json(200, { ...r, tvUrl: `${url.origin}/tv` }, url) : json(429, { error: 'rate_limited' }, url);
+    return r?.code ? json(200, { ...r, tvUrl: `${url.origin}/pair` }, url) : json(429, { error: 'rate_limited' }, url);
   }
   const m = /^\/api\/tvcode\/(\d{4})$/.exec(p);
   if (m && request.method === 'GET') {
@@ -162,8 +162,8 @@ export default {
     // (`<pack>/campaigns/*.json`, copied by build_cloud) that the empty GM desk offers to load.
     if (p.startsWith('/pack/') && /\.json$/i.test(p) && !/^\/pack\/campaigns\/[a-z0-9_-]+\.json$/.test(p)) return text(404, 'not found', url);
 
-    // /start is always the start page (a GM with a table can start or switch to another one).
-    const page = (roomsOn(env) && (!room || p.replace(/\/+$/, '') === '/start') && roomlessPage(p)) || pageFor(p);
+    // /start is always the start page (a GM with a table can start or switch to another one); /pair always the TV code page.
+    const page = (roomsOn(env) && (!room || ['/start', '/pair'].includes(p.replace(/\/+$/, ''))) && roomlessPage(p)) || pageFor(p);
     const assetUrl = new URL(page ? `/${page}` : p, url);
     const res = await env.ASSETS.fetch(new Request(assetUrl, { method: request.method, headers: request.headers }));
     if (res.status === 404) return text(404, 'not found', url);

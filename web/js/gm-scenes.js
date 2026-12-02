@@ -514,7 +514,9 @@ export function createScenes({ client, act, getView, getCues = () => null, onPic
       slidesRow(sc),
       text ? h('div.sc-boss-row',
         h('span.sc-ex-k', icon('chat', { size: 14 }), unread ? h('b.sc-warn-t', sc.data.showText ? 'Text on the TV not read aloud yet' : 'Read-aloud not read yet (only on your desk)') : 'Read aloud'),
-        h('button.btn.btn-sm', { class: unread ? 'btn btn-sm btn-primary' : 'btn btn-sm', type: 'button', onclick: async () => { if (await act({ t: 'say', text: text.slice(0, 1000) }, 'The System reads it.')) { readSig = text; sig = ''; drawAll(); } } }, icon('speaker', { size: 13 }), unread ? 'Read it now' : 'Read again')) : null);
+        h('button.btn.btn-sm', { class: unread ? 'btn btn-sm btn-primary' : 'btn btn-sm', type: 'button', onclick: async () => { if (await act({ t: 'say', text: text.slice(0, 1000) }, 'The System reads it.')) { readSig = text; sig = ''; drawAll(); } } }, icon('speaker', { size: 13 }), unread ? 'Read it now' : 'Read again')) : null,
+      // The text itself, so the GM can read it out or check it before the System does (David 2 Dec). Edit: Change it.
+      text ? h('blockquote.sc-readaloud', text) : null);
   }
 
   /** Explore presentation (27 Nov): step through the location's pictures on the TV, or let the TV advance itself. */

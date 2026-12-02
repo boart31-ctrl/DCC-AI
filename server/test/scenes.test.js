@@ -383,11 +383,12 @@ test('prep scene with a locationId: Run shows that location on the TV, once', ()
   let r = g3(createState(p3, 0), { t: 'prep.evening.build', title: 'Hotel', recipe: ['explore'], suggest: false });
   const doc = r.state.prep.docs.find((d) => d.id === r.result.id);
   const sc = doc.evening.scenes[0];
-  r = g3(r.state, { t: 'prep.scene.update', id: doc.id, sceneId: sc.id, patch: { locationId: 'lobby' } });
+  r = g3(r.state, { t: 'prep.scene.update', id: doc.id, sceneId: sc.id, patch: { locationId: 'lobby', readAloud: 'Welcome. Nobody checks out.' } });
   r = g3(r.state, { t: 'prep.scene.run', id: doc.id, sceneId: sc.id });
   assert.equal(r.state.scene.kind, 'explore');
   assert.equal(r.state.scene.data.locationId, 'lobby');
   assert.equal(r.state.scene.data.location, 'The Grand Lobby');
+  assert.equal(r.state.scene.data.text, 'Welcome. Nobody checks out.', 'the scene\'s read-aloud, not the place\'s (David 2 Dec)');
   const id = r.state.scene.id;
   r = g3(r.state, { t: 'prep.scene.run', id: doc.id, sceneId: sc.id });
   assert.equal(r.state.scene.id, id, 'running it again keeps the same TV scene');

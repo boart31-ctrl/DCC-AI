@@ -73,6 +73,7 @@ export function createCues({ board, getView, onChange, act = null }) {
   }
   let ambienceFor = null; // location id the ambience belongs to
   let ambMuted = null; // location whose ambience the GM stopped (stays off until Play or another location)
+  let locMusic = null; // music pad started by a location's `music` slot (a boss track never gets stopped by us)
 
   const lib = (kind, id) => {
     const k = LIB_KINDS[kind];
@@ -185,17 +186,21 @@ export function createCues({ board, getView, onChange, act = null }) {
       const loc = lib('location', locId);
       const amb = cfg.ambience && loc ? pick(loc.sounds?.ambience) : null;
       if (amb) board.play(amb, { gain: cfg.ambienceGain }); else board.stopKind('ambience', 2.5);
+      // A place's music bed (`sounds.music`) plays with the ambience; leaving the place fades only that track.
+      const mus = cfg.ambience && loc ? pick(loc.sounds?.music) : null;
+      if (mus && board.current('music') !== mus) { board.play(mus, { loop: true, gain: cfg.ambienceGain }); locMusic = mus; }
+      else if (!mus && locMusic && board.current('music') === locMusic) { board.stop(locMusic, 2.5); locMusic = null; }
       if (loc?.sounds?.randoms?.length) scheduleRandom(loc);
     },
     /** Stop the location loop and keep it off for this location (Stop / Mute); playAmbience() brings it back. */
-    stopAmbience() { ambMuted = ambienceFor || ambMuted; ambienceFor = null; clearTimeout(randomTimer); board.stopKind('ambience', 2); onChange?.(); },
+    stopAmbience() { ambMuted = ambienceFor || ambMuted; ambienceFor = null; clearTimeout(randomTimer); board.stopKind('ambience', 2); if (locMusic && board.current('music') === locMusic) board.stop(locMusic, 2); locMusic = null; onChange?.(); },
     playAmbience() { ambMuted = null; ambienceFor = null; api.scene(getView()); onChange?.(); },
     /** { locId, name, playing, stopped, has } for the explore controls. */
     ambienceState() {
       const sc = getView()?.scene;
       const locId = sc?.kind === 'explore' ? sc.data?.locationId || null : ambienceFor || ambMuted;
       const loc = lib('location', locId);
-      return { locId, name: loc?.name || null, has: !!loc?.sounds?.ambience?.length, playing: !!ambienceFor && ambienceFor === locId, stopped: !!locId && ambMuted === locId, enabled: cfg.ambience };
+      return { locId, name: loc?.name || null, has: !!(loc?.sounds?.ambience?.length || loc?.sounds?.music?.length), playing: !!ambienceFor && ambienceFor === locId, stopped: !!locId && ambMuted === locId, enabled: cfg.ambience };
     },
     panel,
   };

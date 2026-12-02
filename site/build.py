@@ -12,6 +12,10 @@ REPO = 'https://github.com/boart31-ctrl/DCC-AI'
 APP = 'https://play.crawlontv.com'
 START = 'start.html'
 KOFI = 'https://ko-fi.com/crawlerdavid'
+# Bug reports and questions. Empty = GitHub issues until David sends the Discord invite.
+DISCORD = ''
+BUGS = DISCORD or REPO + '/issues'
+BUGS_WHERE = 'on our Discord' if DISCORD else 'on GitHub'
 APP_PROBE = '''<script>
 {const A='%s';fetch(A+'/api/info',{mode:'no-cors',cache:'no-store'}).then(()=>{for(const a of document.querySelectorAll('a[data-start]'))a.href=A+'/start';for(const e of document.querySelectorAll('[data-live]'))e.hidden=false;for(const e of document.querySelectorAll('[data-soon]'))e.hidden=true;}).catch(()=>{});}
 </script>''' % APP
@@ -43,12 +47,12 @@ HEAD = '''<!DOCTYPE html>
 
 FOOT = '''<section class="band sponsor"><div class="wrap coffee">
 <div><h2 style="margin-bottom:.3em">Free forever. Coffee welcome.</h2><p style="margin:0;color:var(--mute)">Donations cover hosting and the voice plan. Nothing is locked behind them.</p></div>
-<div class="row"><a class="btn" href="{kofi}">Buy me a coffee</a><a class="btn ghost" href="https://github.com/sponsors/boart31-ctrl">GitHub Sponsors</a></div>
+<div class="row"><a class="btn" href="{kofi}">Buy me a coffee</a></div>
 </div></section>
 <footer class="band"><div class="wrap cols">
 <div><b style="color:var(--ink)">The System beta</b><br>Free and open source (MIT). Starter-pack licence is listed in the repository.</div>
 <div>Unofficial fan project. Not affiliated with Matt Dinniman, Renegade Game Studios or Wizards of the Coast. Includes material from the System Reference Document 5.2.1 under CC BY 4.0.</div>
-<div><a href="{repo}">GitHub</a> · <a href="{repo}/issues">Report a bug</a> · <a href="faq.html">FAQ</a> · <a href="about.html">About</a></div>
+<div><a href="{repo}">GitHub</a> · <a href="{bugs}">Report a bug</a> · <a href="faq.html">FAQ</a> · <a href="about.html">About</a></div>
 </div></footer>
 {probe}
 {script}
@@ -59,7 +63,8 @@ FOOT = '''<section class="band sponsor"><div class="wrap coffee">
 
 def page(file, title, desc, body, script=''):
     links = ''.join(f'<a href="{h}"{" aria-current=page" if h == file else ""}>{t}</a>' for h, t in NAV)
-    html = HEAD.format(title=title, desc=escape(desc), links=links, start=START) + body + FOOT.format(repo=REPO, script=script, kofi=KOFI, probe=APP_PROBE)
+    body = body.replace('__BUGS__', BUGS).replace('__KOFI__', KOFI)
+    html = HEAD.format(title=title, desc=escape(desc), links=links, start=START) + body + FOOT.format(repo=REPO, script=script, kofi=KOFI, probe=APP_PROBE, bugs=BUGS)
     (HERE / file).write_text(html, encoding='utf-8')
 
 
@@ -504,7 +509,7 @@ FAQ = [
     ('How do I save my campaign?', 'It saves itself: every change is kept on the table server. For a copy of your own, open Settings (gear icon) → Campaign & backup → Choose backup folder once and pick a Google Drive, OneDrive or Dropbox folder (Chrome or Edge on a computer): a backup lands there every 10 minutes. On a phone or Safari use Export campaign instead. Restore from a file brings any backup back.'),
     ('I lost my GM link.', 'If this browser opened the table before, the start page lists it under Your tables. Otherwise start a new table and use Restore from a file with your latest folder backup.'),
     ('Is the AI running the game?', 'Only if you want it to. Director mode reads prepared pages aloud. Rolls, rewards and rulings stay with the GM. AI is used for preparing content, with your own AI account.'),
-    ('It is a beta. What could break?', 'Plenty. Export before a big session and report bugs on GitHub with what you clicked.'),
+    ('It is a beta. What could break?', 'Plenty. Export before a big session and report bugs ' + BUGS_WHERE + ' with what you clicked.'),
 ]
 page('faq.html', 'FAQ', 'Frequently asked questions about The System.', head('FAQ', 'Still missing something? Ask on GitHub.') + '<section class="band" style="padding-top:20px"><div class="wrap" style="max-width:860px">' +
      ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in FAQ) + '</div></section>\n')
@@ -514,7 +519,14 @@ page('about.html', 'About', 'Who made The System and why it is free.', head('Why
 <section class="band" style="padding-top:20px"><div class="wrap two">
 <div>
 <p>I built The System for my own table: I wanted the World Dungeon to feel like a TV show without me reading walls of text. Once it worked, keeping it to myself felt wrong. Good tools should serve the people who play.</p>
-<p>So it is free and open source. If you want to help, report bugs, share homebrew you made yourself, or buy me a coffee.</p>
+<p>So it is free and open source. If you want to help, <a href="__BUGS__">report bugs</a>, share homebrew you made yourself, or <a href="__KOFI__">buy me a coffee</a>.</p>
+<figure class="crawler-card" aria-label="Krol David, the maintainer">
+<div class="cc-photo"><img src="img/david.webp" alt="Krol David with a coffee" width="480" height="480" loading="lazy" onerror="this.parentNode.classList.add('none');this.remove()"><span class="cc-glitch" aria-hidden="true"></span></div>
+<svg class="cc-doodle" viewBox="0 0 200 200" aria-hidden="true"><path d="M20 160 q30-60 60-20 t60-30 t40-60" /><path d="M150 30 l12 12 m0-12 l-12 12" /><circle cx="40" cy="40" r="14"/><path d="M33 40 h14 M40 33 v14"/></svg>
+<div class="cc-toast" aria-hidden="true"><b>Achievement unlocked</b><span>Gave the whole thing away for free</span></div>
+<div class="cc-views" aria-hidden="true">● LIVE · <span>1,337</span> viewers</div>
+<figcaption><b>Krol David</b><span>Crawler #0001 · Game Master · Coffee level: critical</span></figcaption>
+</figure>
 </div>
 <div>
 <h3>What it took so far</h3>

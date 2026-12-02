@@ -6,6 +6,7 @@
 import { ext, showView } from './gm.js';
 import { h, toast, TABLE } from './client.js';
 import { runTour, runNotice, reaimTour, tourOpen, pick } from './spotlight.js';
+import { gmLink, saveLinkFile } from './gm-link.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const AUTO = 'system.tour.auto'; // '0' = never start by itself
@@ -22,16 +23,10 @@ if (TABLE) fetch('/api/info', { cache: 'no-store' }).then((r) => r.json()).then(
 const nav = (v) => () => pick(`#gm-nav [data-view="${v}"]`, `#gm-bnav [data-view="${v}"]`, '#gm-bnav [data-view="more"]');
 const show = (v) => () => { try { showView(v); } catch {} };
 
-function gmLink() {
-  const key = ext.credential?.key;
-  if (!key || !TABLE) return '';
-  // /r/<table>/gm sets the table cookie and opens the desk; plain /gm would open whatever table the cookie says.
-  return `${location.origin}/r/${TABLE}/gm#k=${key}`;
-}
 function tvWhere() {
   const code = window.systemTvCode;
   const stage = view?.gm?.stageUrl || '';
-  if (TABLE || /\/r\/[a-z0-9]{16}\/tv$/.test(stage)) return { url: `${location.host}/tv`, code };
+  if (TABLE || /\/r\/[a-z0-9]{16}\/tv$/.test(stage)) return { url: `${location.host}/pair`, code };
   return { url: (stage || `${location.origin}/tv`).replace(/^https?:\/\//, ''), code: null };
 }
 function copy(text, what) {
@@ -149,7 +144,7 @@ const warned = () => get(WARNED + keyTag()) === '1';
 export function showKeyWarning() {
   const link = gmLink();
   if (!link) return false;
-  const mail = `mailto:?subject=${encodeURIComponent('My GM link · The System')}&body=${encodeURIComponent(`Open my table:\n${link}\n\nKeep this private: anyone with the link can run the table.`)}`;
+  const mac = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
   runNotice({
     label: 'Save your GM link',
     title: 'Clear cookies and this table is gone',
@@ -160,11 +155,13 @@ export function showKeyWarning() {
       h('div.tour-link', h('code', link)),
       h('div.row-start',
         h('button.btn.btn-primary.btn-sm', { type: 'button', onclick: () => copy(link, 'GM link') }, 'Copy GM link'),
-        h('a.btn.btn-sm', { href: mail }, 'Email it to me')),
+        h('button.btn.btn-sm', { type: 'button', onclick: () => saveLinkFile(link) }, 'Save as a file')),
+      h('p.tour-tip', 'Bookmark: drag ', h('a.tour-bm', { href: link, draggable: 'true', title: 'Drag me to your bookmarks bar', onclick: (e) => e.preventDefault() }, '★ My table · The System'),
+        ` to your bookmarks bar, or paste the link into a new tab and press ${mac ? '⌘D' : 'Ctrl+D'}. The file opens the table with a double-click; keep it in your backup folder (Google Drive, OneDrive, Dropbox).`),
       h('ul.tour-list.tour-warn',
         h('li', 'Clearing cookies or site data, a private window, another browser or another computer: this desk forgets the table.'),
         h('li', 'With the link you are back in one click. Without the link and without a backup file the campaign cannot be opened again. Nobody can recover it, not even us.')),
-      p('Second safety net: ', h('b', 'Settings → Campaign & backup'), '. Pick a backup folder in Google Drive, OneDrive or Dropbox, or export the campaign to a file.'),
+      p('Second safety net: ', h('b', 'Settings → Campaign & backup'), '. Pick a backup folder (Google Drive, OneDrive, Dropbox): every 10 minutes the campaign and this link file are saved into it.'),
       h('div.row-start', h('button.btn.btn-sm', { type: 'button', onclick: () => { show('settings')(); requestAnimationFrame(() => $('#campaigns')?.scrollIntoView({ block: 'start' })); } }, 'Open backups')),
     ],
   });
@@ -187,6 +184,7 @@ function syncSettings() {
   if (box) box.checked = autoOn();
 }
 $('#tour-start')?.addEventListener('click', () => startTour());
+$('#tour-link')?.addEventListener('click', () => showKeyWarning());
 $('#tour-head')?.addEventListener('click', () => startTour());
 $('#tour-auto')?.addEventListener('change', (e) => set(AUTO, e.target.checked ? '1' : '0'));
 syncSettings();
@@ -197,6 +195,8 @@ let started = false;
 ext.afterRender.push((v) => {
   view = v;
   reaimTour();
+  const linkBtn = $('#tour-link');
+  if (linkBtn) linkBtn.hidden = !gmLink();
   if (started || !v?.gm) return;
   const wantTour = autoOn() && get(SEEN) !== '1';
   const wantWarn = !!gmLink() && !warned();

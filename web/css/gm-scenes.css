@@ -357,3 +357,4 @@
 /* Hazards / crafting / popularity (gm-survival.js) */
 .srv-wrap { display: grid; gap: 14px; }
 .srv-wrap .crg-sec + .crg-sec { margin-top: 4px; }
+.sc-readaloud { margin: 0; padding: 10px 14px; border-left: 3px solid var(--c-accent); background: var(--c-sunk); border-radius: 0 var(--r-1) var(--r-1) 0; font-size: 15px; line-height: 1.55; white-space: pre-line; max-height: 14em; overflow-y: auto; }

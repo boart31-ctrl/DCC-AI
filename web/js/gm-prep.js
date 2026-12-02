@@ -24,7 +24,7 @@ import { encounterEditor, ratingBadge, strengthBadge } from './gm-encounter.js';
 import { createMaps } from './gm-maps.js';
 import { createEvening } from './evening.js';
 import { createDirector } from './director.js';
-import { openEveningCheck } from './prep-checks.js';
+import { openEveningCheck, announceCheckResults } from './prep-checks.js';
 import { giveGuard } from './give-once.js';
 
 const REF_LABEL = { ...KIND_LABEL, loot: 'Loot box' };
@@ -606,6 +606,7 @@ export function createPrep({ act, getView, scenes, showView, openInLibrary, getC
   el.addEventListener('focusout', () => setTimeout(() => { if (pending && !editing()) { pending = false; redraw(); } }, 0));
 
   function update(v) {
+    announceCheckResults(v);
     view = v;
     director.refresh();
     drawReach();

@@ -34,6 +34,7 @@ test('cookie, entry path and roomless pages', () => {
   assert.equal(parseEntry('/gm'), null);
   assert.equal(roomlessPage('/'), 'start.html');
   assert.equal(roomlessPage('/gm/'), 'start.html');
+  assert.equal(roomlessPage('/pair'), 'tvcode.html');
   assert.equal(roomlessPage('/tv'), 'tvcode.html');
   assert.equal(roomlessPage('/p/abcdefghijklmnop'), 'tvcode.html');
   assert.equal(roomlessPage('/css/base.css'), null);

@@ -4,13 +4,13 @@
  "state": {
   "v": 1,
   "campaign": {
-   "id": "c_ZyilTOs54bhr",
+   "id": "c_h8fymnFgylJ4",
    "name": "Hotel Abyss",
    "ruleset": "crawl-starter",
    "createdAt": 1796065200000
   },
   "session": {
-   "id": "s_qdxq39ir",
+   "id": "s_co1tk9y8",
    "startedAt": 1796065200000,
    "mode": "roleplay",
    "auto": false,
@@ -1448,7 +1448,7 @@
        "carry": false,
        "refKinds": [],
        "hidden": false,
-       "text": "A 4-hour one-shot for 3-5 brand-new crawlers (level 1). Everything is homebrew; no book needed.\nPlay it with Director mode: Prep → Play as director (key D). The System reads every page, you see the tasks, the goal, a private note and one-click buttons, then turn the page.\n\nTHE STORY: The crawlers wake in the Lobby of the Grand Descent, a rotten five-star hotel that is also a dungeon level. The only way down is the service elevator in the penthouse, and only the Penthouse Key calls it. The Master Keycard opens the staff areas; a Drain Gremlin steals it in the first minutes. Down in Drain Nine, Regent Burbleton the Ninth wears the Penthouse Key on his crown. Up in the penthouse, Porter Grim has never let a guest leave.\n\n1. Check-In (talk) · 2. Welcome Jelly (fight) · 3. The Velvet Rope (talk or fight) · 4. Lost Luggage (chase) · 5. Drain Nine (fight) · 6. His Damp Majesty (boss) · 7. Bones the Bellhop (rest + talk) · 8. Late Checkout (boss) · 9. Checkout (epilogue).\n\nSCALING: encounters are built for 4 crawlers. For 3: one mob fewer per fight. For 5: add one mob per fight and give each boss +2 HP slots.\nCLUE LADDERS: checks with 10+ / 14+ / 18+ in the success text — read every rung the roll reached.\nBREAKS: plan one break after scene 4 (about 1 h 45 min in).",
+       "text": "A 4-hour one-shot for 3-5 brand-new crawlers (level 1). Everything is homebrew; no book needed.\nPlay it with Director mode: Prep → Play as director (key D). The System reads every page, you see the tasks, the goal, a private note and one-click buttons, then turn the page.\n\nTHE STORY IN ONE BREATH: The crawlers wake in the Lobby of the Grand Descent, a rotten five-star hotel that is also a dungeon level. They must get DOWN to Floor 2 before the floor collapses. The only way down is the service elevator in the penthouse, and only the Penthouse Key calls it. The Master Keycard opens the staff doors on the way; a Drain Gremlin steals it in the first minutes. Down in Drain Nine, Regent Burbleton the Ninth wears the Penthouse Key on his crown. Up in the penthouse, Porter Grim has never let a guest leave.\n\nWHAT THE PLAYERS WANT (say it plainly if they get lost): 1) get the Master Keycard back from the gremlin, 2) take the Penthouse Key from the Regent in Drain Nine, 3) ride the service elevator past Porter Grim.\n\nWHY EVERYTHING ATTACKS THEM: the crawlers have no reservation. To the hotel they are unclaimed luggage, and the staff (slime, bags, rats, the doorman) \"clear\" unclaimed luggage. Fennimore says it with a smile in scene 1: \"Guests without a reservation are... handled. Find the keycard and you are staff for a night. Staff do not get handled.\" Not everything has to be a fight: the doorman at the Velvet Rope (scene 3) lets through anyone who acts like staff.\n\nFENNIMORE'S DEAL (the hook): bring back the Master Keycard, do not upset the residents more than necessary, and the management will \"look the other way\" when you take the elevator. He lies about the last part: Porter Grim never lets anyone leave.\n\nTHE PATH (what happens, scene by scene):\n1. Check-In (talk): Fennimore explains the way down; the gremlin steals the keycard.\n2. Welcome Jelly (fight): the luggage pile and the lobby slime attack the \"unclaimed luggage\".\n3. The Velvet Rope (talk or fight): the doorman will not let non-staff into the service wing. Talk, bribe or fight.\n4. Lost Luggage (chase): chase the gremlin through the labyrinth of bags; win = keycard back.\n5. Drain Nine (fight): the keycard opens the drain; rats and grease guard the Regent's court.\n6. His Damp Majesty (boss): Regent Burbleton wears the Penthouse Key on his crown.\n7. Bones the Bellhop (rest + talk): a skeleton bellhop offers a short rest and the trick against Porter Grim.\n8. Late Checkout (boss): Porter Grim guards the elevator with his luggage trolley.\n9. Checkout (epilogue): the elevator goes down. Loot, achievements, recap.\n\nSCALING: encounters are built for 4 crawlers. For 3: one mob fewer per fight. For 5: add one mob per fight and give each boss +2 HP slots.\nCLUE LADDERS: checks with 10+ / 14+ / 18+ in the success text — read every rung the roll reached.\nBREAKS: plan one break after scene 4 (about 1 h 45 min in).",
        "items": []
       },
       {
@@ -1605,8 +1605,8 @@
         "type": "talk",
         "minutes": 15,
         "goal": "Check in, learn how to get down, and notice who steals the keycard.",
-        "readAloud": "A hotel lobby the size of a cathedral, gone to rot. A chandelier of a thousand cracked crystals hangs over a marble floor that is sticky in places you do not want to think about. Behind the front desk stands a thin man with a perfect smile and a name tag: FENNIMORE, GUEST RELATIONS. \"Welcome to the Hotel Abyss. Do you have a reservation? No? Wonderful. Nobody does.\"",
-        "notes": "Fennimore is the System's floor clerk: helpful, cheerful, useless. The way down is the service elevator in the penthouse; it needs the Penthouse Key. The staff doors need the Master Keycard. While he explains, a Drain Gremlin snatches the keycard off the desk and dives into the luggage pile. Let the crawlers see a flash of a bottle-cap helmet.",
+        "readAloud": "A hotel lobby the size of a cathedral, gone to rot. A chandelier of a thousand cracked crystals hangs over a marble floor that is sticky in places you do not want to think about. Behind the front desk stands a thin man with a perfect smile and a name tag: FENNIMORE, GUEST RELATIONS. \"Welcome to the Hotel Abyss. Do you have a reservation? No? Wonderful. Nobody does. Guests without a reservation are... handled. But the management could use a little help tonight.\"",
+        "notes": "Fennimore is the System's floor clerk: helpful, cheerful, useless. THE DEAL: bring back the Master Keycard and the crawlers count as staff for the night (staff are not \"handled\"), and the management will look the other way at the elevator (a lie: Porter Grim never lets anyone leave). The way down is the service elevator in the penthouse; it needs the Penthouse Key. The staff doors need the Master Keycard. While he explains, a Drain Gremlin snatches the keycard off the desk and dives into the luggage pile. Let the crawlers see a flash of a bottle-cap helmet.",
         "checks": [
          {
           "id": "ha_c_book",
@@ -1665,7 +1665,7 @@
            "Charm him into an upgrade (check)"
           ],
           "goal": "Learn how to get down.",
-          "gm": "Fennimore: cheerful, smiles all the time, knows only what is written on his card. Way down = service elevator in the penthouse, needs the Penthouse Key. Staff doors need the Master Keycard.",
+          "gm": "Fennimore: cheerful, smiles all the time, knows only what is written on his card. His deal: get the Master Keycard back and you are staff tonight; staff are not attacked by the hotel. Way down = service elevator in the penthouse, needs the Penthouse Key (Drain Nine). Staff doors need the Master Keycard.",
           "do": [
            {
             "kind": "tv",
@@ -1734,8 +1734,8 @@
         "type": "fight",
         "minutes": 25,
         "goal": "Beat the Lobby Slime and the Luggage Snappers.",
-        "readAloud": "The pink cube behind the desk wobbles upright. Inside it float keycards, room service menus and one shoe. Two suitcases at its side open their zips. The zips have teeth.",
-        "notes": "First fight: teach the phases. Mobs declare, crawlers evade, then everyone acts. The slime engulfs (Nauseated); hitting the slime while someone is inside can hit them. Loot: bronze box for the party.",
+        "readAloud": "A loudspeaker crackles: \"Housekeeping to the lobby. Unclaimed luggage detected.\" The pink cube behind the desk wobbles upright. Inside it float keycards, room service menus and one shoe. Two suitcases at its side open their zips. The zips have teeth.",
+        "notes": "WHY THEY ATTACK: to the hotel the crawlers are unclaimed luggage, and the staff clear unclaimed luggage (Fennimore warned them). First fight: teach the phases. Mobs declare, crawlers evade, then everyone acts. The slime engulfs (Nauseated); hitting the slime while someone is inside can hit them. Loot: bronze box for the party.",
         "checks": [],
         "encounterId": "c_ha2h",
         "mapId": null,

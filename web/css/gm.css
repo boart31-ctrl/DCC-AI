@@ -648,3 +648,7 @@ dialog.dir::backdrop { background: rgba(5, 4, 10, .72); }
 .credit-sec h3, .credit-h { margin: 0 0 4px; font-size: 15px; }
 .credit-sec a { color: var(--c-accent); }
 .credit-people { margin: 4px 0 0; line-height: 1.7; }
+.ev-hint { margin: 0 0 8px; font-size: 12.5px; line-height: 1.45; color: var(--c-ink-3); }
+.ev-story-btn { width: 100%; justify-content: center; margin: 0 0 10px; }
+.ev-story h3 { margin: 14px 0 6px; font-size: 15px; }
+.ev-story-text { margin: 0; white-space: pre-line; line-height: 1.55; }

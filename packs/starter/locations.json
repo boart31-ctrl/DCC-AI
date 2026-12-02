@@ -47,6 +47,10 @@
   "floor": 1,
   "image": "grand_lobby.webp",
   "sounds": {
+   "music": [
+    "music_suspense_piano",
+    "music_dark_opener"
+   ],
    "ambience": [
     "amb_industrial"
    ],
@@ -93,6 +97,9 @@
   "floor": 1,
   "image": "lost_luggage_labyrinth.webp",
   "sounds": {
+   "music": [
+    "music_dark_mystery"
+   ],
    "ambience": [
     "amb_industrial"
    ],
@@ -140,6 +147,9 @@
   "floor": 1,
   "image": "drain_nine_cistern.webp",
   "sounds": {
+   "music": [
+    "music_horror_theme"
+   ],
    "ambience": [
     "amb_underwater",
     "drip_echo"
@@ -186,6 +196,9 @@
   "floor": 2,
   "image": "backstage_corridors.webp",
   "sounds": {
+   "music": [
+    "music_dark_mystery"
+   ],
    "ambience": [
     "amb_industrial"
    ],
@@ -282,6 +295,9 @@
   "floor": 3,
   "image": "waxworks_chapel.webp",
   "sounds": {
+   "music": [
+    "music_music_box"
+   ],
    "ambience": [
     "drip_echo",
     "amb_scary"
@@ -332,6 +348,9 @@
   "floor": 3,
   "image": "midnight_midway.webp",
   "sounds": {
+   "music": [
+    "music_circus"
+   ],
    "ambience": [
     "thunder_rain",
     "amb_storm_house"

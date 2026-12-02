@@ -1,7 +1,7 @@
 import { initI18n, setLang, getLang, addTranslations } from './i18n.js';
 import { marksEl } from './marks.js';
 import {
-  SystemClient, TransportHub, takeHashToken, h, itemArt, fmtNum, rarityOf, prefersReducedMotion, statusText, isHosted, portraitSrc, onPortraits,
+  SystemClient, TransportHub, takeHashToken, h, itemArt, fmtNum, rarityOf, prefersReducedMotion, statusText, isHosted, portraitSrc, onPortraits, TABLE,
 } from './client.js';
 import { createDirector } from './scenes/director.js';
 import { levelBadge } from './scenes/common.js';
@@ -856,6 +856,8 @@ document.addEventListener('keydown', (e) => {
   }
 });
 
+// Public tables: a TV that shows the wrong table (several tables, one TV) can pair again. Shown with the cursor.
+if (TABLE) document.body.append(h('a.stage-pair', { href: '/pair' }, 'Other table? Type a new TV code'));
 let cursorT = 0;
 document.addEventListener('mousemove', () => {
   document.body.classList.add('cursor-on');

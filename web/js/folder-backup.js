@@ -4,6 +4,7 @@
 // while the desk is open, and on "Save now". Keeps the newest 20 files of this table; older ones are removed.
 import { ext } from './gm.js';
 import { TABLE } from './client.js';
+import { gmLink, linkFileHtml, linkFileName } from './gm-link.js';
 
 const $ = (s) => document.querySelector(s);
 const room = TABLE || 'main';
@@ -56,6 +57,13 @@ async function writeNow() {
   await w.write(body);
   await w.close();
   last = Date.now();
+  // public table: the way back in lives next to the backups (cleared cookies = the desk forgets the table)
+  const link = gmLink();
+  if (link) {
+    const lf = await (await dir.getFileHandle(linkFileName(), { create: true })).createWritable();
+    await lf.write(linkFileHtml(link));
+    await lf.close();
+  }
   // keep the newest KEEP files of this table
   const mine = [];
   for await (const [name, h] of dir.entries()) if (h.kind === 'file' && name.startsWith(PREFIX) && name.endsWith('.json')) mine.push(name);

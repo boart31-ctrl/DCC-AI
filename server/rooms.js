@@ -59,11 +59,12 @@ export function parseEntry(pathname) {
   return m ? { id: m[1], rest: m[2] && m[2] !== '/' ? m[2] : '/gm' } : null;
 }
 
-/** Page to serve on a rooms host when the browser has no (valid) room yet. */
+/** Page to serve on a rooms host when the browser has no (valid) room yet. `/pair` is always this page, even with a
+ * table cookie: a TV that showed another table types the new code there (David 2 Dec: two tables, one TV). */
 export function roomlessPage(pathname) {
   const p = pathname.replace(/\/+$/, '') || '/';
   if (p === '/' || p === '/gm' || p === '/start') return 'start.html';
-  if (p === '/tv' || p === '/stage') return 'tvcode.html';
+  if (p === '/tv' || p === '/stage' || p === '/pair') return 'tvcode.html';
   if (p === '/play' || p === '/join' || p.startsWith('/p/')) return 'tvcode.html';
   return null;
 }

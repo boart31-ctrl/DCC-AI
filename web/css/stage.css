@@ -711,3 +711,7 @@ body.has-crawlers .hype { width: 20rem; }
 .loot-strip { display:flex; flex-wrap:wrap; gap:.6em 1em; align-items:center; justify-content:center; color:#fff; }
 .loot-strip span { display:inline-flex; align-items:center; gap:.35em; }
 .loot-strip img { width:2em; height:2em; object-fit:contain; }
+
+/* Public tables: "Other table? Type a new TV code" (stage.js), visible while the cursor moves. */
+.stage-pair { position: fixed; right: 16px; bottom: 16px; z-index: 90; padding: 10px 16px; border-radius: 999px; background: rgba(10, 6, 20, 0.85); color: #fff; font-size: 18px; text-decoration: none; border: 1px solid rgba(255, 255, 255, 0.35); opacity: 0; pointer-events: none; transition: opacity 0.2s; }
+body.stage.cursor-on .stage-pair, .stage-pair:focus-visible { opacity: 1; pointer-events: auto; }

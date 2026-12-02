@@ -302,7 +302,7 @@ export function createLibrary({ openTables, act, getView, getCredential, aiDraft
     if (f.includes('defeatLine')) textRow('defeatLine', 'Defeat line (TV + System voice)', { rows: 2, cls: 'span-all' });
     // Sounds (web/js/cues.js): one slot per line, "slot: id, tag:x". Moments: "label | sounds | chance % | on | text".
     if (f.includes('sounds')) {
-      const slots = kind === 'location' ? 'ambience, randoms, randomEvery' : kind === 'npc' ? 'intro' : 'intro, attack, hit, crit, death, phase, music';
+      const slots = kind === 'location' ? 'ambience, music, randoms, randomEvery' : kind === 'npc' ? 'intro' : 'intro, attack, hit, crit, death, phase, music';
       const src = Object.entries(d.sounds || {}).map(([k, v]) => `${k}: ${(Array.isArray(v) ? v : []).join(', ')}`).join('\n');
       formRows.push(labeled('Sounds', field(src, { multiline: true, rows: 3, disabled: ro, placeholder: kind === 'location' ? 'ambience: amb_drip\nrandoms: chains, tag:growl\nrandomEvery: 40, 90' : 'intro: monster_roar\nattack: tag:bite\ndeath: crowd_ooh',
         onCommit: (v) => { const out = {}; for (const line of String(v).split('\n')) { const m = /^\s*([a-zA-Z_]+)\s*:\s*(.*)$/.exec(line); if (!m) continue; const vals = m[2].split(',').map((x) => x.trim()).filter(Boolean); if (m[1] === 'randomEvery') { const n = vals.map(Number).filter(Number.isFinite); if (n.length === 2) out.randomEvery = n; } else if (vals.length) out[m[1]] = vals; } set('sounds')(out); } }),
