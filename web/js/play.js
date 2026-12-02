@@ -18,6 +18,7 @@ import { crawlerClock, fmtFull, fmtCompact, skullSvg } from './crawlers.js';
 import { createMsgCenter, threadKey } from './msgcenter.js';
 import { createRollPad } from './rollpad.js';
 import { openLevelUp, pendingLevelActions } from './level-up.js';
+import { createPlayerTour } from './play-tour.js';
 
 initI18n({ slots: ['.lang-slot'] });
 
@@ -528,11 +529,13 @@ const sheet = createSheet({
     { icon: 'book', label: 'Rules', sub: view?.pack?.ruleset?.system?.short || 'How this game is played', navigationDrawer: true, onClick: openRules },
     // Printable cheat sheets from the pack (pack.json "cheats", player ones only).
     ...(view?.pack?.cheats || []).map((c) => ({ icon: 'info', label: c.label, sub: 'Cheat sheet: one page, also printable', onClick: () => window.open(c.url, '_blank', 'noopener') })),
+    { icon: 'info', label: 'Phone tour', sub: 'What is where on this phone', onClick: () => playerTour.start() },
     { icon: 'sun', label: 'Theme', sub: 'Dark, light or neon', onClick: () => { toggleTheme(); drawTheme(); } },
     { icon: 'flag', label: 'Jazyk · Language', sub: getLang() === 'cs' ? 'Čeština → English' : 'English → Čeština', onClick: () => setLang(getLang() === 'cs' ? 'en' : 'cs') },
     ext.hosted ? null : { icon: 'x', label: 'Switch campaign', sub: 'You can come back with your QR code', onClick: () => $('#leave').click() },
   ].filter(Boolean),
 });
+const playerTour = createPlayerTour({ setTab: (page) => sheet.setTab(page) });
 // The Combat page shares this panel across viewport sizes.
 const rxPhone = createRxPhone({ send: (a) => client.send(a), toast, onReceipt: showCombatReceipt });
 const combatBar = h('div.pl-combat-bar');
@@ -840,6 +843,8 @@ function render() {
   renderStart();
   renderLog();
   renderTicker();
+  // Phone tour once the crawler exists (built here, or ready-made by the GM).
+  playerTour.maybe({ player: me, ready: !!me?.sheet && (!!me.sheet.created || !view?.pack?.ruleset?.creation) });
 }
 
 /* ---------- the last roll, big and kept until the player closes it (checks, Evade, Intervene, Taunt) ---------- */
