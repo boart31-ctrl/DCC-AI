@@ -25,7 +25,8 @@ const show = (v) => () => { try { showView(v); } catch {} };
 function gmLink() {
   const key = ext.credential?.key;
   if (!key || !TABLE) return '';
-  return `${location.origin}${location.pathname}#k=${key}`;
+  // /r/<table>/gm sets the table cookie and opens the desk; plain /gm would open whatever table the cookie says.
+  return `${location.origin}/r/${TABLE}/gm#k=${key}`;
 }
 function tvWhere() {
   const code = window.systemTvCode;
