@@ -13,7 +13,7 @@ APP = 'https://play.crawlontv.com'
 START = 'start.html'
 KOFI = 'https://ko-fi.com/crawlerdavid'
 # Bug reports and questions. Empty = GitHub issues until David sends the Discord invite.
-DISCORD = ''
+DISCORD = 'https://discord.gg/J7UTaFTfa'
 BUGS = DISCORD or REPO + '/issues'
 BUGS_WHERE = 'on our Discord' if DISCORD else 'on GitHub'
 APP_PROBE = '''<script>
@@ -52,7 +52,7 @@ FOOT = '''<section class="band sponsor"><div class="wrap coffee">
 <footer class="band"><div class="wrap cols">
 <div><b style="color:var(--ink)">The System beta</b><br>Free and open source (MIT). Starter-pack licence is listed in the repository.</div>
 <div>Unofficial fan project. Not affiliated with Matt Dinniman, Renegade Game Studios or Wizards of the Coast. Includes material from the System Reference Document 5.2.1 under CC BY 4.0.</div>
-<div><a href="{repo}">GitHub</a> · <a href="{bugs}">Report a bug</a> · <a href="faq.html">FAQ</a> · <a href="about.html">About</a></div>
+<div><a href="{repo}">GitHub</a> · <a href="{bugs}">Discord · report a bug</a> · <a href="faq.html">FAQ</a> · <a href="about.html">About</a></div>
 </div></footer>
 {probe}
 {script}
