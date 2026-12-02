@@ -73,7 +73,7 @@ export function roomlessPage(pathname) {
 // `kv` is a tiny synchronous store { get(k) -> string|null, set(k, v, until), sweep(now) } (SQLite in the worker,
 // a Map in tests). Limits are per caller IP and fixed windows.
 
-export const LIMITS = { roomsPerDay: 5, codeLookupsPer10Min: 30, codesPerHour: 30, codeTtlMs: 15 * 60_000 };
+export const LIMITS = { feedbackPerDay: 20, roomsPerDay: 5, codeLookupsPer10Min: 30, codesPerHour: 30, codeTtlMs: 15 * 60_000 };
 
 function hit(kv, key, max, windowMs, now) {
   const slot = Math.floor(now / windowMs);
@@ -88,6 +88,7 @@ export function lobby(kv, now = Date.now()) {
   kv.sweep?.(now);
   return {
     allowRoom: (ip) => hit(kv, `room:${ip}`, LIMITS.roomsPerDay, 86_400_000, now),
+    allowFeedback: (ip) => hit(kv, `fb:${ip}`, LIMITS.feedbackPerDay, 86_400_000, now),
     /** A 4-digit code for this room's TV, valid 15 min; the same room keeps its live code. */
     tvCode(room, ip, rnd = Math.random) {
       const mine = kv.get(`roomcode:${room}`);

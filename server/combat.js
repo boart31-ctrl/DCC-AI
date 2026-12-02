@@ -304,8 +304,13 @@ function combatArt(st, library, m) {
   const base = boss?.imageSquare || boss?.image || null;
   // Older fights can already contain a custom picture before any phase change.
   if (!override && phase === 0 && !defeated && m.image && m.image !== base) return m.image;
+  // The portrait follows the health too (David 2 Dec): with phase pictures, losing health moves to the next one
+  // even before the GM switches the phase.
+  const n = boss?.phases?.length ?? 0;
+  const hpStage = n > 1 && m.hpMax > 0 ? Math.min(n - 1, Math.max(0, Math.floor((1 - Math.max(0, m.hp) / m.hpMax) * n))) : 0;
+  const shown = Math.max(phase, hpStage);
   return (defeated && boss?.imageKo)
-    || boss?.phases?.[phase]?.image || m.image || boss?.imageSquare || boss?.image || null;
+    || boss?.phases?.[shown]?.image || boss?.phases?.[phase]?.image || m.image || boss?.imageSquare || boss?.image || null;
 }
 
 export function crawlerHp(st, ctx, x) {

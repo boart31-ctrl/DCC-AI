@@ -5,6 +5,7 @@
 //
 //   const director = createDirector({ act, getView, run, openCheck });
 //   director.open(docId); director.refresh() after every view.
+import { openFeedback } from './feedback.js';
 import { h, toast } from './client.js';
 import { icon } from './ui.js';
 import { untag } from './voice.js';
@@ -115,6 +116,11 @@ export function createDirector({ act, getView, run, openCheck }) {
       }
       case 'rest':
         return act({ t: 'rest.offer', kind: a.rest || 'short' }, 'Rest offered to the phones.');
+      case 'feedback': {
+        // End of a part: rate it, which opens the next part (a.ref = that evening's key).
+        const adv = (view?.gm?.prep?.docs ?? []).find((x) => x.id === d.adventureId);
+        return openFeedback({ act, getView, adventureId: adv?.template ?? '', unlockKey: a.ref ?? null, part: 'Part 1' });
+      }
       case 'give':
       case 'ach':
       case 'loot':
@@ -154,6 +160,7 @@ export function createDirector({ act, getView, run, openCheck }) {
       case 'check': return 'Send the check';
       case 'secret': return 'Clue found';
       case 'rest': return 'Offer a rest';
+      case 'feedback': return 'Rate it and unlock the next part';
       case 'give': return `Give ${name('item', a.ref)}`;
       case 'ach': return `Achievement: ${(view?.gm?.achievementsCatalog ?? []).find((x) => x.id === a.ref)?.title ?? a.ref}`;
       case 'loot': return `${a.tier ?? 'Bronze'} box`;
@@ -161,7 +168,7 @@ export function createDirector({ act, getView, run, openCheck }) {
     }
   }
 
-  const GLYPH = { tv: 'tv', chase: 'bolt', fight: 'swords', npc: 'users', check: 'dice', secret: 'eye', rest: 'moon', give: 'gift', ach: 'star', loot: 'gift' };
+  const GLYPH = { feedback: 'star', tv: 'tv', chase: 'bolt', fight: 'swords', npc: 'users', check: 'dice', secret: 'eye', rest: 'moon', give: 'gift', ach: 'star', loot: 'gift' };
 
   function checkResults(view, d, scene, a) {
     if (a.kind !== 'check') return null;

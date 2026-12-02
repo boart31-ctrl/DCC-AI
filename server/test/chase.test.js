@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { loadPack } from '../pack.js';
-import { createState, reduce, viewFor } from '../state.js';
+import { createState, reduce, reducePlayerAction, viewFor } from '../state.js';
 
 function dcc() {
   const { pack } = loadPack(new URL('../../packs/demo', import.meta.url).pathname);
@@ -115,4 +115,30 @@ test('race keeps a dead heat and updates a runner’s movement when a condition 
   assert.deepEqual(race.runners.map((r) => r.places), [[1, 1], [1, 1], [3, 3]]);
   assert.deepEqual(race.result.winners, ['n_0', 'n_1']);
   assert.equal(race.result.winner, null);
+});
+
+test('David 2 Dec: the GM asks the phones for a leg, crawlers send their d20, the leg uses them', (t) => {
+  const pack = dcc();
+  if (pack.ruleset.combat?.degreeScale !== 'seven') return t.skip('demo pack is not seven-degree');
+  const s = setup(pack, [7]);
+  const a = s.step({ t: 'player.add', name: 'Carl' }).result.playerId;
+  const b = s.step({ t: 'player.add', name: 'Donut' }).result.playerId;
+  const stat = pack.ruleset.stats[0].id;
+  s.step({ t: 'scene.set', kind: 'chase', data: { mode: 'chase', quarry: { name: 'Gremlin', value: 12 }, legs: [{ label: 'Run', statId: stat }, { label: 'Jump', statId: stat }] } });
+  const play = (pid, a2) => reducePlayerAction(s.state, a2, { ...s.ctx, playerId: pid });
+  assert.throws(() => play(a, { t: 'chase.enter', die: 15 }), /not asked/);
+  const asked = s.step({ t: 'chase.ask' });
+  assert.ok(asked.events.some((e) => e.event.kind === 'chase.ask'));
+  assert.equal(viewFor(s.state, pack, 'player', { playerId: a }).scene.data.ask.leg, 0, 'the phone sees the ask');
+  let r = play(a, { t: 'chase.enter', die: 15 });
+  assert.equal(r.result.die, 15);
+  Object.assign(s.state, r.state);
+  r = play(b, { t: 'chase.enter', digital: true });
+  assert.equal(r.result.die, 7, 'the phone rolled from the dice source');
+  Object.assign(s.state, r.state);
+  const leg = s.step({ t: 'chase.leg' }).result;
+  const nat = (pid) => s.state.rolls.find((x) => x.id === leg.results.find((y) => y.runnerId === `p_${pid}`).rollId).natural;
+  assert.deepEqual([nat(a), nat(b)], [15, 7]);
+  assert.equal(s.state.scene.data.ask, undefined, 'the next leg needs a new ask');
+  assert.throws(() => play(a, { t: 'chase.enter', die: 0 }), /not asked|die must/);
 });

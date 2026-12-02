@@ -10,18 +10,24 @@ export function openEveningCheck({ view, act, doc, scene, check }) {
   const players = view.players ?? [];
   const selected = new Set();
   const requestId = checkId();
+  const adv = {};
   const send = h('button.btn.btn-primary', { type: 'button', disabled: true, onclick: async () => {
     send.disabled = true;
     const r = await act({ t: 'prep.check.send', docId: doc.id, sceneId: scene.id, checkId: check.id,
-      playerIds: [...selected], requestId }, 'Check sent to the selected players.');
+      playerIds: [...selected], requestId, ...(Object.keys(adv).length ? { advantage: { ...adv } } : {}) }, 'Check sent to the selected players.');
     if (r) closeDrawer();
     else send.disabled = !selected.size;
   } }, 'Send check');
   openDrawer({ title: 'Send check', sub: check.label,
-    body: players.length ? h('div.prep-check-targets', players.map((p) => h('label', h('input', { type: 'checkbox', onchange: (e) => {
-      if (e.currentTarget.checked) selected.add(p.id); else selected.delete(p.id);
-      send.disabled = !selected.size;
-    } }), p.name))) : h('p.empty-s', 'Add a crawler before sending a check.'),
+    body: players.length ? h('div.prep-check-targets', players.map((p) => h('div.prep-check-target',
+      h('label', h('input', { type: 'checkbox', onchange: (e) => {
+        if (e.currentTarget.checked) selected.add(p.id); else selected.delete(p.id);
+        send.disabled = !selected.size;
+      } }), p.name),
+      // a friend helps (Help action) → Advantage; a bad position → Disadvantage (David 2 Dec)
+      select([{ value: '', label: 'Normal' }, { value: 'adv', label: 'Advantage (helped)' }, { value: 'dis', label: 'Disadvantage' }], '', {
+        label: `${p.name}: advantage`, cls: 'inp-sm', onChange: (v) => { if (v) adv[p.id] = v; else delete adv[p.id]; } }))),
+      h('p.dim', 'Help a friend = Advantage: they roll two d20 and keep the higher.')) : h('p.empty-s', 'Add a crawler before sending a check.'),
     actions: [h('button.btn.btn-quiet', { type: 'button', onclick: () => closeDrawer() }, 'Cancel'), send],
   });
 }
@@ -54,7 +60,7 @@ export function privateChecks({ view, act, doc, scene, patch }) {
     return h('li.prep-check-result', { 'data-player-id': recipient.playerId },
       h('b', players.get(recipient.playerId) ?? 'Crawler'),
       r ? h('span.prep-check-degree', DEGREES[r.degree] ?? r.degree) : h('span.dim', q.closed ? 'Closed' : 'Waiting'),
-      r ? h('span.dim', `d20 ${r.die} ${(recipient.modifier ?? r.total - r.die) < 0 ? '−' : '+'} ${Math.abs(recipient.modifier ?? r.total - r.die)} = ${r.total} vs DC ${q.dc}`) : null,
+      r ? h('span.dim', `d20 ${r.die}${r.dice ? ` (${recipient.advantage === 'adv' ? 'Advantage' : 'Disadvantage'}: ${r.dice[0]} and ${r.dice[1]})` : recipient.advantage ? ` (${recipient.advantage === 'adv' ? 'Advantage' : 'Disadvantage'})` : ''} ${(recipient.modifier ?? r.total - r.die) < 0 ? '−' : '+'} ${Math.abs(recipient.modifier ?? r.total - r.die)} = ${r.total} vs DC ${q.dc}`) : null,
       note ? h('span.prep-check-outcome', note) : null);
   }
 

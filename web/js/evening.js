@@ -3,6 +3,7 @@ import { closeDrawer, field, icon, openDrawer, select } from './ui.js';
 import { addEveningMob, eveningScene } from './evening-scene.js';
 import { eveningTools } from './evening-tools.js';
 import { hasSteps } from './director.js';
+import { openFeedback } from './feedback.js';
 
 const TYPES = { fight: ['Fight', 'swords'], explore: ['Explore', 'map'], talk: ['Talk', 'user'], trap: ['Trap', 'warn'], boss: ['Boss', 'skull'], chase: ['Chase', 'bolt'] };
 const MOVE_TYPE = 'application/x-evening-scene';
@@ -85,10 +86,15 @@ export function createEvening({ act, redraw, onPlan, onSelect, onRun, onShow, op
     const count = (view?.gm?.prep?.docs ?? []).filter((d) => d.evening).length;
     const defaultName = `Evening ${count + 1}`;
     const name = () => plan.name.trim() || defaultName;
-    const choose = (t) => h('button.btn.ev-template', {
-      type: 'button', 'aria-pressed': String(template?.key === t.key && template?.adventureId === t.adventureId && !!template),
-      onclick: () => { template = t; redraw(); },
-    }, t.label || t.title);
+    const choose = (t) => t.locked
+      // a later part: opens after the table rated the earlier one
+      ? h('button.btn.ev-template.ev-locked', { type: 'button', title: 'Rate the first part to unlock this one',
+        onclick: () => openFeedback({ act, getView: () => view, adventureId: t.adventureId, unlockKey: t.key, part: 'Part 1' }) },
+        icon('lock', { size: 13 }), t.label || t.title, h('small', 'Rate part 1 to unlock'))
+      : h('button.btn.ev-template', {
+        type: 'button', 'aria-pressed': String(template?.key === t.key && template?.adventureId === t.adventureId && !!template),
+        onclick: () => { template = t; redraw(); },
+      }, t.label || t.title);
     const go = async (fn) => {
       if (planning) return;
       planning = true; redraw();

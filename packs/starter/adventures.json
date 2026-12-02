@@ -1,7 +1,7 @@
 [
  {
   "id": "hotel_abyss",
-  "title": "Check-In at the Hotel Abyss (4 h one-shot)",
+  "title": "Check-In at the Hotel Abyss (one-shot in two parts)",
   "families": [
    "crawler"
   ],
@@ -10,7 +10,7 @@
     "key": "run",
     "label": "How to run it",
     "kind": "text",
-    "text": "A 4-hour one-shot for 3-5 brand-new crawlers (level 1). Everything is homebrew; no book needed.\nPlay it with Director mode: Prep → Play as director (key D). The System reads every page, you see the tasks, the goal, a private note and one-click buttons, then turn the page.\n\nTHE STORY IN ONE BREATH: The crawlers wake in the Lobby of the Grand Descent, a rotten five-star hotel that is also a dungeon level. They must get DOWN to Floor 2 before the floor collapses. The only way down is the service elevator in the penthouse, and only the Penthouse Key calls it. The Master Keycard opens the staff doors on the way; a Drain Gremlin steals it in the first minutes. Down in Drain Nine, Regent Burbleton the Ninth wears the Penthouse Key on his crown. Up in the penthouse, Porter Grim has never let a guest leave.\n\nWHAT THE PLAYERS WANT (say it plainly if they get lost): 1) get the Master Keycard back from the gremlin, 2) take the Penthouse Key from the Regent in Drain Nine, 3) ride the service elevator past Porter Grim.\n\nWHY EVERYTHING ATTACKS THEM: the crawlers have no reservation. To the hotel they are unclaimed luggage, and the staff (slime, bags, rats, the doorman) \"clear\" unclaimed luggage. Fennimore says it with a smile in scene 1: \"Guests without a reservation are... handled. Find the keycard and you are staff for a night. Staff do not get handled.\" Not everything has to be a fight: the doorman at the Velvet Rope (scene 3) lets through anyone who acts like staff.\n\nFENNIMORE'S DEAL (the hook): bring back the Master Keycard, do not upset the residents more than necessary, and the management will \"look the other way\" when you take the elevator. He lies about the last part: Porter Grim never lets anyone leave.\n\nTHE PATH (what happens, scene by scene):\n1. Check-In (talk): Fennimore explains the way down; the gremlin steals the keycard.\n2. Welcome Jelly (fight): the luggage pile and the lobby slime attack the \"unclaimed luggage\".\n3. The Velvet Rope (talk or fight): the doorman will not let non-staff into the service wing. Talk, bribe or fight.\n4. Lost Luggage (chase): chase the gremlin through the labyrinth of bags; win = keycard back.\n5. Drain Nine (fight): the keycard opens the drain; rats and grease guard the Regent's court.\n6. His Damp Majesty (boss): Regent Burbleton wears the Penthouse Key on his crown.\n7. Bones the Bellhop (rest + talk): a skeleton bellhop offers a short rest and the trick against Porter Grim.\n8. Late Checkout (boss): Porter Grim guards the elevator with his luggage trolley.\n9. Checkout (epilogue): the elevator goes down. Loot, achievements, recap.\n\nSCALING: encounters are built for 4 crawlers. For 3: one mob fewer per fight. For 5: add one mob per fight and give each boss +2 HP slots.\nCLUE LADDERS: checks with 10+ / 14+ / 18+ in the success text — read every rung the roll reached.\nBREAKS: plan one break after scene 4 (about 1 h 45 min in)."
+    "text": "A one-shot in two parts for 3-5 brand-new crawlers (level 1). Everything is homebrew; no book needed.\nPART 1 (scenes 1-4, about 1 h 15 min) is the demo: it ends after the chase with a short rating, which opens PART 2 (scenes 5-9, about 2 h) in Prep → New evening → From the book.\nPlay it with Director mode: Prep → Play as director (key D). The System reads every page, you see the tasks, the goal, a private note and one-click buttons, then turn the page.\n\nTHE STORY IN ONE BREATH: The crawlers wake in the Lobby of the Grand Descent, a rotten five-star hotel that is also a dungeon level. They must get DOWN to Floor 2 before the floor collapses. The only way down is the service elevator in the penthouse, and only the Penthouse Key calls it. The Master Keycard opens the staff doors on the way; a Drain Gremlin steals it in the first minutes. Down in Drain Nine, Regent Burbleton the Ninth wears the Penthouse Key on his crown. Up in the penthouse, Porter Grim has never let a guest leave.\n\nWHAT THE PLAYERS WANT (say it plainly if they get lost): 1) get the Master Keycard back from the gremlin, 2) take the Penthouse Key from the Regent in Drain Nine, 3) ride the service elevator past Porter Grim.\n\nWHY EVERYTHING ATTACKS THEM: the crawlers have no reservation. To the hotel they are unclaimed luggage, and the staff (slime, bags, rats, the doorman) \"clear\" unclaimed luggage. Fennimore says it with a smile in scene 1: \"Guests without a reservation are... handled. Find the keycard and you are staff for a night. Staff do not get handled.\" Not everything has to be a fight: the doorman at the Velvet Rope (scene 3) lets through anyone who acts like staff.\n\nFENNIMORE'S DEAL (the hook): bring back the Master Keycard, do not upset the residents more than necessary, and the management will \"look the other way\" when you take the elevator. He lies about the last part: Porter Grim never lets anyone leave.\n\nTHE PATH (what happens, scene by scene):\n1. Check-In (talk): Fennimore explains the way down; the gremlin steals the keycard.\n2. Welcome Jelly (fight): the luggage pile and the lobby slime attack the \"unclaimed luggage\".\n3. The Velvet Rope (talk or fight): the doorman will not let non-staff into the service wing. Talk, bribe or fight.\n4. Lost Luggage (chase): chase the gremlin through the labyrinth of bags; win = keycard back.\n5. Drain Nine (fight): the keycard opens the drain; rats and grease guard the Regent's court.\n6. His Damp Majesty (boss): Regent Burbleton wears the Penthouse Key on his crown.\n7. Bones the Bellhop (rest + talk): a skeleton bellhop offers a short rest and the trick against Porter Grim.\n8. Late Checkout (boss): Porter Grim guards the elevator with his luggage trolley.\n9. Checkout (epilogue): the elevator goes down. Loot, achievements, recap.\n\nSCALING: encounters are built for 4 crawlers. For 3: one mob fewer per fight. For 5: add one mob per fight and give each boss +2 HP slots.\nCLUE LADDERS: checks with 10+ / 14+ / 18+ in the success text — read every rung the roll reached.\nBREAKS: plan one break after scene 4 (about 1 h 45 min in)."
    },
    {
     "key": "checklist",
@@ -133,7 +133,7 @@
   "evenings": [
    {
     "key": "hotel_abyss",
-    "title": "Check-In at the Hotel Abyss",
+    "title": "Hotel Abyss · Part 1: Check-In",
     "floor": 1,
     "scenes": [
      {
@@ -311,8 +311,11 @@
       "encounterId": "ha_enc_rope",
       "goal": "Get past the staff door to the luggage hall: talk, bluff or fight.",
       "readAloud": "The staff corridor is behind a velvet rope. The rope is alive. It coils, it rises, it sizes you up. Behind it stands three metres of muscle in a very small suit, holding a clipboard. \"Name?\"",
-      "notes": "Two ways through without a fight: bluff (Deception) or impress (Performance / Good First Impression). Both fail, or anyone attacks = fight (encounter). Getting through without a fight = achievement.",
-      "npcs": [],
+      "notes": "Two ways through without a fight: bluff (Deception) or impress (Performance / Good First Impression). Both fail, or anyone attacks = fight (encounter). Getting through without a fight = achievement. A crawler who helps the talker (Help action) gives them Advantage: pick it when you send the check.",
+      "npcs": [
+       "ha_doorman",
+       "ha_velvet_rope"
+      ],
       "items": [],
       "checks": [
        {
@@ -352,6 +355,16 @@
         "goal": "Get through the staff door.",
         "gm": "Each crawler may try one check; one success opens the way. Two fails or any attack = fight.",
         "do": [
+         {
+          "kind": "npc",
+          "ref": "ha_doorman",
+          "label": "Doorman Brute on the TV"
+         },
+         {
+          "kind": "npc",
+          "ref": "ha_velvet_rope",
+          "label": "The Velvet Rope on the TV"
+         },
          {
           "kind": "check",
           "ref": "ha_c_bluff",
@@ -490,8 +503,8 @@
         ],
         "next": [
          {
-          "label": "Down the drain",
-          "to": "h8"
+          "label": "To be continued…",
+          "to": "h_end1"
          }
         ]
        },
@@ -503,7 +516,7 @@
          "Pick up the keycard (someone has to)"
         ],
         "goal": "Go down to Drain Nine.",
-        "gm": "They are late: in scene 5 the Gnashrats get one free round. Good moment for the break.",
+        "gm": "They are late: in part 2 (scene 5) the Gnashrats get one free round. Write it down.",
         "do": [
          {
           "kind": "give",
@@ -513,13 +526,46 @@
         ],
         "next": [
          {
-          "label": "Down the drain",
-          "to": "h8"
+          "label": "To be continued…",
+          "to": "h_end1"
          }
         ]
+       },
+       {
+        "id": "h_end1",
+        "title": "End of part 1",
+        "say": "[announcer voice] And that, dear viewers, is where we cut to commercial. Our crawlers hold the Master Keycard. Below them, behind a grate that smells like regret, something wears a crown. [whispers] And it is wet. [cheerful] Part two: Drain Nine, His Damp Majesty, and the question nobody at the front desk will answer: does anybody ever check out? Stay tuned, crawlers.",
+        "tasks": [
+         "Rate part 1 together (20 seconds)",
+         "Hand out the loot from tonight"
+        ],
+        "goal": "Part 1 done.",
+        "gm": "This is the end of the demo part (about 1 h 15 min). Rating it opens part 2 in Prep → New evening → From the book. Part 2 starts in Drain Nine with the same crawlers.",
+        "do": [
+         {
+          "kind": "loot",
+          "tier": "silver",
+          "label": "Silver box for everyone"
+         },
+         {
+          "kind": "feedback",
+          "ref": "hotel_abyss_2",
+          "label": "Rate part 1 and unlock part 2"
+         }
+        ],
+        "next": []
        }
       ]
-     },
+     }
+    ]
+   },
+   {
+    "key": "hotel_abyss_2",
+    "title": "Hotel Abyss · Part 2: Drain Nine",
+    "floor": 1,
+    "unlock": "feedback",
+    "blurb": "Drain Nine, His Damp Majesty and Porter Grim: about 2 hours, same crawlers.",
+    "scenes": [
      {
       "id": "ha_drain",
       "title": "5 · Drain Nine",

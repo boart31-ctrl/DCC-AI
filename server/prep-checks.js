@@ -108,7 +108,13 @@ export const PREP_CHECKS_GM = {
     const recipients = a.playerIds.map((playerId) => {
       const p = st.players.find((p) => p.id === playerId);
       if (!p) throw notFound('that crawler left the room');
-      return { playerId, ...checkModifier(p, st, ctx.pack, check) };
+      const base = checkModifier(p, st, ctx.pack, check);
+      // GM-given Advantage (a friend helps) or Disadvantage; meets an untrained Disadvantage → they cancel
+      const given = a.advantage?.[playerId];
+      if (given !== undefined && !['adv', 'dis', null].includes(given)) throw bad('advantage must be adv, dis or null');
+      const adv = !given ? base.advantage : !base.advantage ? given : base.advantage === given ? given : undefined;
+      const { advantage: _drop, ...rest } = base;
+      return { playerId, ...rest, ...(adv ? { advantage: adv } : {}), ...(given ? { given } : {}) };
     });
     const q = { id: ctx.genId('pcq'), sessionId: st.session.id, docId: a.docId, sceneId: a.sceneId, checkId: a.checkId,
       requestId: a.requestId, label: check.label, ability: definition.name ?? definition.label, check: { ...check }, dc,
@@ -135,14 +141,19 @@ export const PREP_CHECKS_PLAYER = {
     if (q.closed) throw bad('the GM closed this check');
     const rand = ctx.dieInt ?? ctx.rollInt ?? ctx.randInt;
     let die = a.entered;
+    let dice = null;
     if (die === undefined) {
       die = rand(20) + 1;
-      if (recipient.advantage === 'adv') die = Math.max(die, rand(20) + 1);
-      if (recipient.advantage === 'dis') die = Math.min(die, rand(20) + 1);
+      if (recipient.advantage) {
+        // both dice stay on the record, so the phone and the desk can show what was kept (David 2 Dec)
+        const other = rand(20) + 1;
+        dice = [die, other];
+        die = recipient.advantage === 'adv' ? Math.max(die, other) : Math.min(die, other);
+      }
     } else if (!Number.isInteger(die) || die < 1 || die > 20) throw bad('choose a d20 face from 1 to 20');
     const total = die + recipient.modifier;
-    recipient.result = { die, total, degree: resultDegree(q, die, total, q.dc), at: ctx.now };
-    out.result = { received: true, label: q.label, ability: q.ability, die, modifier: recipient.modifier, total, degree: recipient.result.degree,
+    recipient.result = { die, total, degree: resultDegree(q, die, total, q.dc), at: ctx.now, ...(dice ? { dice } : {}) };
+    out.result = { received: true, label: q.label, ability: q.ability, die, modifier: recipient.modifier, total, degree: recipient.result.degree, ...(dice ? { dice } : {}),
       ...(recipient.advantage ? { advantage: recipient.advantage } : {}) };
     if (q.check.skillId) {
       const player = st.players.find((p) => p.id === recipient.playerId);

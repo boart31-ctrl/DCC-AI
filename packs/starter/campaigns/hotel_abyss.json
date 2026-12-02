@@ -4,13 +4,13 @@
  "state": {
   "v": 1,
   "campaign": {
-   "id": "c_C80CTKLydT-8",
+   "id": "c_1xxeZy7vs4pE",
    "name": "Hotel Abyss",
    "ruleset": "crawl-starter",
    "createdAt": 1796065200000
   },
   "session": {
-   "id": "s_hpw2ucx3",
+   "id": "s_wlzhsd38",
    "startedAt": 1796065200000,
    "mode": "roleplay",
    "auto": false,
@@ -1436,7 +1436,7 @@
      "id": "pa_ha2m",
      "type": "adventure",
      "template": "hotel_abyss",
-     "title": "Check-In at the Hotel Abyss (4 h one-shot)",
+     "title": "Check-In at the Hotel Abyss (one-shot in two parts)",
      "adventureId": null,
      "createdAt": 1796065200000,
      "sections": [
@@ -1448,7 +1448,7 @@
        "carry": false,
        "refKinds": [],
        "hidden": false,
-       "text": "A 4-hour one-shot for 3-5 brand-new crawlers (level 1). Everything is homebrew; no book needed.\nPlay it with Director mode: Prep → Play as director (key D). The System reads every page, you see the tasks, the goal, a private note and one-click buttons, then turn the page.\n\nTHE STORY IN ONE BREATH: The crawlers wake in the Lobby of the Grand Descent, a rotten five-star hotel that is also a dungeon level. They must get DOWN to Floor 2 before the floor collapses. The only way down is the service elevator in the penthouse, and only the Penthouse Key calls it. The Master Keycard opens the staff doors on the way; a Drain Gremlin steals it in the first minutes. Down in Drain Nine, Regent Burbleton the Ninth wears the Penthouse Key on his crown. Up in the penthouse, Porter Grim has never let a guest leave.\n\nWHAT THE PLAYERS WANT (say it plainly if they get lost): 1) get the Master Keycard back from the gremlin, 2) take the Penthouse Key from the Regent in Drain Nine, 3) ride the service elevator past Porter Grim.\n\nWHY EVERYTHING ATTACKS THEM: the crawlers have no reservation. To the hotel they are unclaimed luggage, and the staff (slime, bags, rats, the doorman) \"clear\" unclaimed luggage. Fennimore says it with a smile in scene 1: \"Guests without a reservation are... handled. Find the keycard and you are staff for a night. Staff do not get handled.\" Not everything has to be a fight: the doorman at the Velvet Rope (scene 3) lets through anyone who acts like staff.\n\nFENNIMORE'S DEAL (the hook): bring back the Master Keycard, do not upset the residents more than necessary, and the management will \"look the other way\" when you take the elevator. He lies about the last part: Porter Grim never lets anyone leave.\n\nTHE PATH (what happens, scene by scene):\n1. Check-In (talk): Fennimore explains the way down; the gremlin steals the keycard.\n2. Welcome Jelly (fight): the luggage pile and the lobby slime attack the \"unclaimed luggage\".\n3. The Velvet Rope (talk or fight): the doorman will not let non-staff into the service wing. Talk, bribe or fight.\n4. Lost Luggage (chase): chase the gremlin through the labyrinth of bags; win = keycard back.\n5. Drain Nine (fight): the keycard opens the drain; rats and grease guard the Regent's court.\n6. His Damp Majesty (boss): Regent Burbleton wears the Penthouse Key on his crown.\n7. Bones the Bellhop (rest + talk): a skeleton bellhop offers a short rest and the trick against Porter Grim.\n8. Late Checkout (boss): Porter Grim guards the elevator with his luggage trolley.\n9. Checkout (epilogue): the elevator goes down. Loot, achievements, recap.\n\nSCALING: encounters are built for 4 crawlers. For 3: one mob fewer per fight. For 5: add one mob per fight and give each boss +2 HP slots.\nCLUE LADDERS: checks with 10+ / 14+ / 18+ in the success text — read every rung the roll reached.\nBREAKS: plan one break after scene 4 (about 1 h 45 min in).",
+       "text": "A one-shot in two parts for 3-5 brand-new crawlers (level 1). Everything is homebrew; no book needed.\nPART 1 (scenes 1-4, about 1 h 15 min) is the demo: it ends after the chase with a short rating, which opens PART 2 (scenes 5-9, about 2 h) in Prep → New evening → From the book.\nPlay it with Director mode: Prep → Play as director (key D). The System reads every page, you see the tasks, the goal, a private note and one-click buttons, then turn the page.\n\nTHE STORY IN ONE BREATH: The crawlers wake in the Lobby of the Grand Descent, a rotten five-star hotel that is also a dungeon level. They must get DOWN to Floor 2 before the floor collapses. The only way down is the service elevator in the penthouse, and only the Penthouse Key calls it. The Master Keycard opens the staff doors on the way; a Drain Gremlin steals it in the first minutes. Down in Drain Nine, Regent Burbleton the Ninth wears the Penthouse Key on his crown. Up in the penthouse, Porter Grim has never let a guest leave.\n\nWHAT THE PLAYERS WANT (say it plainly if they get lost): 1) get the Master Keycard back from the gremlin, 2) take the Penthouse Key from the Regent in Drain Nine, 3) ride the service elevator past Porter Grim.\n\nWHY EVERYTHING ATTACKS THEM: the crawlers have no reservation. To the hotel they are unclaimed luggage, and the staff (slime, bags, rats, the doorman) \"clear\" unclaimed luggage. Fennimore says it with a smile in scene 1: \"Guests without a reservation are... handled. Find the keycard and you are staff for a night. Staff do not get handled.\" Not everything has to be a fight: the doorman at the Velvet Rope (scene 3) lets through anyone who acts like staff.\n\nFENNIMORE'S DEAL (the hook): bring back the Master Keycard, do not upset the residents more than necessary, and the management will \"look the other way\" when you take the elevator. He lies about the last part: Porter Grim never lets anyone leave.\n\nTHE PATH (what happens, scene by scene):\n1. Check-In (talk): Fennimore explains the way down; the gremlin steals the keycard.\n2. Welcome Jelly (fight): the luggage pile and the lobby slime attack the \"unclaimed luggage\".\n3. The Velvet Rope (talk or fight): the doorman will not let non-staff into the service wing. Talk, bribe or fight.\n4. Lost Luggage (chase): chase the gremlin through the labyrinth of bags; win = keycard back.\n5. Drain Nine (fight): the keycard opens the drain; rats and grease guard the Regent's court.\n6. His Damp Majesty (boss): Regent Burbleton wears the Penthouse Key on his crown.\n7. Bones the Bellhop (rest + talk): a skeleton bellhop offers a short rest and the trick against Porter Grim.\n8. Late Checkout (boss): Porter Grim guards the elevator with his luggage trolley.\n9. Checkout (epilogue): the elevator goes down. Loot, achievements, recap.\n\nSCALING: encounters are built for 4 crawlers. For 3: one mob fewer per fight. For 5: add one mob per fight and give each boss +2 HP slots.\nCLUE LADDERS: checks with 10+ / 14+ / 18+ in the success text — read every rung the roll reached.\nBREAKS: plan one break after scene 4 (about 1 h 45 min in).",
        "items": []
       },
       {
@@ -1478,7 +1478,7 @@
      "id": "ps_ha2n",
      "type": "session",
      "template": "lazy_session",
-     "title": "Check-In at the Hotel Abyss",
+     "title": "Hotel Abyss · Part 1: Check-In",
      "adventureId": "pa_ha2m",
      "createdAt": 1796065200000,
      "sections": [
@@ -1781,7 +1781,7 @@
         "minutes": 25,
         "goal": "Get past the staff door to the luggage hall: talk, bluff or fight.",
         "readAloud": "The staff corridor is behind a velvet rope. The rope is alive. It coils, it rises, it sizes you up. Behind it stands three metres of muscle in a very small suit, holding a clipboard. \"Name?\"",
-        "notes": "Two ways through without a fight: bluff (Deception) or impress (Performance / Good First Impression). Both fail, or anyone attacks = fight (encounter). Getting through without a fight = achievement.",
+        "notes": "Two ways through without a fight: bluff (Deception) or impress (Performance / Good First Impression). Both fail, or anyone attacks = fight (encounter). Getting through without a fight = achievement. A crawler who helps the talker (Help action) gives them Advantage: pick it when you send the check.",
         "checks": [
          {
           "id": "ha_c_bluff",
@@ -1810,7 +1810,10 @@
         ],
         "encounterId": "c_ha2i",
         "mapId": null,
-        "npcs": [],
+        "npcs": [
+         "ha_doorman",
+         "ha_velvet_rope"
+        ],
         "items": [],
         "secrets": [],
         "locationId": "grand_lobby",
@@ -1827,6 +1830,16 @@
           "goal": "Get through the staff door.",
           "gm": "Each crawler may try one check; one success opens the way. Two fails or any attack = fight.",
           "do": [
+           {
+            "kind": "npc",
+            "ref": "ha_doorman",
+            "label": "Doorman Brute on the TV"
+           },
+           {
+            "kind": "npc",
+            "ref": "ha_velvet_rope",
+            "label": "The Velvet Rope on the TV"
+           },
            {
             "kind": "check",
             "ref": "ha_c_bluff",
@@ -1969,8 +1982,8 @@
           ],
           "next": [
            {
-            "label": "Down the drain",
-            "to": "h8"
+            "label": "To be continued…",
+            "to": "h_end1"
            }
           ]
          },
@@ -1982,7 +1995,7 @@
            "Pick up the keycard (someone has to)"
           ],
           "goal": "Go down to Drain Nine.",
-          "gm": "They are late: in scene 5 the Gnashrats get one free round. Good moment for the break.",
+          "gm": "They are late: in part 2 (scene 5) the Gnashrats get one free round. Write it down.",
           "do": [
            {
             "kind": "give",
@@ -1992,343 +2005,31 @@
           ],
           "next": [
            {
-            "label": "Down the drain",
-            "to": "h8"
-           }
-          ]
-         }
-        ],
-        "played": false
-       },
-       {
-        "id": "ha_drain",
-        "title": "5 · Drain Nine",
-        "type": "fight",
-        "minutes": 25,
-        "goal": "Cross the cistern alive.",
-        "readAloud": "The tunnel opens into a domed cistern. The water glows a faint toxic green. On the walkway, two dog-sized rats grin at you with full sets of human dentures. Under the water, something golden bubbles.",
-        "notes": "Grease Trap Ooze is hidden: reveal it in round 2 from the water. Fire on the ooze = it flares (everyone adjacent takes 1d4). Loot: bronze box.",
-        "checks": [],
-        "encounterId": "c_ha2j",
-        "mapId": null,
-        "npcs": [],
-        "items": [],
-        "secrets": [],
-        "locationId": "drain_nine_cistern",
-        "steps": [
-         {
-          "id": "h8",
-          "title": "Say cheese",
-          "say": "[disgusted] Say cheese to the Gnashrats! Dog-sized, deeply unwashed, and wearing full sets of human dentures. [whispers] Nobody knows whose. … Nobody wants to know whose.",
-          "tasks": [
-           "Fight on the walkway",
-           "Watch the water"
-          ],
-          "goal": "Cross the cistern.",
-          "gm": "Round 2: reveal the Grease Trap Ooze (hidden mob). If they were late (scene 4), the rats act first for one free round.",
-          "do": [
-           {
-            "kind": "fight",
-            "label": "Start the fight"
-           },
-           {
-            "kind": "loot",
-            "label": "Bronze box after the fight",
-            "tier": "bronze"
-           }
-          ],
-          "next": [
-           {
-            "label": "The throne room"
-           }
-          ]
-         }
-        ],
-        "played": false
-       },
-       {
-        "id": "ha_regent",
-        "title": "6 · His Damp Majesty",
-        "type": "boss",
-        "minutes": 30,
-        "goal": "Get the Penthouse Key from Regent Burbleton the Ninth.",
-        "readAloud": "At the centre of the cistern, on a throne of pipes and a toilet that has seen things, sits an enormous frog in an ermine cape. On his crown, between nine bottle caps, hangs a gold key.",
-        "notes": "Bowing before he speaks = he skips his first attack (and the achievement). He fights to the end; the crown drops with the key. Loot: silver box. 5 crawlers: +2 HP slots.",
-        "checks": [
-         {
-          "id": "ha_c_bow",
-          "label": "Bow properly (etiquette)",
-          "statId": "cha",
-          "skillId": "charm",
-          "dcType": "fixed",
-          "dc": 10,
-          "mod": 0,
-          "near": "You bow. You slip. He is amused.",
-          "fail": "\"You call that a bow?\" He attacks you first.",
-          "success": "He is charmed. He skips his first attack."
-         }
-        ],
-        "encounterId": "c_ha2k",
-        "mapId": null,
-        "npcs": [],
-        "items": [
-         "ha_penthouse_key",
-         "ha_bottlecap_crown"
-        ],
-        "secrets": [],
-        "locationId": "drain_nine_cistern",
-        "steps": [
-         {
-          "id": "h9",
-          "title": "All rise",
-          "say": "[grandly] All rise for His Damp Majesty, Regent Burbleton the Ninth! The first eight were flushed. He took that personally. [whispers] Please address him as Your Moistness. And keep your hands where his tongue can see them.",
-          "tasks": [
-           "Bow (check)",
-           "Fight",
-           "Grab the key from his crown"
-          ],
-          "goal": "Take the Penthouse Key.",
-          "gm": "Bow first: success = he skips his first attack. Then the boss fight (intro plays on the TV).",
-          "do": [
-           {
-            "kind": "check",
-            "ref": "ha_c_bow",
-            "label": "Check: Bow (Good First Impression, DC 10)"
-           },
-           {
-            "kind": "ach",
-            "ref": "ha_your_moistness",
-            "label": "Achievement: Your Moistness (whoever bowed)"
-           },
-           {
-            "kind": "fight",
-            "label": "Boss: Regent Burbleton (intro + fight)"
-           }
-          ],
-          "next": [
-           {
-            "label": "The Regent is down"
+            "label": "To be continued…",
+            "to": "h_end1"
            }
           ]
          },
          {
-          "id": "h10",
-          "title": "Long live the Regent",
-          "say": "[mock sadness] The Regent has fallen. Viewers, a moment of silence. … That was long enough. [cheerful] His crown rolls across the floor. Nine bottle caps. One gold key. Ten very interested crawlers. Or however many of you are left.",
+          "id": "h_end1",
+          "title": "End of part 1",
+          "say": "[announcer voice] And that, dear viewers, is where we cut to commercial. Our crawlers hold the Master Keycard. Below them, behind a grate that smells like regret, something wears a crown. [whispers] And it is wet. [cheerful] Part two: Drain Nine, His Damp Majesty, and the question nobody at the front desk will answer: does anybody ever check out? Stay tuned, crawlers.",
           "tasks": [
-           "Take the Penthouse Key",
-           "Someone takes the crown"
+           "Rate part 1 together (20 seconds)",
+           "Hand out the loot from tonight"
           ],
-          "goal": "Up to the service floor.",
-          "gm": "End the fight on the desk first.",
+          "goal": "Part 1 done.",
+          "gm": "This is the end of the demo part (about 1 h 15 min). Rating it opens part 2 in Prep → New evening → From the book. Part 2 starts in Drain Nine with the same crawlers.",
           "do": [
            {
-            "kind": "give",
-            "ref": "ha_penthouse_key",
-            "label": "Give the Penthouse Key"
-           },
-           {
-            "kind": "give",
-            "ref": "ha_bottlecap_crown",
-            "label": "Give the Bottle-Cap Crown"
-           },
-           {
             "kind": "loot",
-            "label": "Silver box",
+            "label": "Silver box for everyone",
             "tier": "silver"
-           }
-          ],
-          "next": [
-           {
-            "label": "Up the service stairs"
-           }
-          ]
-         }
-        ],
-        "played": false
-       },
-       {
-        "id": "ha_bones",
-        "title": "7 · Bones the Bellhop",
-        "type": "talk",
-        "minutes": 15,
-        "goal": "Rest, and learn how to beat Porter Grim.",
-        "readAloud": "The service corridor is quiet. A skeleton in a red bellhop jacket leans on an empty luggage cart. His name tag says BONES. \"Room service, sir? No. Of course not. Nobody ever wants room service.\"",
-        "notes": "Safe spot: offer a short rest. Tip Bones anything (a coin, a mint, a compliment counts if they mean it) = achievement + whistle + the trolley secret: the left wheels squeak; jam them and Grim cannot charge.",
-        "checks": [],
-        "encounterId": null,
-        "mapId": null,
-        "npcs": [
-         "ha_bones"
-        ],
-        "items": [
-         "ha_bellhop_whistle"
-        ],
-        "secrets": [
-         {
-          "id": "ha_s_trolley",
-          "text": "Porter Grim's left trolley wheels are loose: jam them (Forced Entry or Jury-Rigging, DC 13) and he cannot charge.",
-          "revealed": false
-         }
-        ],
-        "locationId": "grand_lobby",
-        "steps": [
-         {
-          "id": "h11",
-          "title": "Room service",
-          "say": "[tired] Two hundred years on shift. Eleven thousand bags carried. [teeth clacking] Not. One. Tip. … Sir.",
-          "tasks": [
-           "Rest (short rest)",
-           "Talk to Bones",
-           "Tip him (anything counts)"
-          ],
-          "goal": "Get ready for the penthouse.",
-          "gm": "Bones speaks slowly and calls everyone \"sir\". He hates Porter Grim: Grim took every tip for two centuries. A tip of any kind unlocks the whistle and the trolley secret.",
-          "do": [
-           {
-            "kind": "npc",
-            "ref": "ha_bones",
-            "label": "Bones on the TV"
            },
            {
-            "kind": "rest",
-            "label": "Offer a short rest",
-            "rest": "short"
-           },
-           {
-            "kind": "ach",
-            "ref": "ha_big_tipper",
-            "label": "Achievement: Big Tipper"
-           },
-           {
-            "kind": "give",
-            "ref": "ha_bellhop_whistle",
-            "label": "Give Bellhop's Brass Whistle"
-           },
-           {
-            "kind": "secret",
-            "ref": "ha_s_trolley",
-            "label": "Secret: jam the trolley wheels"
-           }
-          ],
-          "next": [
-           {
-            "label": "To the penthouse"
-           }
-          ]
-         }
-        ],
-        "played": false
-       },
-       {
-        "id": "ha_porter",
-        "title": "8 · Late Checkout",
-        "type": "boss",
-        "minutes": 35,
-        "goal": "Defeat Porter Grim and reach the service elevator.",
-        "readAloud": "The penthouse is gold, velvet and dust. Between you and the service elevator stands a three-metre bellhop fused to his own luggage trolley. Every suitcase on it has teeth. By the elevator, a glowing loot box whispers your name.",
-        "notes": "Porter Grim phases: Check-In → Overbooked (2 Luggage Snappers) → Final Checkout (service bell). Jammed wheels (DC 13) = no Trolley Charge. The loot box by the elevator is a Loot Box Mimic (hidden): whoever opens it starts that fight.",
-        "checks": [
-         {
-          "id": "ha_c_jam",
-          "label": "Jam the trolley wheels",
-          "statId": "dex",
-          "skillId": "jury_rigging",
-          "dcType": "fixed",
-          "dc": 13,
-          "mod": 0,
-          "near": "It squeaks louder. It is angry now.",
-          "fail": "The wheel spits your crowbar back at you.",
-          "success": "Clunk. The trolley cannot charge any more."
-         }
-        ],
-        "encounterId": "c_ha2l",
-        "mapId": null,
-        "npcs": [],
-        "items": [],
-        "secrets": [],
-        "locationId": "grand_lobby",
-        "steps": [
-         {
-          "id": "h12",
-          "title": "Employee of the Month",
-          "say": "[grandly] Crawlers, please welcome the only member of staff who never clocked out. Porter Grim has carried eleven thousand bags and has dropped exactly zero of them gently. [devilishly] He would like to see your reservation. … You do not have one.",
-          "tasks": [
-           "Fight",
-           "Jam the trolley (check, action)",
-           "Do NOT open the loot box",
-           "Open the loot box"
-          ],
-          "goal": "Late checkout.",
-          "gm": "Boss intro on the TV, then the fight. Whoever opens the loot box: reveal the Loot Box Mimic. Whistle = move one snapper away for a round.",
-          "do": [
-           {
-            "kind": "fight",
-            "label": "Boss: Porter Grim (intro + fight)"
-           },
-           {
-            "kind": "check",
-            "ref": "ha_c_jam",
-            "label": "Check: Jam the wheels (Jury-Rigging, DC 13)"
-           },
-           {
-            "kind": "ach",
-            "ref": "ha_jammed",
-            "label": "Achievement: Wheel Clamp"
-           }
-          ],
-          "next": [
-           {
-            "label": "Porter Grim is down"
-           }
-          ]
-         }
-        ],
-        "played": false
-       },
-       {
-        "id": "ha_checkout",
-        "title": "9 · Checkout",
-        "type": "talk",
-        "minutes": 10,
-        "goal": "Collect the rewards and take the elevator down.",
-        "readAloud": "The trolley rolls slowly into a wall and stops. The suitcases close their mouths, one by one. The service elevator dings. Somewhere, a minibar bill prints itself.",
-        "notes": "Gold box for the party, achievement for everyone who was in the final fight. End on the elevator doors closing: \"Floor Two is waiting.\"",
-        "checks": [],
-        "encounterId": null,
-        "mapId": null,
-        "npcs": [
-         "fennimore_quill"
-        ],
-        "items": [],
-        "secrets": [],
-        "locationId": "grand_lobby",
-        "steps": [
-         {
-          "id": "h13",
-          "title": "Late Checkout",
-          "say": "[applause] Porter Grim has checked out! Ladies, gentlemen and things that were once ladies and gentlemen: your survivors! … [whispers] The minibar charges have been forwarded to your next of kin. [cheerful] The elevator is waiting. Floor Two is waiting. And the viewers… [laughs] the viewers are already waiting for you to die. Thank you for staying at the Hotel Abyss.",
-          "tasks": [
-           "Open the boxes",
-           "Take the elevator"
-          ],
-          "goal": "The end. For now.",
-          "gm": "End the fight, hand out the gold box and the achievement, then let them describe how they step into the elevator.",
-          "do": [
-           {
-            "kind": "ach",
-            "ref": "ha_checked_out",
-            "label": "Achievement: Late Checkout (everyone)"
-           },
-           {
-            "kind": "loot",
-            "label": "Gold box",
-            "tier": "gold"
-           },
-           {
-            "kind": "npc",
-            "ref": "fennimore_quill",
-            "label": "Fennimore waves goodbye"
+            "kind": "feedback",
+            "ref": "hotel_abyss_2",
+            "label": "Rate part 1 and unlock part 2"
            }
           ],
           "next": []

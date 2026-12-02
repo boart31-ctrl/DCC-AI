@@ -111,7 +111,10 @@ export const CHASE_GM = {
     const d = chaseScene(st);
     if (d.done) throw bad('this contest is over');
     const leg = d.legs[d.leg];
-    const entered = new Map((Array.isArray(a.entries) ? a.entries : []).map((e) => [e?.playerId, e?.entered]));
+    // dice the phones sent for this leg (chase.ask → chase.enter), then the GM's own entries on top
+    const asked = d.ask?.leg === d.leg ? Object.entries(d.ask.dice ?? {}) : [];
+    const entered = new Map([...asked, ...(Array.isArray(a.entries) ? a.entries : []).map((e) => [e?.playerId, e?.entered])]);
+    delete d.ask;
     const results = [];
     for (const r of d.runners) {
       if (r.out || (d.mode === 'chase' && r.caught)) continue;
@@ -175,9 +178,31 @@ export const CHASE_GM = {
     if (r.ground <= -CATCH) r.out = true;
   },
 
+  /** Ask the phones to roll this leg (David 2 Dec: "the players never saw they had to roll"). Roll leg uses what came in. */
+  'chase.ask'(st, a, ctx, out) {
+    const d = chaseScene(st);
+    if (d.done) throw bad('this contest is over');
+    d.ask = { leg: d.leg, dice: {} };
+    out.emit({ kind: 'chase.ask', leg: d.leg }, 'all');
+  },
+
   /** Ends the contest now (the GM calls it): same result rules as after the last leg. */
   'chase.finish'(st) {
     const d = chaseScene(st);
     if (!d.done) finish(d);
+  },
+};
+
+export const CHASE_PLAYER = {
+  /** `{ die }` (the real d20) or `{ digital: true }`: my roll for the leg the GM asked for. Changeable until Roll leg. */
+  'chase.enter'(st, a, ctx, out) {
+    const d = chaseScene(st);
+    if (!d.ask || d.ask.leg !== d.leg || d.done) throw bad('the GM has not asked for this leg yet');
+    const r = d.runners.find((x) => x.playerId === ctx.actor.playerId);
+    if (!r || r.out || (d.mode === 'chase' && r.caught)) throw bad('you are not running this leg');
+    const die = a.digital === true ? (ctx.dieInt ?? ctx.rollInt ?? ctx.randInt)(20) + 1 : a.die;
+    if (!Number.isInteger(die) || die < 1 || die > 20) throw bad('die must be 1..20');
+    d.ask.dice[r.playerId] = die;
+    out.result = { die };
   },
 };

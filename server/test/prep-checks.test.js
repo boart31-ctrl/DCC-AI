@@ -99,4 +99,14 @@ test('private scene checks reach only selected phones and persist until exactly 
   assert.equal(sheetRoll.roll.vs.deg7, statResult.degree);
   const trained = gm({ t: 'roll', playerId: first, what: { kind: 'skill', uid: state.players[0].sheet.skills[0].uid }, entered: 12 }).result;
   assert.equal(trained.total, 15, 'trained checks still count the broad modifier once');
+
+  // David 2 Dec: the GM gives Advantage (a friend helped); against an untrained Disadvantage they cancel
+  const helped = gm({ ...send, playerIds: [first, second], requestId: 'helped', advantage: { [first]: 'adv', [second]: 'adv' } }).result.id;
+  const q = view('gm').gm.prepChecks.find((x) => x.id === helped);
+  assert.deepEqual(q.recipients.map((r) => r.advantage ?? null), ['adv', null]);
+  assert.deepEqual(view('player', first).checkPrompts.find((x) => x.id === helped).advantage, 'adv');
+  const both = [3, 16];
+  const r = reply(first, { t: 'prep.check.reply', id: helped }, { rollInt: () => both.shift() });
+  assert.deepEqual([r.result.die, r.result.dice], [17, [4, 17]], 'both dice are on the record');
+  assert.throws(() => gm({ ...send, playerIds: [first], requestId: 'bad', advantage: { [first]: 'super' } }), /advantage/);
 });

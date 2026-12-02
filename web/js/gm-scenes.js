@@ -9,7 +9,7 @@
 // Also makes this page the audio device (System voice + stingers).
 //
 // Mounted from gm.js: createScenes({ client, act, getView }) → { update, mountInto(section, parts) }.
-import { h, toast, itemArt, onPortraits, portraitSrc } from './client.js';
+import { h, toast, itemArt, onPortraits, portraitSrc, ask as ask_ } from './client.js';
 import { icon, field, select, labeled } from './ui.js';
 import { checkDC } from './check-dc.js';
 import { createGmAudio } from './gm-audio.js';
@@ -999,13 +999,19 @@ export function createScenes({ client, act, getView, getCues = () => null, onPic
         h('b', r.name), r.npc ? h('span.dim', ` NPC ${r.value}`) : r.mod ? h('span.dim', ` Move +${r.mod}`) : null,
         h('span.sc-chase-g', d.mode === 'race' ? `Places ${r.places.join('·') || '—'}` : r.out ? 'Out' : r.caught ? 'Caught' : `Ground ${r.ground > 0 ? '+' : ''}${r.ground}`),
         res ? h('span.dim', ` last: ${res.total}${res.degree ? ` ${CHASE_DEG[res.degree]}` : ''}${res.place ? ` #${res.place}` : ''}`) : null,
+        ask && !r.npc && rollers.includes(r) ? h('span.sc-chase-phone', { class: ask.dice?.[r.playerId] != null ? 'sc-chase-phone in' : 'sc-chase-phone' },
+          ask.dice?.[r.playerId] != null ? `phone: d20 ${ask.dice[r.playerId]}` : 'waiting for the phone…') : null,
         d.mode === 'chase' && !d.done ? h('span.sc-chase-adj',
           h('button.btn.btn-sm', { type: 'button', title: 'Ground −1', onclick: () => act({ t: 'chase.adjust', runnerId: r.id, ground: -1 }) }, '−'),
           h('button.btn.btn-sm', { type: 'button', title: 'Ground +1 (clever idea)', onclick: () => act({ t: 'chase.adjust', runnerId: r.id, ground: 1 }) }, '+')) : null,
         physical && !d.done && rollers.includes(r) ? h('input.inp.sc-chase-die', { type: 'number', min: 1, max: 20, inputmode: 'numeric', 'aria-label': `${r.name} d20`, value: entered[r.playerId] ?? '',
           oninput: (e) => { entered[r.playerId] = e.target.value; } }) : null);
     });
+    const ask = d.ask?.leg === d.leg ? d.ask : null;
+    const phoneIn = ask ? rollers.filter((r) => !r.npc && ask.dice?.[r.playerId] != null).length : 0;
+    const humans = rollers.filter((r) => !r.npc).length;
     const go = async () => {
+      if (ask && phoneIn < humans && !physical && !(await ask_(`${humans - phoneIn} phone${humans - phoneIn === 1 ? ' has' : 's have'} not sent a die. Roll for them digitally?`, { ok: 'Roll the leg' }))) return;
       const entries = physical ? rollers.map((r) => ({ playerId: r.playerId, entered: Number(entered[r.playerId]) })).filter((e) => e.entered >= 1 && e.entered <= 20) : [];
       if (physical && entries.length !== rollers.length) { toast('Enter every d20 first.'); return; }
       if (await act({ t: 'chase.leg', ...(entries.length ? { entries } : {}) }, null)) D('chase').entered = {};
@@ -1015,7 +1021,9 @@ export function createScenes({ client, act, getView, getCues = () => null, onPic
       h('ul.sc-chase-runners', rows),
       d.done ? null : h('div.sc-chase-go',
         h('label.chk', h('input', { type: 'checkbox', checked: physical, onchange: (e) => { D('chase').dice = e.target.checked ? 'physical' : 'digital'; saveDraft(); drawBody(); } }), h('span', 'Physical d20s')),
-        h('button.btn.btn-primary.sc-big', { type: 'button', onclick: go }, `Roll leg ${d.leg + 1}`),
+        // Players roll on their phones (David 2 Dec): ask first, then roll the leg with what came in.
+        !ask ? h('button.btn.btn-primary.sc-big', { type: 'button', onclick: () => act({ t: 'chase.ask' }, 'The phones show the leg. Wait for the dice.') }, `Ask the phones: leg ${d.leg + 1}`) : null,
+        h('button.btn.sc-big', { class: ask ? 'btn btn-primary sc-big' : 'btn sc-big', type: 'button', onclick: go }, ask ? `Roll leg ${d.leg + 1} (${phoneIn}/${humans} dice in)` : `Roll leg ${d.leg + 1} now`),
         h('button.btn.btn-sm.btn-quiet', { type: 'button', onclick: () => act({ t: 'chase.finish' }, 'Called it.') }, 'End now')));
   }
 

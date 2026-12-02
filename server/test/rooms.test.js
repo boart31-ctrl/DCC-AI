@@ -45,6 +45,8 @@ test('lobby: rooms per IP per day, TV codes live 15 min, lookups are rate limite
   let now = Date.UTC(2026, 10, 30, 10);
   for (let i = 0; i < LIMITS.roomsPerDay; i++) assert.equal(lobby(kv, now).allowRoom('1.1.1.1'), true);
   assert.equal(lobby(kv, now).allowRoom('1.1.1.1'), false, 'sixth room the same day refused');
+  for (let i = 0; i < LIMITS.feedbackPerDay; i++) assert.equal(lobby(kv, now).allowFeedback('1.1.1.1'), true);
+  assert.equal(lobby(kv, now).allowFeedback('1.1.1.1'), false, 'ratings are rate limited too');
   assert.equal(lobby(kv, now).allowRoom('2.2.2.2'), true, 'other IP unaffected');
   assert.equal(lobby(kv, now + 86_400_000).allowRoom('1.1.1.1'), true, 'next day again');
 

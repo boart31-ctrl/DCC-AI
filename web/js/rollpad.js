@@ -385,6 +385,8 @@ export function createRollPad({ send, getView, getMe }) {
         label ? h('span.rp-verdict', label) : h('span.rp-verdict.dim', 'Tell the GM')),
       typedNote ? h('p.rp-note', typedNote) : null,
       whyNone ? h('p.rp-note', whyNone) : null,
+      // how the rolled damage became health slots (David 2 Dec: "a crit for 9 and I could not see how much")
+      isDamage() && !whyNone && roll.vs?.slotValue > 1 && Number.isFinite(roll.vs.rolled) ? h('p.rp-note', `${roll.vs.rolled} damage = ${roll.vs.damage} slot${roll.vs.damage === 1 ? '' : 's'} (${roll.vs.slotValue} damage per slot).`) : null,
       r.receipt?.spent ? h('p.rp-note', `1 action spent · ${actions} action${actions === 1 ? '' : 's'} left after this roll`) : null,
       r.deg7 === 'near' ? h('p.rp-note', 'So close. A friend can Intervene: their phone offers +1d6 now.') : null,
       r.deg7 === 'amazing' ? h('p.rp-note', 'Amazing: the floor number is added to your damage.') : null,

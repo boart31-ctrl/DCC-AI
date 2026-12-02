@@ -368,6 +368,10 @@ test('a physical Taunt result can redirect a declared attack and clears its prio
   assert.equal(taunt.state.combat.rx.decls[0].evade, null);
   assert.equal(viewFor(taunt.state, pack, 'player', { playerId: pid }).combat.rx.decls[0].freeEvade, false);
   assert.equal(taunt.state.rolls.at(-1).total, 11, 'includes the stored skill modifier and honors Int +0');
+  // the phone can roll the Taunt (David 2 Dec): a d20 from the dice source
+  const phone = reducePlayerAction(s, { ...action, digital: true }, { ...ctx({ dieInt: () => 19 }), playerId: pid });
+  assert.equal(phone.state.rolls.at(-1).natural ?? phone.state.rolls.at(-1).die ?? 20, 20);
+  assert.equal(phone.result.ok, true);
 });
 
 test('Rank 5 Taunt grants a free Evade against the redirected attack', () => {

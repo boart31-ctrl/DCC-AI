@@ -484,3 +484,32 @@ test('official map upgrades refit untouched geometry and restore twice without l
   assert.deepEqual([fresh.tokens[0].x, fresh.tokens[0].y], upgradedArt.mobStarts[0]);
   assert.equal(fresh.fallbackImage, oldImage);
 });
+
+test('David 2 Dec: a later part (unlock: feedback) stays locked until prep.unlock; feedback rows are normalized', async () => {
+  const p = deserializePack(serializePack(loadPack(writePack(tmpDir(), {
+    'adventures.json': [{ id: 'hotel', title: 'Hotel', sections: [{ key: 'run', label: 'Run', kind: 'text', text: 'Story.' }], evenings: [
+      { key: 'part1', title: 'Part 1', floor: 1, scenes: [{ id: 'a', type: 'talk', title: 'A' }] },
+      { key: 'part2', title: 'Part 2', floor: 1, unlock: 'feedback', blurb: 'What lies below.', scenes: [{ id: 'b', type: 'talk', title: 'B' }] },
+    ] }],
+  })).pack));
+  let state = createState(p, 0);
+  const act = (action) => { const r = reduce(state, { role: 'gm', ...action }, { ...ctx(), pack: p }); state = r.state; return r.result; };
+  const evenings = () => viewFor(state, p, 'gm').gm.prep.evenings;
+  assert.deepEqual(evenings().map((e) => [e.key, !!e.locked]), [['part1', false], ['part2', true]]);
+  assert.equal(evenings()[1].blurb, 'What lies below.');
+  act({ t: 'prep.evening.plan', adventureId: 'hotel', key: 'part1', title: 'P1' });
+  assert.throws(() => act({ t: 'prep.evening.plan', adventureId: 'hotel', key: 'part2', title: 'P2' }), /rate the first part/);
+  assert.throws(() => act({ t: 'prep.unlock', adventureId: 'hotel', key: 'part1' }), /not locked/);
+  assert.equal(act({ t: 'prep.unlock', adventureId: 'hotel', key: 'part2' }).unlocked, 'hotel:part2');
+  assert.equal(evenings()[1].locked, false);
+  assert.equal(normalizePrep(JSON.parse(JSON.stringify(state.prep))).unlocked[0], 'hotel:part2', 'survives a save');
+  act({ t: 'prep.evening.plan', adventureId: 'hotel', key: 'part2', title: 'P2' });
+  assert.throws(() => reduce(state, { role: 'play', t: 'prep.unlock', adventureId: 'hotel', key: 'part2' }, { ...ctx(), pack: p }));
+
+  const { normalizeFeedback } = await import('../feedback.js');
+  const ok = normalizeFeedback({ adventureId: 'hotel', part: 'Part 1', scores: { fun: 5, story: 4, ease: 3 }, message: ' great ', players: 4, lang: 'cs' }, 7);
+  assert.deepEqual(ok, { at: 7, adventureId: 'hotel', part: 'Part 1', scores: { fun: 5, story: 4, ease: 3 }, message: 'great', players: 4, lang: 'cs' });
+  assert.equal(normalizeFeedback({ adventureId: 'hotel', scores: { fun: 6, story: 4, ease: 3 } }), null);
+  assert.equal(normalizeFeedback({ adventureId: '../x', scores: { fun: 5, story: 4, ease: 3 } }), null);
+  assert.equal(normalizeFeedback('nope'), null);
+});

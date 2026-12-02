@@ -102,3 +102,16 @@ test('the boss combatant icon follows phase, scene changes and defeat', () => {
   s = gm(s, { t: 'boss.defeat' });
   assert.equal(icon('stage'), '/pack/images/chief_ko.webp');
 });
+
+test('David 2 Dec: the boss picture follows its health (next phase picture once half is gone)', () => {
+  let s = gm(createState(pack, 0), { t: 'combat.addMob', kind: 'boss', sourceId: 'chief', hidden: false });
+  s = gm(s, { t: 'combat.start' });
+  const uid = s.combat.combatants[0].uid;
+  const icon = () => viewFor(s, pack, 'stage').combat.combatants[0].image;
+  assert.equal(icon(), '/pack/images/chief_p1.webp');
+  const max = s.combat.combatants[0].hpMax;
+  s = gm(s, { t: 'combat.damage', uid, amount: Math.ceil(max / 2) });
+  assert.equal(icon(), '/pack/images/chief_p2.webp', 'two phase pictures: the second from half health');
+  s = gm(s, { t: 'combat.heal', uid, amount: max });
+  assert.equal(icon(), '/pack/images/chief_p1.webp', 'health back → the stage follows the health again (no phase was set)');
+});

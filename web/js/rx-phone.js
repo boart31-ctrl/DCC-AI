@@ -91,14 +91,14 @@ export function createRxPhone({ send, toast, onReceipt }) {
     const untrained = kind === 'taunt' && view.pack?.ruleset?.skills?.untrained?.adv === 'dis'
       && (view.library?.skill ?? []).some((s) => s.id === 'taunt')
       && !(me.sheet?.skills ?? []).some((s) => s.skillId === 'taunt');
-    const digital = kind !== 'taunt' && me.diceMode !== 'off';
+    const digital = me.diceMode !== 'off';
     async function submit(die) {
       if (pending || pad?.id !== id || pad.kind !== kind) return;
       pending = true;
       pad = null;
       update(latest.view, latest.me);
       const roll = die == null ? { digital: true } : kind === 'intervene' ? { d6: die } : { die };
-      const action = kind === 'taunt' ? { t: 'rx.interrupt', kind, declId: id, die }
+      const action = kind === 'taunt' ? { t: 'rx.interrupt', kind, declId: id, ...(die == null ? { digital: true } : { die }) }
         : { t: kind === 'evade' ? 'rx.evade' : 'rx.intervene', declId: id, ...roll };
       const r = await call(action);
       pending = false;
@@ -123,7 +123,7 @@ export function createRxPhone({ send, toast, onReceipt }) {
       askTick++;
       update(latest.view, latest.me);
     };
-    if (!asked && kind !== 'taunt') {
+    if (!asked) {
       return h('div.rxp-pad', { 'aria-label': 'How do you roll?' },
         h('strong', 'How do you roll your dice?'),
         h('p', 'Pick once; change it any time in More → Dice on this phone.'),

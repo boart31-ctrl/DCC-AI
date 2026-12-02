@@ -300,6 +300,46 @@
   "art": "a stout jolly mushroom-man chef with a tall white spotted mushroom cap shaped like a chef's hat, rosy round cheeks, a magnificent moustache, apron stained with colourful sauces, holding a ladle and a spatula"
  },
  {
+  "id": "ha_doorman",
+  "name": "Doorman Brute",
+  "role": "Staff door bouncer, three metres of muscle in a very small suit",
+  "floor": 1,
+  "image": "doorman_brute.webp",
+  "tags": [
+   "npc",
+   "homebrew",
+   "hotel_abyss"
+  ],
+  "source": "pack",
+  "personality": "Proud of his list, prouder of his suit. Not cruel, just extremely literal: if your name is on the list, you go in.",
+  "intro": "Please welcome the Doorman Brute! Three metres of muscle, one clipboard, zero sense of humour. He has checked the list twice. You are not on it.",
+  "voice": "Slow, deep, reads every name letter by letter. Ends with \"Next.\"",
+  "hooks": [
+   "Anyone who acts like staff gets waved through.",
+   "Insult the suit and the talking is over."
+  ]
+ },
+ {
+  "id": "ha_velvet_rope",
+  "name": "The Velvet Rope",
+  "role": "A living queue barrier with opinions",
+  "floor": 1,
+  "image": "velvet_rope_serpent.webp",
+  "tags": [
+   "npc",
+   "homebrew",
+   "hotel_abyss"
+  ],
+  "source": "pack",
+  "personality": "A diva. Wants to be entertained, hates being ignored, swoons for a good show.",
+  "intro": "And on velvet: the Rope! It decides who waits, who enters, and who gets strangled with premium fabric. Impress it. Please.",
+  "voice": "Sighs, hisses, applauds by slapping itself against the posts.",
+  "hooks": [
+   "A good show and it opens by itself.",
+   "Bored, it coils around the nearest neck."
+  ]
+ },
+ {
   "id": "ha_bones",
   "name": "Bones the Bellhop",
   "role": "Skeleton bellhop, 200 years on shift, never tipped",

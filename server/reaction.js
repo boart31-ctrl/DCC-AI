@@ -878,6 +878,8 @@ export const REACTION_PLAYER = {
       const skill = p?.sheet?.skills?.find((s) => s.skillId === 'taunt');
       spendReactionAction(rx, me.uid);
       let ok;
+      // the phone may roll the Taunt too (David 2 Dec): { digital: true } instead of a die face
+      if (a.digital === true) a = { ...a, die: reactionDie({ digital: true }, 'die', 20, ctx), digital: undefined };
       if (a.die === undefined) {
         if (!Number.isInteger(a.total)) throw bad('enter the Taunt die or check total');
         ok = a.total >= dc;

@@ -15,6 +15,7 @@ import { createHost, LIMITS } from './host.js';
 import { createAI } from './ai.js';
 import { fileTtsStore } from './tts-node.js';
 import { pageFor, isSecretPath, securityHeaders } from './routes.js';
+import { normalizeFeedback } from './feedback.js';
 import { contentArtResponse, importContentResponse, importMapImageResponse } from './content-http.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -291,7 +292,7 @@ export async function startServer(opts = {}) {
   async function onRequest(req, res) {
     try {
       const url = new URL(req.url, 'http://x');
-      const isImport = req.method === 'POST' && ['/api/import', '/api/content/import', '/api/maps/image'].includes(url.pathname);
+      const isImport = req.method === 'POST' && ['/api/import', '/api/content/import', '/api/maps/image', '/api/feedback'].includes(url.pathname);
       if (req.method !== 'GET' && req.method !== 'HEAD' && !isImport) {
         res.writeHead(405, { allow: 'GET, HEAD' });
         return res.end();
@@ -316,6 +317,18 @@ export async function startServer(opts = {}) {
       if (p === '/healthz') {
         res.writeHead(200, { 'content-type': 'text/plain' });
         return res.end('ok');
+      }
+      if (p === '/api/feedback' && req.method === 'POST') {
+        // End-of-part ratings (feedback.js): one JSON line each in data/feedback.jsonl.
+        const chunks = [];
+        let size = 0;
+        for await (const c of req) { size += c.length; if (size > 4096) return sendJson(res, 413, { error: 'too_large' }); chunks.push(c); }
+        let body = null;
+        try { body = JSON.parse(Buffer.concat(chunks).toString('utf8')); } catch { /* bad json */ }
+        const row = normalizeFeedback(body);
+        if (!row) return sendJson(res, 400, { error: 'bad_feedback' });
+        fs.appendFileSync(path.join(dataDir, 'feedback.jsonl'), `${JSON.stringify(row)}\n`);
+        return sendJson(res, 200, { ok: true });
       }
       if (p === '/api/info') return sendJson(res, 200, { edition: 'node', legacy: true, keyLogin: !!env.GM_KEY?.trim(), campaign: host.joinCampaign() });
       const ttsPath = /^\/api\/tts\/([0-9a-f]{64})\.mp3$/.exec(p);

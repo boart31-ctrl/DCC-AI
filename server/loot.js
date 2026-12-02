@@ -45,7 +45,7 @@ export function normalizeDrops(raw) {
   }));
 }
 
-const pub = (x) => ({ key: x.key, name: x.name, rarity: x.rarity, image: x.image, qty: x.qty });
+const pub = (x) => ({ key: x.key, name: x.name, rarity: x.rarity, image: x.image, qty: x.qty, ...(x.box ? { box: x.box } : {}), ...(x.currency ? { currency: x.currency } : {}) });
 const playerOf = (st, id) => {
   const p = st.players.find((x) => x.id === id);
   if (!p) throw notFound(`no player ${id}`);

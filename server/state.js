@@ -32,7 +32,7 @@ import { SURVIVAL_GM } from './survival.js';
 import { POPULARITY_GM, popularityView } from './popularity.js';
 import { ACH_SUGGEST_GM, momentsOf, suggestAchievements } from './ach-triggers.js';
 import { TABLES_GM, tablesView } from './tables.js';
-import { CHASE_GM } from './chase.js';
+import { CHASE_GM, CHASE_PLAYER } from './chase.js';
 import { REST_GM, REST_PLAYER, normalizeRestOffer, restOfferView } from './rest-offer.js';
 import { originsFor } from './origins.js';
 import { BUILD_IDS, floorRarityFor, offersFor, giveWarnings, itemBuilds, crawlerBuild, crawlerRating, rewardMode, effectiveLootPolicy, normalizeLootPolicy, REWARD_MODES, SETTING_KEYS } from './loot-advisor.js';
@@ -1135,6 +1135,7 @@ Object.assign(PLAYER, INIT_PLAYER, MAPS_PLAYER, REACTION_PLAYER);
 Object.assign(PLAYER, PREP_CHECKS_PLAYER, SHOW_CHECK_PLAYER);
 Object.assign(PLAYER, ADVANCEMENT_PLAYER);
 Object.assign(PLAYER, REST_PLAYER);
+Object.assign(PLAYER, CHASE_PLAYER);
 
 function requireCombatHotlist(st, ctx, uid) {
   const p = st.players.find((x) => x.id === ctx.actor.playerId);

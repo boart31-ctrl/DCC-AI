@@ -59,7 +59,12 @@ export default function boss(root, sc, env) {
   // defeated pose (imageKo) once it is down, else the splash.
   // The frame is portrait-shaped: the square crop beats a centre-cropped 16:9 splash.
   const fit = (x) => ({ ...x, image: x.imageSquare || x.image });
-  const shown = () => ({ ...b, image: (d.defeated && b.imageKo) || b.phases?.[d.phase]?.image || b.imageSquare || b.image });
+  // ...and the health: losing it moves to the next phase picture before the GM switches the phase (David 2 Dec).
+  const stage = () => {
+    const n = b.phases?.length ?? 0;
+    return n > 1 && b.hpSlots > 0 ? Math.min(n - 1, Math.max(0, Math.floor((1 - Math.max(0, d.hp) / b.hpSlots) * n))) : 0;
+  };
+  const shown = () => ({ ...b, image: (d.defeated && b.imageKo) || b.phases?.[Math.max(d.phase ?? 0, stage())]?.image || b.phases?.[d.phase]?.image || b.imageSquare || b.image });
   let artKey = shown().image;
   let art = bossArt(shown(), { onUrl: (u) => { artUrl = u; } });
   const frame = h('div.bs-frame', art, flash, h('i.c1'), h('i.c2'), h('i.c3'), h('i.c4'), stamp);

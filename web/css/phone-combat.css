@@ -63,3 +63,12 @@
 
 .pl-fight-action small { display: block; font-size: .72rem; font-weight: normal; }
 .rxp-pad .rxp-swap { justify-self: start; margin-top: 2px; text-decoration: underline; }
+
+/* chase / race leg on the phone (chase-phone.js) */
+.chase-ph { position: fixed; left: 8px; right: 8px; bottom: calc(68px + env(safe-area-inset-bottom)); z-index: 60; display: grid; gap: 8px; padding: 12px; background: var(--c-panel); border: 2px solid var(--c-accent); border-radius: var(--r-2); box-shadow: var(--c-shadow); max-height: 70vh; overflow-y: auto; }
+.chase-ph[hidden] { display: none; }
+.chase-ph p { margin: 0; }
+.chase-ph-title { font-size: 17px; }
+.chase-ph-hazard { color: var(--c-warn, #f5a524); }
+.chase-ph-roll { min-height: 48px; }
+.chase-ph-swap { justify-self: start; text-decoration: underline; }

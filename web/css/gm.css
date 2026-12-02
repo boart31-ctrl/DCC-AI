@@ -652,3 +652,15 @@ dialog.dir::backdrop { background: rgba(5, 4, 10, .72); }
 .ev-story-btn { width: 100%; justify-content: center; margin: 0 0 10px; }
 .ev-story h3 { margin: 14px 0 6px; font-size: 15px; }
 .ev-story-text { margin: 0; white-space: pre-line; line-height: 1.55; }
+
+/* ---------- end-of-part rating (feedback.js) ---------- */
+.fb-row { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--c-line); }
+.fb-label { font-weight: 600; }
+.fb-stars { display: flex; gap: 2px; }
+.fb-star { width: 36px; height: 36px; border: 0; background: none; font-size: 26px; line-height: 1; color: var(--c-ink-3); cursor: pointer; border-radius: var(--r-1); }
+.fb-star.on { color: var(--c-accent); }
+.fb-star:focus-visible { outline: 2px solid var(--c-accent); }
+.fb-msg { display: grid; gap: 4px; margin-top: 12px; }
+.ev-locked { opacity: 0.85; display: inline-flex; gap: 6px; align-items: center; }
+.ev-locked small { color: var(--c-ink-3); font-weight: 400; }
+.prep-check-target { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 8px; padding: 4px 0; }

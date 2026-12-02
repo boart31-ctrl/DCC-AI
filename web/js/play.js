@@ -19,6 +19,7 @@ import { createMsgCenter, threadKey } from './msgcenter.js';
 import { createRollPad } from './rollpad.js';
 import { openLevelUp, pendingLevelActions } from './level-up.js';
 import { createPlayerTour } from './play-tour.js';
+import { createChasePhone } from './chase-phone.js';
 
 initI18n({ slots: ['.lang-slot'] });
 
@@ -340,6 +341,11 @@ client.on('event', (e) => {
     return;
   }
   if (e.playerId !== me.id) return;
+  // Loot the GM handed out from a pile (victory / corpse loot): same "You received" card as a gift (David 2 Dec).
+  if (e.kind === 'loot.take' && e.item && !e.item.box && !e.item.currency) {
+    receiveTakeover({ kind: 'gift', playerId: me.id, item: e.item, qty: e.item.qty ?? 1, id: `take:${e.dropId}:${e.item.key ?? e.item.name}` });
+    return;
+  }
   if (['achievement', 'loot', 'sponsor', 'item.broken', 'gift'].includes(e.kind)) {
     if (e.kind === 'gift' && e.playerId !== me?.id) return;
     if (e.id && seenLoad()?.has(e.id)) return; // the view got here first and already played it
@@ -536,6 +542,7 @@ const sheet = createSheet({
   ].filter(Boolean),
 });
 const playerTour = createPlayerTour({ setTab: (page) => sheet.setTab(page) });
+const chasePhone = createChasePhone({ send: (a) => client.send(a) });
 // The Combat page shares this panel across viewport sizes.
 const rxPhone = createRxPhone({ send: (a) => client.send(a), toast, onReceipt: showCombatReceipt });
 const combatBar = h('div.pl-combat-bar');
@@ -843,6 +850,7 @@ function render() {
   renderStart();
   renderLog();
   renderTicker();
+  chasePhone.update(view, me);
   // Phone tour once the crawler exists (built here, or ready-made by the GM).
   playerTour.maybe({ player: me, ready: !!me?.sheet && (!!me.sheet.created || !view?.pack?.ruleset?.creation) });
 }
@@ -852,7 +860,7 @@ const ROLL_DEGREES = { crit: 'CRITICAL HIT', amazing: 'AMAZING', success: 'SUCCE
 const ROLL_MEANING = { crit: 'Natural 20. The best possible result.', amazing: 'Beat it by 10 or more.', near: 'Missed by 1 or 2. A friend can Intervene with +1d6.',
   major: 'Missed by 10 or more. Expect consequences.', critfail: 'Natural 1. The System noticed.' };
 const ROLL_BUZZ = { crit: [40, 60, 40, 60, 120], amazing: [30, 50, 30], success: [20, 40, 20], near: [60, 40, 60], fail: 15, major: [80], critfail: [200] };
-function showLastRoll({ title, die, modifier, total, degree, verdict, note, adv }) {
+function showLastRoll({ title, die, modifier, total, degree, verdict, note, adv, dice }) {
   const el = $('#roll-card');
   if (!el) return;
   const mod = Number(modifier) || 0;
@@ -865,7 +873,9 @@ function showLastRoll({ title, die, modifier, total, degree, verdict, note, adv 
       h('span.roll-card-title', title || 'Your roll'),
       word ? h('b.roll-card-verdict', word) : null,
       math ? h('span.roll-card-math', math) : null,
-      adv ? h('span.roll-card-note', adv === 'adv' ? 'Advantage: higher of two d20' : 'Disadvantage: lower of two d20') : null,
+      adv ? h('span.roll-card-note', Array.isArray(dice) && dice.length === 2
+        ? `${adv === 'adv' ? 'Advantage' : 'Disadvantage'}: rolled ${dice[0]} and ${dice[1]}, kept ${die}`
+        : adv === 'adv' ? 'Advantage: higher of two d20' : 'Disadvantage: lower of two d20') : null,
       ROLL_MEANING[degree] ? h('span.roll-card-note', ROLL_MEANING[degree]) : null,
       note ? h('span.roll-card-note', note) : null),
     h('button.icon-btn.roll-card-x', { type: 'button', 'aria-label': 'Close', onclick: () => { el.hidden = true; } }, icon('x', { size: 18 })));
@@ -936,7 +946,7 @@ function openPrivateCheck(p) {
       const res = await client.send({ t: p.kind === 'show' ? 'scene.check.reply' : 'prep.check.reply', id: p.id, ...(entered === undefined ? {} : { entered }) });
       if (dialog.open) closeDrawer();
       const r = res?.result ?? {};
-      showLastRoll({ title: `${r.ability || p.ability} · ${r.label || p.label || 'Check'}`, die: r.die, modifier: r.modifier, total: r.total, degree: r.degree, adv: r.advantage,
+      showLastRoll({ title: `${r.ability || p.ability} · ${r.label || p.label || 'Check'}`, die: r.die, modifier: r.modifier, total: r.total, degree: r.degree, adv: r.advantage, dice: r.dice,
         note: p.kind === 'show' ? 'Sent. The GM reveals the result on the TV.' : 'The GM sees your result.' });
     } catch (error) {
       buttons.forEach((b) => { b.disabled = false; });

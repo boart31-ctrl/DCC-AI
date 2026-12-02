@@ -152,7 +152,9 @@ export function normalizePrepConfig(raw, warnings = []) {
     const evenings = uniqueRows(d.evenings, (e) => {
       if (!isObj(e) || !ID_RE.test(e.key ?? '') || !isStr(e.title)) return null;
       const scenes = uniqueRows(e.scenes, normalizeEveningScene, MAX_SCENES);
-      return scenes.length ? { key: e.key, title: cleanText(e.title, MAX_TITLE), floor: numeric(e.floor, 1, 999, 1), scenes } : null;
+      return scenes.length ? { key: e.key, title: cleanText(e.title, MAX_TITLE), floor: numeric(e.floor, 1, 999, 1), scenes,
+        // `unlock: "feedback"`: a later part that opens after the table rated the earlier one (prep.unlock)
+        ...(e.unlock === 'feedback' ? { unlock: 'feedback' } : {}), ...(isStr(e.blurb) ? { blurb: e.blurb.trim().slice(0, 400) } : {}) } : null;
     }, MAX_SCENES, 'key');
     if (!doc?.sections.length && !evenings.length) return null;
     const maps = (Array.isArray(d.maps) ? d.maps : []).filter((m) => isObj(m) && ID_RE.test(m.id ?? '')).slice(0, MAX_MAPS);
@@ -218,7 +220,7 @@ function normalizePrepChase(c) {
 // Director steps (27 Nov, "railroad"): a scene read like a gamebook page. The System reads `say` (Eleven v3
 // tags like [sighs] allowed), the table sees `tasks` and `goal`, only the GM sees `gm`; `do` are one-click
 // buttons, `next` the page turns (no `next` = the following step / scene).
-export const STEP_ACTIONS = ['tv', 'fight', 'npc', 'check', 'give', 'ach', 'loot', 'rest', 'secret', 'chase'];
+export const STEP_ACTIONS = ['tv', 'fight', 'npc', 'check', 'give', 'ach', 'loot', 'rest', 'secret', 'chase', 'feedback'];
 const MAX_STEPS = 30;
 function normalizeStep(st, i) {
   if (!isObj(st)) return null;
@@ -389,7 +391,8 @@ export function normalizePrep(raw) {
   const ids = new Set(docs.map((d) => d.id));
   for (const d of docs) if (d.adventureId && !ids.has(d.adventureId)) d.adventureId = null;
   const current = typeof raw.current === 'string' && docs.some((d) => d.id === raw.current && d.type === 'session') ? raw.current : null;
-  return { docs, current };
+  const unlocked = Array.isArray(raw.unlocked) ? [...new Set(raw.unlocked.filter((k) => typeof k === 'string' && /^[a-z0-9_-]{1,64}:[a-z0-9_-]{1,64}$/i.test(k)))].slice(0, 50) : [];
+  return { docs, current, ...(unlocked.length ? { unlocked } : {}) };
 }
 
 /** GM-only projection (prep holds secrets: never sent to players or the TV). */
@@ -400,7 +403,8 @@ export function prepView(state, pack) {
     docs: p.docs.map((d) => d.type === 'session' && !d.evening ? { ...d, evening: legacyEvening(d) } : d),
     current: p.current,
     adventures: adventures.map(({ id, title }) => ({ id, title })),
-    evenings: adventures.flatMap((a) => (a.evenings ?? []).map(({ key, title, floor }) => ({ adventureId: a.id, key, title, floor }))),
+    evenings: adventures.flatMap((a) => (a.evenings ?? []).map(({ key, title, floor, unlock, blurb }) => ({ adventureId: a.id, key, title, floor,
+      ...(blurb ? { blurb } : {}), ...(unlock ? { unlock, locked: !(p.unlocked ?? []).includes(`${a.id}:${key}`) } : {}) }))),
     reach: withinReach(p, 8, state.prepCards),
     templates: templatesFor(pack).map(({ id, label, scope, desc, sections }) => ({ id, label, scope, desc: desc ?? '', sections })),
     defaults: { adventure: defaultTemplate(pack, 'adventure'), session: defaultTemplate(pack, 'session') },
@@ -671,6 +675,7 @@ export function planEvening(st, a, ctx, out, GM) {
   if (!seed && a.key != null) throw bad('choose an adventure for that evening');
   const template = seed && (seed.evenings ?? []).find((e) => e.key === a.key);
   if (seed && !template) throw notFound(`no prepared evening ${a.key}`);
+  if (template?.unlock && !(prep.unlocked ?? []).includes(`${seed.id}:${template.key}`)) throw bad('rate the first part to unlock this evening');
   const adventure = seed && installedAdventure(st, seed, ctx, out, GM);
   const minutes = a.minutes === undefined ? 240 : eveningMinutes(a.minutes);
   const copy = !seed || (prev?.adventureId === adventure.id && prev.evening?.sourceKey === template.key);
@@ -902,6 +907,19 @@ export function addSceneNpc(st, a, ctx, out, GM) {
 // ---------- GM actions ----------
 
 export const PREP_GM = {
+  /** `{ adventureId, key }`: opens a later part of a ready adventure (`unlock: "feedback"`) after the table rated the earlier part. */
+  'prep.unlock'(st, a, ctx, out) {
+    const seed = compatibleAdventures(ctx.pack).find((d) => d.id === a.adventureId);
+    if (!seed) throw notFound(`no prepared adventure ${a.adventureId}`);
+    const ev = (seed.evenings ?? []).find((e) => e.key === a.key);
+    if (!ev) throw notFound(`no prepared evening ${a.key}`);
+    if (!ev.unlock) throw bad('that evening is not locked');
+    const prep = ensurePrep(st);
+    const k = `${seed.id}:${ev.key}`;
+    if ((prep.unlocked ??= []).includes(k)) { out.changed = false; out.result = { already: true }; return; }
+    prep.unlocked.push(k);
+    out.result = { unlocked: k, title: ev.title };
+  },
   'prep.evening.update'(st, a) {
     const d = docOf(st, a.id);
     const evening = ensureEvening(d);

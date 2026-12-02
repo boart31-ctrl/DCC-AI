@@ -16,6 +16,7 @@ import { sqlTtsStore, HASH_RE } from '../server/tts.js';
 import { pageFor, isSecretPath, securityHeaders } from '../server/routes.js';
 import { contentArtResponse, importContentResponse, importMapImageResponse } from '../server/content-http.js';
 import { qrSvg } from '../web/js/qr.js';
+import { normalizeFeedback } from '../server/feedback.js';
 import { newRoomId, validRoomId, gmKeyFor, roomFromCookie, roomCookie, parseEntry, roomlessPage, lobby } from '../server/rooms.js';
 import packData from './pack.json';
 
@@ -105,6 +106,26 @@ export default {
     const url = new URL(request.url);
     const p = url.pathname;
     const room = await roomOf(request, env, url);
+
+    // End-of-part ratings (web/js/feedback.js): anonymous, stored in the lobby object. Read: GET ?key=FEEDBACK_KEY.
+    if (p === '/api/feedback') {
+      if (request.method === 'POST') {
+        const origin = request.headers.get('Origin');
+        if (origin && origin !== url.origin) return json(403, { error: 'forbidden origin' }, url);
+        const raw = await request.text();
+        if (raw.length > 4096) return json(413, { error: 'too_large' }, url);
+        let body = null;
+        try { body = JSON.parse(raw); } catch { /* bad json */ }
+        const row = normalizeFeedback(body);
+        if (!row) return json(400, { error: 'bad_feedback' }, url);
+        const r = await lobbyCall(env, 'feedback', { ip: ipOf(request), row });
+        return r?.ok ? json(200, { ok: true }, url) : json(429, { error: 'rate_limited' }, url);
+      }
+      if (request.method === 'GET' && env.FEEDBACK_KEY && url.searchParams.get('key') === env.FEEDBACK_KEY) {
+        return withHeaders(new Response(JSON.stringify(await lobbyCall(env, 'feedbackList', {}), null, 1), { headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } }), url);
+      }
+      return json(404, { error: 'not found' }, url);
+    }
 
     if (roomsOn(env)) {
       const entry = parseEntry(p);
@@ -296,12 +317,20 @@ export class Campaign extends DurableObject {
     if (op === 'room') out = { allowed: L.allowRoom(String(body.ip ?? '?')) };
     else if (op === 'code') out = L.tvCode(String(body.room ?? ''), String(body.ip ?? '?')) ?? { error: 'rate_limited' };
     else if (op === 'lookup') out = L.lookup(String(body.code ?? ''), String(body.ip ?? '?'));
+    else if (op === 'feedback') {
+      if (!L.allowFeedback(String(body.ip ?? '?'))) out = { ok: false };
+      else {
+        sql.exec('INSERT INTO feedback (at, json) VALUES (?, ?)', Date.now(), JSON.stringify(body.row ?? {}).slice(0, 4096));
+        out = { ok: true };
+      }
+    } else if (op === 'feedbackList') out = sql.exec('SELECT json FROM feedback ORDER BY at DESC LIMIT 500').toArray().map((r) => JSON.parse(r.json));
     return new Response(JSON.stringify(out), { headers: { 'content-type': 'application/json' } });
   }
 
   migrate() {
     this.sql.exec(`CREATE TABLE IF NOT EXISTS meta (k TEXT PRIMARY KEY, v TEXT NOT NULL)`);
     this.sql.exec(`CREATE TABLE IF NOT EXISTS lobby_kv (k TEXT PRIMARY KEY, v TEXT NOT NULL, until INTEGER NOT NULL)`);
+    this.sql.exec(`CREATE TABLE IF NOT EXISTS feedback (seq INTEGER PRIMARY KEY AUTOINCREMENT, at INTEGER NOT NULL, json TEXT NOT NULL)`);
     this.sql.exec(`CREATE TABLE IF NOT EXISTS state (part INTEGER PRIMARY KEY, json TEXT NOT NULL, at INTEGER NOT NULL)`);
     this.sql.exec(`CREATE TABLE IF NOT EXISTS log (seq INTEGER PRIMARY KEY AUTOINCREMENT, at INTEGER NOT NULL, by TEXT NOT NULL, action TEXT NOT NULL)`);
     this.sql.exec(`CREATE INDEX IF NOT EXISTS log_at ON log (at)`);
