@@ -267,7 +267,7 @@
       "encounterId": "ha_enc_lobby",
       "goal": "Beat the Lobby Slime and the Luggage Snappers.",
       "readAloud": "A loudspeaker crackles: \"Housekeeping to the lobby. Unclaimed luggage detected.\" The pink cube behind the desk wobbles upright. Inside it float keycards, room service menus and one shoe. Two suitcases at its side open their zips. The zips have teeth.",
-      "notes": "WHY THEY ATTACK: to the hotel the crawlers are unclaimed luggage, and the staff clear unclaimed luggage (Fennimore warned them). First fight: teach the phases. Mobs declare, crawlers evade, then everyone acts. The slime engulfs (Nauseated); hitting the slime while someone is inside can hit them. Loot: bronze box for the party.",
+      "notes": "WHY THEY ATTACK: to the hotel the crawlers are unclaimed luggage, and the staff clear unclaimed luggage (Fennimore warned them). First fight: teach the phases, and let them win (it is the try-out fight; if it drags past round 4, the slime flees through a drain). Mobs declare, crawlers evade, then everyone acts. The slime engulfs (Nauseated); hitting the slime while someone is inside can hit them. Loot: bronze box for the party.",
       "npcs": [],
       "items": [],
       "checks": [],

@@ -1181,6 +1181,9 @@ export default {
   'Phone locked or browser closed: open this page again and you are back. Add it to your home screen for one tap.': 'Zamčený telefon nebo zavřený prohlížeč: otevři tuhle stránku znovu a jsi zpátky. Přidej si ji na plochu, pak stačí jedno klepnutí.',
   'Cleared cookies, a private window or a new phone: this phone forgets you. Scan your QR code from the GM again, or ask the GM to let you in.': 'Smazané cookies, anonymní okno nebo nový telefon: telefon tě zapomene. Naskenuj znovu svůj QR kód od GM, nebo požádej GM, ať tě pustí dovnitř.',
   "Your crawler lives on the GM's table, so nothing is lost.": 'Tvůj crawler je uložený u GM, takže se nic neztratí.',
+  'How do you roll your dice?': 'Jak házíš kostkami?', 'Pick once; change it any time in More → Dice on this phone.': 'Vyber jednou; změníš to kdykoli ve Víc → Kostky na tomhle telefonu.',
+  'Real dice at the table': 'Skutečné kostky na stole', 'This phone rolls': 'Hází telefon', 'I rolled a real die': 'Hodil jsem skutečnou kostkou', 'Let the phone roll instead': 'Ať radši hodí telefon',
+  'Only in a boss fight: clues reveal a boss weakness': 'Jen v boji s bossem: stopy odhalí jeho slabinu',
   // keep last: generic join, only when nothing more specific matched
   '{} · {}': '{1} · {2}',
 };

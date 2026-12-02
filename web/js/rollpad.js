@@ -367,7 +367,11 @@ export function createRollPad({ send, getView, getMe }) {
       ? `Kept ${natural} of ${natural} and ${roll.otherDie} (${roll.adv === 'adv' ? 'Advantage' : 'Disadvantage'})`
       : '';
     const unit = rules().flow === 'reaction' || roll.vs?.slotValue != null ? 'slots' : 'HP';
-    const dmgLabel = isDamage() ? (r.applied ? (r.applied.after <= 0 ? 'DOWN!' : `−${-r.applied.delta} ${unit}`) : roll.vs?.uid ? 'No health lost' : 'Tell the GM') : null;
+    const dmgLabel = isDamage() ? (r.applied ? (r.applied.after <= 0 ? 'DOWN!' : r.applied.delta ? `−${-r.applied.delta} ${unit}` : 'Blocked') : roll.vs?.uid ? 'No health lost' : 'Tell the GM') : null;
+    // Why nothing came off (David 2 Dec: "2 damage on its last life and nothing happened").
+    const whyNone = !isDamage() || (r.applied?.delta ?? 0) < 0 || !roll.vs?.uid ? null
+      : roll.vs.damage === 0 && roll.vs.slotValue > 1 ? `${roll.vs.rolled ?? total} damage is less than one health slot (${roll.vs.slotValue} damage per slot).`
+        : r.applied && !r.applied.delta ? 'Its armour (DR) soaked it all. Hit harder or find a weak spot.' : null;
     const typedNote = isDamage() && r.typed ? { immune: 'Immune to that: no damage.', resistant: 'Resistant: half damage.', vulnerable: 'Vulnerable: double damage!' }[r.typed] : null;
     const DEG7 = { crit: 'CRITICAL HIT', amazing: 'AMAZING', success: isAttack() ? 'HIT' : 'SUCCESS', near: 'NEAR MISS', fail: isAttack() ? 'MISS' : 'FAIL', major: 'MAJOR FAIL', critfail: 'CRITICAL FAIL' };
     const label = dmgLabel ?? (r.deg7 ? DEG7[r.deg7] : !hasVs ? null : r.degree === 3 ? (rules().degrees ? 'CRITICAL SUCCESS' : 'CRITICAL HIT') : r.hit ? (isAttack() ? 'HIT' : 'SUCCESS') : r.degree === 0 && rules().degrees ? 'CRITICAL FAILURE' : isAttack() ? 'MISS' : 'FAIL');
@@ -380,6 +384,7 @@ export function createRollPad({ send, getView, getMe }) {
         roll.vs?.name ? h('span.rp-math', roll.vs.name) : null,
         label ? h('span.rp-verdict', label) : h('span.rp-verdict.dim', 'Tell the GM')),
       typedNote ? h('p.rp-note', typedNote) : null,
+      whyNone ? h('p.rp-note', whyNone) : null,
       r.receipt?.spent ? h('p.rp-note', `1 action spent · ${actions} action${actions === 1 ? '' : 's'} left after this roll`) : null,
       r.deg7 === 'near' ? h('p.rp-note', 'So close. A friend can Intervene: their phone offers +1d6 now.') : null,
       r.deg7 === 'amazing' ? h('p.rp-note', 'Amazing: the floor number is added to your damage.') : null,

@@ -50,7 +50,7 @@ test('only the target sees incoming outcomes, with Evade and damage de-duplicate
     const { token } = gm({ t: 'rx.resolveNext' });
     gm({ t: 'rx.resolveNext', op, token });
   };
-  next('apply');
+  // the evaded attack resolved by itself when Resolve opened
   assert.deepEqual(history(hero).map((r) => [r.kind, r.result, r.die]), [['incoming', 'evaded', 20]]);
   gm({ t: 'combat.reveal', uid: mob, on: false });
   next('apply');

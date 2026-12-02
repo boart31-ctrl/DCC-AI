@@ -24,7 +24,7 @@
    "homebrew"
   ],
   "source": "pack",
-  "hpSlots": 4,
+  "hpSlots": 3,
   "evade": 1,
   "dr": 1,
   "attacks": [
@@ -239,9 +239,9 @@
    "homebrew"
   ],
   "source": "pack",
-  "hpSlots": 6,
+  "hpSlots": 4,
   "evade": 0,
-  "dr": 2,
+  "dr": 1,
   "attacks": [
    {
     "name": "Engulf",
@@ -262,7 +262,7 @@
    "laminated_map"
   ],
   "flavor": "Guests are welcome to keep anything they find inside the slime. Guests rarely want to.",
-  "tactics": "Slow (Move 3). Splits into two 3-slot slimes the first time it takes 4+ damage from one hit.",
+  "tactics": "Slow (Move 3). Splits into two 2-slot slimes the first time it takes 3+ damage from one hit.",
   "notes": "Fire ignores its DR. Great with an Emergency Flare.",
   "art": "a wobbling translucent pink jelly cube with half-dissolved hotel keycards, a shoe and a room-service bell floating inside, glossy highlights, two little dark eye bubbles",
   "slotValue": 2,

@@ -45,6 +45,8 @@ export function createRxPhone({ send, toast, onReceipt }) {
   let latest = {};
   let sig = '';
   let pad = null;
+  let padWay = null; // 'digital' | 'faces' when the crawler switched the way for this roll
+  let askTick = 0;
   let pending = false;
   let tools = null;
 
@@ -77,6 +79,7 @@ export function createRxPhone({ send, toast, onReceipt }) {
     if (pending) return;
     if (tools?.dialog?.isConnected) closeDrawer();
     pad = { kind, id };
+    padWay = null;
     update(latest.view, latest.me);
     el.querySelector('.rxp-pad')?.scrollIntoView({ block: 'nearest' });
   }
@@ -109,12 +112,35 @@ export function createRxPhone({ send, toast, onReceipt }) {
       }
       update(latest.view, latest.me);
     }
+    // One way at a time (David 2 Dec: Roll and the die faces side by side = one tap and the miss was already in).
+    // Dice on this phone = digital → Roll first; enter/off → tap the real die. The other way is one small link away.
+    let asked = true;
+    try { asked = localStorage.getItem(`system.dice.asked.${me.id}`) === '1'; } catch {}
+    const choose = async (mode) => {
+      try { localStorage.setItem(`system.dice.asked.${me.id}`, '1'); } catch {}
+      if (mode !== me.diceMode) await call({ t: 'dice.mode', mode });
+      padWay = null;
+      askTick++;
+      update(latest.view, latest.me);
+    };
+    if (!asked && kind !== 'taunt') {
+      return h('div.rxp-pad', { 'aria-label': 'How do you roll?' },
+        h('strong', 'How do you roll your dice?'),
+        h('p', 'Pick once; change it any time in More → Dice on this phone.'),
+        h('div.row-start',
+          h('button.btn.btn-primary', { type: 'button', onclick: () => choose('enter') }, 'Real dice at the table'),
+          h('button.btn', { type: 'button', onclick: () => choose('digital') }, 'This phone rolls')));
+    }
+    const way = padWay || (digital && me.diceMode === 'digital' ? 'digital' : 'faces');
+    const swap = (to, text) => h('button.btn.btn-quiet.btn-sm.rxp-swap', { type: 'button', onclick: () => { padWay = to; update(latest.view, latest.me); } }, text);
     return h('div.rxp-pad', { 'aria-label': `${label} roll` },
       h('strong', `${label}${kind === 'intervene' ? ` for ${crawlerName(d.targetUid)}` : ''} · ${d.mob} · ${d.attack}`),
-      digital ? h('button.btn.btn-primary.rxp-digital', { type: 'button', disabled: pending, onclick: () => submit(null) }, `Roll d${sides}`) : null,
-      h('p', untrained ? 'Roll two d20s and tap the lower result.' : `Tap the result on your d${sides}.`),
-      dieFaces(sides, submit, { disabled: pending }),
-      h('button.btn.btn-quiet', { type: 'button', onclick: () => { pad = null; update(latest.view, latest.me); } }, 'Cancel'));
+      way === 'digital'
+        ? [h('button.btn.btn-primary.rxp-digital', { type: 'button', disabled: pending, onclick: () => submit(null) }, `Roll d${sides}`), swap('faces', 'I rolled a real die')]
+        : [h('p', untrained ? 'Roll two d20s and tap the lower result.' : `Tap the result on your d${sides}.`),
+          dieFaces(sides, submit, { disabled: pending }),
+          digital ? swap('digital', 'Let the phone roll instead') : null],
+      h('button.btn.btn-quiet', { type: 'button', onclick: () => { pad = null; padWay = null; update(latest.view, latest.me); } }, 'Cancel'));
   }
 
   function drawTools() {
@@ -189,7 +215,7 @@ export function createRxPhone({ send, toast, onReceipt }) {
     const picked = pad && rx.decls.find((d) => d.id === pad.id);
     if (pad && (!standing || !react || !picked || picked.result || (pad.kind === 'evade' ? picked.targetUid !== mine.uid || !picked.canEvade
       : picked.targetUid === mine.uid || (pad.kind === 'taunt' ? !canInterrupt : !(canIntervene || canInterrupt) || !picked.evade)))) pad = null;
-    const next = JSON.stringify([rx.step, atMe, pad, picked, me.diceMode, pending, canPrepareEvade]);
+    const next = JSON.stringify([rx.step, atMe, pad, picked, me.diceMode, pending, canPrepareEvade, padWay, askTick]);
     if (next !== sig) {
       sig = next;
       el.hidden = false;

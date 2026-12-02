@@ -126,7 +126,13 @@ export function rxPanel({ act, view, draft, guide = {} }) {
 
   const steps = h('ol.rx-steps', rx.steps.map((s) => h('li', { class: s === rx.step ? 'on' : '', 'aria-current': s === rx.step ? 'step' : null }, STEP_LABEL[s])));
   const stepTo = (to, fields = {}) => act({ t: 'rx.step', to, ...fields });
-  const primary = (label, onclick, title = null) => h('button.btn.btn-primary.rx-primary', { type: 'button', onclick, title }, label);
+  // One click = one step: the button stays disabled until the server answered (David 2 Dec: a slow double click hit twice).
+  const primary = (label, onclick, title = null) => h('button.btn.btn-primary.rx-primary', { type: 'button', title, onclick: async (e) => {
+    const b = e.currentTarget;
+    if (b.disabled) return;
+    b.disabled = true;
+    try { await onclick(e); } finally { b.disabled = false; }
+  } }, label);
   const suggest = async (e) => {
     const button = e.currentTarget;
     button.disabled = true;
@@ -183,7 +189,12 @@ export function rxPanel({ act, view, draft, guide = {} }) {
       nextBtn = primary('Resolve next hit', preview);
     }
   } else {
-    nextBtn = primary('Clean up', () => act({ t: 'rx.round', round: rx.round }, `Round ${rx.round + 1}.`), 'Apply end-of-round effects and start the next round');
+    nextBtn = primary('Clean up', async () => {
+      // Crawlers with actions left: ask first (David 2 Dec: the round ended while phones still had actions).
+      const idle = crawlers.filter((x) => !x.dead && x.dying == null && (rx.acts[x.uid] ?? 2) > 0).map((x) => nameOf(x.uid));
+      if (idle.length && !(await ask(`${idle.join(', ')} still ${idle.length === 1 ? 'has' : 'have'} actions left. End the round anyway?`, { ok: 'End the round' }))) return;
+      await act({ t: 'rx.round', round: rx.round }, `Round ${rx.round + 1}.`);
+    }, 'Apply end-of-round effects and start the next round');
   }
   if (rx.canUndo) secondary.unshift(h('button.btn.btn-sm.btn-quiet', {
     type: 'button', title: 'Restore the target before the last hit (Ctrl+Z)', onclick: () => act({ t: 'rx.resolveNext', op: 'undo' }),

@@ -158,7 +158,7 @@ function showDegree(e, degree, label) {
   degreeBanner.replaceChildren(h('span', [who, label].filter(Boolean).join(' · ')), h('strong', degreeNames[degree]));
   degreeBanner.hidden = false;
   clearTimeout(degreeTimer);
-  degreeTimer = setTimeout(() => { degreeBanner.hidden = true; }, 4200);
+  degreeTimer = setTimeout(() => { degreeBanner.hidden = true; }, 3000); // David 2 Dec: a few seconds is enough (dice log keeps it)
 }
 function rollCard(e) {
   if (e.secret || !e.card || e.auto) return;
@@ -181,7 +181,7 @@ function rollCard(e) {
   tray.prepend(card);
   cards.set(e.id, card);
   while (tray.children.length > 3) tray.lastChild.remove();
-  setTimeout(() => { card.classList.add('out'); setTimeout(() => { card.remove(); cards.delete(e.id); }, 600); }, 7000);
+  setTimeout(() => { card.classList.add('out'); setTimeout(() => { card.remove(); cards.delete(e.id); }, 600); }, 3500);
 }
 function rollVoided(e) {
   const c = cards.get(e.id);

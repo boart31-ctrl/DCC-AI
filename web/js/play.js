@@ -760,7 +760,7 @@ function drawCombat() {
         action('Make a check', 'dice', available, () => rollPad.openPicker({ checksOnly: true })),
         action('Move', 'chevron', available, () => rxPhone.activity('move')),
         action('Retrieve', 'gift', available && hotlist, () => sheet.setTab('hotlist')),
-        action('Look for clues', 'search', available && bossTarget, () => rxPhone.activity('clues'), false, bossTarget ? why : 'Needs a visible boss'),
+        action('Look for clues', 'search', available && bossTarget, () => rxPhone.activity('clues'), false, bossTarget ? why : 'Only in a boss fight: clues reveal a boss weakness'),
         action('Taunt', 'users', interrupt && allyTarget, rxPhone.showTaunt, false, reaction.react && !allyTarget ? 'No attack aimed at an ally' : why),
       ] : null,
       action('Help a friend', 'users', reaction?.canHelp, rxPhone.showHelp),

@@ -62,3 +62,4 @@
 .rxp-ally { padding: 6px; border: 1px solid var(--c-line); border-radius: var(--r-1); }
 
 .pl-fight-action small { display: block; font-size: .72rem; font-weight: normal; }
+.rxp-pad .rxp-swap { justify-self: start; margin-top: 2px; text-decoration: underline; }

@@ -456,6 +456,20 @@ function restoreImpact(st, d, before) {
   for (const key of ['taken', 'downs']) set(st.combat.stats[key], p.id, before[key]);
 }
 
+/** Inflict one declared attack (or record its evade) with undo, and tell everyone. */
+function applyDecl(st, ctx, out, rx, d, library) {
+  const decl = structuredClone(d);
+  redirectResolution(rx, d);
+  const roll = rx.resolutionRolls?.[d.id] ?? { raw: null, die: [] };
+  const { hit, before, after } = resolutionImpact(st, ctx, out, rx, d, roll, false, library);
+  (rx.resolutionUndo ??= []).push({ decl, before, after, at: ctx.now });
+  const { declId, mobUid, mob, targetUid, target, attack, result, damage, slots, danger, down, dyingBefore, dyingAfter, deadBefore, deadAfter } = hit;
+  const hidden = st.combat.combatants.find((x) => x.uid === mobUid)?.hidden;
+  const attacker = hidden ? { mobUid: null, mob: 'Unseen attacker', attack: 'Attack' } : { mobUid, mob, attack };
+  out.emit({ kind: 'rx.hit', combatId: rx.combatId, round: rx.round, declId, ...attacker, targetUid, target, result, damage, slots, danger, down,
+    hpBefore: hit.before, hpAfter: hit.after, dyingBefore, dyingAfter, deadBefore, deadAfter }, 'all');
+}
+
 function resolveNext(st, a, ctx, out) {
   const rx = rxOf(st);
   const op = a.op ?? 'preview';
@@ -503,18 +517,7 @@ function resolveNext(st, a, ctx, out) {
     if (!sameResolution(projectResolution(st, ctx, rx, ready, false), hits)) throw bad('the fight changed, preview the damage again');
     if ((all || hits[0].danger) && a.confirm !== true) throw bad('confirm the preview before applying damage');
     const library = libraryOf(st, ctx.pack);
-    for (const d of ready) {
-      const decl = structuredClone(d);
-      redirectResolution(rx, d);
-      const roll = rx.resolutionRolls?.[d.id] ?? { raw: null, die: [] };
-      const { hit, before, after } = resolutionImpact(st, ctx, out, rx, d, roll, false, library);
-      (rx.resolutionUndo ??= []).push({ decl, before, after, at: ctx.now });
-      const { declId, mobUid, mob, targetUid, target, attack, result, damage, slots, danger, down, dyingBefore, dyingAfter, deadBefore, deadAfter } = hit;
-      const hidden = st.combat.combatants.find((x) => x.uid === mobUid)?.hidden;
-      const attacker = hidden ? { mobUid: null, mob: 'Unseen attacker', attack: 'Attack' } : { mobUid, mob, attack };
-      out.emit({ kind: 'rx.hit', combatId: rx.combatId, round: rx.round, declId, ...attacker, targetUid, target, result, damage, slots, danger, down,
-        hpBefore: hit.before, hpAfter: hit.after, dyingBefore, dyingAfter, deadBefore, deadAfter }, 'all');
-    }
+    for (const d of ready) applyDecl(st, ctx, out, rx, d, library);
   } else throw bad('unknown resolution operation');
   delete rx.pending;
   delete rx.batch;
@@ -641,6 +644,11 @@ export const REACTION_GM = {
         throw bad(`${missing.length} Evade roll${missing.length === 1 ? '' : 's'} missing`);
       }
       rx.step = 'resolve';
+      // Attacks a crawler evaded need no click (David 2 Dec): recorded at once, only the hits wait for the GM.
+      // Area attacks still go through the queue (a successful Evade there halves the damage).
+      for (const d of unresolved(rx)) {
+        if (attackResult(st, ctx, d).result === 'evaded') applyDecl(st, ctx, out, rx, d, library);
+      }
       if (a.all === true && unresolved(rx).length) resolveNext(st, { ...a, op: a.token ? 'apply' : 'preview' }, ctx, out);
       else if (!unresolved(rx).length) out.emit({ kind: 'rx.resolved', round: rx.round }, 'all');
       return;

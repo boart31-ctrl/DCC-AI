@@ -1109,6 +1109,9 @@ export function createCombat({ act, send, getView, addPlayer = null, sfx = null,
     const hiddenN = living.filter((m) => m.hidden).length;
     const strength = !c.danger && !c.active && !fixedRules() ? ratingBadge('crawler', c.previewCrawlers ?? view.players ?? [],
       living.map((m) => ({ role: m.sourceKind === 'boss' ? 'boss' : m.role }))) : null;
+    // Running fight with mobs on the board: loot comes first, "Add mobs" goes to the bottom (David 2 Dec).
+    const addLast = c.active && mobs.length > 0;
+    const addMobs = h('details.cbt-add', { open: ui.addOpen ?? !mobs.length, ontoggle: (e) => { ui.addOpen = e.target.open; } }, h('summary', icon('plus', { size: 14 }), 'Add mobs'), builder());
     const list = h('section.panel.cbt-list-panel',
       h('section.cbt-party-col',
       h('div.sec-head', h('h2', 'Crawlers'), c.active ? h('span.dim', c.phase || '') : null),
@@ -1132,7 +1135,7 @@ export function createCombat({ act, send, getView, addPlayer = null, sfx = null,
       living.length ? h('ul.cbt-list', living.map(mobCard)) : h('p.empty-s', mobs.length ? 'Every mob is down.' : 'No mobs yet. Add them below.'),
       dead.length ? h('details.cbt-fallen', { open: ui.fallenOpen || null, ontoggle: (e) => { ui.fallenOpen = e.target.open; } },
         h('summary', `Defeated (${dead.length})`), h('ul.cbt-list', dead.map(fallenRow))) : null,
-      h('details.cbt-add', { open: ui.addOpen ?? !mobs.length, ontoggle: (e) => { ui.addOpen = e.target.open; } }, h('summary', icon('plus', { size: 14 }), 'Add mobs'), builder())),
+      addLast ? null : addMobs),
     );
     const finale = finaleBanner();
     const loot = lootPanel();
@@ -1157,6 +1160,7 @@ export function createCombat({ act, send, getView, addPlayer = null, sfx = null,
       c.active && battleMap.el,
       c.active && payout,
       side,
+      addLast && addMobs,
     ].filter(Boolean));
     [...el.querySelectorAll('.cbt-picks')].forEach((x, i) => { if (keep[i]) x.scrollTop = keep[i]; });
     if (page && pageTop != null) page.scrollTop = pageTop;

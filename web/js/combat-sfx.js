@@ -85,7 +85,12 @@ export function createCombatSfx({ board, getView, onChange, mobSound = null }) {
         if (e.down && e.type === 'mob') play('killed', e.uid);
         else if (!e.down && e.type === 'mob' && e.amount > 0) play('hit', e.uid);
         else if (e.down && e.type === 'crawler') play('down');
+        else if (e.type === 'crawler' && e.amount > 0 && e.animation === 'reaction') play('hit', e.uid);
         break;
+      // Reaction flow (David 2 Dec: "round two needs a bell, it feels quiet"): announce, evades, new round.
+      case 'rx.react': play('swing'); break;
+      case 'rx.hit': if (e.result === 'evaded') play('miss'); break;
+      case 'rx.round': if (e.round > 1 && e.round !== lastRound) play('round'); lastRound = e.round; break;
       case 'combat.start': lastRound = 1; play('round'); break;
       case 'combat.phase':
         if (e.round !== lastRound && e.phaseIndex === 0) play('round');

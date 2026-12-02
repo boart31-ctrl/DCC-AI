@@ -92,7 +92,7 @@ client.on('status', (s) => {
 client.on('view', (v) => { view = v; render(); });
 
 client.on('event', (e) => {
-  if (String(e.kind).startsWith('combat.')) combatSfx?.event(e);
+  if (String(e.kind).startsWith('combat.') || ['rx.react', 'rx.hit', 'rx.round'].includes(e.kind)) combatSfx?.event(e);
   cues?.event(e);
   if (e.kind === 'roll') {
     const r = e.roll || e;

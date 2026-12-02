@@ -446,8 +446,8 @@ body.stage[data-scene="finale"][data-finale="runaway"] .bug { padding: 0.3rem 1r
 .np-intro.long { font-size: 1.45rem; }
 .np-intro[hidden] { display: none; }
 
-.with-round-log { --log-width: 23%; }
-.with-round-log .ar-board { margin-right: calc(var(--log-width) + 1rem); }
+.with-round-log { --log-width: 21%; }
+.with-round-log .ar-board { margin-right: calc(var(--log-width) + 3.6rem); } /* log inset 2.2rem + a gap: never over the mob cards (David 2 Dec) */
 .with-round-log .ar-rx { inset: 14rem 2.2rem 5rem auto; width: var(--log-width); display: block;
   overflow: auto; padding: .8rem; background: #100e20ed; border-left: .2rem solid var(--accent); }
 .ar-rx h3 { margin: .35rem 0; font: bold 1.35rem var(--f-show); color: var(--acid); }

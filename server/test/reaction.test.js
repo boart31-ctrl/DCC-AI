@@ -16,6 +16,8 @@ const gm = (s, a, extra) => reduce(s, { role: 'gm', ...a }, ctx(extra));
 const pl = (s, pid, a) => reducePlayerAction(s, a, { ...ctx(), playerId: pid });
 const resolveAll = (s, { force = false } = {}, extra) => {
   const entered = gm(s, { t: 'rx.step', to: 'resolve', force }).state;
+  // evaded attacks resolve by themselves when the Resolve step opens
+  if (!entered.combat.rx.decls.some((d) => !d.result)) return { state: entered };
   const quoted = gm(entered, { t: 'rx.resolveNext', all: true }, extra);
   return gm(quoted.state, { t: 'rx.resolveNext', op: 'apply', all: true, token: quoted.result.token, confirm: true }, extra);
 };
@@ -773,4 +775,24 @@ test('named turn activities and combat checks consume one action only when accep
   const undo = pl(rolled.state, id, { t: 'roll.undo' });
   assert.equal(undo.result.receipt.utilityLeft, 1);
   assert.equal(undo.result.receipt.actionsLeft, 1);
+});
+
+test('David 2 Dec: attacks a crawler evaded resolve by themselves when the Resolve step opens', () => {
+  let s = fight();
+  const carl = crawlerUid(s, 'Carl'), donut = crawlerUid(s, 'Donut');
+  const mobs = s.combat.combatants.filter((x) => x.type === 'mob').map((x) => x.uid);
+  const a = gm(s, { t: 'rx.declare', mobUid: mobs[0], targetUid: carl });
+  const b = gm(a.state, { t: 'rx.declare', mobUid: mobs[1], targetUid: donut });
+  s = gm(b.state, { t: 'rx.step', to: 'react' }).state;
+  const pid = playerId(s, 'Carl');
+  s = pl(s, pid, { t: 'rx.interrupt', kind: 'evade' }).state;
+  s = pl(s, pid, { t: 'rx.evade', declId: a.result.declId, die: 20 }).state;
+  const r = gm(s, { t: 'rx.step', to: 'resolve', force: true });
+  const decls = r.state.combat.rx.decls;
+  assert.equal(decls.find((d) => d.id === a.result.declId).result, 'evaded', 'no click for the evaded attack');
+  assert.equal(decls.find((d) => d.id === b.result.declId).result, null, 'the hit waits for the GM');
+  assert.ok(r.events.some((e) => e.event.kind === 'rx.hit' && e.event.result === 'evaded'));
+  // the GM can still take it back
+  const u = gm(r.state, { t: 'rx.resolveNext', op: 'undo' });
+  assert.equal(u.state.combat.rx.decls.find((d) => d.id === a.result.declId).result, null);
 });
