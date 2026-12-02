@@ -8,6 +8,7 @@ The cloud edition can host many tables for strangers: **the GM link is the accou
 | `ROOM_SECRET` | Worker **secret** | long random string (`openssl rand -hex 32`). Changing it invalidates every table link. |
 | `ROOM_IDLE_DAYS` | Worker variable (optional) | days without use before a table is deleted, default `90` |
 | `GM_KEY` | not needed | each table derives its own key |
+| `FEEDBACK_KEY` | Worker **secret** (optional) | lets the maintainer read the end-of-part ratings: `GET /api/feedback?key=…` (without it the ratings are still stored) |
 
 Build and deploy as usual (`npm run build:cloud` → `wrangler deploy --config dist-cloud/wrangler.jsonc`), with a
 **public pack only** — never the private DCC pack on a public host.
