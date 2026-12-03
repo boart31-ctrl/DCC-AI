@@ -10,7 +10,7 @@
 import { DurableObject } from 'cloudflare:workers';
 import { createHost } from '../server/host.js';
 import { createState, normalizeState } from '../server/state.js';
-import { deserializePack } from '../server/pack-core.js';
+import { deserializePack, voiceReviewLines } from '../server/pack-core.js';
 import { createAI } from '../server/ai.js';
 import { sqlTtsStore, HASH_RE } from '../server/tts.js';
 import { pageFor, isSecretPath, securityHeaders } from '../server/routes.js';
@@ -137,7 +137,7 @@ export default {
         const r = await roomsApi(request, env, url, room);
         if (r) return r;
       }
-      if (!room && (p === '/ws' || p === '/api/export' || p === '/api/import' || p.startsWith('/api/tts/') || p.startsWith('/api/content/') || p.startsWith('/api/maps/') || p.startsWith('/pack/content/'))) {
+      if (!room && (p === '/ws' || p === '/api/export' || p === '/api/voice' || p === '/api/import' || p.startsWith('/api/tts/') || p.startsWith('/api/content/') || p.startsWith('/api/maps/') || p.startsWith('/pack/content/'))) {
         return json(401, { error: 'no_room' }, url);
       }
       if (!room && p === '/api/info') return json(200, { edition: 'cloud', legacy: false, keyLogin: true, rooms: true, room: null }, url);
@@ -162,7 +162,7 @@ export default {
       if (p === '/api/health') return json(200, { ok: true }, url);
       if (p === '/api/info') return forward(request, env, room);
       if (p.startsWith('/api/tts/')) return withHeaders(await forward(request, env, room), url, { 'cache-control': 'no-store' });
-      if (p === '/api/export') return withHeaders(await forward(request, env, room), url, { 'cache-control': 'no-store' });
+      if (p === '/api/export' || p === '/api/voice') return withHeaders(await forward(request, env, room), url, { 'cache-control': 'no-store' });
       return json(404, { error: 'not found' }, url);
     }
 
@@ -392,6 +392,11 @@ export class Campaign extends DurableObject {
     }
     if (url.pathname === '/api/info') return json(200, { edition: 'cloud', legacy: false, keyLogin: true, campaign: this.host.joinCampaign(), ...(roomId ? { rooms: true, room: roomId, idleDays: this.idleDays } : {}) }, url);
     if (url.pathname === '/api/export') return this.exportResponse(request, url);
+    if (url.pathname === '/api/voice') {
+      const r = this.host.checkGm({ key: request.headers.get('X-GM-Key') ?? '' }, ipOf(request));
+      if (r !== 'ok') return json(r === 'rate_limited' ? 429 : 401, { error: r }, url);
+      return json(200, { lines: voiceReviewLines(this.host.pack, this.host.state.session.voice) }, url);
+    }
     if (url.pathname === '/api/import' && request.method === 'POST') return this.importResponse(request);
     if (['/api/content/import', '/api/maps/image'].includes(url.pathname) && request.method === 'POST') {
       const r = this.host.checkGm({ key: request.headers.get('X-GM-Key') ?? '' }, ipOf(request));

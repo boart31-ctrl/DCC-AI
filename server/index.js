@@ -10,6 +10,7 @@ import { WebSocketServer } from 'ws';
 import QRCode from 'qrcode';
 
 import { loadPack, fallbackPack } from './pack.js';
+import { voiceReviewLines } from './pack-core.js';
 import { createState, normalizeState } from './state.js';
 import { createHost, LIMITS } from './host.js';
 import { createAI } from './ai.js';
@@ -340,6 +341,11 @@ export async function startServer(opts = {}) {
         if (!bytes) return sendJson(res, 404, { error: 'not_found' });
         res.writeHead(200, { ...baseHeaders(), 'content-type': 'audio/mpeg', 'content-length': bytes.length, 'cache-control': 'no-store' });
         return res.end(req.method === 'HEAD' ? undefined : Buffer.from(bytes.buffer, bytes.byteOffset, bytes.byteLength));
+      }
+      if (p === '/api/voice') {
+        const r = host.checkGm({ key: req.headers['x-gm-key'], token: req.headers['x-gm-token'] }, req.socket.remoteAddress ?? '?');
+        if (r !== 'ok') return sendJson(res, r === 'rate_limited' ? 429 : 401, { error: r });
+        return sendJson(res, 200, { lines: voiceReviewLines(pack, host.state.session.voice) });
       }
       if (p === '/api/export') {
         const ip = req.socket.remoteAddress ?? '?';

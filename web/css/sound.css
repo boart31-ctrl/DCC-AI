@@ -86,3 +86,15 @@
 .snd-cell-ctl .snd-repeat.is-on { border-color: var(--c-accent); color: var(--c-accent); }
 .snd-pad.is-armed { outline: 2px solid var(--c-accent); outline-offset: 1px; }
 .snd-pad.is-armed .snd-pad-l::after { content: ' ↻'; }
+
+/* Voice review drawer (voice-review.js) */
+.vr-tools { display: flex; gap: var(--sp-2); flex-wrap: wrap; align-items: center; margin: var(--sp-2) 0; }
+.vr-tools input[type=search] { flex: 1 1 14rem; }
+.vr-list { display: grid; gap: var(--sp-2); }
+.vr-row { border: 1px solid var(--line, #333); border-radius: 8px; padding: var(--sp-2); display: grid; gap: 4px; }
+.vr-id { display: flex; gap: var(--sp-2); align-items: baseline; font-size: .8rem; }
+.vr-line { display: grid; grid-template-columns: 2rem 2.2rem 1fr auto; gap: var(--sp-2); align-items: center; }
+.vr-lang { font-size: .75rem; opacity: .7; font-weight: 700; }
+.vr-none { opacity: .4; text-align: center; }
+.vr-play.on { color: var(--accent, #ffd400); }
+.vr-mark { font-size: .8rem; display: flex; gap: 4px; align-items: center; white-space: nowrap; }

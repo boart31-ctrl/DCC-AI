@@ -3,8 +3,11 @@
 // tools/voice_ingest.py (single-file mode: trim, levelling, mp3, wiring into quips.json, WAVES.csv status).
 //
 //   ELEVENLABS_API_KEY=… ELEVENLABS_VOICE_ID=… node tools/voice_bake.mjs --pack packs/dcc --voice voice --wave V05
-//       [--only id,id] [--force] [--dry-run] [--model eleven_multilingual_v2]
+//       [--only id,id] [--force] [--dry-run] [--model eleven_multilingual_v2] [--lang en|cs]
 //
+// --wave ALL = every wave. --lang cs renders the Czech text of each line (rows without Czech text are skipped)
+// into <pack>/audio/cs/ and tracks it in WAVES.csv status_cs; English and Czech never overwrite each other.
+// Tagged Czech scripts: voice/tts.cs.json.
 // Tagged lines (voice/tts.json) are rendered with eleven_v3 unless --model / ELEVENLABS_MODEL_ID says otherwise.
 // Lines already recorded (status set and file present) are skipped unless --force (or listed in --only).
 // --dry-run prints the lines and the character count (what it will cost) and calls nothing.
@@ -46,22 +49,28 @@ function readCsv(file) {
 
 const csvFile = path.join(args.voice, 'WAVES.csv');
 if (!fs.existsSync(csvFile)) die(`${csvFile} missing: run voice_ingest.py plan first`);
-const rows = readCsv(csvFile).filter((r) => r.wave.toUpperCase() === String(args.wave).toUpperCase());
-if (!rows.length) die(`wave ${args.wave} not in WAVES.csv`);
-const only = typeof args.only === 'string' ? args.only.split(',').map((s) => s.trim()).filter(Boolean) : null;
-const audioDir = path.join(args.pack, 'audio');
+const lang = args.lang === 'cs' ? 'cs' : 'en';
+if (args.lang && args.lang !== true && !['en', 'cs'].includes(args.lang)) die('--lang is en or cs');
+const all = String(args.wave).toUpperCase() === 'ALL';
+const rows = readCsv(csvFile).filter((r) => (all || r.wave.toUpperCase() === String(args.wave).toUpperCase()) && (lang === 'en' || r.cs));
+if (!rows.length) die(all ? 'no lines (Czech: no line has Czech text yet)' : `wave ${args.wave} not in WAVES.csv (or no Czech text in it)`);
+const only = typeof args.only === 'string' ? args.only.split(/[\s,]+/).map((s) => s.trim()).filter(Boolean) : null;
+if (only) { const known = new Set(rows.map((r) => r.id)); const miss = only.filter((i) => !known.has(i)); if (miss.length) console.warn(`warn: not found${lang === 'cs' ? ' (or no Czech text)' : ''}: ${miss.join(', ')}`); }
+const audioDir = path.join(args.pack, 'audio', lang === 'cs' ? 'cs' : '');
+const statusOf = (r) => (lang === 'cs' ? r.status_cs : r.status) || '';
 const todo = rows.filter((r) => {
   if (only) return only.includes(r.id);
-  const done = r.status && !r.status.startsWith('ZMĚNA') && fs.existsSync(path.join(audioDir, `${r.id}.mp3`));
+  const done = statusOf(r) && !statusOf(r).startsWith('ZMĚNA') && fs.existsSync(path.join(audioDir, `${r.id}.mp3`));
   return args.force || !done;
 });
-// Tagged scripts for Eleven v3 (voice/tts.json: { id: "[excited] Twenty! ..." }) are spoken instead of the plain text.
-const ttsFile = path.join(args.voice, 'tts.json');
+// Tagged scripts for Eleven v3 (voice/tts.json: { id: "[excited] Twenty! ..." }; Czech: tts.cs.json) are spoken
+// instead of the plain text.
+const ttsFile = path.join(args.voice, lang === 'cs' ? 'tts.cs.json' : 'tts.json');
 const tagged = fs.existsSync(ttsFile) ? JSON.parse(fs.readFileSync(ttsFile, 'utf8')) : {};
-for (const r of todo) r.say = tagged[r.id] || r.text;
+for (const r of todo) r.say = tagged[r.id] || (lang === 'cs' ? r.cs : r.text);
 const anyTagged = todo.some((r) => tagged[r.id]);
 const chars = todo.reduce((n, r) => n + r.say.length, 0);
-console.log(`${args.wave}: ${todo.length}/${rows.length} lines to render, ${chars} characters`);
+console.log(`${args.wave} ${lang.toUpperCase()}: ${todo.length}/${rows.length} lines to render, ${chars} characters`);
 for (const r of todo) console.log(`  ${r.order.padStart(3)}  ${r.id.padEnd(28)} ${r.say.slice(0, 70)}`);
 if (args['dry-run'] || !todo.length) process.exit(0);
 
@@ -97,5 +106,5 @@ for (const r of todo) {
   }
 }
 if (!files.length) die('nothing rendered');
-const res = spawnSync('python3', [path.join(HERE, 'voice_ingest.py'), 'ingest', ...files, '--pack', args.pack, '--voice', args.voice, '--who', 'klon'], { stdio: 'inherit' });
+const res = spawnSync('python3', [path.join(HERE, 'voice_ingest.py'), 'ingest', ...files, '--pack', args.pack, '--voice', args.voice, '--who', 'klon', '--lang', lang], { stdio: 'inherit' });
 process.exit(res.status ?? 1);

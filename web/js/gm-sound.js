@@ -7,6 +7,7 @@
 //   sound.el (Sound tab body), sound.settingsEl (Settings panel), sound.update(view)
 import { h, toast, ask } from './client.js';
 import { icon } from './ui.js';
+import { openVoiceReview } from './voice-review.js';
 import { createSfxBoard, loadCoreManifest, mergePads, hotkeyLabel } from './sfx.js';
 
 const fmtBytes = (n) => (n >= 1048576 ? `${(n / 1048576).toFixed(1)} MB` : `${Math.round((n || 0) / 1024)} KB`);
@@ -335,7 +336,10 @@ export function createSound({ client, act, getView, audio }) {
         h('p.hint', 'Render every pack quip, achievement announcement and boss line once, so they play instantly. Lines already cached are skipped; you can stop and resume.'),
         h('div.row-start', preBtn, preStop),
         preBar,
-        preInfo)),
+        preInfo,
+        h('div.col-head', h('h2', 'Recordings')),
+        h('p.hint', 'Listen to the recorded lines in English and Czech and mark the bad ones to record again.'),
+        h('div.row-start', h('button.btn.btn-sm', { type: 'button', onclick: () => openVoiceReview() }, icon('play', { size: 14 }), 'Review recordings')))),
   );
 
   /* ---------- Settings → Voice ---------- */

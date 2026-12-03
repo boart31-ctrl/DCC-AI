@@ -303,8 +303,11 @@ function loadQuips(io, raw, warnings, voices) {
     // "also": extra categories the same line fits (e.g. the cleanup-crew line after a floor AND after a won fight).
     const also = Array.isArray(q.also) ? [...new Set(q.also.filter((c) => isStr(c) && CATEGORY_RE.test(c) && c !== q.category))] : [];
     if (Array.isArray(q.also) && also.length !== q.also.length) warnings.push(`quips.json ${q.id}: also has invalid or duplicate categories, kept ${also.length}`);
-    // `cs`: the Czech line (the TV in Czech speaks it; recorded English audio is skipped then).
-    return { id: q.id, category: q.category, text: q.text.trim(), audio: generic, audioByVoice, ...(also.length ? { also } : {}), ...(isStr(q.cs) ? { cs: q.cs.trim().slice(0, 1000) } : {}) };
+    // `cs`: the Czech line (the TV in Czech speaks it); `audioCs`: its recording (audio/cs/<id>.mp3). English audio
+    // never plays for the Czech line.
+    const audioCs = isStr(q.audioCs) && isStr(q.cs) ? assetUrl(io, 'audio', q.audioCs, warnings, `quip ${q.id} (cs)`) : null;
+    return { id: q.id, category: q.category, text: q.text.trim(), audio: generic, audioByVoice, ...(also.length ? { also } : {}),
+      ...(isStr(q.cs) && stripVoiceTags(q.cs) ? { cs: stripVoiceTags(q.cs).slice(0, 1000) } : {}), ...(audioCs ? { audioCs } : {}) };
   });
 }
 
@@ -652,7 +655,10 @@ function finish(pack) {
   // recorded quip plays that file (edit the text and it falls back to TTS until it is recorded again).
   pack.quipsByText = new Map();
   for (const q of pack.quips) {
-    if (q.audio || Object.keys(q.audioByVoice ?? {}).length) pack.quipsByText.set(voiceKey(q.text), q);
+    const rec = (x) => x.audio || x.audioCs || Object.keys(x.audioByVoice ?? {}).length;
+    if (!rec(q) && !q.cs) continue;
+    const k = voiceKey(q.text), had = pack.quipsByText.get(k);
+    if (!had || (rec(q) && !rec(had))) pack.quipsByText.set(k, q); // a recorded quip wins over a text-only one
   }
   for (const q of pack.quips) {
     for (const c of [q.category, ...(q.also ?? [])]) {
@@ -681,15 +687,29 @@ export const looksCzech = (text) => /[ěščřžýáíéůúťďňĚŠČŘŽÝÁ
  * recording), and any Czech text gets a Czech browser voice. Returns { text, lang } (lang null = voice default).
  */
 export function lineForLang(pack, item, lang) {
-  const q = item.quipId ? pack?.quipsById?.get(item.quipId) : null;
+  // a line spoken by its text (monster intro, Director page) finds its quip too, so it has a Czech version
+  const q = item.quipId ? pack?.quipsById?.get(item.quipId) : pack?.quipsByText?.get(voiceKey(item.text)) ?? null;
   let text = lang === 'cs' && q?.cs ? q.cs : item.text;
   if (lang === 'cs' && !q?.cs) text = text.replace(/^New achievement\. /, 'Nový achievement. ').replace(/^New achievement! /, 'Nový achievement! ');
   return { text, lang: looksCzech(text) ? 'cs-CZ' : null, swapped: text !== item.text };
 }
 
+/** GM desk "Voice review": every quip line with its English and Czech text and recordings (GM only, /api/voice). */
+export function voiceReviewLines(pack, voiceId = null) {
+  return (pack?.quips ?? []).map((q) => ({
+    id: q.id, category: q.category, text: q.text, cs: q.cs ?? null,
+    audio: quipAudio(q, voiceId), audioCs: q.audioCs ?? null,
+  }));
+}
+
 /** Audio URL for a quip in a given voice: audio/<voiceId>/<file> beats audio/<file>. */
 export function quipAudio(quip, voiceId) {
   return quip.audioByVoice?.[voiceId] ?? quip.audio ?? null;
+}
+
+/** Eleven v3 performance tags (`[excited]`, `[laughs]`) are for the recording only: never shown or spoken by TTS. */
+export function stripVoiceTags(text) {
+  return String(text ?? '').replace(/\[[^\]\n]{1,40}\]\s*/g, '').replace(/\s+/g, ' ').trim();
 }
 
 /** Text key for recorded lines: whitespace, case, curly quotes, trailing punctuation and Eleven v3 tags
@@ -698,9 +718,11 @@ export function voiceKey(text) {
   return String(text ?? '').replace(/\[[^\]\n]{1,40}\]\s*/g, '').replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"').replace(/\s+/g, ' ').trim().toLowerCase().replace(/[.!?…]+$/, '');
 }
 
-/** Recorded audio for any line: its own quip first, then a recorded quip with the same text. */
-export function recordedAudio(pack, { quipId = null, text = '' } = {}, voiceId = null) {
+/** Recorded audio for any line: its own quip first, then a recorded quip with the same text.
+ * lang 'cs' = the Czech version of the line: only a Czech recording (`audioCs`), never the English one. */
+export function recordedAudio(pack, { quipId = null, text = '' } = {}, voiceId = null, lang = 'en') {
   const own = quipId ? pack?.quipsById?.get(quipId) : null;
+  if (lang === 'cs') return own?.audioCs ?? (text ? pack?.quipsByText?.get(voiceKey(text))?.audioCs : null) ?? null;
   const ownUrl = own ? quipAudio(own, voiceId) : null;
   if (ownUrl) return ownUrl;
   const byText = text ? pack?.quipsByText?.get(voiceKey(text)) : null;

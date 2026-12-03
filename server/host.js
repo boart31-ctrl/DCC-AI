@@ -337,7 +337,7 @@ export function createHost(opts) {
       const item = said.swapped ? { ...raw, text: said.text } : raw;
       logEvent({ at: now(), kind: 'play', id: item.id, priority: item.priority, text: item.text, quipId: item.quipId });
       const silent = !!state.session.aiMute; // Mute AI: subtitle only, no audio / TTS / speech
-      const audio = silent || said.swapped ? null : recordedAudio(pack, item, state.session.voice);
+      const audio = silent ? null : said.swapped ? recordedAudio(pack, raw, state.session.voice, 'cs') : recordedAudio(pack, item, state.session.voice);
       recentPlays.set(item.id, { text: item.text, ttsVoice: item.ttsVoice ?? null, cue: item.cue ?? null });
       while (recentPlays.size > 50) recentPlays.delete(recentPlays.keys().next().value);
       toStage({
