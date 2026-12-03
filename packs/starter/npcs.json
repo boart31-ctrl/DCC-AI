@@ -304,7 +304,7 @@
   "name": "Doorman Brute",
   "role": "Staff door bouncer, three metres of muscle in a very small suit",
   "floor": 1,
-  "image": "doorman_brute.webp",
+  "image": "ha_doorman.webp",
   "tags": [
    "npc",
    "homebrew",
@@ -324,7 +324,7 @@
   "name": "The Velvet Rope",
   "role": "A living queue barrier with opinions",
   "floor": 1,
-  "image": "velvet_rope_serpent.webp",
+  "image": "ha_velvet_rope.webp",
   "tags": [
    "npc",
    "homebrew",
