@@ -613,6 +613,20 @@ def cmd_apply_cs(a) -> None:
         for e in ents[fn]:
             if e.get("id") == base:
                 e[field] = t
+    # a pack that keeps its Czech quips in i18n/quips.cs.txt (`id|line`, tags added by its merge tool) gets the
+    # edit there too, so the next merge keeps it
+    txt = pack / "i18n" / "quips.cs.txt"
+    if changed and txt.exists() and not a.dry_run:
+        out, hit = [], 0
+        for line in txt.read_text(encoding="utf-8").splitlines():
+            k = line.partition("|")[0].strip()
+            if k in changed:
+                plain = re.sub(r"\s{2,}", " ", re.sub(r"\[[^\]\n]{1,40}\]\s*", "", changed[k])).strip()
+                line = f"{k}|{plain}"
+                hit += 1
+            out.append(line)
+        txt.write_text("\n".join(out) + "\n", encoding="utf-8")
+        print(f"  {hit} also written to {txt}")
     if changed and not a.dry_run:
         save_json(pack / "quips.json", quips)
         for fn, data in ents.items():
