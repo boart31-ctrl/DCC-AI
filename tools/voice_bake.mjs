@@ -51,15 +51,18 @@ const csvFile = path.join(args.voice, 'WAVES.csv');
 if (!fs.existsSync(csvFile)) die(`${csvFile} missing: run voice_ingest.py plan first`);
 const lang = args.lang === 'cs' ? 'cs' : 'en';
 if (args.lang && args.lang !== true && !['en', 'cs'].includes(args.lang)) die('--lang is en or cs');
+// waves.json may limit a wave to some languages ("langs": ["cs"]): the other language never renders it
+const spec = fs.existsSync(path.join(args.voice, 'waves.json')) ? JSON.parse(fs.readFileSync(path.join(args.voice, 'waves.json'), 'utf8')) : {};
+// --wave takes one wave, a comma list (V02,V05) or a batch name from waves.json "batches" ({ "CZ1": ["V01", ...] })
 const all = String(args.wave).toUpperCase() === 'ALL';
 // a line written in Czech only is never rendered by the English bake (its Czech take covers it)
 const czechText = (t) => /[ěščřžůňťďíýĚŠČŘŽŮŇŤĎÍÝ]/.test(t);
-// waves.json may limit a wave to some languages ("langs": ["cs"]): the other language never renders it
-const spec = fs.existsSync(path.join(args.voice, 'waves.json')) ? JSON.parse(fs.readFileSync(path.join(args.voice, 'waves.json'), 'utf8')) : {};
 const langsOf = Object.fromEntries((spec.waves || []).filter((w) => Array.isArray(w.langs)).map((w) => [w.wave.toUpperCase(), w.langs]));
-const rows = readCsv(csvFile).filter((r) => (all || r.wave.toUpperCase() === String(args.wave).toUpperCase()) && (lang === 'en' ? !czechText(r.text) : r.cs)
+const batches = Object.fromEntries(Object.entries(spec.batches || {}).map(([k, v]) => [k.toUpperCase(), v.map((w) => String(w).toUpperCase())]));
+const wanted = new Set(batches[String(args.wave).toUpperCase()] ?? String(args.wave).toUpperCase().split(/[\s,]+/).filter(Boolean));
+const rows = readCsv(csvFile).filter((r) => (all || wanted.has(r.wave.toUpperCase())) && (lang === 'en' ? !czechText(r.text) : r.cs)
   && (!langsOf[r.wave.toUpperCase()] || langsOf[r.wave.toUpperCase()].includes(lang)));
-if (!rows.length && !all && (spec.waves || []).some((w) => w.wave.toUpperCase() === String(args.wave).toUpperCase() && Array.isArray(w.langs) && !w.langs.includes(lang))) {
+if (!rows.length && !all && (spec.waves || []).some((w) => wanted.has(w.wave.toUpperCase()) && Array.isArray(w.langs) && !w.langs.includes(lang))) {
   console.log(`${args.wave}: not recorded in ${lang} (waves.json langs), nothing to do`);
   process.exit(0);
 }
