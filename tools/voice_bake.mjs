@@ -88,7 +88,8 @@ for (let i = todo.length - 1; i >= 0; i--) {
   const k = key(lang === 'cs' ? todo[i].cs : todo[i].text);
   if (!only && (doneText.has(k) || todo.findIndex((r) => key(lang === 'cs' ? r.cs : r.text) === k) < i)) todo.splice(i, 1);
 }
-const anyTagged = todo.some((r) => tagged[r.id]);
+// Eleven v3 performs [tags]; older models read them out loud, so any tagged line (tts.json or the Czech text itself) → v3
+const anyTagged = todo.some((r) => tagged[r.id] || /\[[^\]\n]{1,40}\]/.test(r.say));
 const chars = todo.reduce((n, r) => n + r.say.length, 0);
 console.log(`${args.wave} ${lang.toUpperCase()}: ${todo.length}/${rows.length} lines to render, ${chars} characters`);
 for (const r of todo) console.log(`  ${r.order.padStart(3)}  ${r.id.padEnd(28)} ${r.say.slice(0, 70)}`);
@@ -106,6 +107,8 @@ const voiceSettings = {
 };
 const el = createElevenLabs({ apiKey, timeoutMs: 60_000 });
 const modelId = typeof args.model === 'string' ? args.model : process.env.ELEVENLABS_MODEL_ID || (anyTagged ? 'eleven_v3' : DEFAULT_MODEL);
+if (anyTagged && !/v3/.test(modelId)) console.warn(`warn: tagged lines but model ${modelId} reads tags out loud (ELEVENLABS_MODEL_ID / --model)`);
+console.log(`model ${modelId}`);
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'voice-bake-'));
 const files = [];
 for (const r of todo) {
