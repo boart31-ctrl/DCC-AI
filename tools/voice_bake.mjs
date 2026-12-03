@@ -68,6 +68,13 @@ const todo = rows.filter((r) => {
 const ttsFile = path.join(args.voice, lang === 'cs' ? 'tts.cs.json' : 'tts.json');
 const tagged = fs.existsSync(ttsFile) ? JSON.parse(fs.readFileSync(ttsFile, 'utf8')) : {};
 for (const r of todo) r.say = tagged[r.id] || (lang === 'cs' ? r.cs : r.text);
+// Same text under several ids (a werewolf's three forms) is rendered once: the engine finds it by text.
+const key = (t) => String(t || '').replace(/\[[^\]\n]{1,40}\]\s*/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
+const doneText = new Set(rows.filter((r) => !todo.includes(r)).map((r) => key(lang === 'cs' ? r.cs : r.text)));
+for (let i = todo.length - 1; i >= 0; i--) {
+  const k = key(lang === 'cs' ? todo[i].cs : todo[i].text);
+  if (!only && (doneText.has(k) || todo.findIndex((r) => key(lang === 'cs' ? r.cs : r.text) === k) < i)) todo.splice(i, 1);
+}
 const anyTagged = todo.some((r) => tagged[r.id]);
 const chars = todo.reduce((n, r) => n + r.say.length, 0);
 console.log(`${args.wave} ${lang.toUpperCase()}: ${todo.length}/${rows.length} lines to render, ${chars} characters`);

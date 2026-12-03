@@ -3803,73 +3803,2091 @@
   "cs": "[sarcastic] Lebka do tvého HUDu. Zákaznická podpora ji nemůže přepnout na smajlíka."
  },
  {
+  "id": "srd_awakened_shrub_intro",
+  "category": "monster_intro",
+  "text": "That bush just moved. Yes, the bush. An Awakened Shrub, and it has opinions about trespassers.",
+  "cs": "Ten keř se pohnul. Ano, ten keř. Probuzený keř [laughs] a má názor na vetřelce."
+ },
+ {
+  "id": "srd_baboon_intro",
+  "category": "monster_intro",
+  "text": "A baboon! Loud, red-bottomed, and absolutely sure this is its territory.",
+  "cs": "Pavián! Hlučný, s rudým zadkem a naprosto přesvědčený, že tohle je jeho území."
+ },
+ {
+  "id": "srd_badger_intro",
+  "category": "monster_intro",
+  "text": "A badger. Small, furious, and completely unwilling to negotiate.",
+  "cs": "Jezevec. Malý, zuřivý a naprosto neochotný vyjednávat."
+ },
+ {
+  "id": "srd_bat_intro",
+  "category": "monster_intro",
+  "text": "A bat flutters out of the dark. Squeaky, bitey, and terrible at personal space.",
+  "cs": "Ze tmy vylétl netopýr. Pištivý, kousavý [laughs] a osobní prostor mu nic neříká."
+ },
+ {
+  "id": "srd_cat_intro",
+  "category": "monster_intro",
+  "text": "A cat. It does not care about you. It may still scratch you, purely on principle.",
+  "cs": "Kočka. Nezajímáte ji. I tak vás možná poškrábe, čistě z principu."
+ },
+ {
+  "id": "srd_commoner_intro",
+  "category": "monster_intro",
+  "text": "A regular person, crawlers. Just a commoner, scared and holding a pitchfork. Think before you swing.",
+  "cs": "Obyčejný člověk, crawleři. Jen vyděšený vesničan s vidlemi. [whispers] Přemýšlejte, než se rozmáchnete."
+ },
+ {
+  "id": "srd_crab_intro",
+  "category": "monster_intro",
+  "text": "A crab scuttles sideways into your life. Two claws, zero manners.",
+  "cs": "Do vašeho života vcupital bokem krab. Dvě klepeta, nula slušnosti."
+ },
+ {
+  "id": "srd_deer_intro",
+  "category": "monster_intro",
+  "text": "A deer. Big eyes, wobbly legs, and a very good chance it just runs away.",
+  "cs": "Jelen. Velké oči, vratké nohy a velká šance, že prostě uteče."
+ },
+ {
+  "id": "srd_eagle_intro",
+  "category": "monster_intro",
+  "text": "An eagle dives from above! Sharp beak, sharper talons, and a very good view of your scalp.",
+  "cs": "Shora se řítí orel! Ostrý zobák, ještě ostřejší pařáty [laughs] a skvělý výhled na vaše temeno."
+ },
+ {
+  "id": "srd_frog_intro",
+  "category": "monster_intro",
+  "text": "A frog. Ribbit. That's it. That's the threat.",
+  "cs": "Žába. Kvák. [deadpan] To je všechno. To je ta hrozba."
+ },
+ {
+  "id": "srd_giant_fire_beetle_intro",
+  "category": "monster_intro",
+  "text": "A Giant Fire Beetle! It glows, it bites, and it makes a decent lantern once you're done.",
+  "cs": "Obří ohnivý brouk! Svítí, kouše [laughs] a až skončíte, bude z něj slušná lucerna."
+ },
+ {
+  "id": "srd_goat_intro",
+  "category": "monster_intro",
+  "text": "A goat. It will headbutt you, then eat your boots. In that order, if you're lucky.",
+  "cs": "Koza. Nabere vás hlavou a pak vám sežere boty. [laughs] V tomhle pořadí, když budete mít štěstí."
+ },
+ {
+  "id": "srd_hawk_intro",
+  "category": "monster_intro",
+  "text": "A hawk screeches overhead and picks you as lunch. Bold choice, little bird.",
+  "cs": "Nad vámi zaječí jestřáb a vybral si vás k obědu. Odvážná volba, ptáčku."
+ },
+ {
+  "id": "srd_homunculus_intro",
+  "category": "monster_intro",
+  "text": "A Homunculus. A tiny winged servant made by a wizard, with a sleepy, poisonous bite. Its master is probably nearby.",
+  "cs": "Homunkulus. Malinký okřídlený sluha stvořený čarodějem s uspávacím jedovatým kousnutím. [whispers] Jeho pán je asi nablízku."
+ },
+ {
+  "id": "srd_hyena_intro",
+  "category": "monster_intro",
+  "text": "Hyenas! They laugh while they bite. You will not be laughing.",
+  "cs": "Hyeny! Smějí se, když koušou. [ominous] Vy se smát nebudete."
+ },
+ {
+  "id": "srd_jackal_intro",
+  "category": "monster_intro",
+  "text": "A jackal sniffs the air. Small, sneaky, and it brought the pack.",
+  "cs": "Šakal větří. Malý, záludný a přivedl si smečku."
+ },
+ {
+  "id": "srd_lemure_intro",
+  "category": "monster_intro",
+  "text": "A Lemure oozes up from the pit. A melting blob of a devil, too dumb to quit and too ugly to look at.",
+  "cs": "Z jámy se vyplazí lemur. Roztékající se ďáblík, moc hloupý, aby to vzdal, a moc ošklivý, aby se na něj dalo koukat."
+ },
+ {
+  "id": "srd_lizard_intro",
+  "category": "monster_intro",
+  "text": "A lizard. It flicks its tongue at you, which is honestly the most interaction you've had all day.",
+  "cs": "Ještěrka. Vyplázne na vás jazyk, [laughs] což je upřímně nejvíc kontaktu, co jste dnes měli."
+ },
+ {
+  "id": "srd_octopus_intro",
+  "category": "monster_intro",
+  "text": "An octopus. Eight arms, ink for days, and it already knows where the exit is.",
+  "cs": "Chobotnice. Osm chapadel, inkoustu habaděj a už ví, kde je východ."
+ },
+ {
+  "id": "srd_owl_intro",
+  "category": "monster_intro",
+  "text": "An owl. Silent wings, big eyes, and it has been watching you for a while.",
+  "cs": "Sova. Tichá křídla, velké oči a už vás chvíli pozoruje."
+ },
+ {
+  "id": "srd_quipper_intro",
+  "category": "monster_intro",
+  "text": "Something with teeth is in the water. A Quipper. Smell blood and they all show up.",
+  "cs": "Ve vodě je něco se zuby. Kousavá ryba. [ominous] Ucítí krev a připlavou všechny."
+ },
+ {
+  "id": "srd_rat_intro",
+  "category": "monster_intro",
+  "text": "A rat! Just a rat. Classic dungeon décor with teeth.",
+  "cs": "Krysa! Prostě krysa. Klasická výzdoba dungeonu, se zuby."
+ },
+ {
+  "id": "srd_raven_intro",
+  "category": "monster_intro",
+  "text": "A raven lands nearby and says a word you really didn't want to hear. Then it pecks.",
+  "cs": "Kousek od vás přistál havran a řekl slovo, které jste fakt slyšet nechtěli. [laughs] Pak klove."
+ },
+ {
+  "id": "srd_scorpion_intro",
+  "category": "monster_intro",
+  "text": "A scorpion raises its tail. Small, armored, and dripping with bad intentions.",
+  "cs": "Štír zvedá ocas. Malý, obrněný a odkapávají z něj zlé úmysly."
+ },
+ {
+  "id": "srd_sea_horse_intro",
+  "category": "monster_intro",
+  "text": "A sea horse. Adorable, harmless, and somehow still entered as a combatant. Okay then.",
+  "cs": "Mořský koník. Roztomilý, neškodný a nějak se přesto přihlásil do boje. [sighs] No dobře."
+ },
+ {
+  "id": "srd_shrieker_intro",
+  "category": "monster_intro",
+  "text": "A Shrieker! A giant mushroom that screams when you come close, and everything nearby hears it.",
+  "cs": "Ječivka! Obří houba, která ječí, když se přiblížíte, [shouting] a slyší to všechno v okolí."
+ },
+ {
+  "id": "srd_spider_intro",
+  "category": "monster_intro",
+  "text": "A spider drops from the ceiling on a silk thread. Right in front of your face. You're welcome.",
+  "cs": "Ze stropu se spustil pavouk na vlákně. Přímo před vaším obličejem. [laughs] Není zač."
+ },
+ {
+  "id": "srd_vulture_intro",
+  "category": "monster_intro",
+  "text": "A vulture circles, patient and hopeful. It is betting on you losing.",
+  "cs": "Krouží sup, trpělivý a plný naděje. Sází na to, že prohrajete."
+ },
+ {
+  "id": "srd_weasel_intro",
+  "category": "monster_intro",
+  "text": "A weasel. Quick, slinky, and much braver than it has any right to be.",
+  "cs": "Lasička. Rychlá, mrštná a mnohem odvážnější, než by měla být."
+ },
+ {
+  "id": "srd_bandit_intro",
+  "category": "monster_intro",
+  "text": "Bandits! Your money or your life, and they're hoping you pick wrong.",
+  "cs": "Banditi! Peníze, nebo život, a doufají, že si vyberete špatně."
+ },
+ {
+  "id": "srd_blood_hawk_intro",
+  "category": "monster_intro",
+  "text": "Blood Hawks! They hunt in flocks and go straight for the eyes.",
+  "cs": "Krvaví jestřábi! Loví v hejnech a jdou rovnou po očích."
+ },
+ {
+  "id": "srd_camel_intro",
+  "category": "monster_intro",
+  "text": "A camel. It spits, it kicks, and it judges you silently.",
+  "cs": "Velbloud. Plive, kope a mlčky vás soudí."
+ },
+ {
+  "id": "srd_cultist_intro",
+  "category": "monster_intro",
+  "text": "Cultists in dark robes, chanting to something with too many eyes. Interrupt the sermon.",
+  "cs": "Kultisté v temných kápích zpívají něčemu, co má moc očí. [urgently] Přerušte kázání."
+ },
+ {
+  "id": "srd_flying_snake_intro",
+  "category": "monster_intro",
+  "text": "A snake. With wings. Of course it has wings. Why wouldn't it.",
+  "cs": "Had. S křídly. [sighs] Samozřejmě, že má křídla. Proč by neměl."
+ },
+ {
+  "id": "srd_giant_crab_intro",
+  "category": "monster_intro",
+  "text": "A Giant Crab! Claws like hedge clippers and a shell like a car door.",
+  "cs": "Obří krab! Klepeta jako nůžky na živý plot a krunýř jako dveře od auta."
+ },
+ {
+  "id": "srd_giant_rat_intro",
+  "category": "monster_intro",
+  "text": "A Giant Rat! Dog-sized, yellow-toothed, and very hungry.",
+  "cs": "Obří krysa! Velká jako pes, žluté zuby a strašný hlad."
+ },
+ {
+  "id": "srd_giant_rat_diseased_intro",
+  "category": "monster_intro",
+  "text": "A Giant Rat, and this one looks sick. Very sick. Do not let it bite you. Seriously.",
+  "cs": "Obří krysa a tahle vypadá nemocně. Hodně nemocně. [whispers] Nenechte se kousnout. Vážně."
+ },
+ {
+  "id": "srd_giant_weasel_intro",
+  "category": "monster_intro",
+  "text": "A Giant Weasel. Everything you hated about the small one, now in large.",
+  "cs": "Obří lasice. Všechno, co jste nesnášeli na té malé, teď ve velkém."
+ },
+ {
+  "id": "srd_guard_intro",
+  "category": "monster_intro",
+  "text": "A guard. Helmet, spear, and orders to stop you. He takes his orders very seriously.",
+  "cs": "Strážný. Helma, kopí a rozkaz vás zastavit. Rozkazy bere hodně vážně."
+ },
+ {
+  "id": "srd_kobold_intro",
+  "category": "monster_intro",
+  "text": "A kobold! Tiny, scaly, and leader of a very ambitious trap-building club.",
+  "cs": "Kobold! Malinký, šupinatý a šéf velmi ambiciózního klubu stavitelů pastí."
+ },
+ {
+  "id": "srd_mastiff_intro",
+  "category": "monster_intro",
+  "text": "A Mastiff! Big dog, big bite, very good boy for somebody else.",
+  "cs": "Mastif! Velký pes, velké kousnutí, [laughs] hodný pejsek, ale pro někoho jiného."
+ },
+ {
+  "id": "srd_merfolk_intro",
+  "category": "monster_intro",
+  "text": "Merfolk rise from the water with spears. Half fish, all business.",
+  "cs": "Z vody se vynořují mořští lidé s kopími. Napůl ryby, naplno vážní."
+ },
+ {
+  "id": "srd_mule_intro",
+  "category": "monster_intro",
+  "text": "A mule. Stubborn, loud, and carrying somebody else's stuff. Maybe your loot now.",
+  "cs": "Mula. Tvrdohlavá, hlučná a nese cizí věci. [mischievously] Možná teď vaši kořist."
+ },
+ {
+  "id": "srd_noble_intro",
+  "category": "monster_intro",
+  "text": "A noble! Fine clothes, a rapier, and the deep belief that you are beneath them.",
+  "cs": "Šlechtic! Jemné šaty, rapír a hluboké přesvědčení, že jste pod jeho úroveň."
+ },
+ {
+  "id": "srd_poisonous_snake_intro",
+  "category": "monster_intro",
+  "text": "A poisonous snake coils and hisses. One bite is all it needs.",
+  "cs": "Jedovatý had se stočí a zasyčí. Stačí mu jedno kousnutí."
+ },
+ {
+  "id": "srd_pony_intro",
+  "category": "monster_intro",
+  "text": "A pony! Cute, round, and capable of a surprisingly mean kick.",
+  "cs": "Poník! Roztomilý, kulatý a schopný překvapivě zlého kopance."
+ },
+ {
+  "id": "srd_stirge_intro",
+  "category": "monster_intro",
+  "text": "Stirges! Flying mosquitoes the size of cats. They stab in and they drink. Swat fast.",
+  "cs": "Krvosajové! Létající komáři velcí jako kočky. Píchnou a pijí. [urgently] Plácejte rychle."
+ },
+ {
+  "id": "srd_tribal_warrior_intro",
+  "category": "monster_intro",
+  "text": "Tribal warriors, spears ready. This is their land, and you didn't knock.",
+  "cs": "Kmenoví válečníci s kopím v ruce. Tohle je jejich země a vy jste nezaklepali."
+ },
+ {
+  "id": "srd_acolyte_intro",
+  "category": "monster_intro",
+  "text": "An Acolyte. A junior priest with a holy symbol, a little magic, and a lot to prove.",
+  "cs": "Akolyta. Začínající kněz se svatým symbolem, trochou magie a spoustou toho, co chce dokázat."
+ },
+ {
+  "id": "srd_axe_beak_intro",
+  "category": "monster_intro",
+  "text": "An Axe Beak! A tall, angry, flightless bird with a beak like a hatchet. It runs fast. Run faster.",
+  "cs": "Sekerozobák! Vysoký, naštvaný nelétavý pták se zobákem jako sekyrka. Běhá rychle. [urgently] Běžte rychleji."
+ },
+ {
+  "id": "srd_blink_dog_intro",
+  "category": "monster_intro",
+  "text": "Blink Dogs! Now they're here. Now they're behind you. Good doggos, terrible to pin down.",
+  "cs": "Mžikoví psi! Teď jsou tady. Teď jsou za vámi. [laughs] Hodní pejsci, strašně těžko chytitelní."
+ },
+ {
+  "id": "srd_boar_intro",
+  "category": "monster_intro",
+  "text": "A boar! Tusks down, charging, and absolutely not stopping.",
+  "cs": "Kanec! Kly dolů, útočí a rozhodně se nezastaví."
+ },
+ {
+  "id": "srd_constrictor_snake_intro",
+  "category": "monster_intro",
+  "text": "A Constrictor Snake. It wants a hug. A long, slow, very final hug.",
+  "cs": "Škrtič. Chce obejmout. [whispers] Dlouze, pomalu a velmi definitivně."
+ },
+ {
+  "id": "srd_draft_horse_intro",
+  "category": "monster_intro",
+  "text": "A draft horse. Huge, gentle, and right now very, very confused.",
+  "cs": "Tažný kůň. Obrovský, mírný a teď hodně, hodně zmatený."
+ },
+ {
+  "id": "srd_dretch_intro",
+  "category": "monster_intro",
+  "text": "A Dretch. The lowest, saddest demon of the Abyss. It still wants to eat you.",
+  "cs": "Drečák. Nejnižší a nejsmutnější démon Propasti. [deadpan] Pořád vás chce sníst."
+ },
+ {
+  "id": "srd_drow_intro",
+  "category": "monster_intro",
+  "text": "A drow steps from the shadows. Dark elf, poisoned blades, and a smile you can't trust.",
+  "cs": "Ze stínů vystoupí drow. Temný elf, otrávené čepele a úsměv, kterému nelze věřit."
+ },
+ {
+  "id": "srd_elk_intro",
+  "category": "monster_intro",
+  "text": "An elk lowers its antlers. That's a lot of rack pointed your way.",
+  "cs": "Los sklopí paroží. To je hodně parohů mířících vaším směrem."
+ },
+ {
+  "id": "srd_flying_sword_intro",
+  "category": "monster_intro",
+  "text": "A sword floats in the air, all by itself. Nobody's holding it. It's swinging anyway.",
+  "cs": "Ve vzduchu se vznáší meč, úplně sám. Nikdo ho nedrží. [ominous] A stejně se rozmachuje."
+ },
+ {
+  "id": "srd_giant_badger_intro",
+  "category": "monster_intro",
+  "text": "A Giant Badger! All the rage of a badger, now the size of a sofa.",
+  "cs": "Obří jezevec! Všechen vztek jezevce, teď ve velikosti gauče."
+ },
+ {
+  "id": "srd_giant_bat_intro",
+  "category": "monster_intro",
+  "text": "A Giant Bat swoops in. Wingspan like a bedsheet, teeth like nails.",
+  "cs": "Přilétá obří netopýr. Rozpětí jako prostěradlo, zuby jako hřebíky."
+ },
+ {
+  "id": "srd_giant_centipede_intro",
+  "category": "monster_intro",
+  "text": "A Giant Centipede. Too many legs, too much venom, and it is coming up your leg.",
+  "cs": "Obří stonožka. Moc nohou, moc jedu [whispers] a leze vám po noze."
+ },
+ {
+  "id": "srd_giant_frog_intro",
+  "category": "monster_intro",
+  "text": "A Giant Frog. It can swallow you whole. It is thinking about it right now.",
+  "cs": "Obří žába. Dokáže vás spolknout celé. [laughs] Zrovna o tom přemýšlí."
+ },
+ {
+  "id": "srd_giant_lizard_intro",
+  "category": "monster_intro",
+  "text": "A Giant Lizard. Cold-blooded, warm-hungry.",
+  "cs": "Obří ještěr. Studená krev, horký hlad."
+ },
+ {
+  "id": "srd_giant_owl_intro",
+  "category": "monster_intro",
+  "text": "A Giant Owl, silent as death and smart enough to talk. Maybe ask nicely?",
+  "cs": "Obří sova, tichá jako smrt a dost chytrá, aby mluvila. [whispers] Možná se zeptat hezky?"
+ },
+ {
+  "id": "srd_giant_poisonous_snake_intro",
+  "category": "monster_intro",
+  "text": "A Giant Poisonous Snake. Bigger fangs, more poison, same bad attitude.",
+  "cs": "Obří jedovatý had. Větší zuby, víc jedu, stejně zlá nálada."
+ },
+ {
+  "id": "srd_giant_wolf_spider_intro",
+  "category": "monster_intro",
+  "text": "A Giant Wolf Spider! It doesn't build webs. It chases you down.",
+  "cs": "Obří slíďák! Sítě nestaví. [ominous] Honí si vás."
+ },
+ {
+  "id": "srd_goblin_intro",
+  "category": "monster_intro",
+  "text": "A goblin! Small, green, and armed with the confidence of a much bigger monster.",
+  "cs": "Goblin! Malý, zelený a vyzbrojený sebevědomím mnohem většího monstra."
+ },
+ {
+  "id": "srd_grimlock_intro",
+  "category": "monster_intro",
+  "text": "A Grimlock. Blind, grey, and it can hear your heartbeat. Stop breathing so loud.",
+  "cs": "Grimlok. Slepý, šedý a slyší váš tep. [whispers] Přestaňte tak nahlas dýchat."
+ },
+ {
+  "id": "srd_panther_intro",
+  "category": "monster_intro",
+  "text": "A panther, black and silent. You noticed it only because it wanted you to.",
+  "cs": "Panter, černý a tichý. Všimli jste si ho jen proto, že to chtěl."
+ },
+ {
+  "id": "srd_pseudodragon_intro",
+  "category": "monster_intro",
+  "text": "A Pseudodragon! A tiny dragon, cat-sized, with a sleepy sting. Adorable. Dangerous. Possibly a pet.",
+  "cs": "Pseudodrak! Malinký drak velký jako kočka s uspávacím žihadlem. Rozkošný. Nebezpečný. [laughs] Možná mazlíček."
+ },
+ {
+  "id": "srd_riding_horse_intro",
+  "category": "monster_intro",
+  "text": "A riding horse, saddled and spooked. Somebody lost their ride.",
+  "cs": "Jezdecký kůň, osedlaný a vyplašený. Někdo přišel o svého oře."
+ },
+ {
+  "id": "srd_skeleton_intro",
+  "category": "monster_intro",
+  "text": "A skeleton rattles to its feet. All bones, no brains, still holding a sword.",
+  "cs": "Kostlivec se s chrastěním staví na nohy. Samé kosti, žádný mozek, a pořád drží meč."
+ },
+ {
+  "id": "srd_sprite_intro",
+  "category": "monster_intro",
+  "text": "A Sprite! Tiny, glowing, and armed with a bow and a very bad temper.",
+  "cs": "Skřítek! Malinký, zářící, vyzbrojený lukem a velmi špatnou náladou."
+ },
+ {
+  "id": "srd_steam_mephit_intro",
+  "category": "monster_intro",
+  "text": "A Steam Mephit hisses into view. Hot, wet, rude, and slightly smug about it.",
+  "cs": "Zasyčí parní mefit. Horký, mokrý, drzý a trochu si na tom zakládá."
+ },
+ {
+  "id": "srd_swarm_of_bats_intro",
+  "category": "monster_intro",
+  "text": "A Swarm of Bats! A cloud of squeaking, flapping chaos. Cover your face.",
+  "cs": "Hejno netopýrů! Mrak pištícího, mávajícího chaosu. [urgently] Zakryjte si obličej."
+ },
+ {
+  "id": "srd_swarm_of_rats_intro",
+  "category": "monster_intro",
+  "text": "A Swarm of Rats! One rat is gross. This is a carpet of them. Moving.",
+  "cs": "Hejno krys! Jedna krysa je nechutná. Tohle je jich celý koberec. [ominous] Pohyblivý."
+ },
+ {
+  "id": "srd_swarm_of_ravens_intro",
+  "category": "monster_intro",
+  "text": "A Swarm of Ravens! Black feathers, sharp beaks, and a lot of yelling.",
+  "cs": "Hejno havranů! Černé peří, ostré zobáky a spousta křiku."
+ },
+ {
+  "id": "srd_violet_fungus_intro",
+  "category": "monster_intro",
+  "text": "A Violet Fungus. A purple mushroom with whipping tendrils that rot whatever they touch. Keep your distance.",
+  "cs": "Fialová houba. Purpurová houba s šlehajícími úponky, které rozkládají vše, čeho se dotknou. [whispers] Držte si odstup."
+ },
+ {
+  "id": "srd_wolf_intro",
+  "category": "monster_intro",
+  "text": "A wolf! Where there's one, the pack is circling. Stick together.",
+  "cs": "Vlk! Kde je jeden, krouží smečka. Držte se pohromadě."
+ },
+ {
+  "id": "srd_zombie_intro",
+  "category": "monster_intro",
+  "text": "A zombie shambles forward. Slow, rotten, and it will not stop until you make it stop.",
+  "cs": "Kupředu se šourá zombie. Pomalá, shnilá [ominous] a nezastaví se, dokud ji nezastavíte vy."
+ },
+ {
+  "id": "srd_ape_intro",
+  "category": "monster_intro",
+  "text": "An ape! Strong arms, short temper, and a rock it is about to throw at you.",
+  "cs": "Lidoop! Silné paže, krátká nálada a kámen, který po vás právě hodí."
+ },
+ {
+  "id": "srd_black_bear_intro",
+  "category": "monster_intro",
+  "text": "A black bear. It smelled your snacks, and now it wants the snacks and you.",
+  "cs": "Černý medvěd. Ucítil vaše svačiny a teď chce svačiny i vás."
+ },
+ {
+  "id": "srd_cockatrice_intro",
+  "category": "monster_intro",
+  "text": "A Cockatrice! An ugly chicken-lizard whose bite turns flesh to stone. Do not get pecked.",
+  "cs": "Kokatrice! Ošklivá slepičí ještěrka, jejíž kousnutí mění tělo v kámen. [urgently] Nenechte se klovnout."
+ },
+ {
+  "id": "srd_crocodile_intro",
+  "category": "monster_intro",
+  "text": "A crocodile slides out of the murk. Just eyes and teeth, waiting for one mistake.",
+  "cs": "Z kalu se vysune krokodýl. Jen oči a zuby, čeká na jednu chybu."
+ },
+ {
+  "id": "srd_darkmantle_intro",
+  "category": "monster_intro",
+  "text": "Look up. No, really, look up. A Darkmantle drops from the ceiling and wraps your head in darkness.",
+  "cs": "Podívejte se nahoru. Ne, vážně, nahoru. [ominous] Ze stropu padá temnoplášť a zahalí vám hlavu do tmy."
+ },
+ {
+  "id": "srd_deep_gnome_svirfneblin_intro",
+  "category": "monster_intro",
+  "text": "A Deep Gnome slips out of the stone. Grey, quiet, and very good at hiding. Was it there the whole time?",
+  "cs": "Z kamene vyklouzne hlubinný gnóm. Šedý, tichý a skvělý v ukrývání. [whispers] Byl tu celou dobu?"
+ },
+ {
+  "id": "srd_dust_mephit_intro",
+  "category": "monster_intro",
+  "text": "A Dust Mephit! A small, dry, sneezing little devil that blinds you with grit.",
+  "cs": "Prachový mefit! Malý, suchý, kýchající ďáblík, který vás oslepí pískem."
+ },
+ {
+  "id": "srd_giant_goat_intro",
+  "category": "monster_intro",
+  "text": "A Giant Goat lowers its horns. Imagine a goat. Now imagine a truck. That.",
+  "cs": "Obří koza sklání rohy. Představte si kozu. Teď si představte náklaďák. [laughs] Tohle."
+ },
+ {
+  "id": "srd_giant_sea_horse_intro",
+  "category": "monster_intro",
+  "text": "A Giant Sea Horse charges through the water. Majestic, armored, and surprisingly pointy.",
+  "cs": "Vodou se řítí obří mořský koník. Majestátní, obrněný a překvapivě špičatý."
+ },
+ {
+  "id": "srd_giant_wasp_intro",
+  "category": "monster_intro",
+  "text": "A Giant Wasp! A stinger like a dagger and the personality of every wasp ever.",
+  "cs": "Obří vosa! Žihadlo jako dýka a povaha každé vosy, která kdy žila."
+ },
+ {
+  "id": "srd_gnoll_intro",
+  "category": "monster_intro",
+  "text": "Gnolls! Hyena-headed raiders who laugh while they hunt. They're laughing now.",
+  "cs": "Gnolové! Nájezdníci s hlavou hyeny, kteří se smějí, když loví. [ominous] Teď se smějí."
+ },
+ {
+  "id": "srd_gray_ooze_intro",
+  "category": "monster_intro",
+  "text": "A puddle on the floor just moved. Gray Ooze. It eats metal, so mind your weapons.",
+  "cs": "Ta louže na zemi se pohnula. Šedý sliz. Žere kov, [urgently] tak pozor na zbraně."
+ },
+ {
+  "id": "srd_hobgoblin_intro",
+  "category": "monster_intro",
+  "text": "Hobgoblins! Disciplined, armored, and marching in formation. These goblins went to military school.",
+  "cs": "Hobgoblini! Disciplinovaní, obrnění a pochodují ve formaci. Tihle goblini chodili na vojenskou akademii."
+ },
+ {
+  "id": "srd_ice_mephit_intro",
+  "category": "monster_intro",
+  "text": "An Ice Mephit! Cold, cranky, and it breathes frost right in your face.",
+  "cs": "Ledový mefit! Studený, mrzutý a dýchá vám mráz rovnou do obličeje."
+ },
+ {
+  "id": "srd_lizardfolk_intro",
+  "category": "monster_intro",
+  "text": "Lizardfolk! Scaly warriors with shields, spears, and a very practical view of you as food.",
+  "cs": "Ještěrani! Šupinatí válečníci se štíty, kopími a velmi praktickým pohledem na vás jako na jídlo."
+ },
+ {
+  "id": "srd_magma_mephit_intro",
+  "category": "monster_intro",
+  "text": "A Magma Mephit! A tiny devil made of molten rock. It explodes when it dies. Plan accordingly.",
+  "cs": "Magmový mefit! Malý ďáblík z roztavené horniny. Když umře, vybuchne. [laughs] Podle toho plánujte."
+ },
+ {
+  "id": "srd_magmin_intro",
+  "category": "monster_intro",
+  "text": "A Magmin! A small, cheerful fire spirit that sets everything it touches on fire. Including you.",
+  "cs": "Magmin! Malý, veselý ohnivý duch, který zapálí všechno, čeho se dotkne. [deadpan] Včetně vás."
+ },
+ {
+  "id": "srd_orc_intro",
+  "category": "monster_intro",
+  "text": "Orcs! Big axes, bigger shouting, and a burning need to fight you specifically.",
+  "cs": "Orkové! Velké sekery, ještě větší řev a palčivá potřeba bojovat právě s vámi."
+ },
+ {
+  "id": "srd_reef_shark_intro",
+  "category": "monster_intro",
+  "text": "A Reef Shark circles in the water. Not the biggest shark. Still a shark.",
+  "cs": "Ve vodě krouží útesový žralok. Není to největší žralok. [deadpan] Pořád je to žralok."
+ },
+ {
+  "id": "srd_rust_monster_intro",
+  "category": "monster_intro",
+  "text": "A Rust Monster! It eats metal. Your sword, your armor, your belt buckle. Hide the shiny things.",
+  "cs": "Rezavec! Žere kov. Váš meč, vaši zbroj, sponu na opasku. [urgently] Schovejte lesklé věci."
+ },
+ {
+  "id": "srd_sahuagin_intro",
+  "category": "monster_intro",
+  "text": "Sahuagin! Sea devils with tridents and too many teeth. They smell your blood from miles away.",
+  "cs": "Sahuagini! Mořští ďáblové s trojzubci a moc zubů. Ucítí vaši krev na kilometry."
+ },
+ {
+  "id": "srd_satyr_intro",
+  "category": "monster_intro",
+  "text": "A Satyr! Goat legs, panpipes, and a party you did not agree to join.",
+  "cs": "Satyr! Kozí nohy, panova flétna a večírek, na který jste nekývli."
+ },
+ {
+  "id": "srd_scout_intro",
+  "category": "monster_intro",
+  "text": "A scout. Bow ready, eyes sharp. It saw you long before you saw it.",
+  "cs": "Zvěd. Luk připravený, ostrý zrak. Viděl vás dávno předtím, než vy jeho."
+ },
+ {
+  "id": "srd_shadow_intro",
+  "category": "monster_intro",
+  "text": "A Shadow peels off the wall. It drains your strength with every touch. Bring light.",
+  "cs": "Ze zdi se odloupne stín. Každým dotykem vám vysává sílu. [whispers] Přineste světlo."
+ },
+ {
+  "id": "srd_swarm_of_beetles_intro",
+  "category": "monster_intro",
+  "text": "A Swarm of Beetles! Clicking, crawling, and everywhere at once.",
+  "cs": "Hejno brouků! Cvakají, lezou a jsou všude najednou."
+ },
+ {
+  "id": "srd_swarm_of_centipedes_intro",
+  "category": "monster_intro",
+  "text": "A Swarm of Centipedes! Thousands of legs. Not exaggerating. Thousands.",
+  "cs": "Hejno stonožek! Tisíce nohou. Nepřeháníme. [shouting] Tisíce."
+ },
+ {
+  "id": "srd_swarm_of_insects_intro",
+  "category": "monster_intro",
+  "text": "A Swarm of Insects! Buzzing, biting, crawling into your armor. Itchy doesn't cover it.",
+  "cs": "Roj hmyzu! Bzučí, kouše a leze vám pod zbroj. [laughs] Svědění je slabé slovo."
+ },
+ {
+  "id": "srd_swarm_of_spiders_intro",
+  "category": "monster_intro",
+  "text": "A Swarm of Spiders! A wave of tiny legs pouring out of the walls. Do not scream. They like screaming.",
+  "cs": "Hejno pavouků! Vlna malých nožiček valící se ze zdí. Nekřičte. [whispers] Mají rádi křik."
+ },
+ {
+  "id": "srd_swarm_of_wasps_intro",
+  "category": "monster_intro",
+  "text": "A Swarm of Wasps! Somebody kicked the nest. Probably you.",
+  "cs": "Roj vos! Někdo kopl do hnízda. [laughs] Nejspíš vy."
+ },
+ {
+  "id": "srd_thug_intro",
+  "category": "monster_intro",
+  "text": "A thug. Big fists, a club, and a boss who pays him to hurt people like you.",
+  "cs": "Grázl. Velké pěsti, obušek a šéf, který ho platí, aby ubližoval lidem jako vy."
+ },
+ {
+  "id": "srd_warhorse_intro",
+  "category": "monster_intro",
+  "text": "A warhorse! Trained for battle, armored, and stomping anything on two legs.",
+  "cs": "Válečný kůň! Vycvičený k boji, obrněný a dupe po všem, co má dvě nohy."
+ },
+ {
+  "id": "srd_warhorse_skeleton_intro",
+  "category": "monster_intro",
+  "text": "A Warhorse Skeleton. A dead horse, still charging. You can't beat a dead horse. You have to break it.",
+  "cs": "Kostlivec válečného koně. Mrtvý kůň, pořád útočí. [deadpan] Mrtvého koně neubijete. Musíte ho rozbít."
+ },
+ {
+  "id": "srd_worg_intro",
+  "category": "monster_intro",
+  "text": "A Worg! A huge, evil wolf that talks. And what it says is: dinner.",
+  "cs": "Vrrk! Obrovský zlý vlk, který mluví. [ominous] A říká: večeře."
+ },
+ {
+  "id": "srd_animated_armor_intro",
+  "category": "monster_intro",
+  "text": "An empty suit of armor clanks to life. Nobody inside. Plenty of anger.",
+  "cs": "Prázdná zbroj s řinčením ožívá. Nikdo uvnitř. Spousta vzteku."
+ },
+ {
+  "id": "srd_brass_dragon_wyrmling_intro",
+  "category": "monster_intro",
+  "text": "A Brass Dragon Wyrmling! A baby dragon, chatty, sun-loving, and breathing sleep gas. Still a dragon.",
+  "cs": "Mládě mosazného draka! Dračí mimino, upovídané, miluje slunce a dýchá uspávací plyn. [excited] Pořád je to drak."
+ },
+ {
+  "id": "srd_brown_bear_intro",
+  "category": "monster_intro",
+  "text": "A brown bear rises on its hind legs. That's a lot of bear.",
+  "cs": "Medvěd hnědý se staví na zadní. [laughs] To je hodně medvěda."
+ },
+ {
+  "id": "srd_bugbear_intro",
+  "category": "monster_intro",
+  "text": "A Bugbear! Big, hairy, and much sneakier than something that big should be.",
+  "cs": "Medvěduch! Velký, chlupatý a mnohem plíživější, než by něco tak velkého mělo být."
+ },
+ {
+  "id": "srd_copper_dragon_wyrmling_intro",
+  "category": "monster_intro",
+  "text": "A Copper Dragon Wyrmling! It loves jokes and riddles. It also spits acid. Tell a good one.",
+  "cs": "Mládě měděného draka! Miluje vtipy a hádanky. Taky plive kyselinu. [laughs] Řekněte nějaký dobrý."
+ },
+ {
+  "id": "srd_death_dog_intro",
+  "category": "monster_intro",
+  "text": "A Death Dog! Two heads, one disease, zero chill.",
+  "cs": "Pes smrti! Dvě hlavy, jedna nemoc, nula klidu."
+ },
+ {
+  "id": "srd_dire_wolf_intro",
+  "category": "monster_intro",
+  "text": "A Dire Wolf! A wolf the size of a pony, with a pack and a plan.",
+  "cs": "Strašlivý vlk! Vlk velký jako poník, se smečkou a plánem."
+ },
+ {
+  "id": "srd_dryad_intro",
+  "category": "monster_intro",
+  "text": "A Dryad steps out of a tree. Beautiful, ancient, and very protective of her forest.",
+  "cs": "Ze stromu vystoupí dryáda. Krásná, prastará a velmi ochranitelská ke svému lesu."
+ },
+ {
+  "id": "srd_duergar_intro",
+  "category": "monster_intro",
+  "text": "Duergar! Grey dwarves who can turn invisible and grow giant. Grumpy at any size.",
+  "cs": "Duergaři! Šedí trpaslíci, kteří umí zneviditelnět a narůst do obří velikosti. [laughs] Nabručení v jakékoli velikosti."
+ },
+ {
+  "id": "srd_ghoul_intro",
+  "category": "monster_intro",
+  "text": "A Ghoul! It eats the dead, and its claws paralyze the living. Don't freeze up.",
+  "cs": "Ghúl! Žere mrtvé a jeho drápy ochromí živé. [urgently] Neztuhněte."
+ },
+ {
+  "id": "srd_giant_eagle_intro",
+  "category": "monster_intro",
+  "text": "A Giant Eagle! Wings like sails and the eyes of a judge. Noble, proud, dangerous.",
+  "cs": "Obří orel! Křídla jako plachty a oči soudce. Vznešený, hrdý, nebezpečný."
+ },
+ {
+  "id": "srd_giant_hyena_intro",
+  "category": "monster_intro",
+  "text": "A Giant Hyena! Same laugh, bigger teeth.",
+  "cs": "Obří hyena! Stejný smích, větší zuby."
+ },
+ {
+  "id": "srd_giant_octopus_intro",
+  "category": "monster_intro",
+  "text": "A Giant Octopus! Eight huge arms, and every one of them wants to hold you underwater.",
+  "cs": "Obří chobotnice! Osm obrovských chapadel a každé vás chce držet pod vodou."
+ },
+ {
+  "id": "srd_giant_spider_intro",
+  "category": "monster_intro",
+  "text": "A Giant Spider! Webs across the room, venom in its fangs, and you are already in its parlor.",
+  "cs": "Obří pavouk! Sítě přes celou místnost, jed v klepetech [whispers] a vy už jste v jeho salonku."
+ },
+ {
+  "id": "srd_giant_toad_intro",
+  "category": "monster_intro",
+  "text": "A Giant Toad! It swallows things whole. It is looking at you like a snack.",
+  "cs": "Obří ropucha! Polyká věci vcelku. Dívá se na vás jako na chuťovku."
+ },
+ {
+  "id": "srd_giant_vulture_intro",
+  "category": "monster_intro",
+  "text": "A Giant Vulture, smart and patient, waiting for one of you to fall.",
+  "cs": "Obří sup, chytrý a trpělivý, čeká, až jeden z vás padne."
+ },
+ {
+  "id": "srd_harpy_intro",
+  "category": "monster_intro",
+  "text": "A Harpy! Half bird, half woman, and her song makes you walk right into her claws. Cover your ears.",
+  "cs": "Harpyje! Napůl pták, napůl žena, a její píseň vás dovede přímo do jejích drápů. [urgently] Zacpěte si uši."
+ },
+ {
+  "id": "srd_hippogriff_intro",
+  "category": "monster_intro",
+  "text": "A Hippogriff! Eagle in front, horse in back, and angry all over.",
+  "cs": "Hipogryf! Vepředu orel, vzadu kůň a naštvaný úplně celý."
+ },
+ {
+  "id": "srd_imp_intro",
+  "category": "monster_intro",
+  "text": "An Imp! A tiny red devil, invisible when it wants to be, with a poisonous tail. Mostly it just laughs at you.",
+  "cs": "Rarach! Malý rudý ďábel, neviditelný, kdy se mu zachce, s jedovatým ocasem. [laughs] Většinou se vám jen směje."
+ },
+ {
+  "id": "srd_lion_intro",
+  "category": "monster_intro",
+  "text": "A lion! The king of beasts, and you just walked into its throne room.",
+  "cs": "Lev! Král zvířat a vy jste mu právě vešli do trůnního sálu."
+ },
+ {
+  "id": "srd_quasit_intro",
+  "category": "monster_intro",
+  "text": "A Quasit! A tiny demon that shapeshifts, turns invisible, and whispers terrible ideas.",
+  "cs": "Kvazit! Malý démon, který mění podobu, mizí a šeptá strašné nápady."
+ },
+ {
+  "id": "srd_specter_intro",
+  "category": "monster_intro",
+  "text": "A Specter drifts through the wall. Cold, hateful, and hungry for the life in you.",
+  "cs": "Zdí proplouvá přízrak. Studený, nenávistný a hladový po životě ve vás."
+ },
+ {
+  "id": "srd_spy_intro",
+  "category": "monster_intro",
+  "text": "A spy. Friendly smile, hidden blade, and they know your name already.",
+  "cs": "Špeh. Přátelský úsměv, skrytá čepel [whispers] a už zná vaše jméno."
+ },
+ {
+  "id": "srd_swarm_of_quippers_intro",
+  "category": "monster_intro",
+  "text": "A Swarm of Quippers! The water is boiling with teeth. Do not swim. Do not even dip a toe.",
+  "cs": "Hejno kousavých ryb! Voda se vaří zuby. Neplavte. [urgently] Ani tam nestrkejte prst."
+ },
+ {
+  "id": "srd_tiger_intro",
+  "category": "monster_intro",
+  "text": "A tiger! Orange, black, silent, and already crouching to pounce.",
+  "cs": "Tygr! Oranžový, černý, tichý a už se krčí ke skoku."
+ },
+ {
+  "id": "srd_ankheg_intro",
+  "category": "monster_intro",
+  "text": "An Ankheg bursts out of the ground! A giant burrowing bug that spits acid. The floor is not safe.",
+  "cs": "Ze země vyrazí ankheg! Obří hrabavý brouk, který plive kyselinu. [ominous] Podlaha není bezpečná."
+ },
+ {
+  "id": "srd_awakened_tree_intro",
+  "category": "monster_intro",
+  "text": "That tree just pulled up its roots. An Awakened Tree, and it's been waiting centuries to step on someone.",
+  "cs": "Ten strom si právě vytáhl kořeny. Probuzený strom [laughs] a staletí čekal, až na někoho šlápne."
+ },
+ {
+  "id": "srd_azer_intro",
+  "category": "monster_intro",
+  "text": "An Azer! A dwarf made of bronze with a beard of living fire. Excellent craftsman. Terrible hugger.",
+  "cs": "Azer! Trpaslík z bronzu s vousem z živého ohně. Skvělý řemeslník. [laughs] Strašný na objímání."
+ },
+ {
+  "id": "srd_bandit_captain_intro",
+  "category": "monster_intro",
+  "text": "The Bandit Captain! Two blades, a hat with a feather, and a crew that does what she says.",
+  "cs": "Kapitán banditů! Dvě čepele, klobouk s pérem a banda, která dělá, co řekne."
+ },
+ {
+  "id": "srd_berserker_intro",
+  "category": "monster_intro",
+  "text": "A Berserker! No armor, no plan, no fear. Just screaming and an axe.",
+  "cs": "Berserkr! Žádná zbroj, žádný plán, žádný strach. [shouting] Jen řev a sekera."
+ },
+ {
+  "id": "srd_black_dragon_wyrmling_intro",
+  "category": "monster_intro",
+  "text": "A Black Dragon Wyrmling! Small, cruel, and it spits acid. The swamp's favorite child.",
+  "cs": "Mládě černého draka! Malé, kruté a plive kyselinu. Oblíbené dítě bažiny."
+ },
+ {
+  "id": "srd_bronze_dragon_wyrmling_intro",
+  "category": "monster_intro",
+  "text": "A Bronze Dragon Wyrmling! A baby sea dragon that breathes lightning. Small doesn't mean safe.",
+  "cs": "Mládě bronzového draka! Malý mořský drak, který dýchá blesky. [ominous] Malý neznamená bezpečný."
+ },
+ {
+  "id": "srd_centaur_intro",
+  "category": "monster_intro",
+  "text": "A Centaur! Half horse, half archer, and fully able to outrun you.",
+  "cs": "Kentaur! Napůl kůň, napůl lučištník a v plné míře schopný vás předběhnout."
+ },
+ {
+  "id": "srd_cult_fanatic_intro",
+  "category": "monster_intro",
+  "text": "A Cult Fanatic! The true believer. Dark spells, wild eyes, and absolutely no doubts.",
+  "cs": "Fanatik kultu! Pravý věřící. Temná kouzla, divoké oči [whispers] a žádné pochybnosti."
+ },
+ {
+  "id": "srd_druid_intro",
+  "category": "monster_intro",
+  "text": "A Druid. Nature's angry spokesperson. The vines are on their side.",
+  "cs": "Druid. Rozzlobený mluvčí přírody. Popínavky jsou na jeho straně."
+ },
+ {
+  "id": "srd_ettercap_intro",
+  "category": "monster_intro",
+  "text": "An Ettercap! A spider-man, and not the friendly kind. It herds giant spiders like pets.",
+  "cs": "Eterkap! Pavoučí muž, a ne ten přátelský. Pase obří pavouky jako mazlíčky."
+ },
+ {
+  "id": "srd_gargoyle_intro",
+  "category": "monster_intro",
+  "text": "That statue blinked. A Gargoyle! Made of stone, patient as stone, and it hits like stone.",
+  "cs": "Ta socha mrkla. Chrlič! Z kamene, trpělivý jako kámen [ominous] a bije jako kámen."
+ },
+ {
+  "id": "srd_gelatinous_cube_intro",
+  "category": "monster_intro",
+  "text": "A Gelatinous Cube! A perfect, clear cube of jelly sliding down the hall. You can see the last adventurer inside it.",
+  "cs": "Želatinová kostka! Dokonalá průhledná kostka želé klouže chodbou. [whispers] Uvnitř je vidět poslední dobrodruh."
+ },
+ {
+  "id": "srd_ghast_intro",
+  "category": "monster_intro",
+  "text": "A Ghast! A ghoul's bigger, smellier cousin. The stench alone will make you gag.",
+  "cs": "Ghast! Větší a smradlavější bratranec ghúla. Už jen ten puch vás donutí dávit."
+ },
+ {
+  "id": "srd_giant_boar_intro",
+  "category": "monster_intro",
+  "text": "A Giant Boar! It does not stop. It does not turn. It does not care.",
+  "cs": "Obří kanec! Nezastaví. Nezatočí. Je mu to jedno."
+ },
+ {
+  "id": "srd_giant_constrictor_snake_intro",
+  "category": "monster_intro",
+  "text": "A Giant Constrictor Snake. Thick as a tree trunk and very interested in hugging.",
+  "cs": "Obří škrtič. Tlustý jako kmen stromu a velmi se zajímá o objímání."
+ },
+ {
+  "id": "srd_giant_elk_intro",
+  "category": "monster_intro",
+  "text": "A Giant Elk! A majestic beast with antlers wide as a doorway. It is not here to be majestic.",
+  "cs": "Obří los! Majestátní zvíře s parožím širokým jako dveře. [deadpan] Není tu proto, aby byl majestátní."
+ },
+ {
+  "id": "srd_gibbering_mouther_intro",
+  "category": "monster_intro",
+  "text": "A Gibbering Mouther. A blob of mouths and eyes, all babbling at once. The noise alone will scramble your brain.",
+  "cs": "Blábolící tlamoun. Hrouda úst a očí, které všechny blábolí najednou. [whispers] Ten hluk vám zamíchá mozkem."
+ },
+ {
+  "id": "srd_green_dragon_wyrmling_intro",
+  "category": "monster_intro",
+  "text": "A Green Dragon Wyrmling! A baby dragon with poison breath and a liar's smile.",
+  "cs": "Mládě zeleného draka! Dračí mimino s jedovatým dechem a úsměvem lháře."
+ },
+ {
+  "id": "srd_grick_intro",
+  "category": "monster_intro",
+  "text": "A Grick! A rubbery worm with a beak and tentacles, hiding in the rocks. Mind where you sit.",
+  "cs": "Grick! Gumový červ se zobákem a chapadly, schovaný v kamení. [laughs] Pozor, kam si sedáte."
+ },
+ {
+  "id": "srd_griffon_intro",
+  "category": "monster_intro",
+  "text": "A Griffon! Lion's body, eagle's head, and a very strong opinion about horses. And you.",
+  "cs": "Gryf! Tělo lva, hlava orla a velmi silný názor na koně. A na vás."
+ },
+ {
+  "id": "srd_hunter_shark_intro",
+  "category": "monster_intro",
+  "text": "A Hunter Shark! This is the shark from the movies. Swim faster.",
+  "cs": "Lovecký žralok! Tohle je ten žralok z filmů. [urgently] Plavte rychleji."
+ },
+ {
+  "id": "srd_merrow_intro",
+  "category": "monster_intro",
+  "text": "A Merrow! A mermaid's ugly, angry, harpoon-throwing cousin.",
+  "cs": "Merrow! Ošklivý, naštvaný bratranec mořské panny, co hází harpunou."
+ },
+ {
+  "id": "srd_mimic_intro",
+  "category": "monster_intro",
+  "text": "Oh, a treasure chest! Go on, open it. Ha. Just kidding. It's a Mimic.",
+  "cs": "Ó, truhla s pokladem! Jen ji otevřete. [laughs] Ha. Dělám si legraci. Je to mimik."
+ },
+ {
+  "id": "srd_minotaur_skeleton_intro",
+  "category": "monster_intro",
+  "text": "A Minotaur Skeleton! A giant bull-man made of bones, still charging, still angry.",
+  "cs": "Kostlivec minotaura! Obří býčí muž z kostí, pořád útočí, pořád zuří."
+ },
+ {
+  "id": "srd_ochre_jelly_intro",
+  "category": "monster_intro",
+  "text": "An Ochre Jelly! A yellow blob that dissolves flesh. Cut it and it splits. Cut wisely.",
+  "cs": "Okrový rosol! Žlutá hrouda, co rozpouští maso. Sekněte a rozdělí se. [whispers] Sekejte s rozmyslem."
+ },
+ {
+  "id": "srd_ogre_intro",
+  "category": "monster_intro",
+  "text": "An Ogre! Huge, hungry, and dumb as a fencepost. A very big, very heavy fencepost.",
+  "cs": "Zlobr! Obrovský, hladový a tupý jako plot. [laughs] Hodně velký a hodně těžký plot."
+ },
+ {
+  "id": "srd_ogre_zombie_intro",
+  "category": "monster_intro",
+  "text": "An Ogre Zombie. Everything bad about an ogre, plus rotting. Plus not dying.",
+  "cs": "Zlobří zombie. Všechno špatné na zlobrovi plus hniloba. [deadpan] Plus neumírání."
+ },
+ {
+  "id": "srd_pegasus_intro",
+  "category": "monster_intro",
+  "text": "A Pegasus! A white winged horse, proud and wild. It will not be ridden by just anyone.",
+  "cs": "Pegas! Bílý okřídlený kůň, hrdý a divoký. Nenechá se osedlat jen tak někým."
+ },
+ {
+  "id": "srd_plesiosaurus_intro",
+  "category": "monster_intro",
+  "text": "A Plesiosaurus rises from the water. Long neck, big teeth, and it skipped the extinction.",
+  "cs": "Z vody se vynoří plesiosaurus. Dlouhý krk, velké zuby [laughs] a vyhynutí vynechal."
+ },
+ {
+  "id": "srd_polar_bear_intro",
+  "category": "monster_intro",
+  "text": "A Polar Bear! White, huge, and built to hunt things that are fatter than you. It will make do.",
+  "cs": "Lední medvěd! Bílý, obrovský a stavěný na lov tučnějších věcí, než jste vy. [deadpan] Vystačí si."
+ },
+ {
+  "id": "srd_priest_intro",
+  "category": "monster_intro",
+  "text": "A Priest. Holy symbol raised, prayers ready, and a god who is watching this fight closely.",
+  "cs": "Kněz. Svatý symbol zvednutý, modlitby připravené a bůh, který tenhle boj bedlivě sleduje."
+ },
+ {
+  "id": "srd_rhinoceros_intro",
+  "category": "monster_intro",
+  "text": "A Rhinoceros! Two tons of armored grump with a horn on the front. Do not stand in front.",
+  "cs": "Nosorožec! Dvě tuny obrněného bručouna s rohem vepředu. [urgently] Nestůjte vepředu."
+ },
+ {
+  "id": "srd_rug_of_smothering_intro",
+  "category": "monster_intro",
+  "text": "Nice rug. Very nice rug. Oh no, it's a Rug of Smothering. It wraps you up and squeezes.",
+  "cs": "Pěkný koberec. Moc pěkný koberec. [nervously] Ale ne, je to dusivý koberec. Zabalí vás a zmáčkne."
+ },
+ {
+  "id": "srd_saber_toothed_tiger_intro",
+  "category": "monster_intro",
+  "text": "A Saber-Toothed Tiger! Two teeth like swords, and it brought both.",
+  "cs": "Šavlozubý tygr! Dva zuby jako meče [laughs] a přinesl si oba."
+ },
+ {
+  "id": "srd_sea_hag_intro",
+  "category": "monster_intro",
+  "text": "A Sea Hag. So hideous that just looking at her can stop your heart. Try not to stare.",
+  "cs": "Mořská ježibaba. Tak odporná, že pohled na ni vám může zastavit srdce. [whispers] Snažte se nezírat."
+ },
+ {
+  "id": "srd_silver_dragon_wyrmling_intro",
+  "category": "monster_intro",
+  "text": "A Silver Dragon Wyrmling! A noble baby dragon that breathes freezing cold. It might even be reasonable.",
+  "cs": "Mládě stříbrného draka! Vznešené dračí mimino, které dýchá mrazivý chlad. Možná se s ním dá i domluvit."
+ },
+ {
+  "id": "srd_swarm_of_poisonous_snakes_intro",
+  "category": "monster_intro",
+  "text": "A Swarm of Poisonous Snakes! A hissing, writhing pile of fangs. Watch your ankles.",
+  "cs": "Hejno jedovatých hadů! Syčící, svíjející se hromada zubů. [urgently] Hlídejte si kotníky."
+ },
+ {
+  "id": "srd_wererat_human_intro",
+  "category": "monster_intro",
+  "text": "A Wererat! Part human, part rat, all sneaky. Silver hurts it. Normal steel, not so much.",
+  "cs": "Krysodlak! Napůl člověk, napůl krysa, celý záludný. Stříbro ho bolí. [whispers] Obyčejná ocel moc ne."
+ },
+ {
+  "id": "srd_wererat_hybrid_intro",
+  "category": "monster_intro",
+  "text": "A Wererat! Part human, part rat, all sneaky. Silver hurts it. Normal steel, not so much.",
+  "cs": "Krysodlak! Napůl člověk, napůl krysa, celý záludný. Stříbro ho bolí. [whispers] Obyčejná ocel moc ne."
+ },
+ {
+  "id": "srd_wererat_rat_intro",
+  "category": "monster_intro",
+  "text": "A Wererat! Part human, part rat, all sneaky. Silver hurts it. Normal steel, not so much.",
+  "cs": "Krysodlak! Napůl člověk, napůl krysa, celý záludný. Stříbro ho bolí. [whispers] Obyčejná ocel moc ne."
+ },
+ {
+  "id": "srd_white_dragon_wyrmling_intro",
+  "category": "monster_intro",
+  "text": "A White Dragon Wyrmling! A baby dragon of ice. Dumb, hungry, and breathing frost.",
+  "cs": "Mládě bílého draka! Dračí mimino z ledu. Hloupé, hladové a dýchá mráz."
+ },
+ {
+  "id": "srd_will_o_wisp_intro",
+  "category": "monster_intro",
+  "text": "A little light in the dark, bobbing, beckoning. Do not follow it. It's a Will-o'-Wisp, and it feeds on fear.",
+  "cs": "Malé světýlko ve tmě, poskakuje, láká. Nechoďte za ním. [whispers] Je to bludička a živí se strachem."
+ },
+ {
+  "id": "srd_basilisk_intro",
+  "category": "monster_intro",
+  "text": "A Basilisk! Eight legs, scaly hide, and a gaze that turns you to stone. Do not look it in the eye.",
+  "cs": "Bazilišek! Osm nohou, šupinatá kůže a pohled, který vás promění v kámen. [urgently] Nedívejte se mu do očí."
+ },
+ {
+  "id": "srd_bearded_devil_intro",
+  "category": "monster_intro",
+  "text": "A Bearded Devil! A soldier of hell with a jagged glaive and a beard made of snakes. Yes, snakes.",
+  "cs": "Vousatý ďábel! Pekelný voják se zubatou glévií a vousem z hadů. [laughs] Ano, z hadů."
+ },
+ {
+  "id": "srd_blue_dragon_wyrmling_intro",
+  "category": "monster_intro",
+  "text": "A Blue Dragon Wyrmling! A vain little dragon that breathes lightning. Compliment it. Then run.",
+  "cs": "Mládě modrého draka! Ješitný malý drak, který dýchá blesky. Pochvalte ho. [whispers] A pak utečte."
+ },
+ {
+  "id": "srd_doppelganger_intro",
+  "category": "monster_intro",
+  "text": "Wait. There are two of you now. One of them is a Doppelganger. Good luck figuring out which.",
+  "cs": "Počkat. Teď jste tu dvakrát. Jeden z vás je dvojník. [laughs] Hodně štěstí s hádáním, který."
+ },
+ {
+  "id": "srd_giant_scorpion_intro",
+  "category": "monster_intro",
+  "text": "A Giant Scorpion! Claws like vices and a stinger like a spear.",
+  "cs": "Obří štír! Klepeta jako svěráky a žihadlo jako kopí."
+ },
+ {
+  "id": "srd_gold_dragon_wyrmling_intro",
+  "category": "monster_intro",
+  "text": "A Gold Dragon Wyrmling! A wise little dragon that breathes fire. Wise enough to know you're trouble.",
+  "cs": "Mládě zlatého draka! Moudrý malý drak, který chrlí oheň. Dost moudrý, aby věděl, že jste potíž."
+ },
+ {
+  "id": "srd_green_hag_intro",
+  "category": "monster_intro",
+  "text": "A Green Hag! An old crone with green skin, a cauldron, and a hundred cruel little tricks.",
+  "cs": "Zelená ježibaba! Stará babizna se zelenou kůží, kotlem a stovkou krutých triků."
+ },
+ {
+  "id": "srd_hell_hound_intro",
+  "category": "monster_intro",
+  "text": "A Hell Hound! A black dog with burning eyes that breathes fire. Not a good boy.",
+  "cs": "Pekelný pes! Černý pes s planoucíma očima, který chrlí oheň. [deadpan] Není to hodný pejsek."
+ },
+ {
+  "id": "srd_killer_whale_intro",
+  "category": "monster_intro",
+  "text": "A Killer Whale! Smart, social, and terrifying. The name is not a joke.",
+  "cs": "Kosatka! Chytrá, společenská a děsivá. [ominous] To jméno není vtip."
+ },
+ {
+  "id": "srd_knight_intro",
+  "category": "monster_intro",
+  "text": "A Knight! Full plate, a heavy sword, and a code of honor. Their code, not yours.",
+  "cs": "Rytíř! Plná zbroj, těžký meč a kodex cti. [laughs] Jejich kodex, ne váš."
+ },
+ {
+  "id": "srd_manticore_intro",
+  "category": "monster_intro",
+  "text": "A Manticore! A lion with bat wings and a tail that shoots spikes. Whoever designed this was having a bad day.",
+  "cs": "Mantichora! Lev s netopýřími křídly a ocasem, co střílí bodliny. [laughs] Kdo tohle navrhoval, měl špatný den."
+ },
+ {
+  "id": "srd_minotaur_intro",
+  "category": "monster_intro",
+  "text": "A Minotaur! A bull-headed giant with a great axe, and this maze is its home.",
+  "cs": "Minotaurus! Obr s býčí hlavou a obrovskou sekerou a tohle bludiště je jeho domov."
+ },
+ {
+  "id": "srd_mummy_intro",
+  "category": "monster_intro",
+  "text": "A Mummy shuffles out of the tomb. Ancient, rotting, and its touch curses you. Fire helps.",
+  "cs": "Z hrobky se šourá mumie. Prastará, rozpadající se a její dotek prokleje. [whispers] Oheň pomáhá."
+ },
+ {
+  "id": "srd_nightmare_intro",
+  "category": "monster_intro",
+  "text": "A Nightmare! A black horse with hooves of fire and a mane of smoke. The name says it all.",
+  "cs": "Noční děs! Černý kůň s ohnivými kopyty a hřívou z kouře. To jméno mluví za vše."
+ },
+ {
+  "id": "srd_owlbear_intro",
+  "category": "monster_intro",
+  "text": "An Owlbear! The head of an owl, the body of a bear, and the temper of both. Nobody knows why it exists.",
+  "cs": "Sovodlak! Hlava sovy, tělo medvěda a povaha obou. [laughs] Nikdo neví, proč existuje."
+ },
+ {
+  "id": "srd_phase_spider_intro",
+  "category": "monster_intro",
+  "text": "A Phase Spider! It blinks in, bites, and blinks out. You can't hit what isn't there.",
+  "cs": "Fázový pavouk! Objeví se, kousne a zmizí. [ominous] Nemůžete trefit, co tu není."
+ },
+ {
+  "id": "srd_veteran_intro",
+  "category": "monster_intro",
+  "text": "A Veteran. Scarred, calm, and has survived worse than you. Respect the experience.",
+  "cs": "Veterán. Zjizvený, klidný a přežil horší věci než vás. Respektujte zkušenosti."
+ },
+ {
+  "id": "srd_werewolf_human_intro",
+  "category": "monster_intro",
+  "text": "A Werewolf! Human by day, beast by night, and right now it's mostly beast. Silver, crawlers.",
+  "cs": "Vlkodlak! Ve dne člověk, v noci bestie a teď je to hlavně bestie. [urgently] Stříbro, crawleři."
+ },
+ {
+  "id": "srd_werewolf_hybrid_intro",
+  "category": "monster_intro",
+  "text": "A Werewolf! Human by day, beast by night, and right now it's mostly beast. Silver, crawlers.",
+  "cs": "Vlkodlak! Ve dne člověk, v noci bestie a teď je to hlavně bestie. [urgently] Stříbro, crawleři."
+ },
+ {
+  "id": "srd_werewolf_wolf_intro",
+  "category": "monster_intro",
+  "text": "A Werewolf! Human by day, beast by night, and right now it's mostly beast. Silver, crawlers.",
+  "cs": "Vlkodlak! Ve dne člověk, v noci bestie a teď je to hlavně bestie. [urgently] Stříbro, crawleři."
+ },
+ {
+  "id": "srd_wight_intro",
+  "category": "monster_intro",
+  "text": "A Wight! A cold undead warrior that drains the life from you, and raises its victims as zombies.",
+  "cs": "Wight! Studený nemrtvý válečník, který z vás vysává život a své oběti oživuje jako zombie."
+ },
+ {
+  "id": "srd_winter_wolf_intro",
+  "category": "monster_intro",
+  "text": "A Winter Wolf! White fur, icy breath, and it hunts in blizzards. Today, it hunts you.",
+  "cs": "Zimní vlk! Bílá srst, ledový dech a loví ve vánici. [ominous] Dnes loví vás."
+ },
+ {
+  "id": "srd_black_pudding_intro",
+  "category": "monster_intro",
+  "text": "A Black Pudding. A huge blob of black acid jelly. It eats wood, metal, and you. Split it and you get two.",
+  "cs": "Černý puding. Obrovská hrouda černého kyselého želé. Žere dřevo, kov i vás. [deadpan] Rozsekněte ho a máte dva."
+ },
+ {
+  "id": "srd_chuul_intro",
+  "category": "monster_intro",
+  "text": "A Chuul! A giant lobster with tentacles on its face. Its touch paralyzes. Its claws do the rest.",
+  "cs": "Čuul! Obří humr s chapadly na obličeji. Jeho dotek ochromí. [ominous] Klepeta udělají zbytek."
+ },
+ {
+  "id": "srd_couatl_intro",
+  "category": "monster_intro",
+  "text": "A Couatl! A feathered serpent of light, sent by the gods. If you're fighting it, you might be the bad guys.",
+  "cs": "Kouatl! Opeřený had ze světla, seslaný bohy. [whispers] Jestli s ním bojujete, možná jste ti zlí vy."
+ },
+ {
+  "id": "srd_elephant_intro",
+  "category": "monster_intro",
+  "text": "An Elephant! Six tons of trunk, tusks, and long memory. It will remember this.",
+  "cs": "Slon! Šest tun chobotu, klů a dlouhé paměti. [ominous] Tohle si zapamatuje."
+ },
+ {
+  "id": "srd_ettin_intro",
+  "category": "monster_intro",
+  "text": "An Ettin! A giant with two heads that never agree. Except on smashing you.",
+  "cs": "Ettin! Obr se dvěma hlavami, které se nikdy neshodnou. [laughs] Kromě toho, že vás rozmáčknou."
+ },
+ {
+  "id": "srd_ghost_intro",
+  "category": "monster_intro",
+  "text": "A Ghost! A lost soul with unfinished business. It can possess the living. Hold on to yourselves.",
+  "cs": "Duch! Ztracená duše s nedokončenými záležitostmi. Umí posednout živé. [whispers] Držte se sami sebe."
+ },
+ {
+  "id": "srd_lamia_intro",
+  "category": "monster_intro",
+  "text": "A Lamia! A lion's body, a woman's charm, and a curse that clouds your mind.",
+  "cs": "Lamie! Tělo lva, ženský šarm a kletba, která zamlží mysl."
+ },
+ {
+  "id": "srd_red_dragon_wyrmling_intro",
+  "category": "monster_intro",
+  "text": "A Red Dragon Wyrmling! A baby red dragon, greedy, arrogant, and breathing fire. Tiny ego? No such thing.",
+  "cs": "Mládě rudého draka! Dračí mimino, chamtivé, arogantní a chrlí oheň. [laughs] Malé ego? To neexistuje."
+ },
+ {
+  "id": "srd_succubus_incubus_intro",
+  "category": "monster_intro",
+  "text": "A Fiend of Desire! Beautiful, charming, and a demon. The kiss drains your soul. Keep your distance.",
+  "cs": "Svůdný ďábel! Krásný, okouzlující a démon. Polibek vysaje duši. [whispers] Držte si odstup."
+ },
+ {
+  "id": "srd_wereboar_boar_intro",
+  "category": "monster_intro",
+  "text": "A Wereboar! A man who becomes a boar, with all the charm of both. Silver works.",
+  "cs": "Kancodlak! Člověk, který se mění v kance, se vším kouzlem obou. Stříbro funguje."
+ },
+ {
+  "id": "srd_wereboar_human_intro",
+  "category": "monster_intro",
+  "text": "A Wereboar! A man who becomes a boar, with all the charm of both. Silver works.",
+  "cs": "Kancodlak! Člověk, který se mění v kance, se vším kouzlem obou. Stříbro funguje."
+ },
+ {
+  "id": "srd_wereboar_hybrid_intro",
+  "category": "monster_intro",
+  "text": "A Wereboar! A man who becomes a boar, with all the charm of both. Silver works.",
+  "cs": "Kancodlak! Člověk, který se mění v kance, se vším kouzlem obou. Stříbro funguje."
+ },
+ {
+  "id": "srd_weretiger_human_intro",
+  "category": "monster_intro",
+  "text": "A Weretiger! Graceful, proud, and half tiger. It plays with its prey. Don't be the prey.",
+  "cs": "Tygrodlak! Ladný, hrdý a napůl tygr. Hraje si s kořistí. [whispers] Nebuďte kořist."
+ },
+ {
+  "id": "srd_weretiger_hybrid_intro",
+  "category": "monster_intro",
+  "text": "A Weretiger! Graceful, proud, and half tiger. It plays with its prey. Don't be the prey.",
+  "cs": "Tygrodlak! Ladný, hrdý a napůl tygr. Hraje si s kořistí. [whispers] Nebuďte kořist."
+ },
+ {
+  "id": "srd_weretiger_tiger_intro",
+  "category": "monster_intro",
+  "text": "A Weretiger! Graceful, proud, and half tiger. It plays with its prey. Don't be the prey.",
+  "cs": "Tygrodlak! Ladný, hrdý a napůl tygr. Hraje si s kořistí. [whispers] Nebuďte kořist."
+ },
+ {
+  "id": "srd_air_elemental_intro",
+  "category": "monster_intro",
+  "text": "An Air Elemental! A living tornado. It picks you up and throws you. Hold on to something heavy.",
+  "cs": "Elementál vzduchu! Živé tornádo. Zvedne vás a odhodí. [urgently] Chyťte se něčeho těžkého."
+ },
+ {
+  "id": "srd_barbed_devil_intro",
+  "category": "monster_intro",
+  "text": "A Barbed Devil! Covered in spikes from head to tail. Do not hug it. Do not touch it at all.",
+  "cs": "Ostnatý ďábel! Od hlavy po ocas pokrytý bodci. Neobjímejte ho. [laughs] Vůbec se ho nedotýkejte."
+ },
+ {
+  "id": "srd_bulette_intro",
+  "category": "monster_intro",
+  "text": "A Bulette! A land shark. It swims through the dirt and bursts up under your feet. Keep moving.",
+  "cs": "Bulet! Suchozemský žralok. Plave hlínou a vyrazí vám zpod nohou. [urgently] Hýbejte se."
+ },
+ {
+  "id": "srd_earth_elemental_intro",
+  "category": "monster_intro",
+  "text": "An Earth Elemental rises from the stone! A walking hill that punches like a landslide.",
+  "cs": "Z kamene se zvedá elementál země! Chodící kopec, který bije jako sesuv půdy."
+ },
+ {
+  "id": "srd_fire_elemental_intro",
+  "category": "monster_intro",
+  "text": "A Fire Elemental! A living bonfire, and everything it touches burns. Don't be flammable.",
+  "cs": "Elementál ohně! Živá vatra a všechno, čeho se dotkne, hoří. [deadpan] Nebuďte hořlaví."
+ },
+ {
+  "id": "srd_flesh_golem_intro",
+  "category": "monster_intro",
+  "text": "A Flesh Golem! Stitched together from body parts and lightning. It is very confused and very strong.",
+  "cs": "Masový golem! Sešitý z částí těl a blesku. Je velmi zmatený a velmi silný."
+ },
+ {
+  "id": "srd_giant_crocodile_intro",
+  "category": "monster_intro",
+  "text": "A Giant Crocodile! Thirty feet of scales and a jaw that could swallow a canoe.",
+  "cs": "Obří krokodýl! Deset metrů šupin a čelist, která by spolkla kánoi."
+ },
+ {
+  "id": "srd_giant_shark_intro",
+  "category": "monster_intro",
+  "text": "A Giant Shark! You're going to need a bigger boat.",
+  "cs": "Obří žralok! [laughs] Budete potřebovat větší loď."
+ },
+ {
+  "id": "srd_gladiator_intro",
+  "category": "monster_intro",
+  "text": "A Gladiator! Trained to fight, trained to win, and trained to put on a show. Give the crowd a good one.",
+  "cs": "Gladiátor! Vycvičený bojovat, vyhrávat a dělat show. [excited] Dejte divákům pořádnou podívanou."
+ },
+ {
+  "id": "srd_gorgon_intro",
+  "category": "monster_intro",
+  "text": "A Gorgon! An iron bull that breathes green gas, and the gas turns you to stone. Hold your breath.",
+  "cs": "Gorgona! Železný býk, který dýchá zelený plyn, a ten plyn vás promění v kámen. [urgently] Zadržte dech."
+ },
+ {
+  "id": "srd_half_red_dragon_veteran_intro",
+  "category": "monster_intro",
+  "text": "A Half-Red Dragon Veteran! A seasoned soldier with dragon blood and fire breath. Experience plus fire. Great.",
+  "cs": "Napůl rudý drak veterán! Ostřílený voják s dračí krví a ohnivým dechem. Zkušenosti plus oheň. [sighs] Skvělé."
+ },
+ {
+  "id": "srd_hill_giant_intro",
+  "category": "monster_intro",
+  "text": "A Hill Giant! Huge, lazy, and hungry. It throws rocks. Big rocks.",
+  "cs": "Kopcový obr! Obrovský, líný a hladový. Hází kameny. [ominous] Velké kameny."
+ },
+ {
+  "id": "srd_night_hag_intro",
+  "category": "monster_intro",
+  "text": "A Night Hag. She walks in your dreams and steals your soul while you sleep. Do not fall asleep.",
+  "cs": "Noční ježibaba. Chodí ve vašich snech a krade duši, když spíte. [whispers] Neusínejte."
+ },
+ {
+  "id": "srd_otyugh_intro",
+  "category": "monster_intro",
+  "text": "An Otyugh! A garbage monster with tentacles and a mouth full of disease. It lives in the trash. It is the trash.",
+  "cs": "Otyug! Odpadkové monstrum s chapadly a tlamou plnou nemocí. Žije v odpadcích. [deadpan] Je to odpadek."
+ },
+ {
+  "id": "srd_roper_intro",
+  "category": "monster_intro",
+  "text": "That stalagmite is looking at you. A Roper! Sticky tendrils, a big mouth, and all the time in the world.",
+  "cs": "Ten krápník se na vás dívá. Lanovec! Lepkavé úponky, velká tlama a spousta času."
+ },
+ {
+  "id": "srd_salamander_intro",
+  "category": "monster_intro",
+  "text": "A Salamander! A fiery snake-man from the plane of fire, with a burning spear. Everything is hot.",
+  "cs": "Salamandr! Ohnivý hadí muž z roviny ohně s hořícím kopím. Všechno je horké."
+ },
+ {
+  "id": "srd_shambling_mound_intro",
+  "category": "monster_intro",
+  "text": "A Shambling Mound. A walking heap of rotting plants. It swallows you and keeps walking.",
+  "cs": "Plazivá kupa. Chodící hromada hnijících rostlin. Spolkne vás a jde dál."
+ },
+ {
+  "id": "srd_triceratops_intro",
+  "category": "monster_intro",
+  "text": "A Triceratops! Three horns, a bony frill, and a charge like a train.",
+  "cs": "Triceratops! Tři rohy, kostěný límec a útok jako vlak."
+ },
+ {
+  "id": "srd_troll_intro",
+  "category": "monster_intro",
+  "text": "A Troll! It regenerates. Cut it, it heals. Fire and acid stop it. Remember that.",
+  "cs": "Troll! Regeneruje. Seknete, zahojí se. Oheň a kyselina ho zastaví. [urgently] Pamatujte si to."
+ },
+ {
+  "id": "srd_unicorn_intro",
+  "category": "monster_intro",
+  "text": "A Unicorn! Pure, white, and absolutely furious that you're here.",
+  "cs": "Jednorožec! Čistý, bílý a naprosto zuřivý, že jste tady."
+ },
+ {
+  "id": "srd_vampire_spawn_intro",
+  "category": "monster_intro",
+  "text": "A Vampire Spawn. A servant of a greater vampire, fast, pale, and very thirsty.",
+  "cs": "Upíří zplozenec. Sluha mocnějšího upíra, rychlý, bledý a hodně žíznivý."
+ },
+ {
+  "id": "srd_water_elemental_intro",
+  "category": "monster_intro",
+  "text": "A Water Elemental! A living wave. It surrounds you and you drown on dry land.",
+  "cs": "Elementál vody! Živá vlna. Obklopí vás [ominous] a utopíte se na suchu."
+ },
+ {
+  "id": "srd_werebear_bear_intro",
+  "category": "monster_intro",
+  "text": "A Werebear! A kind soul in a bear's body. Usually. Today it's mostly the bear.",
+  "cs": "Medvědodlak! Laskavá duše v medvědím těle. Obvykle. [laughs] Dnes je to hlavně ten medvěd."
+ },
+ {
+  "id": "srd_werebear_human_intro",
+  "category": "monster_intro",
+  "text": "A Werebear! A kind soul in a bear's body. Usually. Today it's mostly the bear.",
+  "cs": "Medvědodlak! Laskavá duše v medvědím těle. Obvykle. [laughs] Dnes je to hlavně ten medvěd."
+ },
+ {
+  "id": "srd_werebear_hybrid_intro",
+  "category": "monster_intro",
+  "text": "A Werebear! A kind soul in a bear's body. Usually. Today it's mostly the bear.",
+  "cs": "Medvědodlak! Laskavá duše v medvědím těle. Obvykle. [laughs] Dnes je to hlavně ten medvěd."
+ },
+ {
+  "id": "srd_wraith_intro",
+  "category": "monster_intro",
+  "text": "A Wraith! Pure hatred in a hooded shadow. It drains your life and makes more like itself.",
+  "cs": "Zjevení! Čistá nenávist ve stínu s kápí. Vysává život a dělá další jako je samo."
+ },
+ {
+  "id": "srd_xorn_intro",
+  "category": "monster_intro",
+  "text": "A Xorn swims out of the wall! It eats gems and metal. Hide your coins. It can smell them.",
+  "cs": "Ze zdi vyplave xorn! Žere drahokamy a kov. Schovejte mince. [whispers] Cítí je."
+ },
+ {
+  "id": "srd_chimera_intro",
+  "category": "monster_intro",
+  "text": "A Chimera! Lion, goat, and dragon heads on one body. Three mouths, three bad moods, one fire breath.",
+  "cs": "Chiméra! Hlava lva, kozy a draka na jednom těle. Tři tlamy, tři špatné nálady, jeden ohnivý dech."
+ },
+ {
+  "id": "srd_drider_intro",
+  "category": "monster_intro",
+  "text": "A Drider! A dark elf from the waist up, a giant spider from the waist down. Cursed, bitter, and armed.",
+  "cs": "Drider! Od pasu nahoru temný elf, od pasu dolů obří pavouk. Prokletý, zahořklý a ozbrojený."
+ },
+ {
+  "id": "srd_invisible_stalker_intro",
+  "category": "monster_intro",
+  "text": "You can't see it. You can hear it breathing. An Invisible Stalker has been sent for you, and it never gives up.",
+  "cs": "Nevidíte ho. Slyšíte, jak dýchá. [whispers] Neviditelný slídič byl vyslán pro vás a nikdy se nevzdává."
+ },
+ {
+  "id": "srd_mage_intro",
+  "category": "monster_intro",
+  "text": "A Mage! Robes, a staff, and a fireball with your name on it. Interrupt the spell.",
+  "cs": "Mág! Róba, hůl a ohnivá koule s vaším jménem. [urgently] Přerušte kouzlo."
+ },
+ {
+  "id": "srd_mammoth_intro",
+  "category": "monster_intro",
+  "text": "A Mammoth! An elephant in a fur coat, with tusks like tree trunks.",
+  "cs": "Mamut! Slon v kožichu s kly jako kmeny stromů."
+ },
+ {
+  "id": "srd_medusa_intro",
+  "category": "monster_intro",
+  "text": "A Medusa! Snakes for hair and a gaze that turns you to stone. Look at her feet. Only her feet.",
+  "cs": "Medúza! Hadi místo vlasů a pohled, který promění v kámen. Dívejte se jí na nohy. [whispers] Jen na nohy."
+ },
+ {
+  "id": "srd_vrock_intro",
+  "category": "monster_intro",
+  "text": "A Vrock! A vulture demon that screeches, spreads spores, and dances in blood. Lovely.",
+  "cs": "Vrok! Supí démon, který ječí, rozsévá spory a tančí v krvi. [deadpan] Rozkošné."
+ },
+ {
+  "id": "srd_wyvern_intro",
+  "category": "monster_intro",
+  "text": "A Wyvern! A dragon's dumber cousin with a poison stinger in its tail. Dumb still kills.",
+  "cs": "Wyverna! Hloupější bratranec draka s jedovatým žihadlem v ocase. [ominous] I hloupost zabíjí."
+ },
+ {
+  "id": "srd_young_brass_dragon_intro",
+  "category": "monster_intro",
+  "text": "A Young Brass Dragon! It loves to talk, it loves the sun, and it breathes fire when the conversation dies.",
+  "cs": "Mladý mosazný drak! Rád mluví, miluje slunce a chrlí oheň, když konverzace umře."
+ },
+ {
+  "id": "srd_young_white_dragon_intro",
+  "category": "monster_intro",
+  "text": "A Young White Dragon! A beast of ice, hungry and simple. It freezes, it bites, it eats.",
+  "cs": "Mladý bílý drak! Ledová bestie, hladová a prostá. Zmrazí, kousne, sní."
+ },
+ {
+  "id": "srd_giant_ape_intro",
+  "category": "monster_intro",
+  "text": "A Giant Ape! A gorilla the size of a house. It pounds its chest. Then it pounds you.",
+  "cs": "Obří lidoop! Gorila velká jako dům. Bije se do hrudi. [laughs] Pak bije vás."
+ },
+ {
+  "id": "srd_oni_intro",
+  "category": "monster_intro",
+  "text": "An Oni! An ogre mage that can fly, turn invisible, and look like anyone. That nice old man? Probably the Oni.",
+  "cs": "Oni! Zlobří mág, který umí létat, zneviditelnit se a vypadat jako kdokoli. [whispers] Ten milý stařík? Nejspíš oni."
+ },
+ {
+  "id": "srd_shield_guardian_intro",
+  "category": "monster_intro",
+  "text": "A Shield Guardian! A magical construct built to protect its master. It will take the hit. Then it will hit back.",
+  "cs": "Strážce štítu! Magický konstrukt stvořený chránit svého pána. Ránu schytá. [ominous] Pak ji vrátí."
+ },
+ {
+  "id": "srd_stone_giant_intro",
+  "category": "monster_intro",
+  "text": "A Stone Giant! Grey, silent, and it throws boulders like you throw pebbles.",
+  "cs": "Kamenný obr! Šedý, mlčenlivý a hází balvany jako vy oblázky."
+ },
+ {
+  "id": "srd_young_black_dragon_intro",
+  "category": "monster_intro",
+  "text": "A Young Black Dragon! Cruel, cunning, and it spits acid. The swamp sent its worst.",
+  "cs": "Mladý černý drak! Krutý, lstivý a plive kyselinu. Bažina poslala to nejhorší."
+ },
+ {
+  "id": "srd_young_copper_dragon_intro",
+  "category": "monster_intro",
+  "text": "A Young Copper Dragon! A prankster with acid breath. It thinks this is funny. You won't.",
+  "cs": "Mladý měděný drak! Vtipálek s kyselým dechem. Myslí si, že je to legrace. [deadpan] Vy si to myslet nebudete."
+ },
+ {
+  "id": "srd_assassin_intro",
+  "category": "monster_intro",
+  "text": "An Assassin! You won't see the blade. You'll just notice the poison later.",
+  "cs": "Asasín! Čepel neuvidíte. [whispers] Jed si všimnete až později."
+ },
+ {
+  "id": "srd_chain_devil_intro",
+  "category": "monster_intro",
+  "text": "A Chain Devil! Wrapped in hooked chains that move on their own. Every chain in the room is now its weapon.",
+  "cs": "Řetězový ďábel! Obalený háčkovými řetězy, které se hýbou samy. Každý řetěz v místnosti je teď jeho zbraň."
+ },
+ {
+  "id": "srd_cloaker_intro",
+  "category": "monster_intro",
+  "text": "That cloak on the wall just unfolded. A Cloaker! It wraps you up and moans until your mind breaks.",
+  "cs": "Ten plášť na zdi se právě rozvinul. Plášťák! Zabalí vás a sténá, [ominous] dokud vám nepraskne mysl."
+ },
+ {
+  "id": "srd_frost_giant_intro",
+  "category": "monster_intro",
+  "text": "A Frost Giant! Icy beard, huge axe, and a love of battle. It has been looking forward to this.",
+  "cs": "Mrazivý obr! Ledový vous, obrovská sekera a láska k boji. Na tohle se těšil."
+ },
+ {
+  "id": "srd_hezrou_intro",
+  "category": "monster_intro",
+  "text": "A Hezrou! A toad demon that stinks so bad you can't breathe. Hold your nose and swing.",
+  "cs": "Hezrou! Žabí démon, který tak smrdí, že se nedá dýchat. [laughs] Ucpěte si nos a mávejte."
+ },
+ {
+  "id": "srd_hydra_intro",
+  "category": "monster_intro",
+  "text": "A Hydra! Cut off one head and two grow back. Count the heads. Then use fire.",
+  "cs": "Hydra! Usekněte jednu hlavu a dvě dorostou. Počítejte hlavy. [urgently] Pak použijte oheň."
+ },
+ {
+  "id": "srd_spirit_naga_intro",
+  "category": "monster_intro",
+  "text": "A Spirit Naga! A serpent with a human face and dark magic. Kill it and it comes back, unless you're very thorough.",
+  "cs": "Duchovní naga! Had s lidskou tváří a temnou magií. Zabijte ji a vrátí se, [whispers] pokud nebudete hodně důkladní."
+ },
+ {
+  "id": "srd_tyrannosaurus_rex_intro",
+  "category": "monster_intro",
+  "text": "A Tyrannosaurus Rex! The king of the dinosaurs. Tiny arms. Gigantic everything else.",
+  "cs": "Tyrannosaurus rex! Král dinosaurů. Malinké ručičky. [shouting] Obrovské všechno ostatní."
+ },
+ {
+  "id": "srd_young_bronze_dragon_intro",
+  "category": "monster_intro",
+  "text": "A Young Bronze Dragon! A dragon of the sea that breathes lightning and fights for justice. Its version of justice.",
+  "cs": "Mladý bronzový drak! Mořský drak, který dýchá blesky a bojuje za spravedlnost. [laughs] Svou verzi spravedlnosti."
+ },
+ {
+  "id": "srd_young_green_dragon_intro",
+  "category": "monster_intro",
+  "text": "A Young Green Dragon! A liar, a schemer, and a cloud of poison gas.",
+  "cs": "Mladý zelený drak! Lhář, intrikán a mrak jedovatého plynu."
+ },
+ {
+  "id": "srd_bone_devil_intro",
+  "category": "monster_intro",
+  "text": "A Bone Devil! A skeletal horror from hell with a scorpion tail. Every rule broken, it enforces.",
+  "cs": "Kostěný ďábel! Kostlivá hrůza z pekla se štířím ocasem. Za každé porušené pravidlo trestá."
+ },
+ {
+  "id": "srd_clay_golem_intro",
+  "category": "monster_intro",
+  "text": "A Clay Golem! A giant of hardened clay, built by priests. Its wounds don't heal on you.",
+  "cs": "Hliněný golem! Obr z vytvrzené hlíny stvořený kněžími. Rány od něj se nehojí."
+ },
+ {
+  "id": "srd_cloud_giant_intro",
+  "category": "monster_intro",
+  "text": "A Cloud Giant! It lives above the clouds and looks down on everyone. Literally.",
+  "cs": "Oblačný obr! Žije nad mraky a na všechny se dívá svrchu. [laughs] Doslova."
+ },
+ {
+  "id": "srd_fire_giant_intro",
+  "category": "monster_intro",
+  "text": "A Fire Giant! A master smith with skin like coal and a sword hot from the forge.",
+  "cs": "Ohnivý obr! Mistr kovář s kůží jako uhel a mečem rozžhaveným z výhně."
+ },
+ {
+  "id": "srd_glabrezu_intro",
+  "category": "monster_intro",
+  "text": "A Glabrezu! A demon with pincers for hands. It grants wishes, and every wish has a hook.",
+  "cs": "Glabrezu! Démon s klepety místo rukou. Plní přání [whispers] a každé přání má háček."
+ },
+ {
+  "id": "srd_treant_intro",
+  "category": "monster_intro",
+  "text": "A Treant! An ancient tree that walks and talks. It is very slow to anger. It is angry now.",
+  "cs": "Ent! Prastarý strom, který chodí a mluví. Rozzlobit ho trvá dlouho. [ominous] Teď je rozzlobený."
+ },
+ {
+  "id": "srd_young_blue_dragon_intro",
+  "category": "monster_intro",
+  "text": "A Young Blue Dragon! Vain, territorial, and breathing lightning across the sand.",
+  "cs": "Mladý modrý drak! Ješitný, teritoriální a dýchá blesky přes písek."
+ },
+ {
+  "id": "srd_young_silver_dragon_intro",
+  "category": "monster_intro",
+  "text": "A Young Silver Dragon! Noble, kind, and still a dragon with freezing breath. Be polite.",
+  "cs": "Mladý stříbrný drak! Vznešený, laskavý a pořád drak s mrazivým dechem. [whispers] Buďte zdvořilí."
+ },
+ {
+  "id": "srd_aboleth_intro",
+  "category": "monster_intro",
+  "text": "An Aboleth. Ancient, slimy, and it remembers the world before the gods. It wants your mind.",
+  "cs": "Aboleth. Prastarý, slizký a pamatuje svět před bohy. [whispers] Chce vaši mysl."
+ },
+ {
+  "id": "srd_deva_intro",
+  "category": "monster_intro",
+  "text": "A Deva! An angel with a mace and a mission. If you are fighting an angel, check your life choices.",
+  "cs": "Déva! Anděl s palcátem a posláním. [laughs] Jestli bojujete s andělem, přehodnoťte své životní volby."
+ },
+ {
+  "id": "srd_guardian_naga_intro",
+  "category": "monster_intro",
+  "text": "A Guardian Naga! A wise serpent that guards something holy. It will warn you once.",
+  "cs": "Strážná naga! Moudrý had, který střeží něco svatého. Varuje vás jednou."
+ },
+ {
+  "id": "srd_stone_golem_intro",
+  "category": "monster_intro",
+  "text": "A Stone Golem! A statue that walks, and it does not get tired. Ever.",
+  "cs": "Kamenný golem! Socha, která chodí, a nikdy se neunaví. [ominous] Nikdy."
+ },
+ {
+  "id": "srd_young_gold_dragon_intro",
+  "category": "monster_intro",
+  "text": "A Young Gold Dragon! Wise, proud, and breathing fire. It is giving you one chance to leave.",
+  "cs": "Mladý zlatý drak! Moudrý, hrdý a chrlí oheň. Dává vám jednu šanci odejít."
+ },
+ {
+  "id": "srd_young_red_dragon_intro",
+  "category": "monster_intro",
+  "text": "A Young Red Dragon! Greedy, furious, and breathing fire. You are standing on its gold.",
+  "cs": "Mladý rudý drak! Chamtivý, zuřivý a chrlí oheň. [ominous] Stojíte na jeho zlatě."
+ },
+ {
+  "id": "srd_behir_intro",
+  "category": "monster_intro",
+  "text": "A Behir! A giant blue serpent with a dozen legs that breathes lightning and swallows you whole.",
+  "cs": "Behir! Obří modrý had s tuctem nohou, který dýchá blesky a polyká vcelku."
+ },
+ {
+  "id": "srd_djinni_intro",
+  "category": "monster_intro",
+  "text": "A Djinni! A genie of the air. No, you don't get three wishes. You get a whirlwind.",
+  "cs": "Džin! Duch vzduchu. Ne, nedostanete tři přání. [laughs] Dostanete vichřici."
+ },
+ {
+  "id": "srd_efreeti_intro",
+  "category": "monster_intro",
+  "text": "An Efreeti! A genie of fire, proud and cruel. It does not grant wishes. It burns.",
+  "cs": "Efrít! Duch ohně, hrdý a krutý. Přání neplní. [ominous] Pálí."
+ },
+ {
+  "id": "srd_gynosphinx_intro",
+  "category": "monster_intro",
+  "text": "A Gynosphinx! A lion with a woman's face and a love of riddles. Answer wrong and you're lunch.",
+  "cs": "Gynosfinga! Lev s tváří ženy a láskou k hádankám. Odpovězte špatně a jste oběd."
+ },
+ {
+  "id": "srd_horned_devil_intro",
+  "category": "monster_intro",
+  "text": "A Horned Devil! Big wings, a fork, and a tail that makes wounds bleed forever. Hell's heavy infantry.",
+  "cs": "Rohatý ďábel! Velká křídla, vidle a ocas, po kterém rány krvácí navždy. Pekelná těžká pěchota."
+ },
+ {
+  "id": "srd_remorhaz_intro",
+  "category": "monster_intro",
+  "text": "A Remorhaz! A giant ice worm whose back is hot enough to melt steel. Do not touch the back.",
+  "cs": "Remorhaz! Obří ledový červ, jehož hřbet je tak horký, že taví ocel. [urgently] Na hřbet nesahejte."
+ },
+ {
+  "id": "srd_roc_intro",
+  "category": "monster_intro",
+  "text": "A Roc! A bird so big it carries off elephants. You're smaller than an elephant.",
+  "cs": "Rok! Pták tak velký, že odnáší slony. [deadpan] Jste menší než slon."
+ },
+ {
+  "id": "srd_archmage_intro",
+  "category": "monster_intro",
+  "text": "An Archmage! A master of magic who has a counterspell for your counterspell. Good luck.",
+  "cs": "Arcimág! Mistr magie, který má protikouzlo na vaše protikouzlo. [laughs] Hodně štěstí."
+ },
+ {
+  "id": "srd_erinyes_intro",
+  "category": "monster_intro",
+  "text": "An Erinyes! A winged fury of hell with a flaming sword and a rope that never misses. Hell's bounty hunter.",
+  "cs": "Erínye! Okřídlená pekelná fúrie s planoucím mečem a lanem, které nikdy nemine. Pekelný lovec odměn."
+ },
+ {
+  "id": "srd_adult_brass_dragon_intro",
+  "category": "monster_intro",
+  "text": "An Adult Brass Dragon! Chatty, vain, and huge. Keep it talking. The moment it stops, it breathes fire.",
+  "cs": "Dospělý mosazný drak! Upovídaný, ješitný a obrovský. Udržujte ho v hovoru. [whispers] Jakmile přestane, chrlí oheň."
+ },
+ {
+  "id": "srd_adult_white_dragon_intro",
+  "category": "monster_intro",
+  "text": "An Adult White Dragon! A beast of the frozen north. It remembers every enemy, and it hunts them in blizzards.",
+  "cs": "Dospělý bílý drak! Bestie zamrzlého severu. Pamatuje si každého nepřítele a loví ho ve vánici."
+ },
+ {
+  "id": "srd_nalfeshnee_intro",
+  "category": "monster_intro",
+  "text": "A Nalfeshnee! A boar-headed demon judge on tiny wings. It sentences souls. Yours is next on the list.",
+  "cs": "Nalfešní! Démonický soudce s kančí hlavou na malých křídlech. Odsuzuje duše. [ominous] Vaše je další na seznamu."
+ },
+ {
+  "id": "srd_rakshasa_intro",
+  "category": "monster_intro",
+  "text": "A Rakshasa! A tiger-headed fiend in fine robes. Most of your magic slides right off it. Bring steel.",
+  "cs": "Rakšasa! Ďábel s tygří hlavou v jemných róbách. Většina vaší magie po něm sklouzne. [urgently] Vezměte ocel."
+ },
+ {
+  "id": "srd_storm_giant_intro",
+  "category": "monster_intro",
+  "text": "A Storm Giant! It commands thunder and lightning, and it lives at the bottom of the sea. Bow, or get struck.",
+  "cs": "Bouřný obr! Velí hromu a blesku a žije na dně moře. [dramatically] Pokloňte se, nebo vás zasáhne."
+ },
+ {
+  "id": "srd_vampire_bat_intro",
+  "category": "monster_intro",
+  "text": "A Vampire! Lord of the night, pale and elegant. It drinks your blood and it has done this for centuries.",
+  "cs": "Upír! Pán noci, bledý a elegantní. Pije vaši krev [whispers] a dělá to už staletí."
+ },
+ {
+  "id": "srd_vampire_mist_intro",
+  "category": "monster_intro",
+  "text": "A Vampire! Lord of the night, pale and elegant. It drinks your blood and it has done this for centuries.",
+  "cs": "Upír! Pán noci, bledý a elegantní. Pije vaši krev [whispers] a dělá to už staletí."
+ },
+ {
+  "id": "srd_vampire_vampire_intro",
+  "category": "monster_intro",
+  "text": "A Vampire! Lord of the night, pale and elegant. It drinks your blood and it has done this for centuries.",
+  "cs": "Upír! Pán noci, bledý a elegantní. Pije vaši krev [whispers] a dělá to už staletí."
+ },
+ {
+  "id": "srd_adult_black_dragon_intro",
+  "category": "monster_intro",
+  "text": "An Adult Black Dragon! Lord of the swamp. Acid breath, cruel mind, and a lair full of bones.",
+  "cs": "Dospělý černý drak! Pán bažiny. Kyselý dech, krutá mysl a doupě plné kostí."
+ },
+ {
+  "id": "srd_adult_copper_dragon_intro",
+  "category": "monster_intro",
+  "text": "An Adult Copper Dragon! It loves a good joke. Make it laugh, or it melts you with acid.",
+  "cs": "Dospělý měděný drak! Miluje dobrý vtip. Rozesmějte ho, [laughs] nebo vás rozpustí kyselinou."
+ },
+ {
+  "id": "srd_ice_devil_intro",
+  "category": "monster_intro",
+  "text": "An Ice Devil! A giant insect of hell with a freezing spear. Hell is not always hot.",
+  "cs": "Ledový ďábel! Obří pekelný hmyz s mrazivým kopím. [whispers] Peklo není vždycky horké."
+ },
+ {
+  "id": "srd_adult_bronze_dragon_intro",
+  "category": "monster_intro",
+  "text": "An Adult Bronze Dragon! A storm on wings. It breathes lightning and hates bullies.",
+  "cs": "Dospělý bronzový drak! Bouře na křídlech. Dýchá blesky a nesnáší tyrany."
+ },
+ {
+  "id": "srd_adult_green_dragon_intro",
+  "category": "monster_intro",
+  "text": "An Adult Green Dragon! A master manipulator with poison breath. Everything it says is a lie. Probably.",
+  "cs": "Dospělý zelený drak! Mistr manipulace s jedovatým dechem. Všechno, co řekne, je lež. [whispers] Nejspíš."
+ },
+ {
+  "id": "srd_mummy_lord_intro",
+  "category": "monster_intro",
+  "text": "A Mummy Lord! An ancient king, wrapped and cursed. Its tomb, its rules, its revenge.",
+  "cs": "Pán mumií! Prastarý král, zavinutý a prokletý. Jeho hrobka, jeho pravidla, jeho pomsta."
+ },
+ {
+  "id": "srd_purple_worm_intro",
+  "category": "monster_intro",
+  "text": "A Purple Worm! A worm the size of a train that swallows you whole. Run. Seriously, run.",
+  "cs": "Purpurový červ! Červ velký jako vlak, který vás spolkne celé. Utíkejte. [shouting] Vážně, utíkejte."
+ },
+ {
+  "id": "srd_adult_blue_dragon_intro",
+  "category": "monster_intro",
+  "text": "An Adult Blue Dragon! Ruler of the desert, breathing lightning. Its lair is a storm.",
+  "cs": "Dospělý modrý drak! Vládce pouště, dýchá blesky. Jeho doupě je bouře."
+ },
+ {
+  "id": "srd_adult_silver_dragon_intro",
+  "category": "monster_intro",
+  "text": "An Adult Silver Dragon! Noble, wise, and freezing. It may help you. It may also turn you into an ice sculpture.",
+  "cs": "Dospělý stříbrný drak! Vznešený, moudrý a mrazivý. Možná vám pomůže. [laughs] Možná z vás udělá ledovou sochu."
+ },
+ {
+  "id": "srd_iron_golem_intro",
+  "category": "monster_intro",
+  "text": "An Iron Golem! A giant of solid iron that breathes poison. Magic barely scratches it.",
+  "cs": "Železný golem! Obr z masivního železa, který dýchá jed. Magie ho sotva poškrábe."
+ },
+ {
+  "id": "srd_marilith_intro",
+  "category": "monster_intro",
+  "text": "A Marilith! A six-armed snake demon with six swords. She's counting your mistakes.",
+  "cs": "Marilit! Šestiruká hadí démonka se šesti meči. [whispers] Počítá vaše chyby."
+ },
+ {
+  "id": "srd_planetar_intro",
+  "category": "monster_intro",
+  "text": "A Planetar! A giant warrior angel with a greatsword. The gods are paying attention now.",
+  "cs": "Planetár! Obří válečný anděl s obouručním mečem. [ominous] Bohové teď dávají pozor."
+ },
+ {
+  "id": "srd_adult_gold_dragon_intro",
+  "category": "monster_intro",
+  "text": "An Adult Gold Dragon! The noblest of dragons, and the deadliest when angered. You have angered it.",
+  "cs": "Dospělý zlatý drak! Nejvznešenější z draků a nejsmrtelnější, když se rozzlobí. [ominous] Rozzlobili jste ho."
+ },
+ {
+  "id": "srd_adult_red_dragon_intro",
+  "category": "monster_intro",
+  "text": "An Adult Red Dragon! Greed, fire, and wings. It owns everything here, including the floor you're standing on.",
+  "cs": "Dospělý rudý drak! Chamtivost, oheň a křídla. Patří mu tu všechno, včetně podlahy, na které stojíte."
+ },
+ {
+  "id": "srd_androsphinx_intro",
+  "category": "monster_intro",
+  "text": "An Androsphinx! A lion with a man's face and a roar that can knock you flat. It judges the worthy. Are you?",
+  "cs": "Androsfinga! Lev s tváří muže a řevem, který vás srazí k zemi. Soudí hodné. [whispers] Jste hodni?"
+ },
+ {
+  "id": "srd_dragon_turtle_intro",
+  "category": "monster_intro",
+  "text": "A Dragon Turtle! An island with teeth. It breathes scalding steam and sinks ships for fun.",
+  "cs": "Dračí želva! Ostrov se zuby. Dýchá vařící páru a pro zábavu potápí lodě."
+ },
+ {
+  "id": "srd_balor_intro",
+  "category": "monster_intro",
+  "text": "A Balor! A demon lord of fire and shadow, with a flaming whip and a lightning sword. When it dies, it explodes. Of course it does.",
+  "cs": "Balor! Démonický pán ohně a stínu s planoucím bičem a bleskovým mečem. Když umře, vybuchne. [sighs] Samozřejmě."
+ },
+ {
+  "id": "srd_ancient_brass_dragon_intro",
+  "category": "monster_intro",
+  "text": "An Ancient Brass Dragon! It has talked for a thousand years and it still has stories. And fire. Mostly fire.",
+  "cs": "Prastarý mosazný drak! Mluví už tisíc let a pořád má co vyprávět. A oheň. [laughs] Hlavně oheň."
+ },
+ {
+  "id": "srd_ancient_white_dragon_intro",
+  "category": "monster_intro",
+  "text": "An Ancient White Dragon! A glacier with wings. Its breath is the end of the world, if the world was cold.",
+  "cs": "Prastarý bílý drak! Ledovec s křídly. Jeho dech je konec světa, kdyby svět byl studený."
+ },
+ {
+  "id": "srd_pit_fiend_intro",
+  "category": "monster_intro",
+  "text": "A Pit Fiend! A general of hell. Wings, flames, poison, and the patience of eternity. This is the big leagues.",
+  "cs": "Jámový ďábel! Generál pekla. Křídla, plameny, jed a trpělivost věčnosti. [ominous] Tohle je nejvyšší liga."
+ },
+ {
+  "id": "srd_ancient_black_dragon_intro",
+  "category": "monster_intro",
+  "text": "An Ancient Black Dragon! A swamp of acid and malice, older than any kingdom you know.",
+  "cs": "Prastarý černý drak! Bažina kyseliny a zlomyslnosti, starší než jakékoli království, které znáte."
+ },
+ {
+  "id": "srd_ancient_copper_dragon_intro",
+  "category": "monster_intro",
+  "text": "An Ancient Copper Dragon! The oldest joker alive. If you don't get the punchline, you get the acid.",
+  "cs": "Prastarý měděný drak! Nejstarší vtipálek na světě. Když nepochopíte pointu, [laughs] dostanete kyselinu."
+ },
+ {
+  "id": "srd_lich_intro",
+  "category": "monster_intro",
+  "text": "A Lich. A wizard who cheated death. Its soul is hidden somewhere else, so even if you win, it's not over.",
+  "cs": "Lich. Čaroděj, který podvedl smrt. Duši má schovanou jinde, [whispers] takže i když vyhrajete, není konec."
+ },
+ {
+  "id": "srd_solar_intro",
+  "category": "monster_intro",
+  "text": "A Solar. The mightiest of angels. Its arrows kill with one shot. If you are fighting this, something went very wrong.",
+  "cs": "Solár. Nejmocnější z andělů. Jeho šípy zabíjí jednou ranou. [ominous] Jestli s tím bojujete, něco se pokazilo."
+ },
+ {
+  "id": "srd_ancient_bronze_dragon_intro",
+  "category": "monster_intro",
+  "text": "An Ancient Bronze Dragon! A living hurricane. It has sunk fleets and it is in no hurry.",
+  "cs": "Prastarý bronzový drak! Živý hurikán. Potopil celé flotily a nikam nespěchá."
+ },
+ {
+  "id": "srd_ancient_green_dragon_intro",
+  "category": "monster_intro",
+  "text": "An Ancient Green Dragon! It has lied to kings for centuries. It's going to lie to you, too, right before the poison.",
+  "cs": "Prastarý zelený drak! Staletí lže králům. Lhát bude i vám, [whispers] těsně před jedem."
+ },
+ {
+  "id": "srd_ancient_blue_dragon_intro",
+  "category": "monster_intro",
+  "text": "An Ancient Blue Dragon! The desert is its kingdom and the lightning is its voice.",
+  "cs": "Prastarý modrý drak! Poušť je jeho království a blesk je jeho hlas."
+ },
+ {
+  "id": "srd_ancient_silver_dragon_intro",
+  "category": "monster_intro",
+  "text": "An Ancient Silver Dragon! A legend of the mountains. Wise, old, and absolutely not someone to fight.",
+  "cs": "Prastarý stříbrný drak! Legenda hor. Moudrý, starý [whispers] a rozhodně ne někdo, s kým bojovat."
+ },
+ {
+  "id": "srd_kraken_intro",
+  "category": "monster_intro",
+  "text": "A Kraken! The terror of the deep. Tentacles longer than ships and a mind older than the sea.",
+  "cs": "Kraken! Hrůza hlubin. Chapadla delší než lodě a mysl starší než moře."
+ },
+ {
+  "id": "srd_ancient_gold_dragon_intro",
+  "category": "monster_intro",
+  "text": "An Ancient Gold Dragon! A god among dragons. Fire, wisdom, and a very long memory.",
+  "cs": "Prastarý zlatý drak! Bůh mezi draky. Oheň, moudrost a velmi dlouhá paměť."
+ },
+ {
+  "id": "srd_ancient_red_dragon_intro",
+  "category": "monster_intro",
+  "text": "An Ancient Red Dragon! The most feared dragon of them all. Mountains of gold, rivers of fire. Say goodbye.",
+  "cs": "Prastarý rudý drak! Nejobávanější drak ze všech. Hory zlata, řeky ohně. [dramatically] Rozlučte se."
+ },
+ {
+  "id": "srd_tarrasque_intro",
+  "category": "monster_intro",
+  "text": "The Tarrasque. The end of all things. It eats cities. It cannot really die. Crawlers, this is not a fight. This is a natural disaster.",
+  "cs": "Tarasque. Konec všeho. Žere města. Opravdu umřít nemůže. [ominous] Crawleři, tohle není boj. Tohle je přírodní katastrofa."
+ },
+ {
   "id": "ha_say_h1",
   "category": "story",
-  "text": "Good evening, crawlers, and welcome to Floor One. Tonight you are guests of the Hotel Abyss, five stars, zero survivors. Please do not touch the carpet. The carpet is hungry. … Your concierge will now explain the rules. He is very good at explaining. He is not good at anything else."
+  "text": "Good evening, crawlers, and welcome to Floor One. Tonight you are guests of the Hotel Abyss, five stars, zero survivors. Please do not touch the carpet. The carpet is hungry. … Your concierge will now explain the rules. He is very good at explaining. He is not good at anything else.",
+  "cs": "[warmly] Dobrý večer, crawleři, a vítejte v prvním patře. Dnes večer jste hosty Hotelu Abyss: pět hvězd, nula přeživších. Prosím, nesahejte na koberec. [whispers] Koberec má hlad. … Váš concierge vám teď vysvětlí pravidla. Vysvětlovat umí výborně. [deadpan] Nic jiného neumí."
  },
  {
   "id": "ha_say_h2",
   "category": "story",
-  "text": "Oh dear. Oh dear oh dear. Something small in a bottle-cap helmet has just taken the Master Keycard off the desk and jumped into the luggage pile. And the luggage pile, crawlers… is moving."
+  "text": "Oh dear. Oh dear oh dear. Something small in a bottle-cap helmet has just taken the Master Keycard off the desk and jumped into the luggage pile. And the luggage pile, crawlers… is moving.",
+  "cs": "[nervously] Ach ne. Ach ne, ne, ne. Něco malého v helmě z víčka od lahve právě sebralo z recepce hlavní klíčovou kartu a skočilo do hromady zavazadel. A ta hromada zavazadel, crawleři… [whispers] se hýbe."
  },
  {
   "id": "ha_say_h3",
   "category": "story",
-  "text": "Compliments of the management: the Lobby Slime! A wobbling cube of pink welcome jelly. … And please welcome our two unclaimed bags. They bite, they hop, and they are extremely over the weight limit. Fight!"
+  "text": "Compliments of the management: the Lobby Slime! A wobbling cube of pink welcome jelly. … And please welcome our two unclaimed bags. They bite, they hop, and they are extremely over the weight limit. Fight!",
+  "cs": "[cheerful] S pozdravem od vedení: Hotelový sliz! Kývající se kostka růžového uvítacího želé. … A přivítejte naše dvě nevyzvednutá zavazadla. Koušou, skáčou a výrazně překračují váhový limit. [shouting] Do boje!"
  },
  {
   "id": "ha_say_h4",
   "category": "story",
-  "text": "Queue management has reached its final form. The Velvet Rope Serpent decides who gets in, who waits, and who gets strangled with premium velvet. … The Doorman Brute has checked the list twice. You are not on it."
+  "text": "Queue management has reached its final form. The Velvet Rope Serpent decides who gets in, who waits, and who gets strangled with premium velvet. … The Doorman Brute has checked the list twice. You are not on it.",
+  "cs": "[dramatically] Řízení fronty dosáhlo své konečné podoby. Sametový provazový had rozhoduje, kdo vejde, kdo počká a koho uškrtí prémiový samet. … Vyhazovač si seznam zkontroloval dvakrát. [whispers] Nejste na něm."
  },
  {
   "id": "ha_say_h5",
   "category": "story",
-  "text": "From the pipes beneath your feet: the Drain Gremlin! Knee-high, bottle-cap helmet, sticky fingers. If something shiny goes missing tonight, this is why. Viewers, place your bets."
+  "text": "From the pipes beneath your feet: the Drain Gremlin! Knee-high, bottle-cap helmet, sticky fingers. If something shiny goes missing tonight, this is why. Viewers, place your bets.",
+  "cs": "[mischievously] Z trubek pod vašima nohama: Odpadní gremlin! Do kolen, helma z víčka od lahve, lepkavé prsty. Jestli se dnes večer ztratí něco lesklého, tak proto. [excited] Diváci, sázejte."
  },
  {
   "id": "ha_say_h6",
   "category": "story",
-  "text": "The gremlin squeals, drops the keycard and vanishes down a drain grate. It left something behind. It always leaves something behind. … Please do not look at what."
+  "text": "The gremlin squeals, drops the keycard and vanishes down a drain grate. It left something behind. It always leaves something behind. … Please do not look at what.",
+  "cs": "Gremlin zakvičí, upustí klíčovou kartu a zmizí v mřížce odpadu. Něco tu nechal. Vždycky tu něco nechá. … [deadpan] Prosím, nedívejte se, co."
  },
  {
   "id": "ha_say_h7",
   "category": "story",
-  "text": "The gremlin dives through the grate. A moment later the keycard is spat back out. It is wet. It is warm. Nobody wants to pick it up. Somebody has to."
+  "text": "The gremlin dives through the grate. A moment later the keycard is spat back out. It is wet. It is warm. Nobody wants to pick it up. Somebody has to.",
+  "cs": "Gremlin skočí do mřížky. O chvilku později karta vylétne zpátky ven. Je mokrá. Je teplá. Nikdo ji nechce zvednout. [sighs] Někdo musí."
  },
  {
   "id": "ha_say_h_end1",
   "category": "story",
-  "text": "And that, dear viewers, is where we cut to commercial. Our crawlers hold the Master Keycard. Below them, behind a grate that smells like regret, something wears a crown. And it is wet. Part two: Drain Nine, His Damp Majesty, and the question nobody at the front desk will answer: does anybody ever check out? Stay tuned, crawlers."
+  "text": "And that, dear viewers, is where we cut to commercial. Our crawlers hold the Master Keycard. Below them, behind a grate that smells like regret, something wears a crown. And it is wet. Part two: Drain Nine, His Damp Majesty, and the question nobody at the front desk will answer: does anybody ever check out? Stay tuned, crawlers.",
+  "cs": "[dramatically] A tady, milí diváci, přepínáme na reklamu. Naši crawleři drží hlavní klíčovou kartu. Pod nimi, za mřížkou, která páchne lítostí, nosí něco korunu. A je to mokré. Druhá část: Odpad devět, Jeho Vlhká Výsost a otázka, na kterou nikdo na recepci neodpoví: [whispers] odhlásí se odsud vůbec někdo? Zůstaňte naladěni, crawleři."
  },
  {
   "id": "ha_say_h8",
   "category": "story",
-  "text": "Say cheese to the Gnashrats! Dog-sized, deeply unwashed, and wearing full sets of human dentures. Nobody knows whose. … Nobody wants to know whose."
+  "text": "Say cheese to the Gnashrats! Dog-sized, deeply unwashed, and wearing full sets of human dentures. Nobody knows whose. … Nobody wants to know whose.",
+  "cs": "[excited] Řekněte sýr pro Skřípokrysy! Velké jako psi, hluboce neumyté a s kompletními sadami lidských zubních protéz. Nikdo neví čích. … [laughs] Nikdo to vědět nechce."
  },
  {
   "id": "ha_say_h9",
   "category": "story",
-  "text": "All rise for His Damp Majesty, Regent Burbleton the Ninth! The first eight were flushed. He took that personally. Please address him as Your Moistness. And keep your hands where his tongue can see them."
+  "text": "All rise for His Damp Majesty, Regent Burbleton the Ninth! The first eight were flushed. He took that personally. Please address him as Your Moistness. And keep your hands where his tongue can see them.",
+  "cs": "[dramatically] Povstaňte pro Jeho Vlhkou Výsost, regenta Burbletona Devátého! Prvních osm spláchli. Vzal si to osobně. Oslovujte ho prosím Vaše Vlhkosti. [whispers] A mějte ruce tam, kde na ně vidí jeho jazyk."
  },
  {
   "id": "ha_say_h10",
   "category": "story",
-  "text": "The Regent has fallen. Viewers, a moment of silence. … That was long enough. His crown rolls across the floor. Nine bottle caps. One gold key. Ten very interested crawlers. Or however many of you are left."
+  "text": "The Regent has fallen. Viewers, a moment of silence. … That was long enough. His crown rolls across the floor. Nine bottle caps. One gold key. And a room full of very interested crawlers. Or however many of you are left.",
+  "cs": "[mock sadness] Regent padl. Diváci, minuta ticha. … To stačilo. [cheerful] Jeho koruna se kutálí po podlaze. Devět víček od lahví. Jeden zlatý klíč. A místnost plná velmi zaujatých crawlerů. Nebo kolik vás ještě zbývá."
  },
  {
   "id": "ha_say_h11",
   "category": "story",
-  "text": "Two hundred years on shift. Eleven thousand bags carried. Not. One. Tip. … Sir."
+  "text": "Two hundred years on shift. Eleven thousand bags carried. Not. One. Tip. … Sir.",
+  "cs": "[tired] Dvě stě let ve službě. Jedenáct tisíc odnesených zavazadel. Ani. Jedno. Spropitné. … [deadpan] Pane."
  },
  {
   "id": "ha_say_h12",
   "category": "story",
-  "text": "Crawlers, please welcome the only member of staff who never clocked out. Porter Grim has carried eleven thousand bags and has dropped exactly zero of them gently. He would like to see your reservation. … You do not have one."
+  "text": "Crawlers, please welcome the only member of staff who never clocked out. Porter Grim has carried eleven thousand bags and has dropped exactly zero of them gently. He would like to see your reservation. … You do not have one.",
+  "cs": "[dramatically] Crawleři, přivítejte jediného zaměstnance, který se nikdy neodpíchl z práce. Nosič Grim odnesl jedenáct tisíc zavazadel a ani jedno z nich nepoložil jemně. Rád by viděl vaši rezervaci. … [whispers] Žádnou nemáte."
  },
  {
   "id": "ha_say_h13",
   "category": "story",
-  "text": "Porter Grim has checked out! Ladies, gentlemen and things that were once ladies and gentlemen: your survivors! … The minibar charges have been forwarded to your next of kin. The elevator is waiting. Floor Two is waiting. And the viewers… the viewers are already waiting for you to die. Thank you for staying at the Hotel Abyss."
+  "text": "Porter Grim has checked out! Ladies, gentlemen and things that were once ladies and gentlemen: your survivors! … The minibar charges have been forwarded to your next of kin. The elevator is waiting. Floor Two is waiting. And the viewers… the viewers are already waiting for you to die. Thank you for staying at the Hotel Abyss.",
+  "cs": "[excited] Nosič Grim se odhlásil! Dámy, pánové a věci, které kdysi bývaly dámami a pány: vaši přeživší! … Účet za minibar byl přeposlán vašim pozůstalým. Výtah čeká. Druhé patro čeká. A diváci… [ominous] diváci už čekají, až umřete. Děkujeme, že jste se ubytovali v Hotelu Abyss."
  }
 ]

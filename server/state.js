@@ -1566,7 +1566,8 @@ export function viewFor(state, basePack, role, opts = {}) {
     v.joinUrl = opts.urls?.join ?? '';
     v.queueLength = q.queue.length + (q.playing ? 1 : 0);
   } else if (role === 'gm') {
-    const cats = [...new Set([...STANDARD_CATEGORIES, ...pack.quipsByCategory.keys()])];
+    // intro / defeat lines belong to one monster, boss or NPC: no random pad for them
+    const cats = [...new Set([...STANDARD_CATEGORIES, ...pack.quipsByCategory.keys()])].filter((c) => !/_(intro|defeat)$/.test(c));
     v.gm = {
       loot: lootOverview(state, pack), // C1b: Loot tab (ratings, modes, pending boxes, policy, campaign settings)
       origins: originsFor(pack), // content source badges (Library, Prep picker, mob cards)
