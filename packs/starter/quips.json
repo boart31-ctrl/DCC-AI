@@ -2818,14 +2818,16 @@
   "category": "boss_defeat",
   "text": "Porter Grim has checked out. Please leave a review. Please do not mention the screaming.",
   "audio": "porter_grim_defeat.mp3",
-  "cs": "[dramatically] Porter Grim se odhlásil. Zanechte prosím recenzi. [laughs] Prosím, nezmiňujte ten křik."
+  "cs": "[dramatically] Porter Grim se odhlásil. Zanechte prosím recenzi. [laughs] Prosím, nezmiňujte ten křik.",
+  "audioCs": "cs/porter_grim_defeat.mp3"
  },
  {
   "id": "porter_grim_intro",
   "category": "boss_intro",
   "text": "Crawlers, please welcome the only member of staff who never clocked out. Porter Grim has carried eleven thousand bags and has dropped exactly zero of them gently. He would like to see your reservation. You do not have one.",
   "audio": "porter_grim_intro.mp3",
-  "cs": "[dramatically] Crawleři, přivítejte jediného zaměstnance, který si nikdy nepíchl odchod. Porter Grim odnesl jedenáct tisíc zavazadel a ani jedno z nich nepoložil jemně. Rád by viděl vaši rezervaci. [devilishly] Žádnou nemáte."
+  "cs": "[dramatically] Crawleři, přivítejte jediného zaměstnance, který si nikdy nepíchl odchod. Porter Grim odnesl jedenáct tisíc zavazadel a ani jedno z nich nepoložil jemně. Rád by viděl vaši rezervaci. [devilishly] Žádnou nemáte.",
+  "audioCs": "cs/porter_grim_intro.mp3"
  },
  {
   "id": "quizmaster_q9_intro",
@@ -2839,7 +2841,8 @@
   "category": "boss_defeat",
   "text": "The Regent is dead. Long live nobody. The throne is now available, and it is a toilet.",
   "audio": "regent_burbleton_defeat.mp3",
-  "cs": "[satisfied] Regent je mrtev. Ať žije nikdo. Trůn je teď volný a je to záchod."
+  "cs": "[satisfied] Regent je mrtev. Ať žije nikdo. Trůn je teď volný a je to záchod.",
+  "audioCs": "cs/regent_burbleton_defeat.mp3"
  },
  {
   "id": "babette_ninefold_defeat",
@@ -2881,7 +2884,8 @@
   "category": "boss_intro",
   "text": "All rise for His Damp Majesty, Regent Burbleton the Ninth! The first eight were flushed. He took that personally. Please address him as 'Your Moistness' and keep your hands where his tongue can see them.",
   "audio": "regent_burbleton_intro.mp3",
-  "cs": "[dramatically] Povstaňte pro Jeho Vlhké Veličenstvo, regenta Burbletona Devátého! Prvních osm spláchli. Vzal si to osobně. [devilishly] Oslovujte ho prosím „Vaše Vlhkosti“ a držte ruce tam, kde na ně jeho jazyk vidí."
+  "cs": "[dramatically] Povstaňte pro Jeho Vlhké Veličenstvo, regenta Burbletona Devátého! Prvních osm spláchli. Vzal si to osobně. [devilishly] Oslovujte ho prosím „Vaše Vlhkosti“ a držte ruce tam, kde na ně jeho jazyk vidí.",
+  "audioCs": "cs/regent_burbleton_intro.mp3"
  },
  {
   "id": "babette_ninefold_intro",
@@ -3197,21 +3201,24 @@
   "category": "monster_intro",
   "text": "Three metres of muscle, one very small suit, and a clipboard. The Doorman Brute has checked the list twice. You're not on it. You were never going to be on it.",
   "audio": "doorman_brute_intro.mp3",
-  "cs": "[excited] Tři metry svalů, jeden velmi malý oblek a podložka s papíry. Vrátný ranař si seznam zkontroloval dvakrát. Nejste na něm. [laughs] Nikdy jste na něm být neměli."
+  "cs": "[excited] Tři metry svalů, jeden velmi malý oblek a podložka s papíry. Vrátný ranař si seznam zkontroloval dvakrát. Nejste na něm. [laughs] Nikdy jste na něm být neměli.",
+  "audioCs": "cs/doorman_brute_intro.mp3"
  },
  {
   "id": "drain_gremlin_intro",
   "category": "monster_intro",
   "text": "From the pipes beneath your feet: the Drain Gremlin! Knee-high, bottle-cap helmet, sticky fingers. If something shiny goes missing tonight, this is why. If something wet grabs your ankle, this is also why.",
   "audio": "drain_gremlin_intro.mp3",
-  "cs": "[mischievously] Z trubek pod vašima nohama: Odpadní gremlin! Do kolen, helma z víčka od lahve, lepkavé prsty. Jestli se dnes večer ztratí něco lesklého, tak proto. [ominous] Jestli vás něco mokrého chytí za kotník, tak taky proto."
+  "cs": "[mischievously] Z trubek pod vašima nohama: Odpadní gremlin! Do kolen, helma z víčka od lahve, lepkavé prsty. Jestli se dnes večer ztratí něco lesklého, tak proto. [ominous] Jestli vás něco mokrého chytí za kotník, tak taky proto.",
+  "audioCs": "cs/drain_gremlin_intro.mp3"
  },
  {
   "id": "fennimore_quill_intro",
   "category": "npc_intro",
   "text": "Please welcome your Guest Relations Liaison, Fennimore Quill! He is a floating clipboard with a bow tie, he loves forms, and he truly believes this is a hospitality experience. Do not tell him otherwise. He will make you fill in a complaint.",
   "audio": "fennimore_quill_intro.mp3",
-  "cs": "[cheerfully] Přivítejte svého styčného úředníka pro hosty, Fennimora Quilla! Je to létající podložka s motýlkem, miluje formuláře a upřímně věří, že tohle je zážitek v oblasti pohostinství. Nevyvádějte ho z omylu. [devilishly] Donutí vás vyplnit stížnost."
+  "cs": "[cheerfully] Přivítejte svého styčného úředníka pro hosty, Fennimora Quilla! Je to létající podložka s motýlkem, miluje formuláře a upřímně věří, že tohle je zážitek v oblasti pohostinství. Nevyvádějte ho z omylu. [devilishly] Donutí vás vyplnit stížnost.",
+  "audioCs": "cs/fennimore_quill_intro.mp3"
  },
  {
   "id": "follow_spot_wisp_intro",
@@ -3225,14 +3232,16 @@
   "category": "monster_intro",
   "text": "Say cheese to the Gnashrat! Dog-sized, deeply unwashed, and wearing a full set of human dentures. Nobody knows whose. Nobody wants to know whose.",
   "audio": "gnashrat_intro.mp3",
-  "cs": "[excited] Řekněte sýr pro Skřípokrysu! Velká jako pes, hluboce neumytá a s kompletní sadou lidských zubních protéz. Nikdo neví čích. [laughs] Nikdo to vědět nechce."
+  "cs": "[excited] Řekněte sýr pro Skřípokrysu! Velká jako pes, hluboce neumytá a s kompletní sadou lidských zubních protéz. Nikdo neví čích. [laughs] Nikdo to vědět nechce.",
+  "audioCs": "cs/gnashrat_intro.mp3"
  },
  {
   "id": "grease_trap_ooze_intro",
   "category": "monster_intro",
   "text": "Ninety years of fryer oil, and tonight it finally woke up. The Grease Trap Ooze is golden, bubbling, and full of fries and bones. Do not bring fire. Or do. We have insurance. You don't.",
   "audio": "grease_trap_ooze_intro.mp3",
-  "cs": "[mischievously] Devadesát let oleje z fritézy a dnes večer se konečně probudil. Lapolový sliz je zlatý, bublá a je plný hranolek a kostí. Nenoste oheň. Nebo noste. My máme pojištění. [ominous] Vy ne."
+  "cs": "[mischievously] Devadesát let oleje z fritézy a dnes večer se konečně probudil. Lapolový sliz je zlatý, bublá a je plný hranolek a kostí. Nenoste oheň. Nebo noste. My máme pojištění. [ominous] Vy ne.",
+  "audioCs": "cs/grease_trap_ooze_intro.mp3"
  },
  {
   "id": "gus_haverly_intro",
@@ -3267,14 +3276,16 @@
   "category": "monster_intro",
   "text": "Compliments of the management: the Lobby Slime! A wobbling cube of pink welcome jelly containing keycards, room service menus, and one shoe. We are still looking for the rest of that guest.",
   "audio": "lobby_slime_intro.mp3",
-  "cs": "[mischievously] S pozdravem od vedení: Hotelový sliz! Kývající se kostka růžového uvítacího želé s klíčovými kartami, menu pokojové služby a jednou botou. [ominous] Zbytek toho hosta pořád hledáme."
+  "cs": "[mischievously] S pozdravem od vedení: Hotelový sliz! Kývající se kostka růžového uvítacího želé s klíčovými kartami, menu pokojové služby a jednou botou. [ominous] Zbytek toho hosta pořád hledáme.",
+  "audioCs": "cs/lobby_slime_intro.mp3"
  },
  {
   "id": "luggage_snapper_intro",
   "category": "monster_intro",
   "text": "Attention, crawlers: we have an unclaimed bag in the area. It is the Luggage Snapper. It bites, it hops, and it is extremely over the weight limit. Please do not attempt to claim it. It will claim you.",
   "audio": "luggage_snapper_intro.mp3",
-  "cs": "[dramatically] Pozor, crawleři: v prostoru se nachází nevyzvednuté zavazadlo. Je to Kufrožrout. Kouše, skáče a výrazně překračuje váhový limit. Nepokoušejte se ho vyzvednout. [devilishly] Vyzvedne si on vás."
+  "cs": "[dramatically] Pozor, crawleři: v prostoru se nachází nevyzvednuté zavazadlo. Je to Kufrožrout. Kouše, skáče a výrazně překračuje váhový limit. Nepokoušejte se ho vyzvednout. [devilishly] Vyzvedne si on vás.",
+  "audioCs": "cs/luggage_snapper_intro.mp3"
  },
  {
   "id": "mop_wraith_intro",
@@ -3337,7 +3348,8 @@
   "category": "monster_intro",
   "text": "Queue management has reached its final form. The Velvet Rope Serpent decides who gets in, who waits, and who gets strangled with premium velvet. Spoiler: it is not letting you in.",
   "audio": "velvet_rope_serpent_intro.mp3",
-  "cs": "[dramatically] Řízení fronty dosáhlo své konečné podoby. Sametový provazový had rozhoduje, kdo vejde, kdo počká a koho uškrtí prémiovým sametem. [devilishly] Spoiler: vás dovnitř nepustí."
+  "cs": "[dramatically] Řízení fronty dosáhlo své konečné podoby. Sametový provazový had rozhoduje, kdo vejde, kdo počká a koho uškrtí prémiovým sametem. [devilishly] Spoiler: vás dovnitř nepustí.",
+  "audioCs": "cs/velvet_rope_serpent_intro.mp3"
  },
  {
   "id": "waxling_intro",
@@ -3673,7 +3685,8 @@
   "category": "monster_intro",
   "text": "Congratulations! You found a loot box! It glows, it shines, it whispers your name. It also has teeth. The Loot Box Mimic would love for you to open it. Go on. Reach right in.",
   "audio": "loot_mimic_intro.mp3",
-  "cs": "[dramatically] Gratulujeme! Našli jste loot box! Září, třpytí se, šeptá vaše jméno. Taky má zuby. Lootboxový mimik by byl moc rád, kdybyste ho otevřeli. No tak. [devilishly] Sáhněte dovnitř."
+  "cs": "[dramatically] Gratulujeme! Našli jste loot box! Září, třpytí se, šeptá vaše jméno. Taky má zuby. Lootboxový mimik by byl moc rád, kdybyste ho otevřeli. No tak. [devilishly] Sáhněte dovnitř.",
+  "audioCs": "cs/loot_mimic_intro.mp3"
  },
  {
   "id": "mime_assassin_intro",
@@ -5810,84 +5823,136 @@
   "id": "ha_say_h1",
   "category": "story",
   "text": "Good evening, crawlers, and welcome to Floor One. Tonight you are guests of the Hotel Abyss, five stars, zero survivors. Please do not touch the carpet. The carpet is hungry. … Your concierge will now explain the rules. He is very good at explaining. He is not good at anything else.",
-  "cs": "[warmly] Dobrý večer, crawleři, a vítejte v prvním patře. Dnes večer jste hosty Hotelu Abyss: pět hvězd, nula přeživších. Prosím, nesahejte na koberec. [devilishly] Koberec má hlad. … Váš concierge vám teď vysvětlí pravidla. Vysvětlovat umí výborně. [deadpan] Nic jiného neumí."
+  "cs": "[warmly] Dobrý večer, crawleři, a vítejte v prvním patře. Dnes večer jste hosty Hotelu Abyss: pět hvězd, nula přeživších. Prosím, nesahejte na koberec. [devilishly] Koberec má hlad. … Váš concierge vám teď vysvětlí pravidla. Vysvětlovat umí výborně. [deadpan] Nic jiného neumí.",
+  "audio": "ha_say_h1.mp3",
+  "audioCs": "cs/ha_say_h1.mp3"
  },
  {
   "id": "ha_say_h2",
   "category": "story",
   "text": "Oh dear. Oh dear oh dear. Something small in a bottle-cap helmet has just taken the Master Keycard off the desk and jumped into the luggage pile. And the luggage pile, crawlers… is moving.",
-  "cs": "[nervously] Ach ne. Ach ne, ne, ne. Něco malého v helmě z víčka od lahve právě sebralo z recepce hlavní klíčovou kartu a skočilo do hromady zavazadel. A ta hromada zavazadel, crawleři… [devilishly] se hýbe."
+  "cs": "[nervously] Ach ne. Ach ne, ne, ne. Něco malého v helmě z víčka od lahve právě sebralo z recepce hlavní klíčovou kartu a skočilo do hromady zavazadel. A ta hromada zavazadel, crawleři… [devilishly] se hýbe.",
+  "audio": "ha_say_h2.mp3",
+  "audioCs": "cs/ha_say_h2.mp3"
  },
  {
   "id": "ha_say_h3",
   "category": "story",
   "text": "Compliments of the management: the Lobby Slime! A wobbling cube of pink welcome jelly. … And please welcome our two unclaimed bags. They bite, they hop, and they are extremely over the weight limit. Fight!",
-  "cs": "[cheerful] S pozdravem od vedení: Hotelový sliz! Kývající se kostka růžového uvítacího želé. … A přivítejte naše dvě nevyzvednutá zavazadla. Koušou, skáčou a výrazně překračují váhový limit. [shouting] Do boje!"
+  "cs": "[cheerful] S pozdravem od vedení: Hotelový sliz! Kývající se kostka růžového uvítacího želé. … A přivítejte naše dvě nevyzvednutá zavazadla. Koušou, skáčou a výrazně překračují váhový limit. [shouting] Do boje!",
+  "audio": "ha_say_h3.mp3",
+  "audioCs": "cs/ha_say_h3.mp3"
  },
  {
   "id": "ha_say_h4",
   "category": "story",
   "text": "Queue management has reached its final form. The Velvet Rope Serpent decides who gets in, who waits, and who gets strangled with premium velvet. … The Doorman Brute has checked the list twice. You are not on it.",
-  "cs": "[dramatically] Řízení fronty dosáhlo své konečné podoby. Sametový provazový had rozhoduje, kdo vejde, kdo počká a koho uškrtí prémiový samet. … Vyhazovač si seznam zkontroloval dvakrát. [devilishly] Nejste na něm."
+  "cs": "[dramatically] Řízení fronty dosáhlo své konečné podoby. Sametový provazový had rozhoduje, kdo vejde, kdo počká a koho uškrtí prémiový samet. … Vyhazovač si seznam zkontroloval dvakrát. [devilishly] Nejste na něm.",
+  "audio": "ha_say_h4.mp3",
+  "audioCs": "cs/ha_say_h4.mp3"
  },
  {
   "id": "ha_say_h5",
   "category": "story",
   "text": "From the pipes beneath your feet: the Drain Gremlin! Knee-high, bottle-cap helmet, sticky fingers. If something shiny goes missing tonight, this is why. Viewers, place your bets.",
-  "cs": "[mischievously] Z trubek pod vašima nohama: Odpadní gremlin! Do kolen, helma z víčka od lahve, lepkavé prsty. Jestli se dnes večer ztratí něco lesklého, tak proto. [excited] Diváci, sázejte."
+  "cs": "[mischievously] Z trubek pod vašima nohama: Odpadní gremlin! Do kolen, helma z víčka od lahve, lepkavé prsty. Jestli se dnes večer ztratí něco lesklého, tak proto. [excited] Diváci, sázejte.",
+  "audio": "ha_say_h5.mp3",
+  "audioCs": "cs/ha_say_h5.mp3"
  },
  {
   "id": "ha_say_h6",
   "category": "story",
   "text": "The gremlin squeals, drops the keycard and vanishes down a drain grate. It left something behind. It always leaves something behind. … Please do not look at what.",
-  "cs": "Gremlin zakvičí, upustí klíčovou kartu a zmizí v mřížce odpadu. Něco tu nechal. Vždycky tu něco nechá. … [deadpan] Prosím, nedívejte se, co."
+  "cs": "Gremlin zakvičí, upustí klíčovou kartu a zmizí v mřížce odpadu. Něco tu nechal. Vždycky tu něco nechá. … [deadpan] Prosím, nedívejte se, co.",
+  "audio": "ha_say_h6.mp3",
+  "audioCs": "cs/ha_say_h6.mp3"
  },
  {
   "id": "ha_say_h7",
   "category": "story",
   "text": "The gremlin dives through the grate. A moment later the keycard is spat back out. It is wet. It is warm. Nobody wants to pick it up. Somebody has to.",
-  "cs": "Gremlin skočí do mřížky. O chvilku později karta vylétne zpátky ven. Je mokrá. Je teplá. Nikdo ji nechce zvednout. [sighs] Někdo musí."
+  "cs": "Gremlin skočí do mřížky. O chvilku později karta vylétne zpátky ven. Je mokrá. Je teplá. Nikdo ji nechce zvednout. [sighs] Někdo musí.",
+  "audio": "ha_say_h7.mp3",
+  "audioCs": "cs/ha_say_h7.mp3"
  },
  {
   "id": "ha_say_h_end1",
   "category": "story",
   "text": "And that, dear viewers, is where we cut to commercial. Our crawlers hold the Master Keycard. Below them, behind a grate that smells like regret, something wears a crown. And it is wet. Part two: Drain Nine, His Damp Majesty, and the question nobody at the front desk will answer: does anybody ever check out? Stay tuned, crawlers.",
-  "cs": "[dramatically] A tady, milí diváci, přepínáme na reklamu. Naši crawleři drží hlavní klíčovou kartu. Pod nimi, za mřížkou, která páchne lítostí, nosí něco korunu. A je to mokré. Druhá část: Odpad devět, Jeho Vlhká Výsost a otázka, na kterou nikdo na recepci neodpoví: [devilishly] odhlásí se odsud vůbec někdo? Zůstaňte naladěni, crawleři."
+  "cs": "[dramatically] A tady, milí diváci, přepínáme na reklamu. Naši crawleři drží hlavní klíčovou kartu. Pod nimi, za mřížkou, která páchne lítostí, nosí něco korunu. A je to mokré. Druhá část: Odpad devět, Jeho Vlhká Výsost a otázka, na kterou nikdo na recepci neodpoví: [devilishly] odhlásí se odsud vůbec někdo? Zůstaňte naladěni, crawleři.",
+  "audio": "ha_say_h_end1.mp3",
+  "audioCs": "cs/ha_say_h_end1.mp3"
  },
  {
   "id": "ha_say_h8",
   "category": "story",
   "text": "Say cheese to the Gnashrats! Dog-sized, deeply unwashed, and wearing full sets of human dentures. Nobody knows whose. … Nobody wants to know whose.",
-  "cs": "[excited] Řekněte sýr pro Skřípokrysy! Velké jako psi, hluboce neumyté a s kompletními sadami lidských zubních protéz. Nikdo neví čích. … [laughs] Nikdo to vědět nechce."
+  "cs": "[excited] Řekněte sýr pro Skřípokrysy! Velké jako psi, hluboce neumyté a s kompletními sadami lidských zubních protéz. Nikdo neví čích. … [laughs] Nikdo to vědět nechce.",
+  "audio": "ha_say_h8.mp3",
+  "audioCs": "cs/ha_say_h8.mp3"
  },
  {
   "id": "ha_say_h9",
   "category": "story",
   "text": "All rise for His Damp Majesty, Regent Burbleton the Ninth! The first eight were flushed. He took that personally. Please address him as Your Moistness. And keep your hands where his tongue can see them.",
-  "cs": "[dramatically] Povstaňte pro Jeho Vlhkou Výsost, regenta Burbletona Devátého! Prvních osm spláchli. Vzal si to osobně. Oslovujte ho prosím Vaše Vlhkosti. [devilishly] A mějte ruce tam, kde na ně vidí jeho jazyk."
+  "cs": "[dramatically] Povstaňte pro Jeho Vlhkou Výsost, regenta Burbletona Devátého! Prvních osm spláchli. Vzal si to osobně. Oslovujte ho prosím Vaše Vlhkosti. [devilishly] A mějte ruce tam, kde na ně vidí jeho jazyk.",
+  "audio": "ha_say_h9.mp3",
+  "audioCs": "cs/ha_say_h9.mp3"
  },
  {
   "id": "ha_say_h10",
   "category": "story",
   "text": "The Regent has fallen. Viewers, a moment of silence. … That was long enough. His crown rolls across the floor. Nine bottle caps. One gold key. And a room full of very interested crawlers. Or however many of you are left.",
-  "cs": "[mock sadness] Regent padl. Diváci, minuta ticha. … To stačilo. [cheerful] Jeho koruna se kutálí po podlaze. Devět víček od lahví. Jeden zlatý klíč. A místnost plná velmi zaujatých crawlerů. Nebo kolik vás ještě zbývá."
+  "cs": "[mock sadness] Regent padl. Diváci, minuta ticha. … To stačilo. [cheerful] Jeho koruna se kutálí po podlaze. Devět víček od lahví. Jeden zlatý klíč. A místnost plná velmi zaujatých crawlerů. Nebo kolik vás ještě zbývá.",
+  "audio": "ha_say_h10.mp3",
+  "audioCs": "cs/ha_say_h10.mp3"
  },
  {
   "id": "ha_say_h11",
   "category": "story",
   "text": "Two hundred years on shift. Eleven thousand bags carried. Not. One. Tip. … Sir.",
-  "cs": "[tired] Dvě stě let ve službě. Jedenáct tisíc odnesených zavazadel. Ani. Jedno. Spropitné. … [deadpan] Pane."
+  "cs": "[tired] Dvě stě let ve službě. Jedenáct tisíc odnesených zavazadel. Ani. Jedno. Spropitné. … [deadpan] Pane.",
+  "audio": "ha_say_h11.mp3",
+  "audioCs": "cs/ha_say_h11.mp3"
  },
  {
   "id": "ha_say_h12",
   "category": "story",
   "text": "Crawlers, please welcome the only member of staff who never clocked out. Porter Grim has carried eleven thousand bags and has dropped exactly zero of them gently. He would like to see your reservation. … You do not have one.",
-  "cs": "[dramatically] Crawleři, přivítejte jediného zaměstnance, který se nikdy neodpíchl z práce. Nosič Grim odnesl jedenáct tisíc zavazadel a ani jedno z nich nepoložil jemně. Rád by viděl vaši rezervaci. … [devilishly] Žádnou nemáte."
+  "cs": "[dramatically] Crawleři, přivítejte jediného zaměstnance, který se nikdy neodpíchl z práce. Nosič Grim odnesl jedenáct tisíc zavazadel a ani jedno z nich nepoložil jemně. Rád by viděl vaši rezervaci. … [devilishly] Žádnou nemáte.",
+  "audio": "ha_say_h12.mp3",
+  "audioCs": "cs/ha_say_h12.mp3"
  },
  {
   "id": "ha_say_h13",
   "category": "story",
   "text": "Porter Grim has checked out! Ladies, gentlemen and things that were once ladies and gentlemen: your survivors! … The minibar charges have been forwarded to your next of kin. The elevator is waiting. Floor Two is waiting. And the viewers… the viewers are already waiting for you to die. Thank you for staying at the Hotel Abyss.",
-  "cs": "[excited] Nosič Grim se odhlásil! Dámy, pánové a věci, které kdysi bývaly dámami a pány: vaši přeživší! … Účet za minibar byl přeposlán vašim pozůstalým. Výtah čeká. Druhé patro čeká. A diváci… [ominous] diváci už čekají, až umřete. Děkujeme, že jste se ubytovali v Hotelu Abyss."
+  "cs": "[excited] Nosič Grim se odhlásil! Dámy, pánové a věci, které kdysi bývaly dámami a pány: vaši přeživší! … Účet za minibar byl přeposlán vašim pozůstalým. Výtah čeká. Druhé patro čeká. A diváci… [ominous] diváci už čekají, až umřete. Děkujeme, že jste se ubytovali v Hotelu Abyss.",
+  "audio": "ha_say_h13.mp3",
+  "audioCs": "cs/ha_say_h13.mp3"
+ },
+ {
+  "id": "ha_doorman_intro",
+  "category": "npc_intro",
+  "text": "Please welcome the Doorman Brute! Three metres of muscle, one clipboard, zero sense of humour. He has checked the list twice. You are not on it.",
+  "audio": "ha_doorman_intro.mp3",
+  "cs": "[dramatically] Přivítejte Vyhazovače! Tři metry svalů, jedny desky s klipem, nula smyslu pro humor. Seznam si zkontroloval dvakrát. [devilishly] Nejste na něm.",
+  "audioCs": "cs/ha_doorman_intro.mp3"
+ },
+ {
+  "id": "ha_velvet_rope_intro",
+  "category": "npc_intro",
+  "text": "And on velvet: the Rope! It decides who waits, who enters, and who gets strangled with premium fabric. Impress it. Please.",
+  "audio": "ha_velvet_rope_intro.mp3",
+  "cs": "A na sametu: Provaz! Rozhoduje, kdo čeká, kdo vejde a koho uškrtí prémiová látka. Ohromte ho. [devilishly] Prosím.",
+  "audioCs": "cs/ha_velvet_rope_intro.mp3"
+ },
+ {
+  "id": "ha_bones_intro",
+  "category": "npc_intro",
+  "text": "A skeleton in a red bellhop jacket leans on an empty luggage cart. His name tag says BONES. His jaw drops, which is how he smiles.",
+  "audio": "ha_bones_intro.mp3",
+  "cs": "O prázdný vozík na zavazadla se opírá kostlivec v červeném saku hotelového poslíčka. Na jmenovce má KOSTÍK. [laughs] Spadne mu čelist, takhle se usmívá.",
+  "audioCs": "cs/ha_bones_intro.mp3"
  }
 ]
