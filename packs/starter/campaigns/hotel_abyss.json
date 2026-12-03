@@ -4,13 +4,13 @@
  "state": {
   "v": 1,
   "campaign": {
-   "id": "c_LFOM6F6M78PF",
+   "id": "c_KLY5NwzkLZiE",
    "name": "Hotel Abyss",
    "ruleset": "crawl-starter",
    "createdAt": 1796065200000
   },
   "session": {
-   "id": "s_91h9wnkm",
+   "id": "s_7jdi7vop",
    "startedAt": 1796065200000,
    "mode": "roleplay",
    "auto": false,

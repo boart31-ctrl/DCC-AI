@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy</title>
+<meta name="description" content="What The System stores, where, and for how long.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0a0614">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="index.html">The System<span>beta</span></a>
+<div class="links"><a href="how.html">How it works</a><a href="adventure.html">Adventure</a><a href="monsters.html">Monsters</a><a href="guides.html">Guides</a><a href="voice.html">Voice</a><a href="dcc.html">DCC RPG</a><a href="book.html">Play your book</a><a href="share.html">Share</a><a href="faq.html">FAQ</a><a href="about.html">About</a></div>
+<a class="btn ghost demo" href="demo.html">Demo</a><a class="btn demo" data-start href="start.html">Start a table</a>
+</div></nav>
+<header class="band pagehead"><div class="wrap"><h1>Privacy</h1><p class="lede">Short version: no accounts, no tracking, no ads. Your table is yours.</p></div></header>
+
+<section class="band"><div class="wrap prose">
+<h2>What is stored</h2>
+<ul>
+<li><b>Your table.</b> Campaign, crawlers, notes and uploads live on our host (Cloudflare) so the TV and the phones can share them. Only people with the table link can open it. A table nobody opens for 90 days is deleted.</li>
+<li><b>One cookie.</b> It remembers which table this browser belongs to. No tracking cookies, no analytics, no ads.</li>
+<li><b>Your browser.</b> The GM key and small settings (dice mode, language, tours seen) stay in the browser's local storage.</li>
+<li><b>Ratings.</b> If you rate an adventure part, we keep the stars, your optional message, the number of crawlers and the language. No names, no table link.</li>
+<li><b>Abuse protection.</b> Your IP address is used for a few seconds to rate-limit table creation and ratings. Rate counters expire within a day.</li>
+</ul>
+<h2>What is never stored</h2>
+<p>No email, no password, no payment data, no real names (unless you type them into your own table).</p>
+<h2>Voice</h2>
+<p>The built-in System voice plays recorded files. If a GM connects their own ElevenLabs key, new lines are sent to ElevenLabs to be spoken; that is the GM's own account.</p>
+<h2>Your rights</h2>
+<p>Export or delete your campaign from the GM desk (Settings → Campaign &amp; backup) at any time. Questions or a deletion request: <a href="https://discord.gg/J7UTaFTfa">our Discord</a>.</p>
+</div></section>
+<section class="band sponsor"><div class="wrap coffee">
+<div><h2 style="margin-bottom:.3em">Free forever. Coffee welcome.</h2><p style="margin:0;color:var(--mute)">Donations cover hosting and the voice plan. Nothing is locked behind them.</p></div>
+<div class="row"><a class="btn" href="https://ko-fi.com/crawlerdavid">Buy me a coffee</a></div>
+</div></section>
+<footer class="band"><div class="wrap cols">
+<div><b style="color:var(--ink)">The System beta</b><br>Free and open source (MIT). Starter-pack licence is listed in the repository.</div>
+<div>Unofficial fan project. Not affiliated with Matt Dinniman, Renegade Game Studios or Wizards of the Coast. Includes material from the System Reference Document 5.2.1 under CC BY 4.0.</div>
+<div><a href="https://github.com/boart31-ctrl/DCC-AI">GitHub</a> · <a href="https://discord.gg/J7UTaFTfa">Discord · report a bug</a> · <a href="faq.html">FAQ</a> · <a href="about.html">About</a> · <a href="privacy.html">Privacy</a></div>
+</div></footer>
+<script>
+{const A='https://play.crawlontv.com';fetch(A+'/api/info',{mode:'no-cors',cache:'no-store'}).then(()=>{for(const a of document.querySelectorAll('a[data-start]'))a.href=A+'/start';for(const e of document.querySelectorAll('[data-live]'))e.hidden=false;for(const e of document.querySelectorAll('[data-soon]'))e.hidden=true;}).catch(()=>{});}
+</script>
+
+</body>
+</html>

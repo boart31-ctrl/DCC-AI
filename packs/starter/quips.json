@@ -3801,5 +3801,75 @@
   "category": "player_killer",
   "text": "A skull for your HUD. Customer support cannot switch it to a smiley face.",
   "cs": "[sarcastic] Lebka do tvého HUDu. Zákaznická podpora ji nemůže přepnout na smajlíka."
+ },
+ {
+  "id": "ha_say_h1",
+  "category": "story",
+  "text": "Good evening, crawlers, and welcome to Floor One. Tonight you are guests of the Hotel Abyss, five stars, zero survivors. Please do not touch the carpet. The carpet is hungry. … Your concierge will now explain the rules. He is very good at explaining. He is not good at anything else."
+ },
+ {
+  "id": "ha_say_h2",
+  "category": "story",
+  "text": "Oh dear. Oh dear oh dear. Something small in a bottle-cap helmet has just taken the Master Keycard off the desk and jumped into the luggage pile. And the luggage pile, crawlers… is moving."
+ },
+ {
+  "id": "ha_say_h3",
+  "category": "story",
+  "text": "Compliments of the management: the Lobby Slime! A wobbling cube of pink welcome jelly. … And please welcome our two unclaimed bags. They bite, they hop, and they are extremely over the weight limit. Fight!"
+ },
+ {
+  "id": "ha_say_h4",
+  "category": "story",
+  "text": "Queue management has reached its final form. The Velvet Rope Serpent decides who gets in, who waits, and who gets strangled with premium velvet. … The Doorman Brute has checked the list twice. You are not on it."
+ },
+ {
+  "id": "ha_say_h5",
+  "category": "story",
+  "text": "From the pipes beneath your feet: the Drain Gremlin! Knee-high, bottle-cap helmet, sticky fingers. If something shiny goes missing tonight, this is why. Viewers, place your bets."
+ },
+ {
+  "id": "ha_say_h6",
+  "category": "story",
+  "text": "The gremlin squeals, drops the keycard and vanishes down a drain grate. It left something behind. It always leaves something behind. … Please do not look at what."
+ },
+ {
+  "id": "ha_say_h7",
+  "category": "story",
+  "text": "The gremlin dives through the grate. A moment later the keycard is spat back out. It is wet. It is warm. Nobody wants to pick it up. Somebody has to."
+ },
+ {
+  "id": "ha_say_h_end1",
+  "category": "story",
+  "text": "And that, dear viewers, is where we cut to commercial. Our crawlers hold the Master Keycard. Below them, behind a grate that smells like regret, something wears a crown. And it is wet. Part two: Drain Nine, His Damp Majesty, and the question nobody at the front desk will answer: does anybody ever check out? Stay tuned, crawlers."
+ },
+ {
+  "id": "ha_say_h8",
+  "category": "story",
+  "text": "Say cheese to the Gnashrats! Dog-sized, deeply unwashed, and wearing full sets of human dentures. Nobody knows whose. … Nobody wants to know whose."
+ },
+ {
+  "id": "ha_say_h9",
+  "category": "story",
+  "text": "All rise for His Damp Majesty, Regent Burbleton the Ninth! The first eight were flushed. He took that personally. Please address him as Your Moistness. And keep your hands where his tongue can see them."
+ },
+ {
+  "id": "ha_say_h10",
+  "category": "story",
+  "text": "The Regent has fallen. Viewers, a moment of silence. … That was long enough. His crown rolls across the floor. Nine bottle caps. One gold key. Ten very interested crawlers. Or however many of you are left."
+ },
+ {
+  "id": "ha_say_h11",
+  "category": "story",
+  "text": "Two hundred years on shift. Eleven thousand bags carried. Not. One. Tip. … Sir."
+ },
+ {
+  "id": "ha_say_h12",
+  "category": "story",
+  "text": "Crawlers, please welcome the only member of staff who never clocked out. Porter Grim has carried eleven thousand bags and has dropped exactly zero of them gently. He would like to see your reservation. … You do not have one."
+ },
+ {
+  "id": "ha_say_h13",
+  "category": "story",
+  "text": "Porter Grim has checked out! Ladies, gentlemen and things that were once ladies and gentlemen: your survivors! … The minibar charges have been forwarded to your next of kin. The elevator is waiting. Floor Two is waiting. And the viewers… the viewers are already waiting for you to die. Thank you for staying at the Hotel Abyss."
  }
 ]

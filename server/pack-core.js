@@ -692,9 +692,10 @@ export function quipAudio(quip, voiceId) {
   return quip.audioByVoice?.[voiceId] ?? quip.audio ?? null;
 }
 
-/** Text key for recorded lines: whitespace, case, curly quotes and trailing punctuation do not matter. */
+/** Text key for recorded lines: whitespace, case, curly quotes, trailing punctuation and Eleven v3 tags
+ * (`[excited]`, a Director page's `say`) do not matter. */
 export function voiceKey(text) {
-  return String(text ?? '').replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"').replace(/\s+/g, ' ').trim().toLowerCase().replace(/[.!?…]+$/, '');
+  return String(text ?? '').replace(/\[[^\]\n]{1,40}\]\s*/g, '').replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"').replace(/\s+/g, ' ').trim().toLowerCase().replace(/[.!?…]+$/, '');
 }
 
 /** Recorded audio for any line: its own quip first, then a recorded quip with the same text. */

@@ -34,6 +34,7 @@ test('recorded audio is found by quip id, then by matching text (boss intros, an
   assert.equal(recordedAudio(pack, { quipId: 'nat1_02', text: 'Another one.' }, 'host'), null);
   assert.equal(recordedAudio(pack, { text: 'Something new' }, 'host'), null);
   assert.equal(voiceKey('It\u2019s  Fine…'), "it's fine");
+  assert.equal(voiceKey('[announcer voice] Welcome, crawlers. [whispers] Run.'), 'welcome, crawlers. run', 'Eleven v3 tags (Director say lines) do not matter');
   // survives the cloud build (serialize → deserialize)
   const again = deserializePack(serializePack(pack));
   assert.equal(recordedAudio(again, { text: 'One' }, 'host'), '/pack/audio/nat1_01.mp3');

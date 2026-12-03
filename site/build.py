@@ -52,7 +52,7 @@ FOOT = '''<section class="band sponsor"><div class="wrap coffee">
 <footer class="band"><div class="wrap cols">
 <div><b style="color:var(--ink)">The System beta</b><br>Free and open source (MIT). Starter-pack licence is listed in the repository.</div>
 <div>Unofficial fan project. Not affiliated with Matt Dinniman, Renegade Game Studios or Wizards of the Coast. Includes material from the System Reference Document 5.2.1 under CC BY 4.0.</div>
-<div><a href="{repo}">GitHub</a> · <a href="{bugs}">Discord · report a bug</a> · <a href="faq.html">FAQ</a> · <a href="about.html">About</a></div>
+<div><a href="{repo}">GitHub</a> · <a href="{bugs}">Discord · report a bug</a> · <a href="faq.html">FAQ</a> · <a href="about.html">About</a> · <a href="privacy.html">Privacy</a></div>
 </div></footer>
 {probe}
 {script}
@@ -228,7 +228,7 @@ MOBS = [('lobby_slime', 'Lobby Slime', 'Pink welcome jelly with keycards, menus 
         ('grease_trap_ooze', 'Grease Trap Ooze', 'Ninety years of fryer oil, finally awake.'), ('skeleton_bellhop', 'Bones the Bellhop', 'Two hundred years on shift. Not a single tip.'),
         ('loot_mimic', 'Loot Box Mimic', 'It glows, it whispers your name, it has teeth.')]
 mob_cards = ''.join(f'<div class="mcard"><img loading="lazy" src="img/mobs/{i}.webp" alt="{n}"><div><b>{n}</b><span>{d}</span></div></div>' for i, n, d in MOBS)
-page('adventure.html', 'Hotel Abyss', 'Starter adventure: Check-In at the Hotel Abyss, a 4-hour one-shot.', f'''
+page('adventure.html', 'Hotel Abyss', 'Starter adventure: Check-In at the Hotel Abyss, a one-shot in two parts (part 1 is a 75-minute demo).', f'''
 <header class="band"><div class="wrap">
 <h1>Check-In at the Hotel Abyss</h1>
 <video controls playsinline preload="metadata" poster="video/hotel_abyss_intro_poster.webp" src="video/hotel_abyss_intro.mp4" aria-label="Hotel Abyss intro: locations, monsters and bosses with their System lines" style="margin:6px 0 26px"></video>
@@ -515,17 +515,36 @@ page('faq.html', 'FAQ', 'Frequently asked questions about The System.', head('FA
      ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in FAQ) + '</div></section>\n')
 
 # ---------------------------------------------------------------- about
+page('privacy.html', 'Privacy', 'What The System stores, where, and for how long.', head('Privacy', 'Short version: no accounts, no tracking, no ads. Your table is yours.') + '''
+<section class="band"><div class="wrap prose">
+<h2>What is stored</h2>
+<ul>
+<li><b>Your table.</b> Campaign, crawlers, notes and uploads live on our host (Cloudflare) so the TV and the phones can share them. Only people with the table link can open it. A table nobody opens for 90 days is deleted.</li>
+<li><b>One cookie.</b> It remembers which table this browser belongs to. No tracking cookies, no analytics, no ads.</li>
+<li><b>Your browser.</b> The GM key and small settings (dice mode, language, tours seen) stay in the browser's local storage.</li>
+<li><b>Ratings.</b> If you rate an adventure part, we keep the stars, your optional message, the number of crawlers and the language. No names, no table link.</li>
+<li><b>Abuse protection.</b> Your IP address is used for a few seconds to rate-limit table creation and ratings. Rate counters expire within a day.</li>
+</ul>
+<h2>What is never stored</h2>
+<p>No email, no password, no payment data, no real names (unless you type them into your own table).</p>
+<h2>Voice</h2>
+<p>The built-in System voice plays recorded files. If a GM connects their own ElevenLabs key, new lines are sent to ElevenLabs to be spoken; that is the GM's own account.</p>
+<h2>Your rights</h2>
+<p>Export or delete your campaign from the GM desk (Settings → Campaign &amp; backup) at any time. Questions or a deletion request: <a href="__BUGS__">our Discord</a>.</p>
+</div></section>
+''')
+
 page('about.html', 'About', 'Who made The System and why it is free.', head('Why I give it away', 'I\'m David, a Game Master from Olomouc, Czech Republic, with a passion for board games, tabletop RPGs and anything with a good system behind it.') + '''
 <section class="band" style="padding-top:20px"><div class="wrap two">
 <div>
 <p>I built The System for my own table: I wanted the World Dungeon to feel like a TV show without me reading walls of text. Once it worked, keeping it to myself felt wrong. Good tools should serve the people who play.</p>
 <p>So it is free and open source. If you want to help, <a href="__BUGS__">report bugs</a>, share homebrew you made yourself, or <a href="__KOFI__">buy me a coffee</a>.</p>
-<figure class="crawler-card" aria-label="Krol David, the maintainer">
-<div class="cc-photo"><img src="img/david.webp" alt="Krol David with a coffee" width="480" height="480" loading="lazy" onerror="this.parentNode.classList.add('none');this.remove()"><span class="cc-glitch" aria-hidden="true"></span></div>
+<figure class="crawler-card" aria-label="Crawler David, the maintainer">
+<div class="cc-photo"><img src="img/david.webp" alt="Crawler David with a coffee" width="480" height="480" loading="lazy" onerror="this.parentNode.classList.add('none');this.remove()"><span class="cc-glitch" aria-hidden="true"></span></div>
 <svg class="cc-doodle" viewBox="0 0 200 200" aria-hidden="true"><path d="M20 160 q30-60 60-20 t60-30 t40-60" /><path d="M150 30 l12 12 m0-12 l-12 12" /><circle cx="40" cy="40" r="14"/><path d="M33 40 h14 M40 33 v14"/></svg>
 <div class="cc-toast" aria-hidden="true"><b>Achievement unlocked</b><span>Gave the whole thing away for free</span></div>
 <div class="cc-views" aria-hidden="true">● LIVE · <span>1,337</span> viewers</div>
-<figcaption><b>Krol David</b><span>Crawler #0001 · Game Master · Coffee level: critical</span></figcaption>
+<figcaption><b>Crawler David</b><span>Crawler #0001 · Game Master · Coffee level: critical</span></figcaption>
 </figure>
 </div>
 <div>
