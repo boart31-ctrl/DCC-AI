@@ -18,7 +18,7 @@
   "category": "nat1",
   "text": "You rolled a one. Somewhere, your ancestors just sighed in unison.",
   "audio": "nat1_03.mp3",
-  "cs": "[sarcastic] Hodil jsi jedničku. [laughs] Někde právě unisono povzdechli všichni tvoji předkové."
+  "cs": "[sarcastic] Hodil jsi jedničku. [laughs] Někde právě povzdechli všichni tvoji předkové. [sighs]"
  },
  {
   "id": "nat1_04",
@@ -32,7 +32,7 @@
   "category": "nat1",
   "text": "One. Holy shit. I didn't think that was even possible from there.",
   "audio": "nat1_05.mp3",
-  "cs": "[gasps] Jednička. [whispers] Do prdele. [laughs] Nevěděl jsem, že se z tohohle dá ještě spadnout níž."
+  "cs": "[gasps] Jednička. [devilishly] Do řiti. [laughs] Nevěděl jsem, že se z tohohle dá ještě spadnout níž."
  },
  {
   "id": "nat1_06",
@@ -67,21 +67,21 @@
   "category": "nat1",
   "text": "One. Our viewers are clipping it. Our lawyers are clipping it.",
   "audio": "nat1_10.mp3",
-  "cs": "[mischievously] Jednička. Diváci si to stříhají. [deadpan] Naši právníci si to stříhají taky."
+  "cs": "[mischievously] Jednička. Diváci si to nahrávají. [deadpan] Naši právníci si to nahrávají taky."
  },
  {
   "id": "nat1_11",
   "category": "nat1",
   "text": "Statistically, this was always going to be you.",
   "audio": "nat1_11.mp3",
-  "cs": "[sarcastic] Statisticky to vždycky musel být zrovna ty."
+  "cs": "[sarcastic] Statisticky tos musel být zrovna ty."
  },
  {
   "id": "nat1_12",
   "category": "nat1",
   "text": "Fumble confirmed. Somebody fetch the shame bucket.",
   "audio": "nat1_12.mp3",
-  "cs": "[delighted] Fumble potvrzen. Doneste někdo kýbl hanby."
+  "cs": "[delighted] Ostuda potvrzena. Doneste někdo kýbl hanby."
  },
  {
   "id": "nat1_13",
@@ -95,7 +95,7 @@
   "category": "nat1",
   "text": "That die has seen things. Mostly your face, failing.",
   "audio": "nat1_14.mp3",
-  "cs": "[mischievously] Ta kostka už leccos viděla. [deadpan] Hlavně tvůj obličej, jak selhává."
+  "cs": "[mischievously] Ta kostka už leccos viděla. [deadpan] Hlavně tvoje selhání v obličeji!"
  },
  {
   "id": "nat1_15",
@@ -151,7 +151,7 @@
   "category": "nat20",
   "text": "Twenty. For one glorious second, you were competent.",
   "audio": "nat20_06.mp3",
-  "cs": "[shouting] Dvacítka. Na jednu slavnou vteřinu jsi byl schopný."
+  "cs": "[shouting] Dvacítka. Na jednu slavnou vteřinu jsi byl… [surprised] schopný."
  },
  {
   "id": "nat20_07",
@@ -179,7 +179,7 @@
   "category": "nat20",
   "text": "Well, fuck me. A natural twenty. Do that again, I dare you.",
   "audio": "nat20_10.mp3",
-  "cs": "[shouting] No do prdele. Čistá dvacítka. [laughs] Zkus to znova, troufni si."
+  "cs": "[shouting] No do řiti. Čistá dvacítka. [laughs] Zkus to znova, troufni si."
  },
  {
   "id": "nat20_11",
@@ -207,7 +207,7 @@
   "category": "nat20",
   "text": "Max roll! Our betting desk just lost a fortune. Thank you.",
   "audio": "nat20_14.mp3",
-  "cs": "[shouting] Maximální hod! Naše sázková kancelář právě přišla o majlant. [sarcastic] Děkujeme."
+  "cs": "[shouting] Totální rozklad! To byl hod! Naše sázková kancelář právě přišla o majlant. [sarcastic] Děkujeme."
  },
  {
   "id": "nat20_15",
@@ -227,7 +227,7 @@
   "category": "death",
   "text": "Crawler deceased. Please don't feed the corpse.",
   "audio": "death_02.mp3",
-  "cs": "[cheerfully] Crawler zesnul. Prosíme, nekrmte mrtvolu."
+  "cs": "[cheerfully] Crawler zesnul. Prosíme, nekrmte monstra mrtvolami."
  },
  {
   "id": "death_03",
@@ -239,7 +239,7 @@
   "id": "death_04",
   "category": "death",
   "text": "Dead. Their loot is now a group project.",
-  "cs": "[solemnly] Mrtvý. [laughs softly] Jeho loot je teď skupinový projekt."
+  "cs": "[solemnly] Mrtvý. [laughs softly] Jeho loot je teď skupinový majetek."
  },
  {
   "id": "death_05",
@@ -263,13 +263,13 @@
   "id": "death_08",
   "category": "death",
   "text": "Gone. The paperwork, however, will outlive us all.",
-  "cs": "[solemnly] Pryč. [cheerfully] Papírování nás ale všechny přežije."
+  "cs": "[solemnly] Odešel. [cheerfully] Papírování nás ale všechny přežije."
  },
  {
   "id": "death_09",
   "category": "death",
   "text": "Rest in pieces. Several pieces. Cleanup on aisle four.",
-  "cs": "[deadpan] Odpočívej v kouscích. V několika kouscích. Úklid do uličky čtyři."
+  "cs": "[deadpan] Odpočívej v kouscích. V několika kouscích. Úklid do dungeonu čtyři."
  },
  {
   "id": "death_10",
@@ -293,7 +293,7 @@
   "id": "death_13",
   "category": "death",
   "text": "Dead. And honestly? Great final episode. Strong ending.",
-  "cs": "[deadpan] Mrtvý. A upřímně? Skvělý poslední díl. [laughs softly] Silný konec."
+  "cs": "[deadpan] Mrtvý. A upřímně? Skvělé zakončení série. [laughs softly] Silný konec."
  },
  {
   "id": "death_14",
@@ -311,7 +311,7 @@
   "id": "death_16",
   "category": "death",
   "text": "Dead. Sad. Moving on.",
-  "cs": "[solemnly] Mrtvý. Smutné. [laughs softly] Jedeme dál."
+  "cs": "[solemnly] Mrtvý. Smutné. [laughs softly] No nic, jedeme dál."
  },
  {
   "id": "death_17",
@@ -425,7 +425,7 @@
   "category": "boss",
   "text": "Boss incoming! Keep your limbs inside the party at all times.",
   "audio": "boss_01.mp3",
-  "cs": "[dramatically] Boss se blíží! [whispers] Držte ruce a nohy po celou dobu jízdy uvnitř party."
+  "cs": "[dramatically] Boss se blíží! [devilishly] Držte ruce a nohy po celou dobu jízdy uvnitř party."
  },
  {
   "id": "boss_02",
@@ -446,7 +446,7 @@
   "category": "boss",
   "text": "Behold your boss. Please die photogenically.",
   "audio": "boss_04.mp3",
-  "cs": "[dramatically] Hle, váš boss. [whispers] Umírejte prosím fotogenicky."
+  "cs": "[dramatically] Hle, váš boss. [devilishly] Umírejte prosím fotogenicky."
  },
  {
   "id": "boss_05",
@@ -467,7 +467,7 @@
   "category": "boss",
   "text": "It's big. It's angry. It read your file.",
   "audio": "boss_07.mp3",
-  "cs": "[dramatically] Je velký. Je naštvaný. [whispers] Četl tvoji složku."
+  "cs": "[dramatically] Je velký. Je naštvaný. [devilishly] Četl tvoji složku."
  },
  {
   "id": "boss_08",
@@ -509,7 +509,7 @@
   "category": "boss",
   "text": "Oh, this is going to be so fucking good. For me.",
   "audio": "boss_13.mp3",
-  "cs": "[whispers] Ach, tohle bude tak zasraně dobrý. [laughs] Pro mě."
+  "cs": "[devilishly] Ach, tohle bude tak zasraně dobrý. [laughs] Pro mě."
  },
  {
   "id": "boss_14",
@@ -614,7 +614,7 @@
   "category": "fail",
   "text": "Nice try, dumbass. Wait, that wasn't a nice try either.",
   "audio": "fail_13.mp3",
-  "cs": "[sarcastic] Pěkný pokus, debile. [laughs] Počkat, tohle nebyl ani pěkný pokus."
+  "cs": "[sarcastic] Pěkný pokus, blbečku. [laughs] Počkat, tohle nebyl ani pěkný pokus."
  },
  {
   "id": "fail_14",
@@ -916,7 +916,7 @@
   "category": "achievement",
   "text": "Achievement granted. Try to act humble. You won't.",
   "audio": "achievement_12.mp3",
-  "cs": "[mischievously] Achievement udělen. Zkus působit skromně. Nepovede se ti to."
+  "cs": "[mischievously] Achievement udělen. Zkus působit skromně. Nejde ti to! Snaž se víc!"
  },
  {
   "id": "achievement_13",
@@ -1000,7 +1000,7 @@
   "category": "loot",
   "text": "Loot acquired. Resale value: a beautiful mystery.",
   "audio": "loot_04.mp3",
-  "cs": "[whispers] Loot získán. Hodnota při prodeji: krásná záhada."
+  "cs": "[devilishly] Loot získán. Hodnota při prodeji: krásná záhada."
  },
  {
   "id": "loot_05",
@@ -1028,7 +1028,7 @@
   "category": "loot",
   "text": "Don't shake it. Okay, shake it a little.",
   "audio": "loot_08.mp3",
-  "cs": "[whispers] Netřes s tím. No dobře, trochu zatřes."
+  "cs": "[devilishly] Netřes s tím. No dobře, trochu zatřes."
  },
  {
   "id": "loot_09",
@@ -1059,7 +1059,7 @@
   "also": [
    "shopping"
   ],
-  "cs": "[whispers] Vrácení zboží není možné. Nikdy. Nikde."
+  "cs": "[devilishly] Vrácení zboží není možné. Nikdy. Nikde."
  },
  {
   "id": "loot_13",
@@ -1105,7 +1105,7 @@
   "id": "sponsor_04",
   "category": "sponsor",
   "text": "A sponsor gift. Read the fine print. All forty pages.",
-  "cs": "[whispers] Dárek od sponzora. Přečti si drobné písmo. Všech čtyřicet stran."
+  "cs": "[devilishly] Dárek od sponzora. Přečti si drobné písmo. Všech čtyřicet stran."
  },
  {
   "id": "sponsor_05",
@@ -1129,7 +1129,7 @@
   "id": "sponsor_08",
   "category": "sponsor",
   "text": "Sponsored! Please say something nice about tentacles.",
-  "cs": "[whispers] Sponzorováno! Řekni prosím něco hezkého o chapadlech."
+  "cs": "[devilishly] Sponzorováno! Řekni prosím něco hezkého o chapadlech."
  },
  {
   "id": "sponsor_09",
@@ -1153,7 +1153,7 @@
   "id": "sponsor_12",
   "category": "sponsor",
   "text": "Gift received. Your soul is now partially branded.",
-  "cs": "[whispers] Dárek přijat. Na tvé duši je teď kus sponzorského loga."
+  "cs": "[devilishly] Dárek přijat. Na tvé duši je teď kus sponzorského loga."
  },
  {
   "id": "sponsor_13",
@@ -1196,7 +1196,7 @@
   "id": "welcome_04",
   "category": "welcome",
   "text": "Welcome, crawlers. Please sign the waiver. Too late, it's binding.",
-  "cs": "[dramatically] Vítejte, crawleři. Podepište prosím revers. Pozdě, už platí."
+  "cs": "[dramatically] Vítejte, crawleři. Podepište prosím smlouvy. Pozdě, už platí."
  },
  {
   "id": "welcome_05",
@@ -1413,7 +1413,7 @@
   "id": "trap_10",
   "category": "trap",
   "text": "Oh shit, that one had a blade. I love when they have a blade.",
-  "cs": "[delighted] Do prdele, tahle měla čepel. Miluju, když mají čepel."
+  "cs": "[delighted] Do řiti, tahle měla čepel. Miluju, když mají čepel."
  },
  {
   "id": "trap_11",
@@ -1502,67 +1502,67 @@
   "id": "sneak_01",
   "category": "sneak",
   "text": "Sneaking. Very quietly. Very, very badly.",
-  "cs": "[whispers] Plížení. Velmi potichu. Velmi, velmi špatně."
+  "cs": "[devilishly] Plížení. Velmi potichu. Velmi, velmi špatně."
  },
  {
   "id": "sneak_02",
   "category": "sneak",
   "text": "Stealth mode engaged. Your armor didn't get the memo.",
-  "cs": "[whispers] Režim plížení zapnut. Tvoje zbroj ten e-mail nedostala."
+  "cs": "[devilishly] Režim plížení zapnut. Tvoje zbroj ten e-mail nedostala."
  },
  {
   "id": "sneak_03",
   "category": "sneak",
   "text": "Tiptoe, tiptoe, CLANK.",
-  "cs": "[whispers] Po špičkách, po špičkách... [shouting] ŘINK."
+  "cs": "[devilishly] Po špičkách, po špičkách... [shouting] ŘINK."
  },
  {
   "id": "sneak_04",
   "category": "sneak",
   "text": "Shh. The monsters can hear your shoes thinking.",
-  "cs": "[whispers] Pšt. Monstra slyší, jak tvoje boty přemýšlejí."
+  "cs": "[devilishly] Pšt. Monstra slyší, jak tvoje boty přemýšlejí."
  },
  {
   "id": "sneak_05",
   "category": "sneak",
   "text": "You're a shadow. A loud, sweaty shadow.",
-  "cs": "[whispers] Jsi stín. Hlasitý, zpocený stín."
+  "cs": "[devilishly] Jsi stín. Hlasitý, zpocený stín."
  },
  {
   "id": "sneak_06",
   "category": "sneak",
   "text": "Stealth roll! The cameras are infrared, just so you know.",
-  "cs": "[whispers] Hod na plížení! Jen pro info, kamery jsou infračervené."
+  "cs": "[devilishly] Hod na plížení! Jen pro info, kamery jsou infračervené."
  },
  {
   "id": "sneak_07",
   "category": "sneak",
   "text": "Creeping past. Please stop humming.",
-  "cs": "[whispers] Plížíš se kolem. Přestaň si prosím broukat."
+  "cs": "[devilishly] Plížíš se kolem. Přestaň si prosím broukat."
  },
  {
   "id": "sneak_08",
   "category": "sneak",
   "text": "Ninja mode. Budget ninja. Clearance-rack ninja.",
-  "cs": "[whispers] Režim ninja. Levný ninja. Ninja z výprodeje."
+  "cs": "[devilishly] Režim ninja. Levný ninja. Ninja z výprodeje."
  },
  {
   "id": "sneak_09",
   "category": "sneak",
   "text": "Unseen, unheard, and slightly unwashed.",
-  "cs": "[whispers] Neviděn, neslyšen a lehce neumytý."
+  "cs": "[devilishly] Neviděn, neslyšen a lehce neumytý."
  },
  {
   "id": "sneak_10",
   "category": "sneak",
   "text": "Sneaky. I almost didn't see you. That's a lie.",
-  "cs": "[whispers] Mazané. Skoro jsem tě neviděl. To je lež."
+  "cs": "[devilishly] Mazané. Skoro jsem tě neviděl. To je lež."
  },
  {
   "id": "sneak_11",
   "category": "sneak",
   "text": "Viewers, hush. Our crawler thinks this is working.",
-  "cs": "[whispers] Diváci, ticho. Náš crawler si myslí, že to funguje."
+  "cs": "[devilishly] Diváci, ticho. Náš crawler si myslí, že to funguje."
  },
  {
   "id": "betrayal_01",
@@ -1838,7 +1838,7 @@
   "category": "floor_clear",
   "text": "Holy shit, you actually did it. I owe someone money.",
   "audio": "floor_clear_11.mp3",
-  "cs": "[sarcastic] Do prdele, vy jste to fakt dali. [laughs] Někomu dlužím prachy."
+  "cs": "[sarcastic] Do řiti, vy jste to fakt dali. [laughs] Někomu dlužím prachy."
  },
  {
   "id": "cowardice_01",
@@ -2825,7 +2825,7 @@
   "category": "boss_intro",
   "text": "Crawlers, please welcome the only member of staff who never clocked out. Porter Grim has carried eleven thousand bags and has dropped exactly zero of them gently. He would like to see your reservation. You do not have one.",
   "audio": "porter_grim_intro.mp3",
-  "cs": "[dramatically] Crawleři, přivítejte jediného zaměstnance, který si nikdy nepíchl odchod. Porter Grim odnesl jedenáct tisíc zavazadel a ani jedno z nich nepoložil jemně. Rád by viděl vaši rezervaci. [whispers] Žádnou nemáte."
+  "cs": "[dramatically] Crawleři, přivítejte jediného zaměstnance, který si nikdy nepíchl odchod. Porter Grim odnesl jedenáct tisíc zavazadel a ani jedno z nich nepoložil jemně. Rád by viděl vaši rezervaci. [devilishly] Žádnou nemáte."
  },
  {
   "id": "quizmaster_q9_intro",
@@ -2853,7 +2853,7 @@
   "category": "boss_intro",
   "text": "Who's ready to meet the biggest star of the Midnight Midway? Big Tuesday has given over forty thousand hugs and has only been sued for thirty-nine thousand of them. Remember, crawlers: it's not the mascot that's dangerous. It's what the mascot is for.",
   "audio": "big_tuesday_intro.mp3",
-  "cs": "[dramatically] Kdo se chce seznámit s největší hvězdou Půlnoční pouti? Big Tuesday rozdal přes čtyřicet tisíc obětí a žalovali ho jen kvůli třiceti devíti tisícům z nich. Pamatujte, crawleři: nebezpečný není maskot. [whispers] Nebezpečné je, k čemu ten maskot je."
+  "cs": "[dramatically] Kdo se chce seznámit s největší hvězdou Půlnoční pouti? Big Tuesday rozdal přes čtyřicet tisíc obětí a žalovali ho jen kvůli třiceti devíti tisícům z nich. Pamatujte, crawleři: nebezpečný není maskot. [devilishly] Nebezpečné je, k čemu ten maskot je."
  },
  {
   "id": "mournwick_choir_defeat",
@@ -2881,7 +2881,7 @@
   "category": "boss_intro",
   "text": "All rise for His Damp Majesty, Regent Burbleton the Ninth! The first eight were flushed. He took that personally. Please address him as 'Your Moistness' and keep your hands where his tongue can see them.",
   "audio": "regent_burbleton_intro.mp3",
-  "cs": "[dramatically] Povstaňte pro Jeho Vlhké Veličenstvo, regenta Burbletona Devátého! Prvních osm spláchli. Vzal si to osobně. [whispers] Oslovujte ho prosím „Vaše Vlhkosti“ a držte ruce tam, kde na ně jeho jazyk vidí."
+  "cs": "[dramatically] Povstaňte pro Jeho Vlhké Veličenstvo, regenta Burbletona Devátého! Prvních osm spláchli. Vzal si to osobně. [devilishly] Oslovujte ho prosím „Vaše Vlhkosti“ a držte ruce tam, kde na ně jeho jazyk vidí."
  },
  {
   "id": "babette_ninefold_intro",
@@ -3148,7 +3148,7 @@
   "category": "monster_intro",
   "text": "Hear that? That's a standing ovation. No, it isn't. It's the Applause Moth, cat-sized and flapping like a sold-out arena. Enjoy the applause, crawlers. It's the last you'll get.",
   "audio": "applause_moth_intro.mp3",
-  "cs": "[dramatically] Slyšíte to? To je potlesk vestoje. Kdepak. To je Tleskající můra, velká jako kočka a mává křídly jako vyprodaná aréna. Užijte si potlesk, crawleři. [whispers] Je to poslední, který dostanete."
+  "cs": "[dramatically] Slyšíte to? To je potlesk vestoje. Kdepak. To je Tleskající můra, velká jako kočka a mává křídly jako vyprodaná aréna. Užijte si potlesk, crawleři. [devilishly] Je to poslední, který dostanete."
  },
  {
   "id": "balloon_hound_intro",
@@ -3162,7 +3162,7 @@
   "category": "npc_intro",
   "text": "Ladies and gentlemen, a cult leader! Brother Ambrose of the Unwatched preaches escape from the cameras, wears a robe made of black-out curtains, and is half right about everything. We are legally required to keep filming him.",
   "audio": "brother_ambrose_intro.mp3",
-  "cs": "[cheerfully] Dámy a pánové, vůdce sekty! Bratr Ambrose z Nesledovaných káže útěk před kamerami, nosí roucho ze zatemňovacích závěsů a ve všem má napůl pravdu. [whispers] Ze zákona ho musíme dál natáčet."
+  "cs": "[cheerfully] Dámy a pánové, vůdce sekty! Bratr Ambrose z Nesledovaných káže útěk před kamerami, nosí roucho ze zatemňovacích závěsů a ve všem má napůl pravdu. [devilishly] Ze zákona ho musíme dál natáčet."
  },
  {
   "id": "candyfloss_swarm_intro",
@@ -3176,7 +3176,7 @@
   "category": "monster_intro",
   "text": "Round and round it goes, and where it stops, you're the one who gets trampled. Please welcome the Carousel Steed: painted wood, a brass pole, and fangs nobody installed.",
   "audio": "carousel_steed_intro.mp3",
-  "cs": "[dramatically] Točí se dokola a kde se zastaví, tam ušlapou zrovna tebe. [whispers] Přivítejte Kolotočového oře: malované dřevo, mosazná tyč a tesáky, které nikdo nenamontoval."
+  "cs": "[dramatically] Točí se dokola a kde se zastaví, tam ušlapou zrovna tebe. [devilishly] Přivítejte Kolotočového oře: malované dřevo, mosazná tyč a tesáky, které nikdo nenamontoval."
  },
  {
   "id": "chef_barnaby_loam_intro",
@@ -3211,14 +3211,14 @@
   "category": "npc_intro",
   "text": "Please welcome your Guest Relations Liaison, Fennimore Quill! He is a floating clipboard with a bow tie, he loves forms, and he truly believes this is a hospitality experience. Do not tell him otherwise. He will make you fill in a complaint.",
   "audio": "fennimore_quill_intro.mp3",
-  "cs": "[cheerfully] Přivítejte svého styčného úředníka pro hosty, Fennimora Quilla! Je to létající podložka s motýlkem, miluje formuláře a upřímně věří, že tohle je zážitek v oblasti pohostinství. Nevyvádějte ho z omylu. [whispers] Donutí vás vyplnit stížnost."
+  "cs": "[cheerfully] Přivítejte svého styčného úředníka pro hosty, Fennimora Quilla! Je to létající podložka s motýlkem, miluje formuláře a upřímně věří, že tohle je zážitek v oblasti pohostinství. Nevyvádějte ho z omylu. [devilishly] Donutí vás vyplnit stížnost."
  },
  {
   "id": "follow_spot_wisp_intro",
   "category": "monster_intro",
   "text": "Everyone gets their moment in the spotlight. Now it's yours. The Follow-Spot Wisp will find you, keep you perfectly in focus, and make sure everything else in this room can see you too.",
   "audio": "follow_spot_wisp_intro.mp3",
-  "cs": "[dramatically] Každý má svou chvíli ve světle reflektorů. Teď je ta vaše. [whispers] Bludička s reflektorem vás najde, udrží vás dokonale zaostřené a postará se, aby vás viděl i všechno ostatní v téhle místnosti."
+  "cs": "[dramatically] Každý má svou chvíli ve světle reflektorů. Teď je ta vaše. [devilishly] Bludička s reflektorem vás najde, udrží vás dokonale zaostřené a postará se, aby vás viděl i všechno ostatní v téhle místnosti."
  },
  {
   "id": "gnashrat_intro",
@@ -3253,7 +3253,7 @@
   "category": "monster_intro",
   "text": "Knock knock. Who's there? Teeth. Teeth who? Teeth is the Knock-Knock Door, and it was a perfectly normal hotel door until somebody taught it how to shut people down.",
   "audio": "knock_knock_door_intro.mp3",
-  "cs": "[dramatically] Ťuk ťuk. Kdo je tam? Zuby. Jaké zuby? [whispers] Zuby jsou Ťukací dveře a byly to úplně obyčejné hotelové dveře, dokud je někdo nenaučil zavírat lidi navždy."
+  "cs": "[dramatically] Ťuk ťuk. Kdo je tam? Zuby. Jaké zuby? [devilishly] Zuby jsou Ťukací dveře a byly to úplně obyčejné hotelové dveře, dokud je někdo nenaučil zavírat lidi navždy."
  },
  {
   "id": "laugh_track_hyena_intro",
@@ -3274,7 +3274,7 @@
   "category": "monster_intro",
   "text": "Attention, crawlers: we have an unclaimed bag in the area. It is the Luggage Snapper. It bites, it hops, and it is extremely over the weight limit. Please do not attempt to claim it. It will claim you.",
   "audio": "luggage_snapper_intro.mp3",
-  "cs": "[dramatically] Pozor, crawleři: v prostoru se nachází nevyzvednuté zavazadlo. Je to Kufrožrout. Kouše, skáče a výrazně překračuje váhový limit. Nepokoušejte se ho vyzvednout. [whispers] Vyzvedne si on vás."
+  "cs": "[dramatically] Pozor, crawleři: v prostoru se nachází nevyzvednuté zavazadlo. Je to Kufrožrout. Kouše, skáče a výrazně překračuje váhový limit. Nepokoušejte se ho vyzvednout. [devilishly] Vyzvedne si on vás."
  },
  {
   "id": "mop_wraith_intro",
@@ -3288,7 +3288,7 @@
   "category": "npc_intro",
   "text": "Feeling poorly? Nurse Tilda Vane is here to help! She is cheerful, she is wrapped in fresh bandages, and she has seen every injury in this dungeon. She has also caused a few. Say ah.",
   "audio": "nurse_tilda_vane_intro.mp3",
-  "cs": "[cheerfully] Není vám dobře? Sestřička Tilda Vane je tu, aby pomohla! Je veselá, zabalená do čerstvých obvazů a viděla každé zranění v tomhle dungeonu. Pár jich i způsobila. [whispers] Řekněte á."
+  "cs": "[cheerfully] Není vám dobře? Sestřička Tilda Vane je tu, aby pomohla! Je veselá, zabalená do čerstvých obvazů a viděla každé zranění v tomhle dungeonu. Pár jich i způsobila. [devilishly] Řekněte á."
  },
  {
   "id": "ottoline_brask_intro",
@@ -3309,7 +3309,7 @@
   "category": "monster_intro",
   "text": "You will not see this one coming, because that is literally its job. The Stagehand Shade works the rigging, wears all black, and drops things on people. On purpose. With love.",
   "audio": "stagehand_shade_intro.mp3",
-  "cs": "[dramatically] Tenhle vás překvapí, protože to je doslova jeho práce. Stín kulisáka obsluhuje provaziště, chodí celý v černém a shazuje lidem věci na hlavu. Schválně. [whispers] S láskou."
+  "cs": "[dramatically] Tenhle vás překvapí, protože to je doslova jeho práce. Stín kulisáka obsluhuje provaziště, chodí celý v černém a shazuje lidem věci na hlavu. Schválně. [devilishly] S láskou."
  },
  {
   "id": "the_cartographer_intro",
@@ -3337,7 +3337,7 @@
   "category": "monster_intro",
   "text": "Queue management has reached its final form. The Velvet Rope Serpent decides who gets in, who waits, and who gets strangled with premium velvet. Spoiler: it is not letting you in.",
   "audio": "velvet_rope_serpent_intro.mp3",
-  "cs": "[dramatically] Řízení fronty dosáhlo své konečné podoby. Sametový provazový had rozhoduje, kdo vejde, kdo počká a koho uškrtí prémiovým sametem. [whispers] Spoiler: vás dovnitř nepustí."
+  "cs": "[dramatically] Řízení fronty dosáhlo své konečné podoby. Sametový provazový had rozhoduje, kdo vejde, kdo počká a koho uškrtí prémiovým sametem. [devilishly] Spoiler: vás dovnitř nepustí."
  },
  {
   "id": "waxling_intro",
@@ -3351,7 +3351,7 @@
   "category": "npc_intro",
   "text": "Oh no. Somebody lost their mascot. This is Pip, a brave little sock puppet with no hand inside. He thinks you are the heroes of a children's show. Please do not ruin this for him.",
   "audio": "pip_the_lost_mascot_intro.mp3",
-  "cs": "[cheerfully] Ale ne. Někdo ztratil maskota. Tohle je Pip, statečný maňásek z ponožky bez ruky uvnitř. Myslí si, že jste hrdinové dětského pořadu. [whispers] Prosím, nekazte mu to."
+  "cs": "[cheerfully] Ale ne. Někdo ztratil maskota. Tohle je Pip, statečný maňásek z ponožky bez ruky uvnitř. Myslí si, že jste hrdinové dětského pořadu. [devilishly] Prosím, nekazte mu to."
  },
  {
   "id": "crawlers_remaining_01",
@@ -3596,7 +3596,7 @@
   "category": "monster_intro",
   "text": "Excuse me. EXCUSE me. This lich has been waiting nine hundred years to speak to the manager. She has a bob haircut, a phylactery full of receipts, and a one-star review with your names on it.",
   "audio": "karen_lich_intro.mp3",
-  "cs": "[dramatically] Promiňte. PROMIŇTE. Tahle lichka čeká devět set let, až bude moct mluvit s vedoucím. [whispers] Má mikádo, fylakterium plné účtenek a recenzi na jednu hvězdičku s vašimi jmény."
+  "cs": "[dramatically] Promiňte. PROMIŇTE. Tahle lichka čeká devět set let, až bude moct mluvit s vedoucím. [devilishly] Má mikádo, fylakterium plné účtenek a recenzi na jednu hvězdičku s vašimi jmény."
  },
  {
   "id": "speed_gnomes_intro",
@@ -3652,7 +3652,7 @@
   "category": "monster_intro",
   "text": "Is it hot in here, or is it just the four skeletons in flares and platform shoes? The Disco Skeletons dance in perfect sync and attack on the beat. Five, six, seven, eight.",
   "audio": "disco_skeleton_crew_intro.mp3",
-  "cs": "[dramatically] Je tu horko, nebo jsou to jen čtyři kostlivci ve zvonových kalhotách a botách na platformě? Disco kostlivci tančí v dokonalé synchronizaci a útočí do rytmu. [whispers] Pět, šest, sedm, osm."
+  "cs": "[dramatically] Je tu horko, nebo jsou to jen čtyři kostlivci ve zvonových kalhotách a botách na platformě? Disco kostlivci tančí v dokonalé synchronizaci a útočí do rytmu. [devilishly] Pět, šest, sedm, osm."
  },
  {
   "id": "dungeon_goblin_intro",
@@ -3673,7 +3673,7 @@
   "category": "monster_intro",
   "text": "Congratulations! You found a loot box! It glows, it shines, it whispers your name. It also has teeth. The Loot Box Mimic would love for you to open it. Go on. Reach right in.",
   "audio": "loot_mimic_intro.mp3",
-  "cs": "[dramatically] Gratulujeme! Našli jste loot box! Září, třpytí se, šeptá vaše jméno. Taky má zuby. Lootboxový mimik by byl moc rád, kdybyste ho otevřeli. No tak. [whispers] Sáhněte dovnitř."
+  "cs": "[dramatically] Gratulujeme! Našli jste loot box! Září, třpytí se, šeptá vaše jméno. Taky má zuby. Lootboxový mimik by byl moc rád, kdybyste ho otevřeli. No tak. [devilishly] Sáhněte dovnitř."
  },
  {
   "id": "mime_assassin_intro",
@@ -3694,7 +3694,7 @@
   "category": "monster_intro",
   "text": "He's slow. He's rotting. He's wearing a souvenir T-shirt from a vacation he will never finish. The Shambling Zombie has all the time in the world. You do not.",
   "audio": "shambling_zombie_intro.mp3",
-  "cs": "[dramatically] Je pomalý. Hnije. Má na sobě suvenýrové tričko z dovolené, kterou nikdy nedokončí. Šouravý zombík má všechen čas světa. [whispers] Vy ne."
+  "cs": "[dramatically] Je pomalý. Hnije. Má na sobě suvenýrové tričko z dovolené, kterou nikdy nedokončí. Šouravý zombík má všechen čas světa. [devilishly] Vy ne."
  },
  {
   "id": "skeleton_bellhop_intro",
@@ -3715,7 +3715,7 @@
   "category": "monster_intro",
   "text": "The sign said Do Not Disturb. You disturbed. Meet the guest from the corner suite: half man, half wolf, all bathrobe. He tears through rooms. And pillows. And crawlers.",
   "audio": "werewolf_guest_intro.mp3",
-  "cs": "[dramatically] Na cedulce stálo Nerušit. Rušili jste. Seznamte se s hostem z rohového apartmá: napůl muž, napůl vlk, celý v županu. Trhá pokoje. A polštáře. [whispers] A crawlery."
+  "cs": "[dramatically] Na cedulce stálo Nerušit. Rušili jste. Seznamte se s hostem z rohového apartmá: napůl muž, napůl vlk, celý v županu. Trhá pokoje. A polštáře. [devilishly] A crawlery."
  },
  {
   "id": "wyrmling_dragon_intro",
@@ -3836,7 +3836,7 @@
   "id": "srd_commoner_intro",
   "category": "monster_intro",
   "text": "A regular person, crawlers. Just a commoner, scared and holding a pitchfork. Think before you swing.",
-  "cs": "Obyčejný člověk, crawleři. Jen vyděšený vesničan s vidlemi. [whispers] Přemýšlejte, než se rozmáchnete."
+  "cs": "Obyčejný člověk, crawleři. Jen vyděšený vesničan s vidlemi. [devilishly] Přemýšlejte, než se rozmáchnete."
  },
  {
   "id": "srd_crab_intro",
@@ -3884,7 +3884,7 @@
   "id": "srd_homunculus_intro",
   "category": "monster_intro",
   "text": "A Homunculus. A tiny winged servant made by a wizard, with a sleepy, poisonous bite. Its master is probably nearby.",
-  "cs": "Homunkulus. Malinký okřídlený sluha stvořený čarodějem s uspávacím jedovatým kousnutím. [whispers] Jeho pán je asi nablízku."
+  "cs": "Homunkulus. Malinký okřídlený sluha stvořený čarodějem s uspávacím jedovatým kousnutím. [devilishly] Jeho pán je asi nablízku."
  },
  {
   "id": "srd_hyena_intro",
@@ -4022,7 +4022,7 @@
   "id": "srd_giant_rat_diseased_intro",
   "category": "monster_intro",
   "text": "A Giant Rat, and this one looks sick. Very sick. Do not let it bite you. Seriously.",
-  "cs": "Obří krysa a tahle vypadá nemocně. Hodně nemocně. [whispers] Nenechte se kousnout. Vážně."
+  "cs": "Obří krysa a tahle vypadá nemocně. Hodně nemocně. [devilishly] Nenechte se kousnout. Vážně."
  },
  {
   "id": "srd_giant_weasel_intro",
@@ -4118,7 +4118,7 @@
   "id": "srd_constrictor_snake_intro",
   "category": "monster_intro",
   "text": "A Constrictor Snake. It wants a hug. A long, slow, very final hug.",
-  "cs": "Škrtič. Chce obejmout. [whispers] Dlouze, pomalu a velmi definitivně."
+  "cs": "Škrtič. Chce obejmout. [devilishly] Dlouze, pomalu a velmi definitivně."
  },
  {
   "id": "srd_draft_horse_intro",
@@ -4166,7 +4166,7 @@
   "id": "srd_giant_centipede_intro",
   "category": "monster_intro",
   "text": "A Giant Centipede. Too many legs, too much venom, and it is coming up your leg.",
-  "cs": "Obří stonožka. Moc nohou, moc jedu [whispers] a leze vám po noze."
+  "cs": "Obří stonožka. Moc nohou, moc jedu [devilishly] a leze vám po noze."
  },
  {
   "id": "srd_giant_frog_intro",
@@ -4184,7 +4184,7 @@
   "id": "srd_giant_owl_intro",
   "category": "monster_intro",
   "text": "A Giant Owl, silent as death and smart enough to talk. Maybe ask nicely?",
-  "cs": "Obří sova, tichá jako smrt a dost chytrá, aby mluvila. [whispers] Možná se zeptat hezky?"
+  "cs": "Obří sova, tichá jako smrt a dost chytrá, aby mluvila. [devilishly] Možná se zeptat hezky?"
  },
  {
   "id": "srd_giant_poisonous_snake_intro",
@@ -4208,7 +4208,7 @@
   "id": "srd_grimlock_intro",
   "category": "monster_intro",
   "text": "A Grimlock. Blind, grey, and it can hear your heartbeat. Stop breathing so loud.",
-  "cs": "Grimlok. Slepý, šedý a slyší váš tep. [whispers] Přestaňte tak nahlas dýchat."
+  "cs": "Grimlok. Slepý, šedý a slyší váš tep. [devilishly] Přestaňte tak nahlas dýchat."
  },
  {
   "id": "srd_panther_intro",
@@ -4268,7 +4268,7 @@
   "id": "srd_violet_fungus_intro",
   "category": "monster_intro",
   "text": "A Violet Fungus. A purple mushroom with whipping tendrils that rot whatever they touch. Keep your distance.",
-  "cs": "Fialová houba. Purpurová houba s šlehajícími úponky, které rozkládají vše, čeho se dotknou. [whispers] Držte si odstup."
+  "cs": "Fialová houba. Purpurová houba s šlehajícími úponky, které rozkládají vše, čeho se dotknou. [devilishly] Držte si odstup."
  },
  {
   "id": "srd_wolf_intro",
@@ -4316,7 +4316,7 @@
   "id": "srd_deep_gnome_svirfneblin_intro",
   "category": "monster_intro",
   "text": "A Deep Gnome slips out of the stone. Grey, quiet, and very good at hiding. Was it there the whole time?",
-  "cs": "Z kamene vyklouzne hlubinný gnóm. Šedý, tichý a skvělý v ukrývání. [whispers] Byl tu celou dobu?"
+  "cs": "Z kamene vyklouzne hlubinný gnóm. Šedý, tichý a skvělý v ukrývání. [devilishly] Byl tu celou dobu?"
  },
  {
   "id": "srd_dust_mephit_intro",
@@ -4424,7 +4424,7 @@
   "id": "srd_shadow_intro",
   "category": "monster_intro",
   "text": "A Shadow peels off the wall. It drains your strength with every touch. Bring light.",
-  "cs": "Ze zdi se odloupne stín. Každým dotykem vám vysává sílu. [whispers] Přineste světlo."
+  "cs": "Ze zdi se odloupne stín. Každým dotykem vám vysává sílu. [devilishly] Přineste světlo."
  },
  {
   "id": "srd_swarm_of_beetles_intro",
@@ -4448,7 +4448,7 @@
   "id": "srd_swarm_of_spiders_intro",
   "category": "monster_intro",
   "text": "A Swarm of Spiders! A wave of tiny legs pouring out of the walls. Do not scream. They like screaming.",
-  "cs": "Hejno pavouků! Vlna malých nožiček valící se ze zdí. Nekřičte. [whispers] Mají rádi křik."
+  "cs": "Hejno pavouků! Vlna malých nožiček valící se ze zdí. Nekřičte. [devilishly] Mají rádi křik."
  },
  {
   "id": "srd_swarm_of_wasps_intro",
@@ -4562,7 +4562,7 @@
   "id": "srd_giant_spider_intro",
   "category": "monster_intro",
   "text": "A Giant Spider! Webs across the room, venom in its fangs, and you are already in its parlor.",
-  "cs": "Obří pavouk! Sítě přes celou místnost, jed v klepetech [whispers] a vy už jste v jeho salonku."
+  "cs": "Obří pavouk! Sítě přes celou místnost, jed v klepetech [devilishly] a vy už jste v jeho salonku."
  },
  {
   "id": "srd_giant_toad_intro",
@@ -4616,7 +4616,7 @@
   "id": "srd_spy_intro",
   "category": "monster_intro",
   "text": "A spy. Friendly smile, hidden blade, and they know your name already.",
-  "cs": "Špeh. Přátelský úsměv, skrytá čepel [whispers] a už zná vaše jméno."
+  "cs": "Špeh. Přátelský úsměv, skrytá čepel [devilishly] a už zná vaše jméno."
  },
  {
   "id": "srd_swarm_of_quippers_intro",
@@ -4682,7 +4682,7 @@
   "id": "srd_cult_fanatic_intro",
   "category": "monster_intro",
   "text": "A Cult Fanatic! The true believer. Dark spells, wild eyes, and absolutely no doubts.",
-  "cs": "Fanatik kultu! Pravý věřící. Temná kouzla, divoké oči [whispers] a žádné pochybnosti."
+  "cs": "Fanatik kultu! Pravý věřící. Temná kouzla, divoké oči [devilishly] a žádné pochybnosti."
  },
  {
   "id": "srd_druid_intro",
@@ -4706,7 +4706,7 @@
   "id": "srd_gelatinous_cube_intro",
   "category": "monster_intro",
   "text": "A Gelatinous Cube! A perfect, clear cube of jelly sliding down the hall. You can see the last adventurer inside it.",
-  "cs": "Želatinová kostka! Dokonalá průhledná kostka želé klouže chodbou. [whispers] Uvnitř je vidět poslední dobrodruh."
+  "cs": "Želatinová kostka! Dokonalá průhledná kostka želé klouže chodbou. [devilishly] Uvnitř je vidět poslední dobrodruh."
  },
  {
   "id": "srd_ghast_intro",
@@ -4736,7 +4736,7 @@
   "id": "srd_gibbering_mouther_intro",
   "category": "monster_intro",
   "text": "A Gibbering Mouther. A blob of mouths and eyes, all babbling at once. The noise alone will scramble your brain.",
-  "cs": "Blábolící tlamoun. Hrouda úst a očí, které všechny blábolí najednou. [whispers] Ten hluk vám zamíchá mozkem."
+  "cs": "Blábolící tlamoun. Hrouda úst a očí, které všechny blábolí najednou. [devilishly] Ten hluk vám zamíchá mozkem."
  },
  {
   "id": "srd_green_dragon_wyrmling_intro",
@@ -4784,7 +4784,7 @@
   "id": "srd_ochre_jelly_intro",
   "category": "monster_intro",
   "text": "An Ochre Jelly! A yellow blob that dissolves flesh. Cut it and it splits. Cut wisely.",
-  "cs": "Okrový rosol! Žlutá hrouda, co rozpouští maso. Sekněte a rozdělí se. [whispers] Sekejte s rozmyslem."
+  "cs": "Okrový rosol! Žlutá hrouda, co rozpouští maso. Sekněte a rozdělí se. [devilishly] Sekejte s rozmyslem."
  },
  {
   "id": "srd_ogre_intro",
@@ -4844,7 +4844,7 @@
   "id": "srd_sea_hag_intro",
   "category": "monster_intro",
   "text": "A Sea Hag. So hideous that just looking at her can stop your heart. Try not to stare.",
-  "cs": "Mořská ježibaba. Tak odporná, že pohled na ni vám může zastavit srdce. [whispers] Snažte se nezírat."
+  "cs": "Mořská ježibaba. Tak odporná, že pohled na ni vám může zastavit srdce. [devilishly] Snažte se nezírat."
  },
  {
   "id": "srd_silver_dragon_wyrmling_intro",
@@ -4862,19 +4862,19 @@
   "id": "srd_wererat_human_intro",
   "category": "monster_intro",
   "text": "A Wererat! Part human, part rat, all sneaky. Silver hurts it. Normal steel, not so much.",
-  "cs": "Krysodlak! Napůl člověk, napůl krysa, celý záludný. Stříbro ho bolí. [whispers] Obyčejná ocel moc ne."
+  "cs": "Krysodlak! Napůl člověk, napůl krysa, celý záludný. Stříbro ho bolí. [devilishly] Obyčejná ocel moc ne."
  },
  {
   "id": "srd_wererat_hybrid_intro",
   "category": "monster_intro",
   "text": "A Wererat! Part human, part rat, all sneaky. Silver hurts it. Normal steel, not so much.",
-  "cs": "Krysodlak! Napůl člověk, napůl krysa, celý záludný. Stříbro ho bolí. [whispers] Obyčejná ocel moc ne."
+  "cs": "Krysodlak! Napůl člověk, napůl krysa, celý záludný. Stříbro ho bolí. [devilishly] Obyčejná ocel moc ne."
  },
  {
   "id": "srd_wererat_rat_intro",
   "category": "monster_intro",
   "text": "A Wererat! Part human, part rat, all sneaky. Silver hurts it. Normal steel, not so much.",
-  "cs": "Krysodlak! Napůl člověk, napůl krysa, celý záludný. Stříbro ho bolí. [whispers] Obyčejná ocel moc ne."
+  "cs": "Krysodlak! Napůl člověk, napůl krysa, celý záludný. Stříbro ho bolí. [devilishly] Obyčejná ocel moc ne."
  },
  {
   "id": "srd_white_dragon_wyrmling_intro",
@@ -4886,7 +4886,7 @@
   "id": "srd_will_o_wisp_intro",
   "category": "monster_intro",
   "text": "A little light in the dark, bobbing, beckoning. Do not follow it. It's a Will-o'-Wisp, and it feeds on fear.",
-  "cs": "Malé světýlko ve tmě, poskakuje, láká. Nechoďte za ním. [whispers] Je to bludička a živí se strachem."
+  "cs": "Malé světýlko ve tmě, poskakuje, láká. Nechoďte za ním. [devilishly] Je to bludička a živí se strachem."
  },
  {
   "id": "srd_basilisk_intro",
@@ -4904,7 +4904,7 @@
   "id": "srd_blue_dragon_wyrmling_intro",
   "category": "monster_intro",
   "text": "A Blue Dragon Wyrmling! A vain little dragon that breathes lightning. Compliment it. Then run.",
-  "cs": "Mládě modrého draka! Ješitný malý drak, který dýchá blesky. Pochvalte ho. [whispers] A pak utečte."
+  "cs": "Mládě modrého draka! Ješitný malý drak, který dýchá blesky. Pochvalte ho. [devilishly] A pak utečte."
  },
  {
   "id": "srd_doppelganger_intro",
@@ -4964,7 +4964,7 @@
   "id": "srd_mummy_intro",
   "category": "monster_intro",
   "text": "A Mummy shuffles out of the tomb. Ancient, rotting, and its touch curses you. Fire helps.",
-  "cs": "Z hrobky se šourá mumie. Prastará, rozpadající se a její dotek prokleje. [whispers] Oheň pomáhá."
+  "cs": "Z hrobky se šourá mumie. Prastará, rozpadající se a její dotek prokleje. [devilishly] Oheň pomáhá."
  },
  {
   "id": "srd_nightmare_intro",
@@ -5036,7 +5036,7 @@
   "id": "srd_couatl_intro",
   "category": "monster_intro",
   "text": "A Couatl! A feathered serpent of light, sent by the gods. If you're fighting it, you might be the bad guys.",
-  "cs": "Kouatl! Opeřený had ze světla, seslaný bohy. [whispers] Jestli s ním bojujete, možná jste ti zlí vy."
+  "cs": "Kouatl! Opeřený had ze světla, seslaný bohy. [devilishly] Jestli s ním bojujete, možná jste ti zlí vy."
  },
  {
   "id": "srd_elephant_intro",
@@ -5054,7 +5054,7 @@
   "id": "srd_ghost_intro",
   "category": "monster_intro",
   "text": "A Ghost! A lost soul with unfinished business. It can possess the living. Hold on to yourselves.",
-  "cs": "Duch! Ztracená duše s nedokončenými záležitostmi. Umí posednout živé. [whispers] Držte se sami sebe."
+  "cs": "Duch! Ztracená duše s nedokončenými záležitostmi. Umí posednout živé. [devilishly] Držte se sami sebe."
  },
  {
   "id": "srd_lamia_intro",
@@ -5072,7 +5072,7 @@
   "id": "srd_succubus_incubus_intro",
   "category": "monster_intro",
   "text": "A Fiend of Desire! Beautiful, charming, and a demon. The kiss drains your soul. Keep your distance.",
-  "cs": "Svůdný ďábel! Krásný, okouzlující a démon. Polibek vysaje duši. [whispers] Držte si odstup."
+  "cs": "Svůdný ďábel! Krásný, okouzlující a démon. Polibek vysaje duši. [devilishly] Držte si odstup."
  },
  {
   "id": "srd_wereboar_boar_intro",
@@ -5096,19 +5096,19 @@
   "id": "srd_weretiger_human_intro",
   "category": "monster_intro",
   "text": "A Weretiger! Graceful, proud, and half tiger. It plays with its prey. Don't be the prey.",
-  "cs": "Tygrodlak! Ladný, hrdý a napůl tygr. Hraje si s kořistí. [whispers] Nebuďte kořist."
+  "cs": "Tygrodlak! Ladný, hrdý a napůl tygr. Hraje si s kořistí. [devilishly] Nebuďte kořist."
  },
  {
   "id": "srd_weretiger_hybrid_intro",
   "category": "monster_intro",
   "text": "A Weretiger! Graceful, proud, and half tiger. It plays with its prey. Don't be the prey.",
-  "cs": "Tygrodlak! Ladný, hrdý a napůl tygr. Hraje si s kořistí. [whispers] Nebuďte kořist."
+  "cs": "Tygrodlak! Ladný, hrdý a napůl tygr. Hraje si s kořistí. [devilishly] Nebuďte kořist."
  },
  {
   "id": "srd_weretiger_tiger_intro",
   "category": "monster_intro",
   "text": "A Weretiger! Graceful, proud, and half tiger. It plays with its prey. Don't be the prey.",
-  "cs": "Tygrodlak! Ladný, hrdý a napůl tygr. Hraje si s kořistí. [whispers] Nebuďte kořist."
+  "cs": "Tygrodlak! Ladný, hrdý a napůl tygr. Hraje si s kořistí. [devilishly] Nebuďte kořist."
  },
  {
   "id": "srd_air_elemental_intro",
@@ -5186,7 +5186,7 @@
   "id": "srd_night_hag_intro",
   "category": "monster_intro",
   "text": "A Night Hag. She walks in your dreams and steals your soul while you sleep. Do not fall asleep.",
-  "cs": "Noční ježibaba. Chodí ve vašich snech a krade duši, když spíte. [whispers] Neusínejte."
+  "cs": "Noční ježibaba. Chodí ve vašich snech a krade duši, když spíte. [devilishly] Neusínejte."
  },
  {
   "id": "srd_otyugh_intro",
@@ -5270,7 +5270,7 @@
   "id": "srd_xorn_intro",
   "category": "monster_intro",
   "text": "A Xorn swims out of the wall! It eats gems and metal. Hide your coins. It can smell them.",
-  "cs": "Ze zdi vyplave xorn! Žere drahokamy a kov. Schovejte mince. [whispers] Cítí je."
+  "cs": "Ze zdi vyplave xorn! Žere drahokamy a kov. Schovejte mince. [devilishly] Cítí je."
  },
  {
   "id": "srd_chimera_intro",
@@ -5288,7 +5288,7 @@
   "id": "srd_invisible_stalker_intro",
   "category": "monster_intro",
   "text": "You can't see it. You can hear it breathing. An Invisible Stalker has been sent for you, and it never gives up.",
-  "cs": "Nevidíte ho. Slyšíte, jak dýchá. [whispers] Neviditelný slídič byl vyslán pro vás a nikdy se nevzdává."
+  "cs": "Nevidíte ho. Slyšíte, jak dýchá. [devilishly] Neviditelný slídič byl vyslán pro vás a nikdy se nevzdává."
  },
  {
   "id": "srd_mage_intro",
@@ -5306,7 +5306,7 @@
   "id": "srd_medusa_intro",
   "category": "monster_intro",
   "text": "A Medusa! Snakes for hair and a gaze that turns you to stone. Look at her feet. Only her feet.",
-  "cs": "Medúza! Hadi místo vlasů a pohled, který promění v kámen. Dívejte se jí na nohy. [whispers] Jen na nohy."
+  "cs": "Medúza! Hadi místo vlasů a pohled, který promění v kámen. Dívejte se jí na nohy. [devilishly] Jen na nohy."
  },
  {
   "id": "srd_vrock_intro",
@@ -5342,7 +5342,7 @@
   "id": "srd_oni_intro",
   "category": "monster_intro",
   "text": "An Oni! An ogre mage that can fly, turn invisible, and look like anyone. That nice old man? Probably the Oni.",
-  "cs": "Oni! Zlobří mág, který umí létat, zneviditelnit se a vypadat jako kdokoli. [whispers] Ten milý stařík? Nejspíš oni."
+  "cs": "Oni! Zlobří mág, který umí létat, zneviditelnit se a vypadat jako kdokoli. [devilishly] Ten milý stařík? Nejspíš oni."
  },
  {
   "id": "srd_shield_guardian_intro",
@@ -5372,7 +5372,7 @@
   "id": "srd_assassin_intro",
   "category": "monster_intro",
   "text": "An Assassin! You won't see the blade. You'll just notice the poison later.",
-  "cs": "Asasín! Čepel neuvidíte. [whispers] Jed si všimnete až později."
+  "cs": "Asasín! Čepel neuvidíte. [devilishly] Jed si všimnete až později."
  },
  {
   "id": "srd_chain_devil_intro",
@@ -5408,7 +5408,7 @@
   "id": "srd_spirit_naga_intro",
   "category": "monster_intro",
   "text": "A Spirit Naga! A serpent with a human face and dark magic. Kill it and it comes back, unless you're very thorough.",
-  "cs": "Duchovní naga! Had s lidskou tváří a temnou magií. Zabijte ji a vrátí se, [whispers] pokud nebudete hodně důkladní."
+  "cs": "Duchovní naga! Had s lidskou tváří a temnou magií. Zabijte ji a vrátí se, [devilishly] pokud nebudete hodně důkladní."
  },
  {
   "id": "srd_tyrannosaurus_rex_intro",
@@ -5456,7 +5456,7 @@
   "id": "srd_glabrezu_intro",
   "category": "monster_intro",
   "text": "A Glabrezu! A demon with pincers for hands. It grants wishes, and every wish has a hook.",
-  "cs": "Glabrezu! Démon s klepety místo rukou. Plní přání [whispers] a každé přání má háček."
+  "cs": "Glabrezu! Démon s klepety místo rukou. Plní přání [devilishly] a každé přání má háček."
  },
  {
   "id": "srd_treant_intro",
@@ -5474,13 +5474,13 @@
   "id": "srd_young_silver_dragon_intro",
   "category": "monster_intro",
   "text": "A Young Silver Dragon! Noble, kind, and still a dragon with freezing breath. Be polite.",
-  "cs": "Mladý stříbrný drak! Vznešený, laskavý a pořád drak s mrazivým dechem. [whispers] Buďte zdvořilí."
+  "cs": "Mladý stříbrný drak! Vznešený, laskavý a pořád drak s mrazivým dechem. [devilishly] Buďte zdvořilí."
  },
  {
   "id": "srd_aboleth_intro",
   "category": "monster_intro",
   "text": "An Aboleth. Ancient, slimy, and it remembers the world before the gods. It wants your mind.",
-  "cs": "Aboleth. Prastarý, slizký a pamatuje svět před bohy. [whispers] Chce vaši mysl."
+  "cs": "Aboleth. Prastarý, slizký a pamatuje svět před bohy. [devilishly] Chce vaši mysl."
  },
  {
   "id": "srd_deva_intro",
@@ -5570,7 +5570,7 @@
   "id": "srd_adult_brass_dragon_intro",
   "category": "monster_intro",
   "text": "An Adult Brass Dragon! Chatty, vain, and huge. Keep it talking. The moment it stops, it breathes fire.",
-  "cs": "Dospělý mosazný drak! Upovídaný, ješitný a obrovský. Udržujte ho v hovoru. [whispers] Jakmile přestane, chrlí oheň."
+  "cs": "Dospělý mosazný drak! Upovídaný, ješitný a obrovský. Udržujte ho v hovoru. [devilishly] Jakmile přestane, chrlí oheň."
  },
  {
   "id": "srd_adult_white_dragon_intro",
@@ -5600,19 +5600,19 @@
   "id": "srd_vampire_bat_intro",
   "category": "monster_intro",
   "text": "A Vampire! Lord of the night, pale and elegant. It drinks your blood and it has done this for centuries.",
-  "cs": "Upír! Pán noci, bledý a elegantní. Pije vaši krev [whispers] a dělá to už staletí."
+  "cs": "Upír! Pán noci, bledý a elegantní. Pije vaši krev [devilishly] a dělá to už staletí."
  },
  {
   "id": "srd_vampire_mist_intro",
   "category": "monster_intro",
   "text": "A Vampire! Lord of the night, pale and elegant. It drinks your blood and it has done this for centuries.",
-  "cs": "Upír! Pán noci, bledý a elegantní. Pije vaši krev [whispers] a dělá to už staletí."
+  "cs": "Upír! Pán noci, bledý a elegantní. Pije vaši krev [devilishly] a dělá to už staletí."
  },
  {
   "id": "srd_vampire_vampire_intro",
   "category": "monster_intro",
   "text": "A Vampire! Lord of the night, pale and elegant. It drinks your blood and it has done this for centuries.",
-  "cs": "Upír! Pán noci, bledý a elegantní. Pije vaši krev [whispers] a dělá to už staletí."
+  "cs": "Upír! Pán noci, bledý a elegantní. Pije vaši krev [devilishly] a dělá to už staletí."
  },
  {
   "id": "srd_adult_black_dragon_intro",
@@ -5630,7 +5630,7 @@
   "id": "srd_ice_devil_intro",
   "category": "monster_intro",
   "text": "An Ice Devil! A giant insect of hell with a freezing spear. Hell is not always hot.",
-  "cs": "Ledový ďábel! Obří pekelný hmyz s mrazivým kopím. [whispers] Peklo není vždycky horké."
+  "cs": "Ledový ďábel! Obří pekelný hmyz s mrazivým kopím. [devilishly] Peklo není vždycky horké."
  },
  {
   "id": "srd_adult_bronze_dragon_intro",
@@ -5642,7 +5642,7 @@
   "id": "srd_adult_green_dragon_intro",
   "category": "monster_intro",
   "text": "An Adult Green Dragon! A master manipulator with poison breath. Everything it says is a lie. Probably.",
-  "cs": "Dospělý zelený drak! Mistr manipulace s jedovatým dechem. Všechno, co řekne, je lež. [whispers] Nejspíš."
+  "cs": "Dospělý zelený drak! Mistr manipulace s jedovatým dechem. Všechno, co řekne, je lež. [devilishly] Nejspíš."
  },
  {
   "id": "srd_mummy_lord_intro",
@@ -5678,7 +5678,7 @@
   "id": "srd_marilith_intro",
   "category": "monster_intro",
   "text": "A Marilith! A six-armed snake demon with six swords. She's counting your mistakes.",
-  "cs": "Marilit! Šestiruká hadí démonka se šesti meči. [whispers] Počítá vaše chyby."
+  "cs": "Marilit! Šestiruká hadí démonka se šesti meči. [devilishly] Počítá vaše chyby."
  },
  {
   "id": "srd_planetar_intro",
@@ -5702,7 +5702,7 @@
   "id": "srd_androsphinx_intro",
   "category": "monster_intro",
   "text": "An Androsphinx! A lion with a man's face and a roar that can knock you flat. It judges the worthy. Are you?",
-  "cs": "Androsfinga! Lev s tváří muže a řevem, který vás srazí k zemi. Soudí hodné. [whispers] Jste hodni?"
+  "cs": "Androsfinga! Lev s tváří muže a řevem, který vás srazí k zemi. Soudí hodné. [devilishly] Jste hodni?"
  },
  {
   "id": "srd_dragon_turtle_intro",
@@ -5750,7 +5750,7 @@
   "id": "srd_lich_intro",
   "category": "monster_intro",
   "text": "A Lich. A wizard who cheated death. Its soul is hidden somewhere else, so even if you win, it's not over.",
-  "cs": "Lich. Čaroděj, který podvedl smrt. Duši má schovanou jinde, [whispers] takže i když vyhrajete, není konec."
+  "cs": "Lich. Čaroděj, který podvedl smrt. Duši má schovanou jinde, [devilishly] takže i když vyhrajete, není konec."
  },
  {
   "id": "srd_solar_intro",
@@ -5768,7 +5768,7 @@
   "id": "srd_ancient_green_dragon_intro",
   "category": "monster_intro",
   "text": "An Ancient Green Dragon! It has lied to kings for centuries. It's going to lie to you, too, right before the poison.",
-  "cs": "Prastarý zelený drak! Staletí lže králům. Lhát bude i vám, [whispers] těsně před jedem."
+  "cs": "Prastarý zelený drak! Staletí lže králům. Lhát bude i vám, [devilishly] těsně před jedem."
  },
  {
   "id": "srd_ancient_blue_dragon_intro",
@@ -5780,7 +5780,7 @@
   "id": "srd_ancient_silver_dragon_intro",
   "category": "monster_intro",
   "text": "An Ancient Silver Dragon! A legend of the mountains. Wise, old, and absolutely not someone to fight.",
-  "cs": "Prastarý stříbrný drak! Legenda hor. Moudrý, starý [whispers] a rozhodně ne někdo, s kým bojovat."
+  "cs": "Prastarý stříbrný drak! Legenda hor. Moudrý, starý [devilishly] a rozhodně ne někdo, s kým bojovat."
  },
  {
   "id": "srd_kraken_intro",
@@ -5810,13 +5810,13 @@
   "id": "ha_say_h1",
   "category": "story",
   "text": "Good evening, crawlers, and welcome to Floor One. Tonight you are guests of the Hotel Abyss, five stars, zero survivors. Please do not touch the carpet. The carpet is hungry. … Your concierge will now explain the rules. He is very good at explaining. He is not good at anything else.",
-  "cs": "[warmly] Dobrý večer, crawleři, a vítejte v prvním patře. Dnes večer jste hosty Hotelu Abyss: pět hvězd, nula přeživších. Prosím, nesahejte na koberec. [whispers] Koberec má hlad. … Váš concierge vám teď vysvětlí pravidla. Vysvětlovat umí výborně. [deadpan] Nic jiného neumí."
+  "cs": "[warmly] Dobrý večer, crawleři, a vítejte v prvním patře. Dnes večer jste hosty Hotelu Abyss: pět hvězd, nula přeživších. Prosím, nesahejte na koberec. [devilishly] Koberec má hlad. … Váš concierge vám teď vysvětlí pravidla. Vysvětlovat umí výborně. [deadpan] Nic jiného neumí."
  },
  {
   "id": "ha_say_h2",
   "category": "story",
   "text": "Oh dear. Oh dear oh dear. Something small in a bottle-cap helmet has just taken the Master Keycard off the desk and jumped into the luggage pile. And the luggage pile, crawlers… is moving.",
-  "cs": "[nervously] Ach ne. Ach ne, ne, ne. Něco malého v helmě z víčka od lahve právě sebralo z recepce hlavní klíčovou kartu a skočilo do hromady zavazadel. A ta hromada zavazadel, crawleři… [whispers] se hýbe."
+  "cs": "[nervously] Ach ne. Ach ne, ne, ne. Něco malého v helmě z víčka od lahve právě sebralo z recepce hlavní klíčovou kartu a skočilo do hromady zavazadel. A ta hromada zavazadel, crawleři… [devilishly] se hýbe."
  },
  {
   "id": "ha_say_h3",
@@ -5828,7 +5828,7 @@
   "id": "ha_say_h4",
   "category": "story",
   "text": "Queue management has reached its final form. The Velvet Rope Serpent decides who gets in, who waits, and who gets strangled with premium velvet. … The Doorman Brute has checked the list twice. You are not on it.",
-  "cs": "[dramatically] Řízení fronty dosáhlo své konečné podoby. Sametový provazový had rozhoduje, kdo vejde, kdo počká a koho uškrtí prémiový samet. … Vyhazovač si seznam zkontroloval dvakrát. [whispers] Nejste na něm."
+  "cs": "[dramatically] Řízení fronty dosáhlo své konečné podoby. Sametový provazový had rozhoduje, kdo vejde, kdo počká a koho uškrtí prémiový samet. … Vyhazovač si seznam zkontroloval dvakrát. [devilishly] Nejste na něm."
  },
  {
   "id": "ha_say_h5",
@@ -5852,7 +5852,7 @@
   "id": "ha_say_h_end1",
   "category": "story",
   "text": "And that, dear viewers, is where we cut to commercial. Our crawlers hold the Master Keycard. Below them, behind a grate that smells like regret, something wears a crown. And it is wet. Part two: Drain Nine, His Damp Majesty, and the question nobody at the front desk will answer: does anybody ever check out? Stay tuned, crawlers.",
-  "cs": "[dramatically] A tady, milí diváci, přepínáme na reklamu. Naši crawleři drží hlavní klíčovou kartu. Pod nimi, za mřížkou, která páchne lítostí, nosí něco korunu. A je to mokré. Druhá část: Odpad devět, Jeho Vlhká Výsost a otázka, na kterou nikdo na recepci neodpoví: [whispers] odhlásí se odsud vůbec někdo? Zůstaňte naladěni, crawleři."
+  "cs": "[dramatically] A tady, milí diváci, přepínáme na reklamu. Naši crawleři drží hlavní klíčovou kartu. Pod nimi, za mřížkou, která páchne lítostí, nosí něco korunu. A je to mokré. Druhá část: Odpad devět, Jeho Vlhká Výsost a otázka, na kterou nikdo na recepci neodpoví: [devilishly] odhlásí se odsud vůbec někdo? Zůstaňte naladěni, crawleři."
  },
  {
   "id": "ha_say_h8",
@@ -5864,7 +5864,7 @@
   "id": "ha_say_h9",
   "category": "story",
   "text": "All rise for His Damp Majesty, Regent Burbleton the Ninth! The first eight were flushed. He took that personally. Please address him as Your Moistness. And keep your hands where his tongue can see them.",
-  "cs": "[dramatically] Povstaňte pro Jeho Vlhkou Výsost, regenta Burbletona Devátého! Prvních osm spláchli. Vzal si to osobně. Oslovujte ho prosím Vaše Vlhkosti. [whispers] A mějte ruce tam, kde na ně vidí jeho jazyk."
+  "cs": "[dramatically] Povstaňte pro Jeho Vlhkou Výsost, regenta Burbletona Devátého! Prvních osm spláchli. Vzal si to osobně. Oslovujte ho prosím Vaše Vlhkosti. [devilishly] A mějte ruce tam, kde na ně vidí jeho jazyk."
  },
  {
   "id": "ha_say_h10",
@@ -5882,7 +5882,7 @@
   "id": "ha_say_h12",
   "category": "story",
   "text": "Crawlers, please welcome the only member of staff who never clocked out. Porter Grim has carried eleven thousand bags and has dropped exactly zero of them gently. He would like to see your reservation. … You do not have one.",
-  "cs": "[dramatically] Crawleři, přivítejte jediného zaměstnance, který se nikdy neodpíchl z práce. Nosič Grim odnesl jedenáct tisíc zavazadel a ani jedno z nich nepoložil jemně. Rád by viděl vaši rezervaci. … [whispers] Žádnou nemáte."
+  "cs": "[dramatically] Crawleři, přivítejte jediného zaměstnance, který se nikdy neodpíchl z práce. Nosič Grim odnesl jedenáct tisíc zavazadel a ani jedno z nich nepoložil jemně. Rád by viděl vaši rezervaci. … [devilishly] Žádnou nemáte."
  },
  {
   "id": "ha_say_h13",

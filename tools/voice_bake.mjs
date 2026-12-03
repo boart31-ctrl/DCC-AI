@@ -54,7 +54,15 @@ if (args.lang && args.lang !== true && !['en', 'cs'].includes(args.lang)) die('-
 const all = String(args.wave).toUpperCase() === 'ALL';
 // a line written in Czech only is never rendered by the English bake (its Czech take covers it)
 const czechText = (t) => /[ěščřžůňťďíýĚŠČŘŽŮŇŤĎÍÝ]/.test(t);
-const rows = readCsv(csvFile).filter((r) => (all || r.wave.toUpperCase() === String(args.wave).toUpperCase()) && (lang === 'en' ? !czechText(r.text) : r.cs));
+// waves.json may limit a wave to some languages ("langs": ["cs"]): the other language never renders it
+const spec = fs.existsSync(path.join(args.voice, 'waves.json')) ? JSON.parse(fs.readFileSync(path.join(args.voice, 'waves.json'), 'utf8')) : {};
+const langsOf = Object.fromEntries((spec.waves || []).filter((w) => Array.isArray(w.langs)).map((w) => [w.wave.toUpperCase(), w.langs]));
+const rows = readCsv(csvFile).filter((r) => (all || r.wave.toUpperCase() === String(args.wave).toUpperCase()) && (lang === 'en' ? !czechText(r.text) : r.cs)
+  && (!langsOf[r.wave.toUpperCase()] || langsOf[r.wave.toUpperCase()].includes(lang)));
+if (!rows.length && !all && (spec.waves || []).some((w) => w.wave.toUpperCase() === String(args.wave).toUpperCase() && Array.isArray(w.langs) && !w.langs.includes(lang))) {
+  console.log(`${args.wave}: not recorded in ${lang} (waves.json langs), nothing to do`);
+  process.exit(0);
+}
 if (!rows.length) die(all ? 'no lines (Czech: no line has Czech text yet)' : `wave ${args.wave} not in WAVES.csv (or no Czech text in it)`);
 const only = typeof args.only === 'string' ? args.only.split(/[\s,]+/).map((s) => s.trim()).filter(Boolean) : null;
 if (only) { const known = new Set(rows.map((r) => r.id)); const miss = only.filter((i) => !known.has(i)); if (miss.length) console.warn(`warn: not found${lang === 'cs' ? ' (or no Czech text)' : ''}: ${miss.join(', ')}`); }

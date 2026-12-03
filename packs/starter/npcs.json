@@ -313,7 +313,7 @@
   "source": "pack",
   "personality": "Proud of his list, prouder of his suit. Not cruel, just extremely literal: if your name is on the list, you go in.",
   "intro": "Please welcome the Doorman Brute! Three metres of muscle, one clipboard, zero sense of humour. He has checked the list twice. You are not on it.",
-  "introCs": "[dramatically] Přivítejte Vyhazovače! Tři metry svalů, jedny desky s klipem, nula smyslu pro humor. Seznam si zkontroloval dvakrát. [whispers] Nejste na něm.",
+  "introCs": "[dramatically] Přivítejte Vyhazovače! Tři metry svalů, jedny desky s klipem, nula smyslu pro humor. Seznam si zkontroloval dvakrát. [devilishly] Nejste na něm.",
   "voice": "Slow, deep, reads every name letter by letter. Ends with \"Next.\"",
   "hooks": [
    "Anyone who acts like staff gets waved through.",
@@ -334,7 +334,7 @@
   "source": "pack",
   "personality": "A diva. Wants to be entertained, hates being ignored, swoons for a good show.",
   "intro": "And on velvet: the Rope! It decides who waits, who enters, and who gets strangled with premium fabric. Impress it. Please.",
-  "introCs": "A na sametu: Provaz! Rozhoduje, kdo čeká, kdo vejde a koho uškrtí prémiová látka. Ohromte ho. [whispers] Prosím.",
+  "introCs": "A na sametu: Provaz! Rozhoduje, kdo čeká, kdo vejde a koho uškrtí prémiová látka. Ohromte ho. [devilishly] Prosím.",
   "voice": "Sighs, hisses, applauds by slapping itself against the posts.",
   "hooks": [
    "A good show and it opens by itself.",

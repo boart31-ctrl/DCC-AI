@@ -266,7 +266,7 @@
        {
         "id": "h1",
         "title": "Welcome to the Hotel Abyss",
-        "say": "[warmly] Good evening, crawlers, and welcome to Floor One. Tonight you are guests of the Hotel Abyss, five stars, zero survivors. [whispers] Please do not touch the carpet. The carpet is hungry. … Your concierge will now explain the rules. He is very good at explaining. He is not good at anything else.",
+        "say": "[warmly] Good evening, crawlers, and welcome to Floor One. Tonight you are guests of the Hotel Abyss, five stars, zero survivors. [devilishly] Please do not touch the carpet. The carpet is hungry. … Your concierge will now explain the rules. He is very good at explaining. He is not good at anything else.",
         "tasks": [
          "Talk to Fennimore at the front desk",
          "Read the guest book (check)",
@@ -611,7 +611,7 @@
        {
         "id": "h_end1",
         "title": "End of part 1",
-        "say": "[announcer voice] And that, dear viewers, is where we cut to commercial. Our crawlers hold the Master Keycard. Below them, behind a grate that smells like regret, something wears a crown. [whispers] And it is wet. [cheerful] Part two: Drain Nine, His Damp Majesty, and the question nobody at the front desk will answer: does anybody ever check out? Stay tuned, crawlers.",
+        "say": "[announcer voice] And that, dear viewers, is where we cut to commercial. Our crawlers hold the Master Keycard. Below them, behind a grate that smells like regret, something wears a crown. [devilishly] And it is wet. [cheerful] Part two: Drain Nine, His Damp Majesty, and the question nobody at the front desk will answer: does anybody ever check out? Stay tuned, crawlers.",
         "tasks": [
          "Rate part 1 together (20 seconds)",
          "Hand out the loot from tonight"
@@ -661,7 +661,7 @@
        {
         "id": "h8",
         "title": "Say cheese",
-        "say": "[disgusted] Say cheese to the Gnashrats! Dog-sized, deeply unwashed, and wearing full sets of human dentures. [whispers] Nobody knows whose. … Nobody wants to know whose.",
+        "say": "[disgusted] Say cheese to the Gnashrats! Dog-sized, deeply unwashed, and wearing full sets of human dentures. [devilishly] Nobody knows whose. … Nobody wants to know whose.",
         "tasks": [
          "Fight on the walkway",
          "Watch the water"
@@ -720,7 +720,7 @@
        {
         "id": "h9",
         "title": "All rise",
-        "say": "[grandly] All rise for His Damp Majesty, Regent Burbleton the Ninth! The first eight were flushed. He took that personally. [whispers] Please address him as Your Moistness. And keep your hands where his tongue can see them.",
+        "say": "[grandly] All rise for His Damp Majesty, Regent Burbleton the Ninth! The first eight were flushed. He took that personally. [devilishly] Please address him as Your Moistness. And keep your hands where his tongue can see them.",
         "tasks": [
          "Bow (check)",
          "Fight",
@@ -936,7 +936,7 @@
        {
         "id": "h13",
         "title": "Late Checkout",
-        "say": "[applause] Porter Grim has checked out! Ladies, gentlemen and things that were once ladies and gentlemen: your survivors! … [whispers] The minibar charges have been forwarded to your next of kin. [cheerful] The elevator is waiting. Floor Two is waiting. And the viewers… [laughs] the viewers are already waiting for you to die. Thank you for staying at the Hotel Abyss.",
+        "say": "[applause] Porter Grim has checked out! Ladies, gentlemen and things that were once ladies and gentlemen: your survivors! … [devilishly] The minibar charges have been forwarded to your next of kin. [cheerful] The elevator is waiting. Floor Two is waiting. And the viewers… [laughs] the viewers are already waiting for you to die. Thank you for staying at the Hotel Abyss.",
         "tasks": [
          "Open the boxes",
          "Take the elevator"
