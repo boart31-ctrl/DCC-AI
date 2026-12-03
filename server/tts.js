@@ -20,7 +20,7 @@
 import { voiceKey } from './pack-core.js';
 
 export const API_BASE = 'https://api.elevenlabs.io';
-export const DEFAULT_MODEL = 'eleven_multilingual_v2'; // the API's own default model_id
+export const DEFAULT_MODEL = 'eleven_v4'; // David 3 Dec: everything on v4 (performs [tags], every language, Professional Voice Clones)
 export const DEFAULT_FORMAT = 'mp3_44100_96';
 export const CHUNK_BYTES = 1_000_000; // DO SQLite: stay far below the per-row limit
 export const MAX_TEXT = 1000;

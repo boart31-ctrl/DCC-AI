@@ -3,12 +3,12 @@
 // tools/voice_ingest.py (single-file mode: trim, levelling, mp3, wiring into quips.json, WAVES.csv status).
 //
 //   ELEVENLABS_API_KEY=… ELEVENLABS_VOICE_ID=… node tools/voice_bake.mjs --pack packs/dcc --voice voice --wave V05
-//       [--only id,id] [--force] [--dry-run] [--model eleven_multilingual_v2] [--lang en|cs]
+//       [--only id,id] [--force] [--dry-run] [--model eleven_v4] [--lang en|cs]
 //
 // --wave ALL = every wave. --lang cs renders the Czech text of each line (rows without Czech text are skipped)
 // into <pack>/audio/cs/ and tracks it in WAVES.csv status_cs; English and Czech never overwrite each other.
 // Tagged Czech scripts: voice/tts.cs.json.
-// Tagged lines (voice/tts.json) are rendered with eleven_v3 unless --model / ELEVENLABS_MODEL_ID says otherwise.
+// Every line is rendered with eleven_v4 (performs [tags]) unless --model / ELEVENLABS_MODEL_ID says otherwise.
 // Lines already recorded (status set and file present) are skipped unless --force (or listed in --only).
 // --dry-run prints the lines and the character count (what it will cost) and calls nothing.
 // Voice settings: ELEVENLABS_STABILITY / _SIMILARITY / _STYLE (0..1) optional.
@@ -100,14 +100,14 @@ const voiceId = process.env.ELEVENLABS_VOICE_ID;
 if (!apiKey || !voiceId) die('set ELEVENLABS_API_KEY and ELEVENLABS_VOICE_ID');
 const num = (v, d) => (v === undefined || v === '' ? d : Math.min(1, Math.max(0, Number(v))));
 const voiceSettings = {
-  stability: num(process.env.ELEVENLABS_STABILITY, 0.4),
+  stability: num(process.env.ELEVENLABS_STABILITY, 0.5),
   similarity_boost: num(process.env.ELEVENLABS_SIMILARITY, 0.8),
   style: num(process.env.ELEVENLABS_STYLE, 0.35),
   use_speaker_boost: true,
 };
 const el = createElevenLabs({ apiKey, timeoutMs: 60_000 });
-const modelId = typeof args.model === 'string' ? args.model : process.env.ELEVENLABS_MODEL_ID || (anyTagged ? 'eleven_v3' : DEFAULT_MODEL);
-if (anyTagged && !/v3/.test(modelId)) console.warn(`warn: tagged lines but model ${modelId} reads tags out loud (ELEVENLABS_MODEL_ID / --model)`);
+const modelId = typeof args.model === 'string' ? args.model : process.env.ELEVENLABS_MODEL_ID || DEFAULT_MODEL; // eleven_v4 for everything, tags or not
+if (anyTagged && !/v[34]/.test(modelId)) console.warn(`warn: tagged lines but model ${modelId} reads tags out loud (ELEVENLABS_MODEL_ID / --model)`);
 console.log(`model ${modelId}`);
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'voice-bake-'));
 const files = [];
