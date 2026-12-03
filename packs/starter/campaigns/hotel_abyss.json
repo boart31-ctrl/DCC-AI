@@ -4,13 +4,13 @@
  "state": {
   "v": 1,
   "campaign": {
-   "id": "c_1xxeZy7vs4pE",
+   "id": "c_mW83C6qiejM-",
    "name": "Hotel Abyss",
    "ruleset": "crawl-starter",
    "createdAt": 1796065200000
   },
   "session": {
-   "id": "s_wlzhsd38",
+   "id": "s_e9gh81e1",
    "startedAt": 1796065200000,
    "mode": "roleplay",
    "auto": false,
@@ -236,7 +236,7 @@
       "desc": "1d8 damage. On a 1, the nail falls out.",
       "flavor": "The oldest crafting recipe in existence: one stick, one nail, one bad mood. Every advanced civilization rediscovers it eventually, usually right before it falls. Enjoy.",
       "rarity": "common",
-      "image": "/pack/images/icon_blunt_nail_bat.webp",
+      "image": "/pack/images/spiked_bat.webp",
       "at": 1796065200000,
       "qty": 1,
       "notes": "",
@@ -1034,7 +1034,7 @@
       "desc": "1d8 damage. On a 1, the nail falls out.",
       "flavor": "The oldest crafting recipe in existence: one stick, one nail, one bad mood. Every advanced civilization rediscovers it eventually, usually right before it falls. Enjoy.",
       "rarity": "common",
-      "image": "/pack/images/icon_blunt_nail_bat.webp",
+      "image": "/pack/images/spiked_bat.webp",
       "at": 1796065200000,
       "qty": 1,
       "notes": "",
@@ -1299,7 +1299,7 @@
   "messages": [],
   "prepCards": [
    {
-    "id": "c_ha2h",
+    "id": "c_ha2o",
     "kind": "encounter",
     "label": "Hotel Abyss · Welcome Jelly",
     "payload": {
@@ -1317,6 +1317,7 @@
        "hidden": false
       }
      ],
+     "mapId": "map_ha2h",
      "notes": "Lobby Slime by the front desk, 2× Luggage Snapper from the bag pile. 3 crawlers: 1 snapper."
     },
     "createdAt": 1796065200000,
@@ -1324,7 +1325,7 @@
     "usedAt": null
    },
    {
-    "id": "c_ha2i",
+    "id": "c_ha2p",
     "kind": "encounter",
     "label": "Hotel Abyss · The Velvet Rope (only if talks fail)",
     "payload": {
@@ -1349,7 +1350,7 @@
     "usedAt": null
    },
    {
-    "id": "c_ha2j",
+    "id": "c_ha2q",
     "kind": "encounter",
     "label": "Hotel Abyss · Drain Nine",
     "payload": {
@@ -1374,7 +1375,7 @@
     "usedAt": null
    },
    {
-    "id": "c_ha2k",
+    "id": "c_ha2r",
     "kind": "encounter",
     "label": "Hotel Abyss · Regent Burbleton the Ninth",
     "payload": {
@@ -1403,7 +1404,7 @@
     "usedAt": null
    },
    {
-    "id": "c_ha2l",
+    "id": "c_ha2s",
     "kind": "encounter",
     "label": "Hotel Abyss · Porter Grim",
     "payload": {
@@ -1433,7 +1434,7 @@
   "prep": {
    "docs": [
     {
-     "id": "pa_ha2m",
+     "id": "pa_ha2t",
      "type": "adventure",
      "template": "hotel_abyss",
      "title": "Check-In at the Hotel Abyss (one-shot in two parts)",
@@ -1465,21 +1466,23 @@
      ],
      "seedRefs": {
       "encounters": {
-       "ha_enc_lobby": "c_ha2h",
-       "ha_enc_rope": "c_ha2i",
-       "ha_enc_drain": "c_ha2j",
-       "ha_enc_regent": "c_ha2k",
-       "ha_enc_porter": "c_ha2l"
+       "ha_enc_lobby": "c_ha2o",
+       "ha_enc_rope": "c_ha2p",
+       "ha_enc_drain": "c_ha2q",
+       "ha_enc_regent": "c_ha2r",
+       "ha_enc_porter": "c_ha2s"
       },
-      "maps": {}
+      "maps": {
+       "ha_map_grand_lobby": "map_ha2h"
+      }
      }
     },
     {
-     "id": "ps_ha2n",
+     "id": "ps_ha2u",
      "type": "session",
      "template": "lazy_session",
      "title": "Hotel Abyss · Part 1: Check-In",
-     "adventureId": "pa_ha2m",
+     "adventureId": "pa_ha2t",
      "createdAt": 1796065200000,
      "sections": [
       {
@@ -1737,7 +1740,7 @@
         "readAloud": "A loudspeaker crackles: \"Housekeeping to the lobby. Unclaimed luggage detected.\" The pink cube behind the desk wobbles upright. Inside it float keycards, room service menus and one shoe. Two suitcases at its side open their zips. The zips have teeth.",
         "notes": "WHY THEY ATTACK: to the hotel the crawlers are unclaimed luggage, and the staff clear unclaimed luggage (Fennimore warned them). First fight: teach the phases, and let them win (it is the try-out fight; if it drags past round 4, the slime flees through a drain). Mobs declare, crawlers evade, then everyone acts. The slime engulfs (Nauseated); hitting the slime while someone is inside can hit them. Loot: bronze box for the party.",
         "checks": [],
-        "encounterId": "c_ha2h",
+        "encounterId": "c_ha2o",
         "mapId": null,
         "npcs": [],
         "items": [],
@@ -1808,7 +1811,7 @@
           "success": "The rope swoons and opens. The Doorman is furious but rules are rules."
          }
         ],
-        "encounterId": "c_ha2i",
+        "encounterId": "c_ha2p",
         "mapId": null,
         "npcs": [
          "ha_doorman",
@@ -2042,10 +2045,125 @@
      }
     }
    ],
-   "current": "ps_ha2n"
+   "current": "ps_ha2u"
   },
   "maps": {
-   "list": []
+   "list": [
+    {
+     "id": "map_ha2h",
+     "name": "Lobby of the Grand Descent",
+     "image": "/pack/images/maps/ha_grand_lobby.webp",
+     "mobStarts": [
+      [
+       0.265,
+       0.39
+      ],
+      [
+       0.153,
+       0.495
+      ],
+      [
+       0.177,
+       0.595
+      ]
+     ],
+     "aspect": 1.778,
+     "phones": false,
+     "tokensOn": false,
+     "cols": 48,
+     "rows": 27,
+     "fog": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+     "zones": [
+      {
+       "id": "z_ha2i",
+       "name": "Front Doors",
+       "shape": {
+        "x": 0.05,
+        "y": 0.69,
+        "w": 0.9,
+        "h": 0.28
+       },
+       "text": "",
+       "notes": "",
+       "revealed": false,
+       "links": []
+      },
+      {
+       "id": "z_ha2j",
+       "name": "Reception",
+       "shape": {
+        "x": 0.045,
+        "y": 0.055,
+        "w": 0.305,
+        "h": 0.375
+       },
+       "text": "",
+       "notes": "",
+       "revealed": false,
+       "links": []
+      },
+      {
+       "id": "z_ha2k",
+       "name": "Luggage Pile",
+       "shape": {
+        "x": 0.045,
+        "y": 0.43,
+        "w": 0.245,
+        "h": 0.26
+       },
+       "text": "",
+       "notes": "",
+       "revealed": false,
+       "links": []
+      },
+      {
+       "id": "z_ha2l",
+       "name": "Marble Hall",
+       "shape": {
+        "x": 0.29,
+        "y": 0.32,
+        "w": 0.43,
+        "h": 0.37
+       },
+       "text": "",
+       "notes": "",
+       "revealed": false,
+       "links": []
+      },
+      {
+       "id": "z_ha2m",
+       "name": "Fountain",
+       "shape": {
+        "x": 0.72,
+        "y": 0.21,
+        "w": 0.24,
+        "h": 0.48
+       },
+       "text": "",
+       "notes": "",
+       "revealed": false,
+       "links": []
+      },
+      {
+       "id": "z_ha2n",
+       "name": "Grand Staircase",
+       "shape": {
+        "x": 0.38,
+        "y": 0.045,
+        "w": 0.24,
+        "h": 0.275
+       },
+       "text": "",
+       "notes": "",
+       "revealed": false,
+       "links": []
+      }
+     ],
+     "tokens": [],
+     "strokes": [],
+     "createdAt": 1796065200000
+    }
+   ]
   },
   "restOffer": null,
   "library": {

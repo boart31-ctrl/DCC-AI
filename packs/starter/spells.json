@@ -14,7 +14,8 @@
   "range": "self",
   "duration": "instant",
   "effects": [],
-  "interrupt": true
+  "interrupt": true,
+  "image": "icon_spell_heal.webp"
  },
  {
   "id": "static_slap",
@@ -38,7 +39,8 @@
    "dice": "1d6",
    "effects": "lightning"
   },
-  "rankScaling": "+1 damage per 3 ranks."
+  "rankScaling": "+1 damage per 3 ranks.",
+  "image": "icon_spell_static_slap.webp"
  },
  {
   "id": "pocket_sun",
@@ -62,7 +64,8 @@
     "when": "active",
     "label": "Pocket Sun"
    }
-  ]
+  ],
+  "image": "icon_spell_pocket_sun.webp"
  },
  {
   "id": "greasy_floor",
@@ -79,7 +82,8 @@
   "range": "30 ft, 2-square area",
   "duration": "1 minute",
   "effects": [],
-  "applies": "prone"
+  "applies": "prone",
+  "image": "icon_spell_greasy_floor.webp"
  },
  {
   "id": "borrowed_spine",
@@ -110,7 +114,8 @@
     "when": "active",
     "label": "Borrowed Spine"
    }
-  ]
+  ],
+  "image": "icon_spell_borrowed_spine.webp"
  },
  {
   "id": "quick_feet",
@@ -148,7 +153,8 @@
     "when": "active",
     "label": "Quick Feet"
    }
-  ]
+  ],
+  "image": "icon_spell_quick_feet.webp"
  },
  {
   "id": "know_it_all_glance",
@@ -172,7 +178,8 @@
     "when": "active",
     "label": "Know-It-All Glance"
    }
-  ]
+  ],
+  "image": "icon_spell_know_it_all_glance.webp"
  },
  {
   "id": "mend_the_meat",
@@ -190,7 +197,8 @@
   "duration": "instant",
   "effects": [],
   "dice": "1d4",
-  "rankScaling": "+1 slot at rank 10."
+  "rankScaling": "+1 slot at rank 10.",
+  "image": "icon_spell_mend_the_meat.webp"
  },
  {
   "id": "shove_of_god",
@@ -213,7 +221,8 @@
    "stat": "int",
    "dice": "1d6",
    "effects": "push 2 squares"
-  }
+  },
+  "image": "icon_spell_shove_of_god.webp"
  },
  {
   "id": "crowd_pleaser",
@@ -244,7 +253,8 @@
     "when": "active",
     "label": "Crowd Pleaser"
    }
-  ]
+  ],
+  "image": "icon_spell_crowd_pleaser.webp"
  },
  {
   "id": "hex_of_mild_inconvenience",
@@ -261,7 +271,8 @@
   "range": "30 ft",
   "duration": "1 fight",
   "effects": [],
-  "applies": "jinxed"
+  "applies": "jinxed",
+  "image": "icon_spell_hex_of_mild_inconvenience.webp"
  },
  {
   "id": "fizzle_bolt",
@@ -284,7 +295,8 @@
    "stat": "int",
    "dice": "2d6",
    "effects": "fire; nat 1 hits you for 1d4"
-  }
+  },
+  "image": "icon_spell_fizzle_bolt.webp"
  },
  {
   "id": "acid_spit",
@@ -307,7 +319,8 @@
    "stat": "int",
    "dice": "1d8",
    "effects": "acid"
-  }
+  },
+  "image": "icon_spell_acid_spit.webp"
  },
  {
   "id": "frost_handshake",
@@ -331,7 +344,8 @@
    "dice": "1d6",
    "effects": "cold; target Chilled"
   },
-  "applies": "chilled"
+  "applies": "chilled",
+  "image": "icon_spell_frost_handshake.webp"
  },
  {
   "id": "smoke_and_mirrors",
@@ -355,7 +369,8 @@
     "when": "active",
     "label": "Smoke and Mirrors"
    }
-  ]
+  ],
+  "image": "icon_spell_smoke_and_mirrors.webp"
  },
  {
   "id": "bubble_ward",
@@ -372,7 +387,8 @@
   "range": "self or touch",
   "duration": "1 fight",
   "effects": [],
-  "applies": "warded"
+  "applies": "warded",
+  "image": "icon_spell_bubble_ward.webp"
  },
  {
   "id": "leech_tap",
@@ -395,7 +411,8 @@
    "stat": "int",
    "dice": "1d4",
    "effects": "heal 1 slot on hit"
-  }
+  },
+  "image": "icon_spell_leech_tap.webp"
  },
  {
   "id": "shadow_hop",
@@ -419,7 +436,8 @@
     "when": "active",
     "label": "Shadow Hop"
    }
-  ]
+  ],
+  "image": "icon_spell_shadow_hop.webp"
  },
  {
   "id": "iron_stomach",
@@ -443,7 +461,8 @@
     "when": "active",
     "label": "Iron Stomach"
    }
-  ]
+  ],
+  "image": "icon_spell_iron_stomach.webp"
  },
  {
   "id": "loud_noises",
@@ -467,7 +486,8 @@
    "dice": "2d4",
    "effects": "cone; tiny creatures Stunned"
   },
-  "applies": "stunned"
+  "applies": "stunned",
+  "image": "icon_spell_loud_noises.webp"
  },
  {
   "id": "lockjaw_unlock",
@@ -491,7 +511,8 @@
     "when": "active",
     "label": "Unhelpful Locksmith"
    }
-  ]
+  ],
+  "image": "icon_spell_lockjaw_unlock.webp"
  },
  {
   "id": "sticky_fingers",
@@ -515,7 +536,8 @@
     "when": "active",
     "label": "Sticky Fingers"
    }
-  ]
+  ],
+  "image": "icon_spell_sticky_fingers.webp"
  },
  {
   "id": "chain_zap",
@@ -539,6 +561,7 @@
    "dice": "3d6",
    "effects": "jumps to 2 more targets for 1d6"
   },
-  "rankScaling": "+1 jump at rank 10."
+  "rankScaling": "+1 jump at rank 10.",
+  "image": "icon_spell_chain_zap.webp"
  }
 ]

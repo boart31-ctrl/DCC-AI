@@ -573,7 +573,7 @@ export function createSheet({ mode = 'player', send, extraTabs = () => [], onBui
       const prepared = M.rs.hotlist?.combat && M.sheet.hotlist?.includes(s.uid);
       const meta = [def.attackCheck ? `Rank ${s.rank}` : null, def.range, def.duration, cooldown].filter(Boolean);
       return h('li.spell', { class: s.active ? 'spell active' : 'spell' },
-        itemArt({ ...def, rarity: def.rarity || 'common' }, 'inv-ico sp-ico'),
+        itemArt({ ...def, rarity: def.rarity || 'common' }, 'inv-ico.sp-ico'),
         h('button.spell-n', { type: 'button', onclick: () => spellDrawer(s), title: def.desc || '' }, h('span.sn', def.name), h('span.sp-meta', [meta.join(', '), def.desc].filter(Boolean).join(' · ') || 'Details')),
         s.active ? h('span.pill.pill-on', 'Active') : null,
         prepared ? h('span.hot-mark', { title: 'On the Hotlist', 'aria-label': 'On the Hotlist' }, icon('star', { size: 13 })) : null,

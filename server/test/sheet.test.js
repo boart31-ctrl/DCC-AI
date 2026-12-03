@@ -204,6 +204,21 @@ test('once-per-scene spell attack stays spent after combat and follows undo/redo
 
 // ---------- pack / ruleset ----------
 
+test('pack spell art reaches the player sheet and missing art retains the fallback', () => {
+  const { pack: illustrated, warnings } = loadPack(writePack(tmpDir(), files({
+    'spells.json': [
+      { id: 'flare', name: 'Flare', image: 'duck.webp' },
+      { id: 'mist', name: 'Mist', image: 'missing.webp' },
+    ],
+  })));
+  const g = (st, a) => gm(st, a, { pack: illustrated });
+  const { state, result: { playerId } } = g(createState(illustrated, 0), { t: 'player.add', name: 'Mage' });
+  const learned = g(state, { t: 'spell.learn', playerId, spellId: 'flare' }).state;
+  assert.equal(sheetOf(learned, playerId, illustrated).spells[0].image, '/pack/images/duck.webp');
+  assert.equal(illustrated.library.spell.find((spell) => spell.id === 'mist').image, null);
+  assert.ok(warnings.some((warning) => warning.includes('spell mist: images/missing.webp')));
+});
+
 test('pack loads ruleset + library files; bad effects skipped with warnings', () => {
   assert.equal(pack.ruleset.id, 'test-rules');
   assert.deepEqual(pack.library.spell.map((s) => s.id), ['fireball', 'haste', 'ward', 'hex', 'free']);

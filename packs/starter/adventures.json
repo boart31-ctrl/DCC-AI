@@ -19,7 +19,84 @@
     "text": "□ Every player on a phone (QR or PIN), pre-made crawler picked\n□ TV in the browser, sound from the GM laptop\n□ Director mode open (Prep → Play as director)\n□ Loot boxes and achievements: hand them out from the page buttons\n□ After scene 6: offer the short rest from scene 7"
    }
   ],
-  "maps": [],
+  "maps": [
+   {
+    "id": "ha_map_grand_lobby",
+    "name": "Lobby of the Grand Descent",
+    "image": "/pack/images/maps/ha_grand_lobby.webp",
+    "aspect": 1.7777777777777777,
+    "mobStarts": [
+     [
+      0.265,
+      0.39
+     ],
+     [
+      0.153,
+      0.495
+     ],
+     [
+      0.177,
+      0.595
+     ]
+    ],
+    "zones": [
+     {
+      "name": "Front Doors",
+      "shape": {
+       "x": 0.05,
+       "y": 0.69,
+       "w": 0.9,
+       "h": 0.28
+      }
+     },
+     {
+      "name": "Reception",
+      "shape": {
+       "x": 0.045,
+       "y": 0.055,
+       "w": 0.305,
+       "h": 0.375
+      }
+     },
+     {
+      "name": "Luggage Pile",
+      "shape": {
+       "x": 0.045,
+       "y": 0.43,
+       "w": 0.245,
+       "h": 0.26
+      }
+     },
+     {
+      "name": "Marble Hall",
+      "shape": {
+       "x": 0.29,
+       "y": 0.32,
+       "w": 0.43,
+       "h": 0.37
+      }
+     },
+     {
+      "name": "Fountain",
+      "shape": {
+       "x": 0.72,
+       "y": 0.21,
+       "w": 0.24,
+       "h": 0.48
+      }
+     },
+     {
+      "name": "Grand Staircase",
+      "shape": {
+       "x": 0.38,
+       "y": 0.045,
+       "w": 0.24,
+       "h": 0.275
+      }
+     }
+    ]
+   }
+  ],
   "encounters": [
    {
     "id": "ha_enc_lobby",
@@ -40,7 +117,7 @@
      }
     ],
     "items": [],
-    "mapId": null
+    "mapId": "ha_map_grand_lobby"
    },
    {
     "id": "ha_enc_rope",

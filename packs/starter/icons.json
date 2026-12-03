@@ -2923,6 +2923,125 @@
    "base": "icon_misc",
    "hint": "a small wooden box with odds and ends sticking out",
    "variants": []
+  },
+  {
+   "id": "spell",
+   "name": "Spells",
+   "slots": [],
+   "base": "icon_spell_heal",
+   "hint": "two golden-mint ribbons of magic visibly drawing together a bright cracked heart, an uplifting green healing burst with a few small white sparks",
+   "variants": [
+    {
+     "id": "icon_spell_static_slap",
+     "name": "Static Slap",
+     "hint": "a splayed hand mid-slap wrapped in sharp yellow static lightning"
+    },
+    {
+     "id": "icon_spell_pocket_sun",
+     "name": "Pocket Sun",
+     "hint": "a miniature sparkling yellow sun hovering above a blue fabric pocket"
+    },
+    {
+     "id": "icon_spell_greasy_floor",
+     "name": "Greasy Floor",
+     "hint": "a heavy boot comically skidding on a reflective greasy puddle with sweeping blue motion"
+    },
+    {
+     "id": "icon_spell_borrowed_spine",
+     "name": "Borrowed Spine",
+     "hint": "a stylized floating bone spine encircled by a blue defensive magic ring"
+    },
+    {
+     "id": "icon_spell_quick_feet",
+     "name": "Quick Feet",
+     "hint": "two bright boot silhouettes racing with clean teal speed trails and golden winglets"
+    },
+    {
+     "id": "icon_spell_know_it_all_glance",
+     "name": "Know-It-All Glance",
+     "hint": "one luminous violet eye under a sharply raised brow, radial attention glints"
+    },
+    {
+     "id": "icon_spell_mend_the_meat",
+     "name": "Mend the Meat",
+     "hint": "a pink cartoon ham silhouette magically stitched together by gleaming coral threads, no gore"
+    },
+    {
+     "id": "icon_spell_shove_of_god",
+     "name": "Shove of Something Large",
+     "hint": "a giant spectral blue open palm projecting bright horizontal rings of force"
+    },
+    {
+     "id": "icon_spell_crowd_pleaser",
+     "name": "Crowd Pleaser",
+     "hint": "a blazing golden stage spotlight on a magenta showman's silhouette taking a bow, small star shapes"
+    },
+    {
+     "id": "icon_spell_hex_of_mild_inconvenience",
+     "name": "Hex of Mild Inconvenience",
+     "hint": "a loosely untied orange shoelace caught in a violet jinx spiral"
+    },
+    {
+     "id": "icon_spell_fizzle_bolt",
+     "name": "Fizzle Bolt",
+     "hint": "fast red-orange firebolt shedding an amusing little curl of grey smoke"
+    },
+    {
+     "id": "icon_spell_acid_spit",
+     "name": "Acid Spit",
+     "hint": "a fan of neon-green corrosive droplets flying from a cartoon profile mouth"
+    },
+    {
+     "id": "icon_spell_frost_handshake",
+     "name": "Frost Handshake",
+     "hint": "two blue-white gloved hands shaking, encased in sharp crystalline frost"
+    },
+    {
+     "id": "icon_spell_smoke_and_mirrors",
+     "name": "Smoke and Mirrors",
+     "hint": "a prominent violet silhouette echoed on either side by two spectral duplicates in curling smoke"
+    },
+    {
+     "id": "icon_spell_bubble_ward",
+     "name": "Bubble Ward",
+     "hint": "an iridescent pale blue shielding bubble with sweeping reflective highlights"
+    },
+    {
+     "id": "icon_spell_leech_tap",
+     "name": "Leech Tap",
+     "hint": "a cartoon little dark leech pulling an abstract crimson ribbon into a hand"
+    },
+    {
+     "id": "icon_spell_shadow_hop",
+     "name": "Shadow Hop",
+     "hint": "a dark violet silhouetted boot springing between two flattened smoky shadow portals"
+    },
+    {
+     "id": "icon_spell_iron_stomach",
+     "name": "Iron Stomach",
+     "hint": "a stylized stomach-shaped steel shield, a sturdy riveted border"
+    },
+    {
+     "id": "icon_spell_loud_noises",
+     "name": "Loud Noises",
+     "hint": "a sharply expanding cone of electric cyan thunder and exaggerated sound waves"
+    },
+    {
+     "id": "icon_spell_lockjaw_unlock",
+     "name": "Unhelpful Locksmith",
+     "hint": "a large brass padlock springing open inside an emerald magical snap"
+    },
+    {
+     "id": "icon_spell_sticky_fingers",
+     "name": "Sticky Fingers",
+     "hint": "emerald goo-coated hand with a few golden coins stuck to fingertips"
+    },
+    {
+     "id": "icon_spell_chain_zap",
+     "name": "Chain Zap",
+     "hint": "a forked yellow lightning path jumping between three visibly separate cyan energy nodes"
+    }
+   ]
   }
  ]
 }

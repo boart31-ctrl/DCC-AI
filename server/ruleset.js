@@ -211,6 +211,7 @@ export function normalizeLibEntry(kind, raw, opts = {}) {
       rankScaling: text(raw.rankScaling, 500),
       applies: safeId(raw.applies) ? raw.applies : null,
       flavor: text(raw.flavor, 2000),
+      ...(raw.image == null ? {} : { image: opts.image ? opts.image(raw.image) : homebrewImage(raw.image, ctx) }),
     });
   } else if (kind === 'skill') {
     const rank5Damage = text(raw.rank5Damage, 60);
