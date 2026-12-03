@@ -59,8 +59,12 @@ const all = String(args.wave).toUpperCase() === 'ALL';
 const czechText = (t) => /[ěščřžůňťďíýĚŠČŘŽŮŇŤĎÍÝ]/.test(t);
 const langsOf = Object.fromEntries((spec.waves || []).filter((w) => Array.isArray(w.langs)).map((w) => [w.wave.toUpperCase(), w.langs]));
 const batches = Object.fromEntries(Object.entries(spec.batches || {}).map(([k, v]) => [k.toUpperCase(), v.map((w) => String(w).toUpperCase())]));
-const wanted = new Set(batches[String(args.wave).toUpperCase()] ?? String(args.wave).toUpperCase().split(/[\s,]+/).filter(Boolean));
-const rows = readCsv(csvFile).filter((r) => (all || wanted.has(r.wave.toUpperCase())) && (lang === 'en' ? !czechText(r.text) : r.cs)
+// forgiving names: "cz01" = CZ1, "v2" = V02, with "only" filled in the wave does not matter at all
+const fix = (t) => { const m = /^([A-Z]+)0*(\d+)$/.exec(t); if (!m) return t; const b = `${m[1]}${Number(m[2])}`; return batches[b] ? b : m[1] === 'V' ? `V${String(Number(m[2])).padStart(2, '0')}` : t; };
+const tokens = String(args.wave).toUpperCase().split(/[\s,]+/).filter(Boolean).map(fix);
+const wanted = new Set(tokens.flatMap((t) => batches[t] ?? [t]));
+const onlyIds = typeof args.only === 'string' && args.only.trim() ? new Set(args.only.split(/[\s,]+/).filter(Boolean)) : null;
+const rows = readCsv(csvFile).filter((r) => (all || (onlyIds ? onlyIds.has(r.id) : wanted.has(r.wave.toUpperCase()))) && (lang === 'en' ? !czechText(r.text) : r.cs)
   && (!langsOf[r.wave.toUpperCase()] || langsOf[r.wave.toUpperCase()].includes(lang)));
 if (!rows.length && !all && (spec.waves || []).some((w) => wanted.has(w.wave.toUpperCase()) && Array.isArray(w.langs) && !w.langs.includes(lang))) {
   console.log(`${args.wave}: not recorded in ${lang} (waves.json langs), nothing to do`);
