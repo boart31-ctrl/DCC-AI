@@ -50,3 +50,9 @@ test('Czech recordings (3 Dec): audioCs plays on a Czech TV, never the English f
   const plan = voiceLines(pack, { session: { tvLang: 'cs' } });
   assert.ok(!plan.some((l) => l.text === 'Jednička.'));
 });
+
+test('a line written in Czech only plays its Czech take on any TV', async () => {
+  const { normalizePack, recordedAudio } = await import('../pack-core.js');
+  const { pack } = normalizePack({ pack: { id: 'p', name: 'P', version: '1' }, quips: [{ id: 'f1', category: 'npc_intro', text: 'Jmenuju se Selina.', cs: 'Jmenuju se Selina.', audioCs: 'cs/f1.mp3' }] });
+  assert.equal(recordedAudio(pack, { text: 'Jmenuju se Selina.' }, null), '/pack/audio/cs/f1.mp3');
+});

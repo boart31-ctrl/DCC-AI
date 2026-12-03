@@ -723,10 +723,11 @@ export function voiceKey(text) {
 export function recordedAudio(pack, { quipId = null, text = '' } = {}, voiceId = null, lang = 'en') {
   const own = quipId ? pack?.quipsById?.get(quipId) : null;
   if (lang === 'cs') return own?.audioCs ?? (text ? pack?.quipsByText?.get(voiceKey(text))?.audioCs : null) ?? null;
-  const ownUrl = own ? quipAudio(own, voiceId) : null;
+  // a line written in Czech only (cs = text) has just the Czech take
+  const any = (q) => (q ? quipAudio(q, voiceId) ?? (q.cs && voiceKey(q.cs) === voiceKey(q.text) ? q.audioCs ?? null : null) : null);
+  const ownUrl = any(own);
   if (ownUrl) return ownUrl;
-  const byText = text ? pack?.quipsByText?.get(voiceKey(text)) : null;
-  return byText ? quipAudio(byText, voiceId) : null;
+  return text ? any(pack?.quipsByText?.get(voiceKey(text))) : null;
 }
 
 /**
