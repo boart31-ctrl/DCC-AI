@@ -346,7 +346,7 @@
   "name": "Bones the Bellhop",
   "role": "Skeleton bellhop, 200 years on shift, never tipped",
   "floor": 1,
-  "image": "skeleton_bellhop.webp",
+  "image": "ha_bones.webp",
   "tags": [
    "npc",
    "homebrew",

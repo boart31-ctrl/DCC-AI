@@ -398,5 +398,74 @@
    "big_tuesday"
   ],
   "art": "an abandoned night fairground in the rain with a turning empty carousel, a creaking ferris wheel, striped game stalls with stuffed prizes, puddles reflecting neon lights in magenta, teal and orange, drifting pink candyfloss, a peeling painted sky ceiling far above"
+ },
+ {
+  "id": "ha_penthouse",
+  "name": "The Penthouse",
+  "floor": 1,
+  "image": "ha_penthouse.webp",
+  "tags": [
+   "location",
+   "floor1",
+   "homebrew",
+   "hotel_abyss"
+  ],
+  "source": "pack",
+  "readAloud": "Gold leaf comes away in flakes. Past the velvet chairs, the brass doors of the service elevator stand closed. A single wheel squeaks in the dust.",
+  "features": [
+   "Service elevator",
+   "Velvet chairs under dust sheets"
+  ],
+  "npcs": [],
+  "monsters": [],
+  "bosses": [
+   "porter_grim"
+  ]
+ },
+ {
+  "id": "ha_service_corridor",
+  "name": "The Service Corridor",
+  "floor": 1,
+  "image": "ha_service_corridor.webp",
+  "tags": [
+   "location",
+   "floor1",
+   "homebrew",
+   "hotel_abyss"
+  ],
+  "source": "pack",
+  "readAloud": "A brass luggage cart waits under a tired lamp. A bellhop straightens his red jacket. For once, someone in this hotel seems glad to see you.",
+  "features": [
+   "Empty luggage cart",
+   "Staff doors with tarnished handles"
+  ],
+  "npcs": [
+   "ha_bones"
+  ],
+  "monsters": [],
+  "bosses": []
+ },
+ {
+  "id": "ha_front_desk",
+  "name": "The Front Desk",
+  "floor": 1,
+  "image": "ha_front_desk.webp",
+  "tags": [
+   "location",
+   "floor1",
+   "homebrew",
+   "hotel_abyss"
+  ],
+  "source": "pack",
+  "readAloud": "One polished bell waits on the cracked marble counter. Fennimore looks up before anyone rings it. Behind him, a single key sways on the wall.",
+  "features": [
+   "Fennimore’s desk bell",
+   "Wall of empty key hooks"
+  ],
+  "npcs": [
+   "fennimore_quill"
+  ],
+  "monsters": [],
+  "bosses": []
  }
 ]

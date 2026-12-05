@@ -1656,7 +1656,7 @@
           "revealed": false
          }
         ],
-        "locationId": "grand_lobby",
+        "locationId": "ha_front_desk",
         "steps": [
          {
           "id": "h1",

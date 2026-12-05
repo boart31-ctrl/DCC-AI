@@ -6,7 +6,7 @@ The default content of the public build: a crawler-style game show you can run t
 - **Adventure:** *Check-In at the Hotel Abyss* (`adventures.json`) — a 4-hour one-shot for 3–5 level-1 crawlers with Director pages. The ready campaign with 4 pre-made crawlers is `campaigns/hotel_abyss.json` (GM desk → Settings → Backups → Restore from a file).
 - **Bestiary:** 370 monsters and 6 bosses. Homebrew ones are original; the `srd_*` ones are crawler-style versions of creatures from the System Reference Document 5.1.
 - **Sound:** crowd, combat, monster and UI pads, music and ambience loops with the automatic cue rules (`sounds.json`, `cues.json`); credits in `audio/sounds/CREDITS.md`.
-- **Also:** 13 NPCs, 8 locations, 432 items, 40 skills, 23 spells, 96 achievements, 922 System lines (with voice), 671 audience chat lines, random tables.
+- **Also:** 13 NPCs, 11 locations, 432 items, 40 skills, 23 spells, 96 achievements, 922 System lines (with voice), 671 audience chat lines, random tables.
 
 ## Licence
 
