@@ -18,6 +18,7 @@ import { contentArtResponse, importContentResponse, importMapImageResponse } fro
 import { qrSvg } from '../web/js/qr.js';
 import { normalizeFeedback } from '../server/feedback.js';
 import { readUsage, presenceOf, usageStep, usageDue, usageSummary } from '../server/usage.js';
+import { weekReport, renderStatsPage, feedbackNotice } from '../server/stats-page.js';
 import { newRoomId, validRoomId, gmKeyFor, roomFromCookie, roomCookie, parseEntry, roomlessPage, lobby } from '../server/rooms.js';
 import packData from './pack.json';
 
@@ -132,6 +133,11 @@ export default {
         if (!row) return json(400, { error: 'bad_feedback' }, url);
         const r = await lobbyCall(env, 'feedback', { ip: ipOf(request), row });
         if (r?.ok) usageCount(env, ctx, 'part1');
+        if (r?.ok && env.NOTIFY_URL) {
+          const n = feedbackNotice(row, env.NOTIFY_URL);
+          const sent = fetch(n.url, n.init).catch(() => null);
+          if (ctx?.waitUntil) ctx.waitUntil(sent);
+        }
         return r?.ok ? json(200, { ok: true }, url) : json(429, { error: 'rate_limited' }, url);
       }
       if (request.method === 'GET' && env.FEEDBACK_KEY && url.searchParams.get('key') === env.FEEDBACK_KEY) {
@@ -145,6 +151,18 @@ export default {
       if (request.method === 'GET' && usageOn(env) && env.FEEDBACK_KEY && url.searchParams.get('key') === env.FEEDBACK_KEY) {
         const days = Math.min(400, Math.max(1, Number(url.searchParams.get('days')) || 30));
         return withHeaders(new Response(JSON.stringify(await lobbyCall(env, 'stats', { days }), null, 1), { headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } }), url);
+      }
+      return json(404, { error: 'not found' }, url);
+    }
+
+    // "Hlášení Systému": numbers + ratings on one Czech page for the maintainer (server/stats-page.js).
+    if (p === '/stats' || p === '/stats/') {
+      if (request.method === 'GET' && usageOn(env) && env.FEEDBACK_KEY && url.searchParams.get('key') === env.FEEDBACK_KEY) {
+        const raw = await lobbyCall(env, 'statsRaw', {});
+        const report = weekReport(raw.counters ?? [], raw.evenings ?? [], raw.feedback ?? [], Date.now());
+        if (url.searchParams.get('format') === 'json') return json(200, report, url, { 'x-robots-tag': 'noindex' });
+        return withHeaders(new Response(renderStatsPage(report), { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' } }), url,
+          { 'x-robots-tag': 'noindex', 'content-security-policy': "default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'", 'referrer-policy': 'no-referrer' });
       }
       return json(404, { error: 'not found' }, url);
     }
@@ -407,6 +425,13 @@ export class Campaign extends DurableObject {
       const counters = sql.exec('SELECT day, metric, n FROM usage_day WHERE day >= ?', from).toArray();
       const evenings = sql.exec('SELECT json FROM usage_evening WHERE day >= ?', from).toArray().map((r) => JSON.parse(r.json));
       out = usageSummary(counters, evenings, { days });
+    } else if (op === 'statsRaw') {
+      const from = new Date(Date.now() - 400 * 86_400_000).toISOString().slice(0, 10);
+      out = {
+        counters: sql.exec('SELECT day, metric, n FROM usage_day WHERE day >= ?', from).toArray(),
+        evenings: sql.exec('SELECT json FROM usage_evening WHERE day >= ?', from).toArray().map((r) => JSON.parse(r.json)),
+        feedback: sql.exec('SELECT json FROM feedback ORDER BY at DESC LIMIT 1000').toArray().map((r) => JSON.parse(r.json)),
+      };
     } else if (op === 'feedbackList') out = sql.exec('SELECT json FROM feedback ORDER BY at DESC LIMIT 500').toArray().map((r) => JSON.parse(r.json));
     return new Response(JSON.stringify(out), { headers: { 'content-type': 'application/json' } });
   }

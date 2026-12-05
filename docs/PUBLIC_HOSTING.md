@@ -9,6 +9,7 @@ The cloud edition can host many tables for strangers: **the GM link is the accou
 | `ROOM_IDLE_DAYS` | Worker variable (optional) | days without use before a table is deleted, default `90` |
 | `GM_KEY` | not needed | each table derives its own key |
 | `FEEDBACK_KEY` | Worker **secret** (optional) | lets the maintainer read the end-of-part ratings `GET /api/feedback?key=…` and the anonymous usage numbers `GET /api/stats?key=…&days=30` (without it both are still collected) |
+| `NOTIFY_URL` | Worker **secret** (optional) | instant notice for every new rating: an `https://ntfy.sh/<secret topic>` URL (phone app ntfy) or a Discord webhook URL. The maintainer page is `GET /stats?key=FEEDBACK_KEY` |
 | `USAGE` | Worker variable (optional) | `0` turns the anonymous usage numbers off (PROTOCOL `/api/stats`) |
 
 Build and deploy as usual (`npm run build:cloud` → `wrangler deploy --config dist-cloud/wrangler.jsonc`), with a
