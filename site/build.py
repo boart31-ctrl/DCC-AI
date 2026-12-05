@@ -47,9 +47,11 @@ HEAD = '''<!DOCTYPE html>
 <meta name="twitter:image" content="{image}">
 {schema}
 <meta name="description" content="{desc}">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico?tv-d20" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/img/brand/icon-16.png" type="image/png" sizes="16x16">
+<link rel="icon" href="/img/brand/icon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/favicon.svg?tv-d20" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/img/brand/icon-180.png">
 <meta name="theme-color" content="#0a0614">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
@@ -99,7 +101,7 @@ def page(file, title, desc, body, script='', schema=None):
     if schema:
         payload = json.dumps({'@context': 'https://schema.org', **schema}, ensure_ascii=False).replace('<', r'\u003c')
         structured = f'<script type="application/ld+json">{payload}</script>'
-    html = HEAD.format(schema=structured, url=canonical(file), image=DOMAIN + '/img/social-preview.webp?v=2', title=escape(title + " · CrawlOnTV"), desc=escape(desc), links=links, start=START) + body + FOOT.format(repo=REPO, script=script, kofi=KOFI, probe=APP_PROBE, bugs=BUGS)
+    html = HEAD.format(schema=structured, url=canonical(file), image=DOMAIN + '/img/game-night-preview.jpg', title=escape(title + " · CrawlOnTV"), desc=escape(desc), links=links, start=START) + body + FOOT.format(repo=REPO, script=script, kofi=KOFI, probe=APP_PROBE, bugs=BUGS)
     if '/' in file:
         prefix = '../' * (len(Path(file).parts) - 1)
         html = re.sub(r'(?:href|src|poster)="(?![a-z]+:|/|#)', lambda match: match.group() + prefix, html)
@@ -148,11 +150,13 @@ page('index.html', 'Dungeon Crawler Carl RPG table companion', 'Run the Dungeon 
 {HERO_TV}
 </div></header>
 <section class="band alt"><div class="wrap">
+<div class="two game-night" id="game-night"><div>
 <h2>A companion for your game night</h2>
 <p>CrawlOnTV is a free, unofficial companion for the Dungeon Crawler Carl RPG and for 5e. When everyone plays in the same room, one TV can show the map, the monster at the door or the result of a roll. The GM keeps the encounter notes on a laptop. Each player opens a character sheet on their phone and can choose between rolling at the table and tapping the dice on screen.</p>
 <p>For a first session, open a table and load Hotel Abyss. The starter adventure includes characters, maps and voiced introductions. You can listen to the opening together, then let the players decide how to get past the front desk. Reveal the next scene on the TV when they reach it.</p>
 <p>If you own the rulebook, use the <a href="dcc.html">private campaign guide</a> to bring your own session notes. The public starter contains original encounters. Nobody needs an account to join, and the engine is open source if you want to host the table yourself.</p>
 <p><a href="in-person.html">Set up your TV</a> · <a href="compare.html">Compare CarlRPG tools</a></p>
+</div><img class="game-night-art" src="img/key-art.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Friends around a table with dice and phones while a boss appears on their TV."></div>
 <h2>Start here</h2>
 <div class="cards3">
 <a href="dcc.html"><b>Run the Dungeon Crawler Carl RPG</b><span>Own the Dungeon Crawler Carl RPG books? Type their monsters and bosses into your own private campaign.</span></a>
