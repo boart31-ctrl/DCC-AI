@@ -127,7 +127,7 @@ VIDEO = '<video controls preload="metadata" poster="video/poster.webp" src="vide
 
 # ---------------------------------------------------------------- home
 HERO_TV = '''<div class="herovid">
-<video id="hero-video" autoplay muted loop playsinline preload="metadata" poster="video/trailer_poster.webp" src="video/trailer.mp4" aria-label="The System trailer: TV, phones and GM desk in action"></video>
+<video id="hero-video" autoplay muted loop playsinline preload="metadata" poster="video/trailer_poster.webp" src="video/trailer.mp4" aria-label="CrawlOnTV trailer: TV, phones and GM desk in action"></video>
 <button type="button" class="btn sound" id="hero-sound">Play with sound</button>
 </div>'''
 HERO_JS = '''<script>
@@ -160,7 +160,7 @@ page('index.html', 'Dungeon Crawler Carl RPG table companion', 'Run the Dungeon 
 <h2>Start here</h2>
 <div class="cards3">
 <a href="dcc.html"><b>Run the Dungeon Crawler Carl RPG</b><span>Own the Dungeon Crawler Carl RPG books? Type their monsters and bosses into your own private campaign.</span></a>
-<a href="demo.html"><b>See it running</b><span>Watch The System trailer and a full example from the starter adventure.</span></a>
+<a href="demo.html"><b>See it running</b><span>Watch the CrawlOnTV trailer and a full example from the starter adventure.</span></a>
 <a href="adventure.html"><b>Play tonight</b><span>Check-In at the Hotel Abyss: a 4-hour one-shot with four ready crawlers. The System reads every page.</span></a>
 <a href="guides.html"><b>Learn the desk</b><span>Short guides for prep, adventures, maps, combat, loot, sound and voice, with screenshots.</span></a>
 <a href="monsters.html"><b>Meet the monsters</b><span>36 homebrew monsters and 6 bosses, each with art and a System intro.</span></a>
@@ -210,8 +210,8 @@ page('how.html', 'How it works', 'Three screens, one show: TV, GM laptop, phones
 # ---------------------------------------------------------------- demo
 page('demo.html', 'Demo', 'Watch The System run a real adventure.', head('Demo', 'See how The System connects the GM desk, the shared TV and each player’s phone.') + f'''
 <section class="band" style="padding-top:20px"><div class="wrap">
-<h2 id="trailer">The System trailer</h2>
-<video controls playsinline preload="metadata" poster="video/trailer_poster.webp" src="video/trailer.mp4" aria-label="The System product trailer"></video>
+<h2 id="trailer">CrawlOnTV trailer</h2>
+<video controls playsinline preload="metadata" poster="video/trailer_poster.webp" src="video/trailer.mp4" aria-label="CrawlOnTV product trailer"></video>
 <p class="cap"><a href="video/trailer_vertical.mp4">Watch the vertical cut</a></p>
 <h2>Hotel Abyss walkthrough</h2>
 {VIDEO}

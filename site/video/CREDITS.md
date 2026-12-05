@@ -11,3 +11,8 @@ in the private repo. Cast portraits were generated for this project.
 # Hotel Abyss intro (30 Nov 2026)
 Location art, monster art and the System voice intros of the starter pack; boss intros recorded from the real TV.
 Cut by `tools/adventure_intro.py` (private repo). Music: `music_battle` from the project sound pack.
+
+# CrawlOnTV rebrand (5 Dec 2026)
+Title cards, captions and end cards of the trailer, the Hotel Abyss intro, how-it-works and the shorts re-rendered by
+`tools/video_rebrand.py` (private repo) with the website fonts Bungee and Atkinson Hyperlegible (SIL OFL 1.1), the CrawlOnTV
+icon and wordmark and the site key art. Footage, music, voice and SFX unchanged.
