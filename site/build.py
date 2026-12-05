@@ -39,7 +39,7 @@ HEAD = '''<!DOCTYPE html>
 </head>
 <body>
 <nav><div class="wrap">
-<a class="logo" href="index.html">The System<span>beta</span></a>
+<a class="logo" href="index.html">CrawlOnTV</a>
 <div class="links">{links}</div>
 <a class="btn ghost demo" href="demo.html">Demo</a><a class="btn demo" data-start href="{start}">Start a table</a>
 </div></nav>
@@ -50,7 +50,7 @@ FOOT = '''<section class="band sponsor"><div class="wrap coffee">
 <div class="row"><a class="btn" href="{kofi}">Buy me a coffee</a></div>
 </div></section>
 <footer class="band"><div class="wrap cols">
-<div><b style="color:var(--ink)">The System beta</b><br>Free and open source (MIT). Starter-pack licence is listed in the repository.</div>
+<div><b style="color:var(--ink)">CrawlOnTV</b><br>Free and open source (MIT). Starter-pack licence is listed in the repository.</div>
 <div>Unofficial fan project. Not affiliated with Matt Dinniman, Renegade Game Studios or Wizards of the Coast. Includes material from the System Reference Document 5.2.1 under CC BY 4.0.</div>
 <div><a href="{repo}">GitHub</a> · <a href="{bugs}">Discord · report a bug</a> · <a href="faq.html">FAQ</a> · <a href="about.html">About</a> · <a href="privacy.html">Privacy</a></div>
 </div></footer>
@@ -64,7 +64,7 @@ FOOT = '''<section class="band sponsor"><div class="wrap coffee">
 def page(file, title, desc, body, script=''):
     links = ''.join(f'<a href="{h}"{" aria-current=page" if h == file else ""}>{t}</a>' for h, t in NAV)
     body = body.replace('__BUGS__', BUGS).replace('__KOFI__', KOFI)
-    html = HEAD.format(title=title, desc=escape(desc), links=links, start=START) + body + FOOT.format(repo=REPO, script=script, kofi=KOFI, probe=APP_PROBE, bugs=BUGS)
+    html = HEAD.format(title=escape(title + " · CrawlOnTV"), desc=escape(desc), links=links, start=START) + body + FOOT.format(repo=REPO, script=script, kofi=KOFI, probe=APP_PROBE, bugs=BUGS)
     (HERE / file).write_text(html, encoding='utf-8')
 
 
@@ -91,7 +91,7 @@ if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('au
 }
 </script>'''
 
-page('index.html', 'The System beta', 'Free, open-source game-show layer for in-person tabletop RPG nights. TV is the dungeon, phones are the character sheets. Unofficial companion for Dungeon Crawler Carl RPG and 5e tables, or play your favourite LitRPG book.', f'''
+page('index.html', 'Tabletop RPG companion', 'Free, open-source game-show layer for in-person tabletop RPG nights. TV is the dungeon, phones are the character sheets. Unofficial companion for Dungeon Crawler Carl RPG and 5e tables, or play your favourite LitRPG book.', f'''
 <header class="band"><div class="wrap hero">
 <div>
 <h1>Your TV is the dungeon. Your phones are the crawlers.</h1>
