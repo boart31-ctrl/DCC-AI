@@ -2,7 +2,8 @@
 """Builds the static website pages from one template (header, demo button, sponsor banner and footer on every page).
 Edit the page bodies below, then run: python3 site/build.py   (writes site/*.html; style in site/style.css)."""
 import json
-from html import escape
+import re
+from html import escape, unescape
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -10,6 +11,7 @@ REPO = 'https://github.com/boart31-ctrl/DCC-AI'
 # Public tables host (docs/PUBLIC_HOSTING.md). Start buttons point to start.html; once APP answers, a tiny script on
 # every page switches them to APP + '/start' by itself (no rebuild needed when the host goes live).
 APP = 'https://play.crawlontv.com'
+DOMAIN = 'https://crawlontv.com'
 START = 'start.html'
 KOFI = 'https://ko-fi.com/crawlerdavid'
 # Bug reports and questions. Empty = GitHub issues until David sends the Discord invite.
@@ -28,6 +30,17 @@ HEAD = '''<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{url}">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:image" content="{image}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{title}">
+<meta name="twitter:description" content="{desc}">
+<meta name="twitter:image" content="{image}">
+{schema}
 <meta name="description" content="{desc}">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -61,10 +74,18 @@ FOOT = '''<section class="band sponsor"><div class="wrap coffee">
 '''
 
 
-def page(file, title, desc, body, script=''):
+def canonical(file):
+    return DOMAIN + '/' + ('' if file == 'index.html' else file.removesuffix('.html'))
+
+
+def page(file, title, desc, body, script='', schema=None):
     links = ''.join(f'<a href="{h}"{" aria-current=page" if h == file else ""}>{t}</a>' for h, t in NAV)
     body = body.replace('__BUGS__', BUGS).replace('__KOFI__', KOFI)
-    html = HEAD.format(title=escape(title + " · CrawlOnTV"), desc=escape(desc), links=links, start=START) + body + FOOT.format(repo=REPO, script=script, kofi=KOFI, probe=APP_PROBE, bugs=BUGS)
+    structured = ''
+    if schema:
+        payload = json.dumps({'@context': 'https://schema.org', **schema}, ensure_ascii=False).replace('<', r'\u003c')
+        structured = f'<script type="application/ld+json">{payload}</script>'
+    html = HEAD.format(schema=structured, url=canonical(file), image=DOMAIN + '/img/social-preview.webp', title=escape(title + " · CrawlOnTV"), desc=escape(desc), links=links, start=START) + body + FOOT.format(repo=REPO, script=script, kofi=KOFI, probe=APP_PROBE, bugs=BUGS)
     (HERE / file).write_text(html, encoding='utf-8')
 
 
@@ -117,7 +138,8 @@ page('index.html', 'Dungeon Crawler Carl RPG table companion', 'Run the Dungeon 
 <a href="book.html"><b>Play your book</b><span>Turn your favourite LitRPG into a campaign with your own AI and private notes.</span></a>
 </div>
 </div></section>
-''', HERO_JS)
+''', HERO_JS, schema={'@type': 'SoftwareApplication', 'name': 'CrawlOnTV', 'applicationCategory': 'GameApplication',
+                      'operatingSystem': 'Web', 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}})
 
 # ---------------------------------------------------------------- how
 page('how.html', 'How it works', 'Three screens, one show: TV, GM laptop, phones.', head('How it works', 'Three screens, one show. Nothing to install: everyone opens a link.') + f'''
@@ -193,7 +215,8 @@ page('demo.html', 'Demo', 'Watch The System run a real adventure.', head('Demo',
 </tbody></table></div>
 </div>
 </div></section>
-''')
+''', schema={'@type': 'VideoObject', 'name': 'CrawlOnTV table demo', 'description': 'See the GM reveal a scene on the shared TV while players roll and collect rewards on their phones.',
+             'thumbnailUrl': DOMAIN + '/video/trailer_poster.webp', 'contentUrl': DOMAIN + '/video/trailer.mp4', 'uploadDate': '2026-11-30T00:00:00Z'})
 
 # ---------------------------------------------------------------- start
 page('start.html', 'Start a table', 'Start a table in one click: no account, no password.', head('Start a table', 'One click, no account, no password. Your table link is your key.') + f'''
@@ -516,7 +539,10 @@ FAQ = [
     ('It is a beta. What could break?', 'Plenty. Export before a big session and report bugs ' + BUGS_WHERE + ' with what you clicked.'),
 ]
 page('faq.html', 'FAQ', 'Frequently asked questions about The System.', head('FAQ', 'Still missing something? Ask on GitHub.') + '<section class="band" style="padding-top:20px"><div class="wrap" style="max-width:860px">' +
-     ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in FAQ) + '</div></section>\n')
+     ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in FAQ) + '</div></section>\n',
+     schema={'@type': 'FAQPage', 'mainEntity': [
+         {'@type': 'Question', 'name': unescape(q), 'acceptedAnswer': {'@type': 'Answer', 'text': unescape(re.sub('<[^>]+>', '', a))}}
+         for q, a in FAQ]})
 
 # ---------------------------------------------------------------- about
 page('privacy.html', 'Privacy', 'What The System stores, where, and for how long.', head('Privacy', 'Short version: no accounts, no tracking, no ads. Your table is yours.') + '''
