@@ -567,7 +567,7 @@ page('dcc.html', 'Dungeon Crawler Carl RPG GM tool (unofficial, free)', 'Run the
 </div>
 </div></section>
 <section class="band alt"><div class="wrap">
-<h2>Set up your private DCC campaign</h2>
+<h2>How to run the Dungeon Crawler Carl RPG at your table with the rulebook you own</h2>
 <ol class="steps">
 <li><i>1</i><b>Start a table and a campaign.</b> Start a table → Settings → Campaign &amp; backup → New campaign → pick the crawler ruleset. The ruleset is locked to the campaign.</li>
 <li><i>2</i><b>Set your backup folder first.</b> Settings → Campaign &amp; backup → Choose backup folder (Chrome or Edge on a computer). Your typing is safe from the first minute.</li>
@@ -576,6 +576,8 @@ page('dcc.html', 'Dungeon Crawler Carl RPG GM tool (unofficial, free)', 'Run the
 <li><i>5</i><b>The adventure.</b> Prep → New evening → add the book's scenes in your own short words: goal, what is in the room, which encounter. Or write Director pages so the System reads them aloud.</li>
 <li><i>6</i><b>Play.</b> Run the scenes, fights and checks as usual. On a phone, Prep and Roll work too.</li>
 </ol>
+<div class="two"><figure>{shot('gm_prep.webp', 'GM Prep desk showing the evening and its scenes')}<figcaption>In Prep, put your own scene notes in the order you plan to play.</figcaption></figure>
+<figure>{shot('gm_director.webp', 'Director view of the starter adventure')}<figcaption>Use Director pages for text you want to present during a scene.</figcaption></figure></div>
 <p class="cap">Library → Import also takes a ZIP with pictures (manifest.json plus images/&lt;id&gt;.png). Details in <a href="{REPO}/blob/main/docs/CONTENT_IMPORT.md">CONTENT_IMPORT.md</a>.</p>
 </div></section>
 <section class="band"><div class="wrap two">
