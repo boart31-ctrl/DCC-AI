@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goat encounter · CrawlOnTV</title>
+<link rel="canonical" href="https://crawlontv.com/monsters/srd_goat">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://crawlontv.com/monsters/srd_goat">
+<meta property="og:title" content="Goat encounter · CrawlOnTV">
+<meta property="og:description" content="Goat in the starter pack. Floor 1 · 1 HP slots. Meet the creature and hear its introduction.">
+<meta property="og:image" content="https://crawlontv.com/img/social-preview.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Goat encounter · CrawlOnTV">
+<meta name="twitter:description" content="Goat in the starter pack. Floor 1 · 1 HP slots. Meet the creature and hear its introduction.">
+<meta name="twitter:image" content="https://crawlontv.com/img/social-preview.webp">
+
+<meta name="description" content="Goat in the starter pack. Floor 1 · 1 HP slots. Meet the creature and hear its introduction.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0a0614">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="../index.html">CrawlOnTV</a>
+<div class="links"><a href="../how.html">How it works</a><a href="../adventure.html">Adventure</a><a href="../monsters.html">Monsters</a><a href="../guides.html">Guides</a><a href="../voice.html">Voice</a><a href="../dcc.html">DCC RPG</a><a href="../book.html">Play your book</a><a href="../share.html">Share</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a></div>
+<a class="btn ghost demo" href="../demo.html">Demo</a><a class="btn demo" data-start href="../start.html">Start a table</a>
+</div></nav>
+<header class="band pagehead"><div class="wrap"><h1>Goat</h1><p class="lede">Mob · Medium beast</p></div></header>
+<section class="band"><div class="wrap two">
+<div><img class="shot" src="https://play.crawlontv.com/pack/images/srd/goat.webp" alt="Goat"></div><div><h2>At the table</h2><p>Floor 1 · 1 HP slots</p>
+<blockquote id="intro">A goat. It will headbutt you, then eat your boots. In that order, if you&#x27;re lucky.</blockquote><button hidden type="button" class="btn" id="read-intro">Read intro aloud</button>
+<script>{const b=document.getElementById('read-intro');if('speechSynthesis' in window){b.hidden=false;b.onclick=()=>{
+speechSynthesis.cancel();const line=new SpeechSynthesisUtterance(document.getElementById('intro').textContent);
+line.lang='en';speechSynthesis.speak(line);};}}</script><p>Adapted from the System Reference Document 5.1 by Wizards of the Coast LLC, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Statistics converted for crawler play.</p>
+<p><a class="btn" data-start href="../start.html">Use it at your table</a></p>
+<h2>Related encounters</h2><ul><li><a href="../monsters/srd_ape.html">Ape</a></li><li><a href="../monsters/srd_axe_beak.html">Axe Beak</a></li><li><a href="../monsters/srd_baboon.html">Baboon</a></li><li><a href="../monsters/srd_badger.html">Badger</a></li><li><a href="../monsters/srd_bat.html">Bat</a></li><li><a href="../monsters/srd_black_bear.html">Black Bear</a></li></ul><a href="../monsters.html">All monsters and bosses</a></div></div></section><section class="band sponsor"><div class="wrap coffee">
+<div><h2 style="margin-bottom:.3em">Free forever. Coffee welcome.</h2><p style="margin:0;color:var(--mute)">Donations cover hosting and the voice plan. Nothing is locked behind them.</p></div>
+<div class="row"><a class="btn" href="https://ko-fi.com/crawlerdavid">Buy me a coffee</a></div>
+</div></section>
+<footer class="band"><div class="wrap cols">
+<div><b style="color:var(--ink)">CrawlOnTV</b><br>Free and open source (MIT). Starter-pack licence is listed in the repository.</div>
+<div>Unofficial fan project. Not affiliated with Matt Dinniman, Renegade Game Studios or Wizards of the Coast. Includes material from the System Reference Document 5.2.1 under CC BY 4.0.</div>
+<div><a href="https://github.com/boart31-ctrl/DCC-AI">GitHub</a> · <a href="https://discord.gg/J7UTaFTfa">Discord · report a bug</a> · <a href="../faq.html">FAQ</a> · <a href="../about.html">About</a> · <a href="../privacy.html">Privacy</a></div>
+</div></footer>
+<script>
+{const A='https://play.crawlontv.com';fetch(A+'/api/info',{mode:'no-cors',cache:'no-store'}).then(()=>{for(const a of document.querySelectorAll('a[data-start]'))a.href=A+'/start';for(const e of document.querySelectorAll('[data-live]'))e.hidden=false;for(const e of document.querySelectorAll('[data-soon]'))e.hidden=true;}).catch(()=>{});}
+</script>
+
+</body>
+</html>

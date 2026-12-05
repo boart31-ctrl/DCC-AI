@@ -97,6 +97,9 @@ def page(file, title, desc, body, script='', schema=None):
         payload = json.dumps({'@context': 'https://schema.org', **schema}, ensure_ascii=False).replace('<', r'\u003c')
         structured = f'<script type="application/ld+json">{payload}</script>'
     html = HEAD.format(schema=structured, url=canonical(file), image=DOMAIN + '/img/social-preview.webp', title=escape(title + " · CrawlOnTV"), desc=escape(desc), links=links, start=START) + body + FOOT.format(repo=REPO, script=script, kofi=KOFI, probe=APP_PROBE, bugs=BUGS)
+    if '/' in file:
+        prefix = '../' * (len(Path(file).parts) - 1)
+        html = re.sub(r'(?:href|src|poster)="(?![a-z]+:|/|#)', lambda match: match.group() + prefix, html)
     target = HERE / file
     url = canonical(file)
     unchanged = target.exists() and target.read_text(encoding='utf-8') == html
@@ -273,7 +276,10 @@ MOBS = [('lobby_slime', 'Lobby Slime', 'Pink welcome jelly with keycards, menus 
         ('grease_trap_ooze', 'Grease Trap Ooze', 'Ninety years of fryer oil, finally awake.'), ('skeleton_bellhop', 'Bones the Bellhop', 'Two hundred years on shift. Not a single tip.'),
         ('loot_mimic', 'Loot Box Mimic', 'It glows, it whispers your name, it has teeth.')]
 mob_cards = ''.join(f'<div class="mcard"><img loading="lazy" src="img/mobs/{i}.webp" alt="{n}"><div><b>{n}</b><span>{d}</span></div></div>' for i, n, d in MOBS)
-page('adventure.html', 'Hotel Abyss', 'Starter adventure: Check-In at the Hotel Abyss, a one-shot in two parts (part 1 is a 75-minute demo).', f'''
+page('adventure.html', 'Starter adventure', 'Pick up the Hotel Abyss starter adventure for an in-person crawler game night.',
+     head('Starter adventure', 'Four ready characters check in at a hotel with a missing penthouse key.') +
+     '<section class="band"><div class="wrap"><a href="adventures/hotel-abyss.html">Explore Check-In at the Hotel Abyss</a></div></section>')
+page('adventures/hotel-abyss.html', 'Hotel Abyss', 'Starter adventure: Check-In at the Hotel Abyss, a one-shot in two parts (part 1 is a 75-minute demo).', f'''
 <header class="band"><div class="wrap">
 <h1>Check-In at the Hotel Abyss</h1>
 <video controls playsinline preload="metadata" poster="video/hotel_abyss_intro_poster.webp" src="video/hotel_abyss_intro.mp4" aria-label="Hotel Abyss intro: locations, monsters and bosses with their System lines" style="margin:6px 0 26px"></video>
@@ -309,11 +315,63 @@ page('adventure.html', 'Hotel Abyss', 'Starter adventure: Check-In at the Hotel 
 
 # ---------------------------------------------------------------- monsters
 B = json.loads((HERE / 'bestiary.json').read_text(encoding='utf-8'))
-boss_cards = ''.join(f'<div class="bcard"><img loading="lazy" src="img/boss/{b["id"]}.webp" alt="{escape(b["name"])}"><div><b>{escape(b["name"])}</b><i>{escape(b["title"])} · Floor {b["floor"]} · {b["hp"]} HP slots · {len(b["phases"])} phases</i><span>{escape(b["intro"])}</span></div></div>' for b in B['bosses'])
+STARTER = HERE.parent / 'packs' / 'starter'
+details = {}
+entries = []
+for category in ('monsters', 'bosses'):
+    curated = {row['id']: row for row in B[category]}
+    for row in json.loads((STARTER / f'{category}.json').read_text()):
+        ident = row['id']
+        details[ident] = row
+        if ident not in curated:
+            curated[ident] = {'id': ident, 'name': row['name'], 'title': row.get('title', ''),
+                              'floor': row['floor'], 'hp': row['hpSlots'], 'group': row['group'], 'intro': row['intro']}
+    B[category] = list(curated.values())
+    entries.extend(B[category])
+
+def monster_art(ident):
+    return APP + '/pack/images/' + details[ident]['image']
+
+
+def monster_link(entry):
+    return f'<a href="monsters/{entry["id"]}.html">{escape(entry["name"])}</a>'
+
+
+for entry in entries:
+    ident = entry['id']
+    source = details[ident]
+    name = escape(entry['name'])
+    related = sorted((other for other in entries if other != entry),
+                     key=lambda other: (other.get('group') != entry.get('group'), other['floor'] != entry['floor'],
+                                        abs(other['floor'] - entry['floor']), other['name']))[:6]
+    related_links = ''.join(f'<li>{monster_link(other)}</li>' for other in related)
+    audio_file = ident + '_intro.mp3'
+    audio = ''
+    if (STARTER / 'audio' / audio_file).is_file():
+        audio = f'<audio controls preload="none" aria-label="System introduction for {name}" src="{APP}/pack/audio/{audio_file}"></audio>'
+    else:
+        audio = '''<button hidden type="button" class="btn" id="read-intro">Read intro aloud</button>
+<script>{const b=document.getElementById('read-intro');if('speechSynthesis' in window){b.hidden=false;b.onclick=()=>{
+speechSynthesis.cancel();const line=new SpeechSynthesisUtterance(document.getElementById('intro').textContent);
+line.lang='en';speechSynthesis.speak(line);};}}</script>'''
+    credit = ''
+    if source.get('origin') == 'srd51_dcc':
+        credit = '<p>Adapted from the System Reference Document 5.1 by Wizards of the Coast LLC, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Statistics converted for crawler play.</p>'
+    stats = f'Floor {entry["floor"]} · {entry["hp"]} HP slots'
+    if 'phases' in entry:
+        stats += ' · ' + escape(' / '.join(entry['phases']))
+    page(f'monsters/{ident}.html', entry['name'] + ' encounter', f'{entry["name"]} in the starter pack. {stats}. Meet the creature and hear its introduction.',
+         head(name, escape(entry['title'])) + f'''<section class="band"><div class="wrap two">
+<div><img class="shot" src="{monster_art(ident)}" alt="{name}"></div><div><h2>At the table</h2><p>{stats}</p>
+<blockquote id="intro">{escape(entry["intro"])}</blockquote>{audio}{credit}
+<p><a class="btn" data-start href="start.html">Use it at your table</a></p>
+<h2>Related encounters</h2><ul>{related_links}</ul><a href="monsters.html">All monsters and bosses</a></div></div></section>''')
+
+boss_cards = ''.join(f'<div class="bcard"><img loading="lazy" src="img/boss/{b["id"]}.webp" alt="{escape(b["name"])}"><div><b>{monster_link(b)}</b><i>{escape(b["title"])} · Floor {b["floor"]} · {b["hp"]} HP slots · {len(b["phases"])} phases</i><span>{escape(b["intro"])}</span></div></div>' for b in B['bosses'])
 groups = sorted({m['group'] for m in B['monsters'] if m['group']})
-mon_cards = ''.join(f'<div class="mcard" data-g="{escape(m["group"])}"><img loading="lazy" src="img/mobs/{m["id"]}.webp" alt="{escape(m["name"])}"><div><b>{escape(m["name"])}</b><i>{escape(m["group"].capitalize())} · Floor {m["floor"]} · {m["hp"]} HP slots</i><span>{escape(m["intro"])}</span></div></div>' for m in B['monsters'])
+mon_cards = ''.join(f'<div class="mcard" data-g="{escape(m["group"])}"><img loading="lazy" src="{monster_art(m["id"])}" alt="{escape(m["name"])}"><div><b>{monster_link(m)}</b><i>{escape(m["group"].capitalize())} · Floor {m["floor"]} · {m["hp"]} HP slots</i><span>{escape(m["intro"])}</span></div></div>' for m in B['monsters'])
 filters = '<button type="button" aria-pressed="true" data-f="">All</button>' + ''.join(f'<button type="button" aria-pressed="false" data-f="{escape(g)}">{escape(g.capitalize())}</button>' for g in groups)
-page('monsters.html', 'Monsters', 'Homebrew monsters and bosses of the starter pack.', head('Monsters', f'{len(B["monsters"])} monsters and {len(B["bosses"])} bosses from the starter pack. Every one has art and an intro the System reads when it appears.') + f'''
+page('monsters.html', 'Monsters', 'Browse starter monsters, bosses and converted SRD creatures by encounter.', head('Monsters', f'{len(B["monsters"])} monsters and {len(B["bosses"])} bosses from the starter pack, including adapted SRD creatures. Every one has art and an intro the System reads when it appears.') + f'''
 <section class="band" style="padding-top:20px"><div class="wrap">
 <h2>Bosses</h2>
 <div class="grid-boss">{boss_cards}</div>
@@ -425,7 +483,12 @@ G = [
 <li>Phones reconnect by themselves; a player who reloads lands on the same crawler.</li>
 </ul>'''),
 ]
-toc = ''.join(f'<a href="#{k}">{t}</a>' for k, t, _ in G)
+for key, title, section in G:
+    slug = 'map' if key == 'maps' else key
+    page(f'guides/{slug}.html', title + ' guide', f'How to use {title.lower()} at a CrawlOnTV table, with steps for the GM.',
+         head(title, 'GM desk guide') + f'<section class="band"><div class="wrap">{section}<p><a href="guides.html">All GM guides</a></p></div></section>')
+
+toc = ''.join(f'<a href="guides/{"map" if k == "maps" else k}.html">{t}</a>' for k, t, _ in G)
 secs = ''.join(f'<section class="gsec" id="{k}"><h2>{t}</h2>{b}</section>' for k, t, b in G)
 page('guides.html', 'Guides', 'How to use the GM desk: setup, prep, adventures, maps, combat, loot, sound and voice.', head('Guides', 'One short guide per part of the GM desk. Screenshots are from the starter adventure.') + f'''
 <section class="band" style="padding-top:20px"><div class="wrap guide">
