@@ -933,5 +933,8 @@ Inventory weapons with `fragile: {breakOn: "nat1"|"hit", chance: 0..1}` use thei
 GM `scene.set` with `kind:"builds"` puts the party build analysis on stage. Only the stage and GM projections include the crawler scores, grades and top equipped items.
 
 
+### HTTP: `/api/stats` (public tables, C29; server/usage.js)
+`GET /api/stats?key=<FEEDBACK_KEY>&days=1..400` (default 30) → anonymous usage summary: `totals` (tablesCreated, readyLoads, evenings, playedEvenings ≥15 min, medianMinutes, longestMinutes, medianCrawlers, phonesJoined, eveningsWithTv, eveningsWithFight), `funnel` [table → tv → phone → fight → part1, tables + % of created], `days` (newest first). Wrong/missing key → 404. Collection: each table object tracks one *evening* (sockets open, gaps < 30 min) from socket roles (gm / stage / player ids, never names) and fights (combat became active); when it ends (alarm 30 min after the last socket) it sends one row {day, minutes, crawlers, phones, tvs, fights, gm} to the lobby. First TV / phone / fight of a table and new tables, ready-adventure loads (`GET /pack/campaigns/<file>.json` with a table) and ratings are day counters. No IPs or table ids leave the table object. Off with env `USAGE=0`; `USAGE_GAP_SEC` is a test hook (`tools/e2e_usage_cloud.mjs`).
+
 ### HTTP: `/api/feedback`
 `POST` JSON `{ adventureId, part, scores: { fun, story, ease } (1..5), message?, players?, lang? }` → `{ok}`; anonymous end-of-part rating (server/feedback.js). Worker: stored in the lobby object (20 per IP per day); `GET /api/feedback?key=<FEEDBACK_KEY secret>` lists the newest 500. Node: appended to `data/feedback.jsonl`.

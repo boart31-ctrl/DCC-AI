@@ -17,6 +17,7 @@ import { pageFor, isSecretPath, securityHeaders } from '../server/routes.js';
 import { contentArtResponse, importContentResponse, importMapImageResponse } from '../server/content-http.js';
 import { qrSvg } from '../web/js/qr.js';
 import { normalizeFeedback } from '../server/feedback.js';
+import { readUsage, presenceOf, usageStep, usageDue, usageSummary } from '../server/usage.js';
 import { newRoomId, validRoomId, gmKeyFor, roomFromCookie, roomCookie, parseEntry, roomlessPage, lobby } from '../server/rooms.js';
 import packData from './pack.json';
 
@@ -60,6 +61,16 @@ async function lobbyCall(env, op, body) {
   const res = await lobbyStub(env).fetch(new Request(`https://lobby/__lobby/${op}`, { method: 'POST', body: JSON.stringify(body) }));
   return res.json();
 }
+/** Anonymous usage counters (server/usage.js, C29): public tables only, off with env USAGE = "0". Never blocks a request. */
+const usageOn = (env) => roomsOn(env) && env.USAGE !== '0';
+/** Test hook only: env USAGE_GAP_SEC shortens the 30-minute gap that ends an evening. */
+const usageOpts = (env) => (Number(env.USAGE_GAP_SEC) > 0 ? { gapMs: Number(env.USAGE_GAP_SEC) * 1000, minMs: 0 } : {});
+const USAGE_METRICS = new Set(['table', 'ready', 'part1', 'tv', 'phone', 'fight']);
+function usageCount(env, ctx, metric) {
+  if (!usageOn(env)) return;
+  const p = lobbyCall(env, 'count', { metric }).catch(() => null);
+  if (ctx?.waitUntil) ctx.waitUntil(p);
+}
 /** Forward to the campaign object. Client-sent X-Room-* headers are always dropped; only the worker sets them. */
 async function forward(request, env, room) {
   const h = new Headers(request.headers);
@@ -73,7 +84,7 @@ async function forward(request, env, room) {
   return env.CAMPAIGNS.get(env.CAMPAIGNS.idFromName(`room:${room}`)).fetch(new Request(request, { headers: h }));
 }
 
-async function roomsApi(request, env, url, room) {
+async function roomsApi(request, env, url, room, ctx) {
   const p = url.pathname;
   const ip = ipOf(request);
   if (p === '/api/rooms' && request.method === 'POST') {
@@ -83,6 +94,7 @@ async function roomsApi(request, env, url, room) {
     if (!ok.allowed) return json(429, { error: 'rate_limited', msg: 'Too many new tables from this network today. Try again tomorrow.' }, url);
     const id = await newRoomId(env.ROOM_SECRET);
     const key = await gmKeyFor(env.ROOM_SECRET, id);
+    usageCount(env, ctx, 'table');
     return json(200, { room: id, gmUrl: `${url.origin}/r/${id}/gm#k=${key}`, idleDays: IDLE_DAYS(env) }, url,
       { 'set-cookie': roomCookie(id, { secure: url.protocol === 'https:' }) });
   }
@@ -102,7 +114,7 @@ async function roomsApi(request, env, url, room) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const p = url.pathname;
     const room = await roomOf(request, env, url);
@@ -119,10 +131,20 @@ export default {
         const row = normalizeFeedback(body);
         if (!row) return json(400, { error: 'bad_feedback' }, url);
         const r = await lobbyCall(env, 'feedback', { ip: ipOf(request), row });
+        if (r?.ok) usageCount(env, ctx, 'part1');
         return r?.ok ? json(200, { ok: true }, url) : json(429, { error: 'rate_limited' }, url);
       }
       if (request.method === 'GET' && env.FEEDBACK_KEY && url.searchParams.get('key') === env.FEEDBACK_KEY) {
         return withHeaders(new Response(JSON.stringify(await lobbyCall(env, 'feedbackList', {}), null, 1), { headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } }), url);
+      }
+      return json(404, { error: 'not found' }, url);
+    }
+
+    // Usage numbers for the maintainer (same key as the ratings). ?days=1..400, default 30.
+    if (p === '/api/stats') {
+      if (request.method === 'GET' && usageOn(env) && env.FEEDBACK_KEY && url.searchParams.get('key') === env.FEEDBACK_KEY) {
+        const days = Math.min(400, Math.max(1, Number(url.searchParams.get('days')) || 30));
+        return withHeaders(new Response(JSON.stringify(await lobbyCall(env, 'stats', { days }), null, 1), { headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } }), url);
       }
       return json(404, { error: 'not found' }, url);
     }
@@ -134,7 +156,7 @@ export default {
         return withHeaders(new Response(null, { status: 302, headers: { location: entry.rest + url.search, 'set-cookie': roomCookie(entry.id, { secure: url.protocol === 'https:' }), 'cache-control': 'no-store' } }), url);
       }
       if (p.startsWith('/api/rooms') || p.startsWith('/api/tvcode')) {
-        const r = await roomsApi(request, env, url, room);
+        const r = await roomsApi(request, env, url, room, ctx);
         if (r) return r;
       }
       if (!room && (p === '/ws' || p === '/api/export' || p === '/api/voice' || p === '/api/import' || p.startsWith('/api/tts/') || p.startsWith('/api/content/') || p.startsWith('/api/maps/') || p.startsWith('/pack/content/'))) {
@@ -182,6 +204,7 @@ export default {
     // Raw pack data is compiled into the worker, never served as a file. Exception: ready adventures
     // (`<pack>/campaigns/*.json`, copied by build_cloud) that the empty GM desk offers to load.
     if (p.startsWith('/pack/') && /\.json$/i.test(p) && !/^\/pack\/campaigns\/[a-z0-9_-]+\.json$/.test(p)) return text(404, 'not found', url);
+    if (room && request.method === 'GET' && /^\/pack\/campaigns\/[a-z0-9_-]+\.json$/.test(p) && p !== '/pack/campaigns/index.json') usageCount(env, ctx, 'ready');
 
     // /start is always the start page (a GM with a table can start or switch to another one); /pair always the TV code page.
     const page = (roomsOn(env) && (!room || ['/start', '/pair'].includes(p.replace(/\/+$/, ''))) && roomlessPage(p)) || pageFor(p);
@@ -229,11 +252,15 @@ export class Campaign extends DurableObject {
           ws.close(code, reason);
         } catch {}
       },
-      onMeta: (ws, meta) => ws.serializeAttachment(meta),
+      onMeta: (ws, meta) => {
+        ws.serializeAttachment(meta);
+        this.usageSync();
+      },
       persist: (st, entry) => {
         wrote = true;
         this.persist(st, entry);
         this.touch(entry.at ?? Date.now());
+        if (entry.prev && !entry.prev.combat?.active && st.combat?.active) this.usageFeed({ type: 'fight' });
       },
       campaigns: {
         list: () => this.sql.exec('SELECT meta FROM campaigns WHERE part = 0 ORDER BY at DESC').toArray().map((r) => JSON.parse(r.meta)),
@@ -276,20 +303,56 @@ export class Campaign extends DurableObject {
     if (!force && now - last < 6 * 3_600_000) return;
     if (now - last < 60_000) return;
     this.kvSet('touched', String(now));
-    this.ctx.storage.setAlarm(now + (this.idleDays || Number(this.kvGet('idleDays')) || 90) * 86_400_000);
     if (this.idleDays) this.kvSet('idleDays', String(this.idleDays));
+    this.scheduleAlarm();
+  }
+
+  /** One alarm serves both jobs: idle delete (touched + idle days) and closing a finished evening (usage). */
+  scheduleAlarm() {
+    const days = this.idleDays || Number(this.kvGet('idleDays')) || 90;
+    const idle = Number(this.kvGet('touched') || Date.now()) + days * 86_400_000;
+    const due = usageOn(this.env) ? usageDue(readUsage(this.kvGet('usage')), usageOpts(this.env)) : null;
+    this.ctx.storage.setAlarm(due != null ? Math.min(idle, due) : idle);
+  }
+
+  // ---- usage (server/usage.js): presence + fights → evenings and funnel marks, reported to the lobby ----------------
+  usageFeed(e, now = Date.now()) {
+    if (!usageOn(this.env) || !this.kvGet('room')) return;
+    try {
+      const before = readUsage(this.kvGet('usage'));
+      const { u, out } = usageStep(before, e, now, usageOpts(this.env));
+      this.kvSet('usage', JSON.stringify(u));
+      for (const o of out) {
+        const p = o.kind === 'evening' ? lobbyCall(this.env, 'evening', { row: o.row }) : lobbyCall(this.env, 'count', { metric: o.metric });
+        this.ctx.waitUntil(p.catch(() => null));
+      }
+      if (usageDue(u, usageOpts(this.env)) !== usageDue(before, usageOpts(this.env))) this.scheduleAlarm();
+    } catch (err) {
+      console.warn(`[usage] ${err.message}`);
+    }
+  }
+
+  usageSync(gone = null) {
+    if (!usageOn(this.env) || !this.kvGet('room')) return;
+    const metas = [];
+    for (const ws of this.ctx.getWebSockets()) {
+      if (ws === gone) continue;
+      try { metas.push(ws.deserializeAttachment()); } catch { /* closed */ }
+    }
+    this.usageFeed(presenceOf(metas));
   }
 
   /** Idle room: everything is deleted (the GM was told on the start page and keeps backups in a folder). */
   async alarm() {
     if (!this.kvGet('room')) return;
+    this.usageFeed({ type: 'tick' });
     const days = Number(this.kvGet('idleDays')) || 90;
     const last = Number(this.kvGet('touched') || 0);
     if (Date.now() - last >= days * 86_400_000 - 60_000) {
       for (const ws of this.ctx.getWebSockets()) try { ws.close(1001, 'table deleted after inactivity'); } catch {}
       await this.ctx.storage.deleteAll();
     } else {
-      await this.ctx.storage.setAlarm(last + days * 86_400_000);
+      this.scheduleAlarm();
     }
   }
 
@@ -323,6 +386,27 @@ export class Campaign extends DurableObject {
         sql.exec('INSERT INTO feedback (at, json) VALUES (?, ?)', Date.now(), JSON.stringify(body.row ?? {}).slice(0, 4096));
         out = { ok: true };
       }
+    } else if (op === 'count') {
+      const metric = String(body.metric ?? '');
+      if (USAGE_METRICS.has(metric)) {
+        sql.exec('INSERT INTO usage_day (day, metric, n) VALUES (?, ?, 1) ON CONFLICT(day, metric) DO UPDATE SET n = n + 1', new Date().toISOString().slice(0, 10), metric);
+        out = { ok: true };
+      }
+    } else if (op === 'evening') {
+      const r = body.row ?? {};
+      const num = (v, max) => Math.max(0, Math.min(max, Math.round(Number(v) || 0)));
+      if (/^\d{4}-\d{2}-\d{2}$/.test(String(r.day))) {
+        const row = { day: r.day, minutes: num(r.minutes, 7 * 24 * 60), crawlers: num(r.crawlers, 64), phones: num(r.phones, 64), tvs: num(r.tvs, 16), fights: num(r.fights, 9999), gm: !!r.gm };
+        sql.exec('INSERT INTO usage_evening (at, day, json) VALUES (?, ?, ?)', Date.now(), row.day, JSON.stringify(row));
+        sql.exec('DELETE FROM usage_evening WHERE at < ?', Date.now() - 400 * 86_400_000);
+        out = { ok: true };
+      }
+    } else if (op === 'stats') {
+      const days = Math.min(400, Math.max(1, Number(body.days) || 30));
+      const from = new Date(Date.now() - (days - 1) * 86_400_000).toISOString().slice(0, 10);
+      const counters = sql.exec('SELECT day, metric, n FROM usage_day WHERE day >= ?', from).toArray();
+      const evenings = sql.exec('SELECT json FROM usage_evening WHERE day >= ?', from).toArray().map((r) => JSON.parse(r.json));
+      out = usageSummary(counters, evenings, { days });
     } else if (op === 'feedbackList') out = sql.exec('SELECT json FROM feedback ORDER BY at DESC LIMIT 500').toArray().map((r) => JSON.parse(r.json));
     return new Response(JSON.stringify(out), { headers: { 'content-type': 'application/json' } });
   }
@@ -331,6 +415,8 @@ export class Campaign extends DurableObject {
     this.sql.exec(`CREATE TABLE IF NOT EXISTS meta (k TEXT PRIMARY KEY, v TEXT NOT NULL)`);
     this.sql.exec(`CREATE TABLE IF NOT EXISTS lobby_kv (k TEXT PRIMARY KEY, v TEXT NOT NULL, until INTEGER NOT NULL)`);
     this.sql.exec(`CREATE TABLE IF NOT EXISTS feedback (seq INTEGER PRIMARY KEY AUTOINCREMENT, at INTEGER NOT NULL, json TEXT NOT NULL)`);
+    this.sql.exec(`CREATE TABLE IF NOT EXISTS usage_day (day TEXT NOT NULL, metric TEXT NOT NULL, n INTEGER NOT NULL, PRIMARY KEY (day, metric))`);
+    this.sql.exec(`CREATE TABLE IF NOT EXISTS usage_evening (seq INTEGER PRIMARY KEY AUTOINCREMENT, at INTEGER NOT NULL, day TEXT NOT NULL, json TEXT NOT NULL)`);
     this.sql.exec(`CREATE TABLE IF NOT EXISTS state (part INTEGER PRIMARY KEY, json TEXT NOT NULL, at INTEGER NOT NULL)`);
     this.sql.exec(`CREATE TABLE IF NOT EXISTS log (seq INTEGER PRIMARY KEY AUTOINCREMENT, at INTEGER NOT NULL, by TEXT NOT NULL, action TEXT NOT NULL)`);
     this.sql.exec(`CREATE INDEX IF NOT EXISTS log_at ON log (at)`);
@@ -466,6 +552,7 @@ export class Campaign extends DurableObject {
 
   webSocketClose(ws) {
     this.host.disconnect(ws);
+    this.usageSync(ws);
     try {
       ws.close(1000, 'bye');
     } catch {}
@@ -473,5 +560,6 @@ export class Campaign extends DurableObject {
 
   webSocketError(ws) {
     this.host.disconnect(ws);
+    this.usageSync(ws);
   }
 }
