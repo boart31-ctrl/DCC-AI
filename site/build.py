@@ -3,6 +3,8 @@
 Edit the page bodies below, then run: python3 site/build.py   (writes site/*.html; style in site/style.css)."""
 import json
 import re
+from datetime import datetime, timezone
+from xml.etree import ElementTree as ET
 from html import escape, unescape
 from pathlib import Path
 
@@ -74,6 +76,15 @@ FOOT = '''<section class="band sponsor"><div class="wrap coffee">
 '''
 
 
+SITEMAP = HERE / 'sitemap.xml'
+NS = 'http://www.sitemaps.org/schemas/sitemap/0.9'
+last_modified = {}
+if SITEMAP.exists():
+    for entry in ET.parse(SITEMAP).getroot():
+        last_modified[entry.findtext(f'{{{NS}}}loc')] = entry.findtext(f'{{{NS}}}lastmod')
+page_dates = {}
+
+
 def canonical(file):
     return DOMAIN + '/' + ('' if file == 'index.html' else file.removesuffix('.html'))
 
@@ -86,7 +97,14 @@ def page(file, title, desc, body, script='', schema=None):
         payload = json.dumps({'@context': 'https://schema.org', **schema}, ensure_ascii=False).replace('<', r'\u003c')
         structured = f'<script type="application/ld+json">{payload}</script>'
     html = HEAD.format(schema=structured, url=canonical(file), image=DOMAIN + '/img/social-preview.webp', title=escape(title + " · CrawlOnTV"), desc=escape(desc), links=links, start=START) + body + FOOT.format(repo=REPO, script=script, kofi=KOFI, probe=APP_PROBE, bugs=BUGS)
-    (HERE / file).write_text(html, encoding='utf-8')
+    target = HERE / file
+    url = canonical(file)
+    unchanged = target.exists() and target.read_text(encoding='utf-8') == html
+    today = datetime.now(timezone.utc).date().isoformat()
+    page_dates[url] = last_modified.get(url, today) if unchanged else today
+    if not unchanged:
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(html, encoding='utf-8')
 
 
 def head(h1, lede):
@@ -593,4 +611,13 @@ page('about.html', 'About', 'Who made The System and why it is free.', head('Why
 </div>
 </div></section>
 ''')
-print('built', len(NAV) + 2, 'pages')
+ET.register_namespace('', NS)
+sitemap = ET.Element(f'{{{NS}}}urlset')
+for url, modified in sorted(page_dates.items()):
+    entry = ET.SubElement(sitemap, 'url')
+    ET.SubElement(entry, 'loc').text = url
+    ET.SubElement(entry, 'lastmod').text = modified
+ET.indent(sitemap)
+ET.ElementTree(sitemap).write(SITEMAP, encoding='utf-8', xml_declaration=True)
+(HERE / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n')
+print(f'built {len(page_dates)} pages')
