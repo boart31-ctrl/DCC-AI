@@ -38,6 +38,9 @@ HEAD = '''<!DOCTYPE html>
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:image" content="{image}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CrawlOnTV game night with a shared television and phones">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{title}">
 <meta name="twitter:description" content="{desc}">
@@ -54,7 +57,7 @@ HEAD = '''<!DOCTYPE html>
 </head>
 <body>
 <nav><div class="wrap">
-<a class="logo" href="index.html">CrawlOnTV</a>
+<a class="logo" href="index.html"><img src="img/brand/wordmark.svg" alt="CrawlOnTV" width="64" height="64"></a>
 <div class="links">{links}</div>
 <a class="btn ghost demo" href="demo.html">Demo</a><a class="btn demo" data-start href="{start}">Start a table</a>
 </div></nav>
@@ -96,7 +99,7 @@ def page(file, title, desc, body, script='', schema=None):
     if schema:
         payload = json.dumps({'@context': 'https://schema.org', **schema}, ensure_ascii=False).replace('<', r'\u003c')
         structured = f'<script type="application/ld+json">{payload}</script>'
-    html = HEAD.format(schema=structured, url=canonical(file), image=DOMAIN + '/img/social-preview.webp', title=escape(title + " · CrawlOnTV"), desc=escape(desc), links=links, start=START) + body + FOOT.format(repo=REPO, script=script, kofi=KOFI, probe=APP_PROBE, bugs=BUGS)
+    html = HEAD.format(schema=structured, url=canonical(file), image=DOMAIN + '/img/social-preview.webp?v=2', title=escape(title + " · CrawlOnTV"), desc=escape(desc), links=links, start=START) + body + FOOT.format(repo=REPO, script=script, kofi=KOFI, probe=APP_PROBE, bugs=BUGS)
     if '/' in file:
         prefix = '../' * (len(Path(file).parts) - 1)
         html = re.sub(r'(?:href|src|poster)="(?![a-z]+:|/|#)', lambda match: match.group() + prefix, html)
@@ -168,9 +171,9 @@ page('how.html', 'How it works', 'Three screens, one show: TV, GM laptop, phones
 <section class="band" style="padding-top:20px"><div class="wrap">
 {VIDEO}
 <div class="devices">
-<div class="dev"><svg viewBox="0 0 64 48"><rect x="2" y="2" width="60" height="36" rx="4" fill="#08040e" stroke="#f2b632" stroke-width="3"/><rect x="24" y="40" width="16" height="6" rx="2" fill="#4a2d6e"/><circle cx="32" cy="20" r="7" fill="#e0284a"/></svg><h3>TV = the show</h3><p>Boss intros, maps with fog of war, loot box reveals, combat log, crawler counter and a live audience chat. Pictures first, very little text.</p></div>
-<div class="dev"><svg viewBox="0 0 64 48"><rect x="8" y="4" width="48" height="30" rx="3" fill="#08040e" stroke="#5ee7ff" stroke-width="3"/><path d="M2 40h60l-5 6H7z" fill="#4a2d6e"/></svg><h3>Laptop = GM desk</h3><p>Prep, encounters, rolls, rewards, sound board and the System voice. Nothing reaches the TV until you press the button.</p></div>
-<div class="dev"><svg viewBox="0 0 64 48"><rect x="10" y="2" width="20" height="44" rx="4" fill="#08040e" stroke="#e0284a" stroke-width="3"/><rect x="36" y="2" width="20" height="44" rx="4" fill="#08040e" stroke="#e0284a" stroke-width="3"/></svg><h3>Phones = character sheets</h3><p>Each player lands on their own crawler: skills with bonuses, inventory, spells, a map, messages, and only the combat buttons that make sense right now.</p></div>
+<div class="dev"><img width="96" height="68" src="img/brand/tv.svg" alt=""><h3>TV = the show</h3><p>Boss intros, maps with fog of war, loot box reveals, combat log, crawler counter and a live audience chat. Pictures first, very little text.</p></div>
+<div class="dev"><img width="96" height="68" src="img/brand/laptop.svg" alt=""><h3>Laptop = GM desk</h3><p>Prep, encounters, rolls, rewards, sound board and the System voice. Nothing reaches the TV until you press the button.</p></div>
+<div class="dev"><img width="96" height="68" src="img/brand/phones.svg" alt=""><h3>Phones = character sheets</h3><p>Each player lands on their own crawler: skills with bonuses, inventory, spells, a map, messages, and only the combat buttons that make sense right now.</p></div>
 </div>
 </div></section>
 <section class="band alt"><div class="wrap two">

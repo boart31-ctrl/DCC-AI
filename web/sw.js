@@ -1,7 +1,7 @@
 // The System — service worker. Caches the app shell only.
 // Never touches /ws, /pack/* (images, audio), /qr or anything else dynamic.
 
-const CACHE = 'system-shell-v116';
+const CACHE = 'system-shell-v117';
 const SHELL = [
   '/',
   '/gm',
@@ -132,6 +132,9 @@ const SHELL = [
   '/fonts/barlow-latin-500-normal.woff2',
   '/manifest.webmanifest',
   '/icons/icon.svg',
+  '/icons/icon-192.png',
+  '/icons/icon-512.png',
+  '/icons/maskable-512.png',
 ];
 const SHELL_SET = new Set(SHELL);
 

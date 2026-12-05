@@ -23,6 +23,7 @@ p{margin:0 0 1em;max-width:68ch}
 nav{position:static;z-index:5;background:rgba(22,11,36,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;padding:10px max(5vw,16px)}
 nav .logo{font-family:Bungee,sans-serif;color:var(--ink);text-decoration:none;font-size:18px;margin-right:auto}
+nav .logo img{display:block;width:60px;height:60px}
 nav .logo span{color:var(--red);font-size:12px;vertical-align:super;margin-left:4px}
 nav .links{display:flex;gap:4px 13px;flex-wrap:wrap;font-size:14px}
 nav .links a{color:var(--mute);text-decoration:none;padding:6px 0}
