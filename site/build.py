@@ -24,7 +24,7 @@ APP_PROBE = '''<script>
 {const A='%s';fetch(A+'/api/info',{mode:'no-cors',cache:'no-store'}).then(()=>{for(const a of document.querySelectorAll('a[data-start]'))a.href=A+'/start';for(const e of document.querySelectorAll('[data-live]'))e.hidden=false;for(const e of document.querySelectorAll('[data-soon]'))e.hidden=true;}).catch(()=>{});}
 </script>''' % APP
 NAV = [('how.html', 'How it works'), ('adventure.html', 'Adventure'), ('monsters.html', 'Monsters'), ('guides.html', 'Guides'),
-       ('voice.html', 'Voice'), ('dcc.html', 'DCC RPG'), ('book.html', 'Play your book'), ('share.html', 'Share'), ('faq.html', 'FAQ'), ('about.html', 'About')]
+       ('voice.html', 'Voice'), ('dcc.html', 'CarlRPG'), ('book.html', 'Play your book'), ('share.html', 'Share'), ('faq.html', 'FAQ'), ('about.html', 'About')]
 
 HEAD = '''<!DOCTYPE html>
 <html lang="en">
@@ -149,9 +149,10 @@ page('index.html', 'Dungeon Crawler Carl RPG table companion', 'Run the Dungeon 
 <p>CrawlOnTV is a free, unofficial companion for the Dungeon Crawler Carl RPG and for 5e. When everyone plays in the same room, one TV can show the map, the monster at the door or the result of a roll. The GM keeps the encounter notes on a laptop. Each player opens a character sheet on their phone and can choose between rolling at the table and tapping the dice on screen.</p>
 <p>For a first session, open a table and load Hotel Abyss. The starter adventure includes characters, maps and voiced introductions. You can listen to the opening together, then let the players decide how to get past the front desk. Reveal the next scene on the TV when they reach it.</p>
 <p>If you own the rulebook, use the <a href="dcc.html">private campaign guide</a> to bring your own session notes. The public starter contains original encounters. Nobody needs an account to join, and the engine is open source if you want to host the table yourself.</p>
+<p><a href="in-person.html">Set up your TV</a> · <a href="compare.html">Compare CarlRPG tools</a></p>
 <h2>Start here</h2>
 <div class="cards3">
-<a href="dcc.html"><b>Run the official DCC RPG</b><span>Own the Dungeon Crawler Carl RPG books? Type their monsters and bosses into your own private campaign.</span></a>
+<a href="dcc.html"><b>Run the Dungeon Crawler Carl RPG</b><span>Own the Dungeon Crawler Carl RPG books? Type their monsters and bosses into your own private campaign.</span></a>
 <a href="demo.html"><b>See it running</b><span>Watch The System trailer and a full example from the starter adventure.</span></a>
 <a href="adventure.html"><b>Play tonight</b><span>Check-In at the Hotel Abyss: a 4-hour one-shot with four ready crawlers. The System reads every page.</span></a>
 <a href="guides.html"><b>Learn the desk</b><span>Short guides for prep, adventures, maps, combat, loot, sound and voice, with screenshots.</span></a>
@@ -551,7 +552,7 @@ Output ONLY valid JSON, shaped exactly like the template I attach (my-content-te
 - Write every desc in your own words, short (1-3 sentences). Do not copy sentences from any book.
 My notes:
 [paste your own notes here]""")
-page('dcc.html', 'Your DCC books', 'Run the official Dungeon Crawler Carl RPG in The System with the books you own: a private campaign, step by step.', head('Run the official Dungeon Crawler Carl RPG', 'The System has the engine: phases, slot HP, the seven results, loot boxes, achievements, the System voice. The official book content you bring yourself, from the books you own, into your own private campaign.') + f'''
+page('dcc.html', 'Dungeon Crawler Carl RPG GM tool (unofficial, free)', 'Run the official Dungeon Crawler Carl RPG in The System with the books you own: a private campaign, step by step.', head('Dungeon Crawler Carl RPG GM tool (unofficial, free)', 'The System has the engine: phases, slot HP, the seven results, loot boxes, achievements, the System voice. The official book content you bring yourself, from the books you own, into your own private campaign.') + f'''
 <section class="band" style="padding-top:20px"><div class="wrap two">
 <div>
 <h2>Why it is not in the app</h2>
@@ -602,8 +603,30 @@ page('share.html', 'Create and share', 'Keep your content private or share it by
 </div></section>
 ''')
 
+page('in-person.html', 'Run your RPG on a TV', 'Set up an in-person RPG game night with one TV for the dungeon, a laptop for the GM and character sheets on phones.',
+     head('Run your RPG on a TV', 'In-person game nights without a virtual tabletop.') + f'''<section class="band"><div class="wrap">
+<h2>Set up before the players arrive</h2><ol>
+<li>Open <a href="start.html">Start a table</a> on the GM laptop and save its private link.</li>
+<li>Open the TV view on the shared display and pair it with the desk code. Keep GM notes on the laptop.</li>
+<li>Give each player their phone link. Choose a crawler, then roll physical dice or tap the sheet.</li>
+</ol>{shot('tv_explore.webp', 'A dungeon location projected on the shared TV')}
+<p>Load <a href="adventures/hotel-abyss.html">Hotel Abyss</a> for a ready evening, or prepare encounters with the <a href="dcc.html">private rulebook guide</a>.</p>
+<p><a href="compare.html">Compare tools for your table</a></p></div></section>''')
+
+page('compare.html', 'Dungeon Crawler Carl RPG tools compared', 'Compare CrawlOnTV, official virtual tabletop modules, CrawlerForge and crawlers.cc for a CarlRPG campaign.',
+     head('Which Dungeon Crawler Carl RPG tool fits your table?', 'Choose around where everyone plays and which materials you already own.') + '''<section class="band"><div class="wrap">
+<h2>For a group around one TV</h2><p>CrawlOnTV puts the show on the TV, private notes on the GM laptop and character sheets on phones. Start a table without accounts. Hotel Abyss comes ready with maps, encounters and art. The free, open-source engine also supports 5e.</p>
+<h2>For official books inside a virtual tabletop</h2><p>Renegade lists Roll20, Fantasy Grounds, Alchemy and Foundry VTT for its virtual tabletop editions. Check the publisher’s updates for availability on your platform. A group can use its purchased module for reference and CrawlOnTV to present an encounter in the room.</p>
+<p><a href="https://www.backerkit.com/c/projects/renegade-game-studios/dungeon-crawler-carl-rpg-unstoppable/updates/42856">Publisher platform announcement</a> · <a href="https://www.backerkit.com/c/projects/renegade-game-studios/dungeon-crawler-carl-rpg-unstoppable/updates/42331">Module contents</a></p>
+<h2>For building crawlers and encounters</h2><p>CrawlerForge offers a browser VTT with character creation, battle maps, tokens, fog of war, floor building and party messaging. Its free tier has optional subscription extras.</p><p><a href="https://alternativeto.net/software/crawlerforge/about/">CrawlerForge feature listing</a></p>
+<h2>For generating and revealing floors</h2><p>crawlers.cc supports floor generation, tile-by-tile reveals, a shared live map and tracking loot or achievements. Players join by code. The GM registers and requests access.</p><p><a href="https://crawlers.cc/">crawlers.cc</a></p>
+<p><a href="dcc.html">Run a private campaign with your rulebook</a> · <a href="in-person.html">Set up a shared TV</a></p></div></section>''')
+
 # ---------------------------------------------------------------- faq
 FAQ = [
+    ('Is there an app for the Dungeon Crawler Carl RPG?', 'CrawlOnTV is a free, unofficial GM companion. See <a href="dcc.html">how to run your campaign with the rulebook you own</a>.'),
+    ('Can I play the Dungeon Crawler Carl RPG on a TV?', 'Yes. Pair the TV to the GM desk and reveal encounters on the shared screen. See the <a href="in-person.html">in-person setup</a>.'),
+    ('Can players use free CarlRPG character sheets on phones?', 'Each player opens a personal link to track their crawler and roll. Consult your own rulebook for official game content.'),
     ('Is it really free?', 'Yes. Open source, no accounts, no ads, no paywall. If it makes your table happier, you can buy me a coffee. That is the whole business model.'),
     ('Is this official?', 'No. The System is an unofficial fan-made tool. It is not affiliated with or endorsed by Matt Dinniman, Renegade Game Studios, Wizards of the Coast or any author or publisher. It ships no book content.'),
     ('Do I need the Dungeon Crawler Carl RPG books?', 'Not for the starter adventure: it uses its own homebrew content. To run the official game, type the content of the books you own into your own private campaign: <a href="dcc.html">step by step</a>.'),
@@ -612,7 +635,7 @@ FAQ = [
     ('What do I need at the table?', 'A TV or projector with a browser, a phone per player and the same Wi-Fi. The GM desk runs best on a laptop or tablet; on a phone you get Prep, Show, quick checks (Roll) and Party, with the rest under More. A soundbar on the device that plays the sound helps a lot.'),
     ('Can we play online?', 'Not yet. The System is built for in-person tables first. Online play is on the list.'),
     ('Does it work for D&amp;D 5e?', 'Yes, with 5e rules per campaign and SRD monsters. 5e support is newer and less tested than the crawler ruleset.'),
-    ('Do I need an account?', 'No. Start a table and you get a GM link: that link is your key. No e-mail, no password. Players and the TV need no account either.'),
+    ('Do players need an account?', 'No. Start a table and you get a GM link: that link is your key. No e-mail, no password. Players and the TV need no account either.'),
     ('Where is my data?', 'Your table lives on the hosting server so phones and the TV stay in sync. A table nobody opens for 90 days is deleted. Keep your own copy with Auto-save to a folder (pick your Google Drive or Dropbox folder) or Export campaign. Or host your own copy.'),
     ('How do I save my campaign?', 'It saves itself: every change is kept on the table server. For a copy of your own, open Settings (gear icon) → Campaign & backup → Choose backup folder once and pick a Google Drive, OneDrive or Dropbox folder (Chrome or Edge on a computer): a backup lands there every 10 minutes. On a phone or Safari use Export campaign instead. Restore from a file brings any backup back.'),
     ('I lost my GM link.', 'If this browser opened the table before, the start page lists it under Your tables. Otherwise start a new table and use Restore from a file with your latest folder backup.'),
@@ -620,7 +643,7 @@ FAQ = [
     ('It is a beta. What could break?', 'Plenty. Export before a big session and report bugs ' + BUGS_WHERE + ' with what you clicked.'),
 ]
 page('faq.html', 'FAQ', 'Frequently asked questions about The System.', head('FAQ', 'Still missing something? Ask on GitHub.') + '<section class="band" style="padding-top:20px"><div class="wrap" style="max-width:860px">' +
-     ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in FAQ) + '</div></section>\n',
+     ''.join(f'<details><summary><h3 style="display:inline">{q}</h3></summary><p>{a}</p></details>' for q, a in FAQ) + '</div></section>\n',
      schema={'@type': 'FAQPage', 'mainEntity': [
          {'@type': 'Question', 'name': unescape(q), 'acceptedAnswer': {'@type': 'Answer', 'text': unescape(re.sub('<[^>]+>', '', a))}}
          for q, a in FAQ]})
