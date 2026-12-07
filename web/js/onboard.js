@@ -6,11 +6,14 @@
 //    TV paired) that ticks itself off from the live view. Empty party = the big version.
 //  - Join requests (a phone opened /join): banner with Approve on the Party view + badge on the nav.
 //  - Top bar "TV" button with on-air status: pairing code input, paired screens, unpair.
+//  - TV nudge: a table that never had a TV gets one notice (after the tour): the code big, or
+//    "Try it in this browser" = the TV view in a pop-up window here, paired by itself (C41).
 // QR codes are drawn here (qr.js): the secret player links never go to an image service.
 import { ext, showView } from './gm.js';
-import { h, toast, ask, timeAgo, buzz } from './client.js';
+import { h, toast, ask, timeAgo, buzz, TABLE } from './client.js';
 import { qrSvg } from './qr.js';
 import { icon } from './ui.js';
+import { runNotice, endTour, tourOpen } from './spotlight.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const send = (a) => ext.client.send(a);
@@ -200,6 +203,79 @@ export function openInvite(playerId, { fresh = false, pin } = {}) {
 
 /* ---------- TV ---------- */
 
+const isRoom = () => !!TABLE || /\/r\/[a-z0-9]{16}\/tv$/.test(gmv().stageUrl || '');
+/** The TV view in a pop-up window on this computer. Public tables pair it by themselves (the 4-digit
+ *  code rides along as ?via=, devices.js pairs TVs that came with this desk's code). */
+export function openStageHere() {
+  const g = gmv();
+  let url;
+  if (isRoom()) {
+    if (!g.stageUrl || !window.systemTvCode) { toast('Getting a TV code… try again in a second.'); return; }
+    url = new URL(g.stageUrl, location.origin);
+    url.searchParams.set('via', window.systemTvCode);
+  } else url = new URL(cloud() && g.stageUrl ? g.stageUrl : '/tv', location.origin);
+  if (nudgeState === 'open') endTour();
+  const w = window.open(url.href, 'crawlontv-tv', 'popup=yes,width=1280,height=720');
+  if (!w) { location.assign(url.href); return; }
+  try { w.focus(); } catch {}
+  toast(isRoom() ? 'The TV view opened in a new window. It pairs by itself.' : 'The TV view opened in a new window. Type the letters it shows into Pair TV.', { ms: 6000 });
+  if (!isRoom()) setTimeout(() => { if (!tvDlg) openTv(); }, 600);
+}
+const tryHereBtn = (cls = '') => h('button.btn', { type: 'button', class: `btn ${cls}`.trim(), onclick: openStageHere }, icon('tv', { size: 16 }), ' Try it in this browser');
+
+/* TV nudge: tables die between "table created" and "TV on air" (stats 6 Dec: 12 of 15). */
+const NUDGE = 'system.tvnudge.'; // + table id: times shown (max 3, one per desk load)
+const nudgeKey = () => NUDGE + (TABLE || 'local');
+const nudgeCount = () => { try { return +localStorage.getItem(nudgeKey()) || 0; } catch { return 0; } };
+let nudgeState = 'idle'; // idle → waiting → open → done
+let nudgeTries = 0;
+function wantNudge() {
+  if (!access()) return false;
+  const t = tvState();
+  return !t.on && !t.waiting && !t.tvs.length && nudgeCount() < 3;
+}
+function maybeNudge() {
+  if (nudgeState === 'open' && tvState().on) { nudgeState = 'done'; endTour(); toast('TV on air.'); return; }
+  if (nudgeState !== 'idle' || !view?.gm || !wantNudge()) return;
+  nudgeState = 'waiting';
+  const attempt = () => {
+    if (nudgeState !== 'waiting') return;
+    if (!wantNudge()) { nudgeState = 'done'; return; }
+    const blocked = ($('#gate') && !$('#gate').hidden) || document.querySelector('dialog[open]') || tourOpen() || ext.tourPending?.()
+      || (isRoom() && !window.systemTvCode);
+    if (blocked) { if (++nudgeTries < 120) setTimeout(attempt, 2500); else nudgeState = 'done'; return; }
+    showTvNudge();
+  };
+  setTimeout(attempt, 4000);
+}
+export function showTvNudge() {
+  try { localStorage.setItem(nudgeKey(), String(nudgeCount() + 1)); } catch {}
+  nudgeState = 'open';
+  const code = isRoom() ? window.systemTvCode : null;
+  const where = isRoom() ? `${location.host}/pair` : tvAddress();
+  runNotice({
+    label: 'Put the show on the TV',
+    title: 'Nothing is on air yet',
+    doneLabel: 'Later',
+    onEnd: () => { if (nudgeState === 'open') nudgeState = 'done'; },
+    body: () => [
+      h('p', 'The TV is where the game happens: places, fights, boss intros, loot and the System talking. Players watch it, phones are only their sheets.'),
+      h('div.tvn-opt',
+        h('h3', 'On the TV'),
+        h('p', 'Open the TV\'s web browser (smart TV, Xbox / PlayStation, or a laptop on HDMI) and go to'),
+        h('div.tvn-addr', where),
+        code ? [h('p', 'then type'), h('div.tvn-code', { 'aria-label': `TV code ${code.split('').join(' ')}` }, code)] : h('p', 'then type the 4 letters it shows into the TV button up here.'),
+      ),
+      h('div.tvn-opt',
+        h('h3', 'Not sure yet? Try it here first'),
+        h('p.dim', 'Opens the TV view in a new window on this computer. Nothing to install, no account. Happy with it? Open the address above on the TV later, or drag the window onto the TV over HDMI and press F11.'),
+        h('div.row-start', tryHereBtn('btn-primary')),
+      ),
+    ],
+  });
+}
+ext.showTvNudge = showTvNudge;
+
 function pairForm({ big = false } = {}) {
   const inp = h('input.inp.ob-code', { maxlength: 4, autocapitalize: 'characters', spellcheck: 'false', autocomplete: 'off', placeholder: 'ABCD', 'aria-label': 'Code on the TV' });
   inp.addEventListener('input', () => { inp.value = inp.value.toUpperCase().replace(/[^A-Z]/g, ''); });
@@ -242,7 +318,7 @@ function openTv() {
     ),
     form,
     list,
-    h('p.dim.ob-small', 'No TV at hand? ', h('a', { href: '/tv', target: '_blank', rel: 'noopener' }, 'Open the stage in a new tab'), ' on this computer.'),
+    h('p.dim.ob-small', 'No TV at hand, or want to see it first? ', tryHereBtn('btn-sm')),
   );
   tvDlg = { draw };
   m.dlg.onClosed = () => { tvDlg = null; };
@@ -389,7 +465,7 @@ function drawSetup() {
     h('ol.ob-steps',
       step(sAdd, 1, 'Add crawlers', sAdd.done ? `${ps.length} in the game.` : 'Use Invite a new player to let them join and build their own crawler.'),
       step(sScan, 2, 'Players scan their QR', !ps.length ? 'Each crawler gets a personal QR code.' : `${sScan.on} of ${sScan.total} phones connected. Tap a name to show its code.`, inviteChips),
-      step(sTv, 3, 'Pair the TV', sTv.done ? 'On air.' : `On the TV, open ${tvAddress()} and type the code it shows.`, sTv.done ? null : pairForm()),
+      step(sTv, 3, 'Pair the TV', sTv.done ? 'On air.' : `On the TV, open ${tvAddress()} and type the code it shows.`, sTv.done ? null : h('div', pairForm(), h('p.dim.ob-small', 'Want to see it first? ', tryHereBtn('btn-sm')))),
     ),
     h('p.dim.ob-backup', icon('info', { size: 14 }), ' Keep a copy of your campaign: Settings (gear icon) → Campaign & backup → Choose backup folder. Pick a Google Drive, OneDrive or Dropbox folder and it backs up by itself.'),
   );
@@ -405,12 +481,14 @@ function render(v) {
   drawSetup();
   inviteLive?.refresh();
   tvDlg?.draw();
+  maybeNudge();
 }
 
 ext.openAddCrawler = openAddCrawler;
 $('#invite-player-btn').addEventListener('click', openJoinInvite);
 ext.openInvite = openInvite;
 ext.openTv = openTv;
+ext.openStageHere = openStageHere;
 ext.afterRender.push(render);
 $('#tv-btn')?.addEventListener('click', openTv);
 ext.client.on('event', (e) => {

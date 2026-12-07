@@ -1,4 +1,4 @@
-# Website (beta landing page)
+# Website (landing page)
 
 Static page, no build step. Deploy: Cloudflare Pages → connect this repo → build command empty →
 output directory `site`. Custom domain is attached in Pages once David buys it.

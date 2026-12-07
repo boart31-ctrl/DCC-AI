@@ -371,6 +371,11 @@ textarea.field { resize: vertical; min-height: 88px; }
 .tour-code, .tour-link code { padding: 1px 6px; background: var(--c-sunk); border: 1px solid var(--c-line-2); border-radius: var(--r-1); font-size: 14px; }
 .tour-link { margin: 0 0 8px; overflow-wrap: anywhere; }
 .tour-link code { display: block; padding: 6px 8px; font-size: 12px; }
+.tvn-opt { margin: 10px 0; padding: 10px 12px; background: var(--c-sunk); border: 1px solid var(--c-line-2); border-radius: var(--r-2, 8px); }
+.tvn-opt h3 { margin: 0 0 4px; font-size: 15px; }
+.tvn-opt p { margin: 4px 0; }
+.tvn-addr { font-family: var(--f-mono, monospace); font-size: 18px; font-weight: 700; overflow-wrap: anywhere; }
+.tvn-code { font-family: var(--f-mono, monospace); font-size: 44px; line-height: 1.1; font-weight: 800; letter-spacing: .25em; color: var(--c-accent); }
 .tour-body .row-start { margin-bottom: 8px; }
 .tour-foot { display: flex; align-items: center; gap: 8px; margin-top: 10px; }
 .tour-foot .grow { flex: 1; }

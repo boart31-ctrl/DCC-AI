@@ -190,6 +190,8 @@ $('#tour-auto')?.addEventListener('change', (e) => set(AUTO, e.target.checked ? 
 syncSettings();
 
 ext.startTour = startTour;
+// onboard.js waits with its TV nudge until the tour and the cookie warning are out of the way.
+ext.tourPending = () => tourOpen() || (autoOn() && get(SEEN) !== '1') || (!!gmLink() && !warned());
 ext.showKeyWarning = showKeyWarning;
 let started = false;
 ext.afterRender.push((v) => {

@@ -190,7 +190,7 @@ page('how.html', 'How it works', 'Three screens, one show: TV, GM laptop, phones
 <li>Boss fights with intros, phases and a live difficulty bar</li>
 <li>Chases and races, random tables, a crowd and NPC generator</li>
 <li>Snapshots before every fight and at session end, plus one-file export</li>
-<li>English, with Czech for TV and phones in beta</li>
+<li>English, with Czech for the TV and phones</li>
 </ul>
 </div>
 <div>
@@ -219,7 +219,7 @@ page('demo.html', 'Demo', 'Watch The System run a real adventure.', head('Demo',
 <section class="band alt"><div class="wrap two">
 <div>
 <h2>Try it yourself</h2>
-<p>A hosted demo you can open with one click comes with the public beta. Until then, run it on your own machine:</p>
+<p>Prefer your own machine? Run it locally:</p>
 <ol class="steps">
 <li><i>1</i><b>Get the code.</b> Download it from GitHub and start it with Node 22 (instructions in the README).</li>
 <li><i>2</i><b>Open the GM desk</b> on your laptop and click <i>Load Hotel Abyss</i> on the empty desk (or Settings → Campaign &amp; backup → Ready adventures).</li>
@@ -259,7 +259,7 @@ page('start.html', 'Start a table', 'Start a table in one click: no account, no 
 </ol>
 <div>
 <a class="btn" data-start data-live hidden href="start.html">Start a table now</a>
-<div class="note" data-soon><h3>Opening soon</h3><p>The public tables open with the beta release. Until then you can run your own copy: it is free and open source.</p><p style="margin:0"><a href="{REPO}/blob/main/docs/PUBLIC_HOSTING.md">Host it yourself</a></p></div>
+<div class="note" data-soon><h3>Opening soon</h3><p>The public tables are not open on this copy. You can run your own: it is free and open source.</p><p style="margin:0"><a href="{REPO}/blob/main/docs/PUBLIC_HOSTING.md">Host it yourself</a></p></div>
 <h3 style="margin-top:26px">What you need</h3>
 <ul class="ticks">
 <li>A laptop for the GM (Chrome or Edge for folder backups)</li>
@@ -539,7 +539,7 @@ page('book.html', 'Play your book', 'Turn your favourite LitRPG into a campaign 
 <div>
 <p>Your notes and the pack stay private on your side. Nothing from a book is uploaded to us or shared by the app.</p>
 <p>It takes some tuning: the prompts steer the AI towards the right size of encounters, fair loot and short System lines, and the validator catches the rest.</p>
-<p class="cap">Book titles are named only to describe the genre. This project is not connected to their authors or publishers. The prompt pack arrives during the beta.</p>
+<p class="cap">Book titles are named only to describe the genre. This project is not connected to their authors or publishers.</p>
 </div>
 </div></section>
 ''')
@@ -602,7 +602,7 @@ page('share.html', 'Create and share', 'Keep your content private or share it by
 <div class="share">
 <div><b>Private</b><p>The default. Your pack lives in your campaign and in your own exports. Nobody else sees it.</p></div>
 <div><b>Share by link</b><p>One click exports a pack file you host yourself, for example in your Drive or a GitHub gist. Friends import it from the link.</p></div>
-<div><b>Community gallery</b><p>Coming after the beta. Packs listed there are reviewed before they appear.</p></div>
+<div><b>Community gallery</b><p>Coming later. Packs listed there are reviewed before they appear.</p></div>
 </div>
 <div class="note">
 <h3>The one rule for sharing</h3>
@@ -649,7 +649,7 @@ FAQ = [
     ('How do I save my campaign?', 'It saves itself: every change is kept on the table server. For a copy of your own, open Settings (gear icon) → Campaign & backup → Choose backup folder once and pick a Google Drive, OneDrive or Dropbox folder (Chrome or Edge on a computer): a backup lands there every 10 minutes. On a phone or Safari use Export campaign instead. Restore from a file brings any backup back.'),
     ('I lost my GM link.', 'If this browser opened the table before, the start page lists it under Your tables. Otherwise start a new table and use Restore from a file with your latest folder backup.'),
     ('Is the AI running the game?', 'Only if you want it to. Director mode reads prepared pages aloud. Rolls, rewards and rulings stay with the GM. AI is used for preparing content, with your own AI account.'),
-    ('It is a beta. What could break?', 'Plenty. Export before a big session and report bugs ' + BUGS_WHERE + ' with what you clicked.'),
+    ('What could break?', 'It is made by one person, so things can. Export before a big session and report bugs ' + BUGS_WHERE + ' with what you clicked.'),
 ]
 page('faq.html', 'FAQ', 'Frequently asked questions about The System.', head('FAQ', 'Still missing something? Ask on GitHub.') + '<section class="band" style="padding-top:20px"><div class="wrap" style="max-width:860px">' +
      ''.join(f'<details><summary><h3 style="display:inline">{q}</h3></summary><p>{a}</p></details>' for q, a in FAQ) + '</div></section>\n',
